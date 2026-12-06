@@ -1,0 +1,28 @@
+{
+  "data": {
+    "id": 3996,
+    "title": "Triumphal Arch",
+    "thumbnail": {
+      "lqip": "data:image/gif;base64,R0lGODlhBQAFAPQAAKSbiKWbiaifi6igjaqhja2jj66lkbKolLSrlrSrl7qvmrqwnLyynL+1ob22osC3ocC4osO6psS6pcjBq8/ErdXLsdfOuNvRtgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAFAAUAAAUVYAUhDDUNxLEYQFIEiWNFjfBckhICADs=",
+      "width": 818,
+      "height": 768,
+      "alt_text": "A work made of pen and brown ink with brush and brown wash, over graphite, on ivory laid paper."
+    },
+    "date_display": "1600/99",
+    "artist_display": "Unknown Artist (Italian, 17th century)\npossibly Agostino Mitelli (Italian, 1609-1660)",
+    "is_public_domain": true,
+    "image_id": "842f9282-d59e-bbdc-20d5-fd1b3b7857d3"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

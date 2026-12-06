@@ -1,0 +1,166 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710904.ca.archive.org",
+    "dir": "/0/items/aporee_18260_21213"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710904.ca.archive.org",
+    "dir": "/0/items/aporee_18260_21213"
+   }
+  ]
+ },
+ "created": 1795468488,
+ "d1": "dn601700.us.archive.org",
+ "dir": "/0/items/aporee_18260_21213",
+ "files": [
+  {
+   "name": "SoundMap201306043.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "320.17",
+   "height": "0",
+   "width": "0",
+   "mtime": "1371118028",
+   "size": "12806784",
+   "md5": "73e63779fa74ea246229f8c576d7d1cb",
+   "crc32": "5a52b478",
+   "sha1": "971943da1f905e83e8f926849939595e2252862a",
+   "title": "June 4th event activity / National Chiang Kai-shek Memorial Hall,Taipei",
+   "artist": "Wu,Tsan-Cheng",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown"
+  },
+  {
+   "name": "SoundMap201306043.mp3_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1371118029",
+   "size": "1526",
+   "md5": "9566143038f34536224c624e5af517ca",
+   "crc32": "89864cfa",
+   "sha1": "333b72e820a9a01bbecd952c7f42819ccf113f60"
+  },
+  {
+   "name": "SoundMap201306043.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "SoundMap201306043.mp3",
+   "mtime": "1371118122",
+   "size": "3801412",
+   "md5": "e93f3d32f292b3ab3a8c8c9ecbb7a191",
+   "crc32": "1e0beb1d",
+   "sha1": "0c3fcd69590ddaca5a659da42b17b04feae80f76",
+   "length": "320.06",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "SoundMap201306043.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "SoundMap201306043.mp3",
+   "mtime": "1415205684",
+   "size": "9295",
+   "md5": "f11c495afa8c254c0f90a7f993d8418b",
+   "crc32": "98720106",
+   "sha1": "d9264d865ab28e5091a857350484ecfa712cdedc"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711269714",
+   "size": "2532",
+   "md5": "d13b1a159a581676cb4cdf6063d1e722",
+   "crc32": "5a192690",
+   "sha1": "c5bf518b3918ce8672aa44a46568ba7f67cdf391",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_18260_21213_archive.torrent",
+   "source": "metadata",
+   "btih": "a3d814fca56f1961edacf96ad4cc9d0169db7914",
+   "mtime": "1711269715",
+   "size": "2848",
+   "md5": "c3e4d81d91bb65b694a0c5278584956b",
+   "crc32": "68c8a654",
+   "sha1": "d5dbca7f444bd458041f302fc2df985115e6742e",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_18260_21213_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "8c78e9b60b2a68ddba284eff98f8697c",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_18260_21213_meta.sqlite",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1374586426",
+   "size": "3072",
+   "md5": "cc9ff86ebab597be7d529acb9880ea06",
+   "crc32": "55b97b04",
+   "sha1": "34b54b7e19493d6ac464ac41c5aca51a72852e6b"
+  },
+  {
+   "name": "aporee_18260_21213_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1788962273",
+   "size": "1708",
+   "md5": "bfc6a9b64b115ce9f6c66991e3087e8a",
+   "crc32": "c203c631",
+   "sha1": "652e872ddc117c0b347ae9cba1f425833a8e31ce"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1788962274,
+ "item_size": 16629177,
+ "metadata": {
+  "identifier": "aporee_18260_21213",
+  "altitude": "8",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=25.036747446097; longitude=121.51743382215; elevation=8; name=東門里, 中正區 (Zhongzheng), 台北市 (Taipei City), 中華民國; date=2013-06-04 19:31:00 Asia/Taipei;",
+  "creator": "Wu,Tsan-Cheng",
+  "date": "2013-06-04 19:31:00",
+  "description": "The Gate of Heavenly Peace.,Sony PCM D50 + Soundman OKM II ,Best with Headphone( SoundMap20130604-3) , recorded by Wu,Tsancheng",
+  "latitude": "25.036747446097",
+  "licenseurl": "http://creativecommons.org/licenses/by/3.0/",
+  "longitude": "121.51743382215",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=18260\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Asia/Taipei",
+  "title": "National Chiang Kai-shek Memorial Hall,Taipei - June 4th event activity",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-07-23 13:33:43",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-07-23 13:33:43",
+  "boxid": "OL100020515",
+  "backup_location": "ia905704_0"
+ },
+ "server": "dn601700.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601700": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5619918164"
+    },
+    "sys_last_changed": "2026-09-09 13:58:02.903223"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1756332370,
+ "workable_servers": [
+  "dn601700.us.archive.org"
+ ]
+}

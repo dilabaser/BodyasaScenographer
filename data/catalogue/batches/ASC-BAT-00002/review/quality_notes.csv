@@ -1,0 +1,25 @@
+﻿cand_id,research_type,quality_flag,note
+ASC-BAT-00002-C001,invitation_sound,relevant,"Church bell II (single bell, close recording)."
+ASC-BAT-00002-C002,invitation_sound,weak,Diversity: second church bell by the same recordist as C001; bells are over-represented.
+ASC-BAT-00002-C003,invitation_sound,relevant,Village church bell incl. clock and wake-up call (53.7 MB).
+ASC-BAT-00002-C004,invitation_sound,relevant,Cathedral peal (start).
+ASC-BAT-00002-C005,invitation_sound,duplicate,End of the SAME peal recording as C004 - same event; keep C004.
+ASC-BAT-00002-C006,invitation_sound,relevant,Wind chime in a breeze with everyday ambience.
+ASC-BAT-00002-C007,irrelevant,irrelevant,"Pronunciation recording of the word Windspiel, not a chime."
+ASC-BAT-00002-C008,invitation_sound,duplicate,Short excerpt of the same gong/bell as C009; keep C009.
+ASC-BAT-00002-C009,invitation_sound,relevant,"Gong or bell, vibrant (public domain)."
+ASC-BAT-00002-C010,invitation_sound,relevant,Police whistle - a call/signal sound.
+ASC-BAT-00002-C011,irrelevant,irrelevant,"Synthetic horror effect (slowed random sounds), not a recorded body-element sound."
+ASC-BAT-00002-C012,irrelevant,irrelevant,Pronunciation of the word footsteps.
+ASC-BAT-00002-C013,body_element_sound,relevant,Footstep on gravel.
+ASC-BAT-00002-C014,body_element_sound,relevant,Door handle creaking.
+ASC-BAT-00002-C015,body_element_sound,weak,"Metal cabinet door - furniture, not an architectural element."
+ASC-BAT-00002-C016,body_element_sound,relevant,Automatic train door opening/closing - a mechanised threshold.
+ASC-BAT-00002-C017,body_element_sound,relevant,Closing an old door.
+ASC-BAT-00002-C018,irrelevant,irrelevant,Floor tom drum - a musical instrument sample.
+ASC-BAT-00002-C019,body_element_sound,relevant,"Nightingale floor, Daikakuji Kyoto - architecture designed to sound under footsteps."
+ASC-BAT-00002-C020,body_element_sound,relevant,Creaky wooden swivel chair - body-object sound.
+ASC-BAT-00002-C021,irrelevant,irrelevant,"Maximum Length Sequence test signal - excitation signal, not a recording of a space."
+ASC-BAT-00002-C022,irrelevant,irrelevant,Maximum Length Sequence test signal (second length).
+ASC-BAT-00002-C023,spatial_condition_sound,relevant,"Station tunnel, Tampere (Work With Sounds project)."
+ASC-BAT-00002-C024,spatial_condition_sound,relevant,Echo in Otter Bridge tunnel.

@@ -1,0 +1,5 @@
+item_id,dataset,kind,filename,sha256,size_bytes,duplicate_of,licence,licence_class,review_status,registered,notes
+SND-00001,Sound categories,audio,Bass.mp3,6aedbe7441d52a294445a522b9037c919217d09695c16702af7aa710807e6824,983423,,rights-unclear - designer-collected for local academic study only; not redistributed,reference_only,pending,2026-12-03T19:13:31,
+SND-00002,Sound categories,audio,high-pitched.mp3,2915329c4c35a030e4a2836b39d57d9296ff675a338cf1efe51a3ee8f1b7980d,505780,,rights-unclear - designer-collected for local academic study only; not redistributed,reference_only,pending,2026-12-03T19:13:31,
+SND-00003,Sound categories,audio,meditative.mp3,e22cdb84737f9a7e614332c8a29086b512bbdc07a5bec0ebf2ec4016d0465983,2780680,,rights-unclear - designer-collected for local academic study only; not redistributed,reference_only,pending,2026-12-03T19:13:31,
+SND-00004,Sound categories,audio,rythmic.mp3,d11ac6928c8fdc24ed0b77a11d7443f0196a6d63edcd4e18e6bc6f5b1f9ec546,28826734,,rights-unclear - designer-collected for local academic study only; not redistributed,reference_only,pending,2026-12-03T19:13:31,

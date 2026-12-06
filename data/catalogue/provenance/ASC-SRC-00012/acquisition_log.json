@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00012",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_19161_22247/FrankfurtMAKOfficewLobby.ogg",
+  "bytes": 1080565,
+  "sha256": "e686f601e19f5f47b7bf9af6bab3374eb5d5b72a4114a009241fdc22b6adb00b",
+  "provider_derivative": true,
+  "relevance_class": "room_tone",
+  "query": "doors_partitions"
+}

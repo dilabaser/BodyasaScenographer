@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00008",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by-sa/3.0/",
+  "media_url": "https://archive.org/download/aporee_52247_59643/Day7210111mxp1061and3q1z2d12.mp3",
+  "bytes": 15758138,
+  "sha256": "5550a40b397dddfaa34c9ed4531bc99bfb297b449be7890f843bebb959f34aa5",
+  "provider_derivative": true,
+  "relevance_class": "footsteps",
+  "query": "doors_partitions"
+}

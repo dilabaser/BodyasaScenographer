@@ -1,0 +1,67 @@
+{
+ "item_id": "ASC-SRC-00051",
+ "title": "Morasko nature reserve, among trees - rubbery trunks",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00051/rubbery.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Animal",
+   "mean_score": 0.1172
+  },
+  {
+   "label": "Outside, rural or natural",
+   "mean_score": 0.1072
+  },
+  {
+   "label": "Wild animals",
+   "mean_score": 0.0958
+  },
+  {
+   "label": "Wind",
+   "mean_score": 0.0823
+  },
+  {
+   "label": "Insect",
+   "mean_score": 0.0694
+  },
+  {
+   "label": "Bird",
+   "mean_score": 0.0563
+  },
+  {
+   "label": "Rustling leaves",
+   "mean_score": 0.0527
+  },
+  {
+   "label": "Fart",
+   "mean_score": 0.0437
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.02994,
+  "rms_p95": 0.07607,
+  "onsets_per_s": 1.95,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "surface_friction",
+ "tag_check": {
+  "expected_labels": [
+   "Squeak",
+   "Creak",
+   "Scrape",
+   "Rub",
+   "Sanding"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

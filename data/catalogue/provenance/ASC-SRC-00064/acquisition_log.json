@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00064",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by/3.0/us/",
+  "media_url": "https://archive.org/download/All_The_Stones_Of_Our_Lives/AllTheStonesOfOurLives-PartIi.ogg",
+  "bytes": 11828666,
+  "sha256": "488676640a8b213bdaea62f379e814927691c2788d7bb4469f472f66a01806d7",
+  "provider_derivative": true,
+  "relevance_class": "material_impact",
+  "query": "material_impact"
+}

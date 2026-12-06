@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 190647,
+  "title": "McVickers Theater, Chicago, Illinois, Sketch",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhAwAFAPMAALGhfrSjgb2qg72rhb+shb6shr+shr6siL+tiMCshcCth8GuiMOwigAAAAAAAAAAACH5BAAAAAAALAAAAAADAAUAAAQLUJA0gCnhoMUKUREAOw==",
+   "width": 1384,
+   "height": 2250,
+   "alt_text": "A work made of graphite on paper."
+  },
+  "date_display": "c. 1883–1891",
+  "artist_display": "Louis H. Sullivan\nAmerican, 1856–1924",
+  "is_public_domain": true,
+  "image_id": "0d9e8440-5049-35c8-bc9e-3acdfad162b3"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

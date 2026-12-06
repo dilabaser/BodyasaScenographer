@@ -1,0 +1,153 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/cefd48a8a50b4fc39cbe69f3f63e5a37",
+  "uid": "cefd48a8a50b4fc39cbe69f3f63e5a37",
+  "name": "Door Panel, 14th century",
+  "staffpickedAt": null,
+  "viewCount": 2445,
+  "likeCount": 71,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/none-cefd48a8a50b4fc39cbe69f3f63e5a37",
+  "embedUrl": "https://sketchfab.com/models/cefd48a8a50b4fc39cbe69f3f63e5a37/embed",
+  "commentCount": 1,
+  "isDownloadable": true,
+  "publishedAt": "2019-04-22T23:03:31.091198",
+  "tags": [
+    {
+      "name": "artsmia",
+      "slug": "artsmia",
+      "uri": "https://api.sketchfab.com/v3/tags/artsmia"
+    },
+    {
+      "name": "photogrammetry",
+      "slug": "photogrammetry",
+      "uri": "https://api.sketchfab.com/v3/tags/photogrammetry"
+    }
+  ],
+  "categories": [
+    {
+      "name": "art-abstract"
+    },
+    {
+      "name": "cultural-heritage-history"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "1a43dbcac5994e5aae64ba6de2322d3c",
+        "size": 678,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/cefd48a8a50b4fc39cbe69f3f63e5a37/thumbnails/79d99fe302854f8d91aff9a2c53c550a/0d3caabeec3f4577883141a42f497c03.jpeg",
+        "height": 36
+      },
+      {
+        "uid": "573b2999ec0e4c2b937ba888950b2bdc",
+        "size": 3689,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/cefd48a8a50b4fc39cbe69f3f63e5a37/thumbnails/79d99fe302854f8d91aff9a2c53c550a/ab78268cd97a4dc0b667d6a021d42999.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "a5bb6ec3cf4949448cc43cc8eb5b48f5",
+        "size": 22225,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/cefd48a8a50b4fc39cbe69f3f63e5a37/thumbnails/79d99fe302854f8d91aff9a2c53c550a/6e50675dd5b84c5697867e71bf7921a0.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "41244b90a7324ad088b223303800a04e",
+        "size": 42027,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/cefd48a8a50b4fc39cbe69f3f63e5a37/thumbnails/79d99fe302854f8d91aff9a2c53c550a/f889b1f51e044db18e9c7aaaff47f72a.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "174762465ffc4feea741c1090bce420d",
+        "size": 147192,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/cefd48a8a50b4fc39cbe69f3f63e5a37/thumbnails/79d99fe302854f8d91aff9a2c53c550a/d00bbecd50144737a6f876ea41e09f79.jpeg",
+        "height": 1080
+      }
+    ]
+  },
+  "user": {
+    "uid": "4a165be2661d4a6a866ea01d1f76334c",
+    "username": "artsmia",
+    "displayName": "Minneapolis Institute of Art",
+    "profileUrl": "https://sketchfab.com/artsmia",
+    "account": "pro",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/460c99e61d614a2fa9d27cbff41c6916",
+      "images": [
+        {
+          "size": 1741,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/460c99e61d614a2fa9d27cbff41c6916/1c5305ddbb83465fa5b035c914b2926d.jpeg",
+          "height": 100
+        },
+        {
+          "size": 1568,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/460c99e61d614a2fa9d27cbff41c6916/1e57f6ec2ba1431789c5d9e41b24d355.jpeg",
+          "height": 90
+        },
+        {
+          "size": 738,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/460c99e61d614a2fa9d27cbff41c6916/27e47a49772e401b8b1be9191f6013cd.jpeg",
+          "height": 48
+        },
+        {
+          "size": 470,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/460c99e61d614a2fa9d27cbff41c6916/592ed0dd94734839a49afb6f9c5e245a.jpeg",
+          "height": 32
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/4a165be2661d4a6a866ea01d1f76334c"
+  },
+  "description": "Door Panel, 14th century\nUnknown artist, Egypt\n\nFrom the artwork's description on artsmia.org:\n\n\"Mamluk artisans in Cairo were excellent woodworkers whose creations included window grilles, cupboards, doors, and furniture for both secular and religious buildings. These panels most likely served as doors within the spectacular decorative screens that partitioned spaces inside the standard Mamluk mosque. Islamic craftsmen devised geometric compositions in wood, ivory, stone, and tile. These panels are composed of three major zones evolving from an eight-pointed star. Symmetrically arranged polygons of ivory inlay enrich each of these stars, and the theme recurs in each of the zones. Typical of Islamic architecture in general, the entire effect, though highly decorative, retains a sense of geometric logic and order.\"\n\nThe Door Panel on Mia's Website:\nhttps://collections.artsmia.org/art/3216/door-panel-egypt",
+  "faceCount": 64000,
+  "createdAt": "2019-04-02T17:21:08.491025",
+  "vertexCount": 32956,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 1,
+      "size": 7856704,
+      "type": "glb",
+      "textureMaxResolution": 4096,
+      "faceCount": 64000,
+      "vertexCount": 36142
+    },
+    "gltf": {
+      "textureCount": 1,
+      "size": 7155944,
+      "type": "gltf",
+      "textureMaxResolution": 4096,
+      "faceCount": 64000,
+      "vertexCount": 36142
+    },
+    "source": {
+      "textureCount": null,
+      "size": 10374483,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 7367532,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": {
+    "uid": "7c23a1ba438d4306920229c12afcb5f9",
+    "label": "CC0 Public Domain"
+  }
+}

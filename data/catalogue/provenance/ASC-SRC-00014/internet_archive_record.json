@@ -1,0 +1,156 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710605.ca.archive.org",
+    "dir": "/0/items/aporee_19898_23161"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710605.ca.archive.org",
+    "dir": "/0/items/aporee_19898_23161"
+   }
+  ]
+ },
+ "created": 1795468275,
+ "d1": "dn801300.us.archive.org",
+ "dir": "/0/items/aporee_19898_23161",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711261426",
+   "size": "2642",
+   "md5": "703cb8d836c65c979453a5c12160bc62",
+   "crc32": "3f7ac28c",
+   "sha1": "938fb849fd2c96d1b4ebea60421ba2bc26016dfc",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_19898_23161_archive.torrent",
+   "source": "metadata",
+   "btih": "9f1a1887124a74be245b004d315f33ea30486151",
+   "mtime": "1711261427",
+   "size": "2630",
+   "md5": "bd736ea6674faef32ed005c83ed8d40c",
+   "crc32": "cbef5344",
+   "sha1": "baf1d9b5e031ec8b4d6cad45026398f84abf42d8",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_19898_23161_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "a155e14857288775871c123b9d9020f2",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_19898_23161_meta.sqlite",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1381141337",
+   "size": "9216",
+   "md5": "5581a7e9703941a97851951caf1f76be",
+   "crc32": "417958d9",
+   "sha1": "fe57675c07b685b9ed0be8612a84f596fba72cc8"
+  },
+  {
+   "name": "aporee_19898_23161_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1740456988",
+   "size": "1560",
+   "md5": "c6f3f3ae31350ab7394f7e92908905fb",
+   "crc32": "de6e3e31",
+   "sha1": "707f7a1fe8d6925153f3c8902a8f396de22b0bc4"
+  },
+  {
+   "name": "triesteMiramareMolo0Veterinario110913e.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "180.06",
+   "height": "0",
+   "width": "0",
+   "mtime": "1381141322",
+   "size": "7207749",
+   "md5": "c9d97da4a676646b0fc4720291b46ec2",
+   "crc32": "d6c6cf6b",
+   "sha1": "52abfee29ba61a9e2cd82a4670b7bc4cf83b10ee",
+   "title": "wind moves iron gate / Punto Franco Nord, Trieste, Italy",
+   "artist": "udo noll",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown"
+  },
+  {
+   "name": "triesteMiramareMolo0Veterinario110913e.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "triesteMiramareMolo0Veterinario110913e.mp3",
+   "mtime": "1381141355",
+   "size": "2022854",
+   "md5": "0aa46e8650f16bbb9be6512ce4dd4c0a",
+   "crc32": "a57e3d50",
+   "sha1": "e048bf321991421231c10db5179b8fd7bc47bff1",
+   "length": "180.04",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "triesteMiramareMolo0Veterinario110913e.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "triesteMiramareMolo0Veterinario110913e.mp3",
+   "mtime": "1415611625",
+   "size": "7620",
+   "md5": "62d16d11df818454a64d68ad4f7dea31",
+   "crc32": "d0835fa4",
+   "sha1": "70d3d1daf2d4b7e63a0f187f4657bc9e12c45c9d"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1740456989,
+ "item_size": 9254271,
+ "metadata": {
+  "identifier": "aporee_19898_23161",
+  "altitude": "3",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=45.665469746783; longitude=13.761792182922; elevation=3; name=Viale Miramare, 59, 34135 Trieste, Italy; date=2013-09-11 16:10:00 Europe/Rome;",
+  "creator": "udo noll",
+  "date": "2013-09-11 16:10:00",
+  "description": "second try, a bit more distant.",
+  "latitude": "45.665469746783",
+  "licenseurl": "http://creativecommons.org/licenses/by/3.0/",
+  "longitude": "13.761792182922",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=19898\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Rome",
+  "title": "Punto Franco Nord, Trieste, Italy - wind moves iron gate",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-10-07 10:22:03",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-10-07 10:22:03",
+  "boxid": "OL100020604",
+  "backup_location": "ia905708_1"
+ },
+ "server": "dn801300.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801300": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5619051037"
+    },
+    "sys_last_changed": "2026-09-09 07:58:55.695155"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1766136392,
+ "workable_servers": [
+  "dn801300.us.archive.org"
+ ]
+}

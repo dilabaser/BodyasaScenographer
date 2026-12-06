@@ -1,0 +1,377 @@
+﻿property_id,item_id,file_id,property_kind,facet,name,value,unit,region,coordinate_space,measurement_basis,coverage,uncertainty_flag,process_id,confidence,verification_status,corrected_value,author,rationale,date
+AOS-PRP-00001,AOS-SRC-00001,AOS-FIL-00001,measured,quantity,width_px,1915,px,,,direct,,,AOS-PRC-00002,,,,,,2026-11-23T00:00:28+00:00
+AOS-PRP-00002,AOS-SRC-00001,AOS-FIL-00001,measured,quantity,height_px,1833,px,,,direct,,,AOS-PRC-00002,,,,,,2026-11-23T00:00:28+00:00
+AOS-PRP-00003,AOS-SRC-00001,,interpreted,mechanism_family,mechanism_family,threshold_invitation,,,,,,,,,,,project designer,Designer decision for Pilot 01 (docs/PILOT01_VISUAL_REVIEW.md): selected for Threshold & Invitation.,2026-11-23
+COS-PRP-00001,COS-SRC-00001,COS-FIL-00001,measured,quantity,width_px,640,px,,,direct,,,COS-PRC-00002,,,,,,2026-11-23T18:35:05+00:00
+COS-PRP-00002,COS-SRC-00001,COS-FIL-00001,measured,quantity,height_px,480,px,,,direct,,,COS-PRC-00002,,,,,,2026-11-23T18:35:05+00:00
+COS-PRP-00003,COS-SRC-00001,COS-FIL-00001,measured,quantity,duration_s,52.792,s,,,direct,,,COS-PRC-00002,,,,,,2026-11-23T18:35:05+00:00
+COS-PRP-00004,COS-SRC-00001,,interpreted,mechanism_family,mechanism_family,boundary_permeability,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED for designer review, not verified: the dancer's extended fabric acts as a moving, concealing and revealing boundary (no architectural element assumed).",2026-11-23T18:35:05+00:00
+COS-PRP-00005,COS-SRC-00001,,interpreted,element_type,element_type,veil,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED for designer review, not verified: costume fabric reads as a light veil; to be confirmed by watching the film.",2026-11-23T18:35:05+00:00
+AOS-PRP-00004,AOS-SRC-00002,AOS-FIL-00002,measured,quantity,width_px,1953,px,,,direct,,,AOS-PRC-00004,,,,,,2026-11-23T20:18:47+00:00
+AOS-PRP-00005,AOS-SRC-00002,AOS-FIL-00002,measured,quantity,height_px,1484,px,,,direct,,,AOS-PRC-00004,,,,,,2026-11-23T20:18:47+00:00
+AOS-PRP-00006,AOS-SRC-00002,,interpreted,mechanism_family,mechanism_family,threshold_invitation,,,,,,,,,proposed,,Claude Code (proposal),PROPOSED from discovery category A; not verified.,2026-11-23T20:18:47+00:00
+AOS-PRP-00007,AOS-SRC-00003,AOS-FIL-00003,measured,quantity,width_px,3776,px,,,direct,,,AOS-PRC-00006,,,,,,2026-11-23T20:18:51+00:00
+AOS-PRP-00008,AOS-SRC-00003,AOS-FIL-00003,measured,quantity,height_px,2116,px,,,direct,,,AOS-PRC-00006,,,,,,2026-11-23T20:18:51+00:00
+AOS-PRP-00009,AOS-SRC-00003,,interpreted,mechanism_family,mechanism_family,threshold_invitation,,,,,,,,,proposed,,Claude Code (proposal),PROPOSED from discovery category A; not verified.,2026-11-23T20:18:51+00:00
+AOS-PRP-00010,AOS-SRC-00004,AOS-FIL-00004,measured,quantity,width_px,3755,px,,,direct,,,AOS-PRC-00008,,,,,,2026-11-23T20:18:53+00:00
+AOS-PRP-00011,AOS-SRC-00004,AOS-FIL-00004,measured,quantity,height_px,2489,px,,,direct,,,AOS-PRC-00008,,,,,,2026-11-23T20:18:53+00:00
+AOS-PRP-00012,AOS-SRC-00004,,interpreted,mechanism_family,mechanism_family,threshold_invitation,,,,,,,,,proposed,,Claude Code (proposal),PROPOSED from discovery category A; not verified.,2026-11-23T20:18:53+00:00
+AOS-PRP-00013,AOS-SRC-00005,AOS-FIL-00005,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00010,,,,,,2026-11-23T20:18:56+00:00
+AOS-PRP-00014,AOS-SRC-00005,AOS-FIL-00005,measured,quantity,height_px,1158,px,,,direct,,,AOS-PRC-00010,,,,,,2026-11-23T20:18:56+00:00
+AOS-PRP-00015,AOS-SRC-00005,,interpreted,mechanism_family,mechanism_family,threshold_invitation,,,,,,,,,proposed,,Claude Code (proposal),PROPOSED from discovery category A; not verified.,2026-11-23T20:18:56+00:00
+AOS-PRP-00016,AOS-SRC-00006,AOS-FIL-00006,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00012,,,,,,2026-11-23T20:18:59+00:00
+AOS-PRP-00017,AOS-SRC-00006,AOS-FIL-00006,measured,quantity,height_px,2033,px,,,direct,,,AOS-PRC-00012,,,,,,2026-11-23T20:18:59+00:00
+AOS-PRP-00018,AOS-SRC-00006,,interpreted,mechanism_family,mechanism_family,threshold_invitation,,,,,,,,,proposed,,Claude Code (proposal),PROPOSED from discovery category A; not verified.,2026-11-23T20:18:59+00:00
+AOS-PRP-00019,AOS-SRC-00007,AOS-FIL-00007,measured,quantity,width_px,843,px,,,direct,,,AOS-PRC-00014,,,,,,2026-11-23T20:19:27+00:00
+AOS-PRP-00020,AOS-SRC-00007,AOS-FIL-00007,measured,quantity,height_px,1781,px,,,direct,,,AOS-PRC-00014,,,,,,2026-11-23T20:19:27+00:00
+AOS-PRP-00021,AOS-SRC-00007,,interpreted,mechanism_family,mechanism_family,boundary_permeability,,,,,,,,,proposed,,Claude Code (proposal),PROPOSED from discovery category C; not verified.,2026-11-23T20:19:27+00:00
+AOS-PRP-00022,AOS-SRC-00008,AOS-FIL-00008,measured,quantity,width_px,3400,px,,,direct,,,AOS-PRC-00016,,,,,,2026-11-23T20:19:29+00:00
+AOS-PRP-00023,AOS-SRC-00008,AOS-FIL-00008,measured,quantity,height_px,2614,px,,,direct,,,AOS-PRC-00016,,,,,,2026-11-23T20:19:29+00:00
+AOS-PRP-00024,AOS-SRC-00008,,interpreted,mechanism_family,mechanism_family,boundary_permeability,,,,,,,,,proposed,,Claude Code (proposal),PROPOSED from discovery category G; not verified.,2026-11-23T20:19:29+00:00
+AOS-PRP-00025,AOS-SRC-00009,AOS-FIL-00009,measured,quantity,width_px,2734,px,,,direct,,,AOS-PRC-00018,,,,,,2026-11-23T20:19:32+00:00
+AOS-PRP-00026,AOS-SRC-00009,AOS-FIL-00009,measured,quantity,height_px,3400,px,,,direct,,,AOS-PRC-00018,,,,,,2026-11-23T20:19:32+00:00
+AOS-PRP-00027,AOS-SRC-00009,,interpreted,mechanism_family,mechanism_family,boundary_permeability,,,,,,,,,proposed,,Claude Code (proposal),PROPOSED from discovery category G; not verified.,2026-11-23T20:19:32+00:00
+AOS-PRP-00028,AOS-SRC-00010,AOS-FIL-00010,measured,quantity,width_px,3400,px,,,direct,,,AOS-PRC-00020,,,,,,2026-11-23T20:19:34+00:00
+AOS-PRP-00029,AOS-SRC-00010,AOS-FIL-00010,measured,quantity,height_px,2991,px,,,direct,,,AOS-PRC-00020,,,,,,2026-11-23T20:19:34+00:00
+AOS-PRP-00030,AOS-SRC-00010,,interpreted,mechanism_family,mechanism_family,boundary_permeability,,,,,,,,,proposed,,Claude Code (proposal),PROPOSED from discovery category G; not verified.,2026-11-23T20:19:34+00:00
+AOS-PRP-00031,AOS-SRC-00011,AOS-FIL-00011,measured,quantity,width_px,2769,px,,,direct,,,AOS-PRC-00022,,,,,,2026-11-23T20:19:38+00:00
+AOS-PRP-00032,AOS-SRC-00011,AOS-FIL-00011,measured,quantity,height_px,3400,px,,,direct,,,AOS-PRC-00022,,,,,,2026-11-23T20:19:38+00:00
+AOS-PRP-00033,AOS-SRC-00011,,interpreted,mechanism_family,mechanism_family,threshold_invitation,,,,,,,,,proposed,,Claude Code (proposal),PROPOSED from discovery category H; not verified.,2026-11-23T20:19:38+00:00
+AOS-PRP-00034,AOS-SRC-00012,AOS-FIL-00012,measured,quantity,width_px,1630,px,,,direct,,,AOS-PRC-00024,,,,,,2026-11-23T20:19:40+00:00
+AOS-PRP-00035,AOS-SRC-00012,AOS-FIL-00012,measured,quantity,height_px,2554,px,,,direct,,,AOS-PRC-00024,,,,,,2026-11-23T20:19:40+00:00
+AOS-PRP-00036,AOS-SRC-00012,,interpreted,mechanism_family,mechanism_family,threshold_invitation,,,,,,,,,proposed,,Claude Code (proposal),PROPOSED from discovery category H; not verified.,2026-11-23T20:19:40+00:00
+AOS-PRP-00037,AOS-SRC-00013,AOS-FIL-00013,measured,quantity,width_px,818,px,,,direct,,,AOS-PRC-00026,,,,,,2026-11-23T20:22:40+00:00
+AOS-PRP-00038,AOS-SRC-00013,AOS-FIL-00013,measured,quantity,height_px,768,px,,,direct,,,AOS-PRC-00026,,,,,,2026-11-23T20:22:40+00:00
+AOS-PRP-00039,AOS-SRC-00013,,interpreted,mechanism_family,mechanism_family,threshold_invitation,,,,,,,,,proposed,,Claude Code (proposal),PROPOSED from discovery category E; not verified.,2026-11-23T20:22:40+00:00
+ASC-PRP-00001,ASC-SRC-00001,ASC-FIL-00001,measured,quantity,duration_s,600.5,s,,,provider_reported,,,ASC-PRC-00002,,,,,,2026-11-23T20:37:51+00:00
+ASC-PRP-00002,ASC-SRC-00001,,interpreted,acoustic_invitation,research_relevance_class,footsteps,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'footsteps'); metadata-based, not verified.",2026-11-23T20:37:51+00:00
+ASC-PRP-00003,ASC-SRC-00002,ASC-FIL-00002,measured,quantity,duration_s,49.37,s,,,provider_reported,,,ASC-PRC-00004,,,,,,2026-11-23T20:37:54+00:00
+ASC-PRP-00004,ASC-SRC-00002,,interpreted,acoustic_invitation,research_relevance_class,footsteps,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'footsteps'); metadata-based, not verified.",2026-11-23T20:37:54+00:00
+COS-PRP-00006,COS-SRC-00002,COS-FIL-00002,measured,quantity,duration_s,121.62,s,,,provider_reported,,,COS-PRC-00004,,,,,,2026-11-23T20:50:34+00:00
+COS-PRP-00007,COS-SRC-00002,,interpreted,bodily_action,research_relevance_class,dance,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'dance'); metadata-based, not verified.",2026-11-23T20:50:34+00:00
+COS-PRP-00008,COS-SRC-00003,COS-FIL-00003,measured,quantity,duration_s,589.49,s,,,provider_reported,,,COS-PRC-00006,,,,,,2026-11-23T20:53:04+00:00
+COS-PRP-00009,COS-SRC-00003,,interpreted,bodily_action,research_relevance_class,dance,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'dance'); metadata-based, not verified.",2026-11-23T20:53:04+00:00
+COS-PRP-00010,COS-SRC-00004,COS-FIL-00004,measured,quantity,duration_s,595.22,s,,,provider_reported,,,COS-PRC-00008,,,,,,2026-11-23T20:53:50+00:00
+COS-PRP-00011,COS-SRC-00004,,interpreted,bodily_action,research_relevance_class,collective_movement,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'collective_movement'); metadata-based, not verified.",2026-11-23T20:53:50+00:00
+COS-PRP-00012,COS-SRC-00005,COS-FIL-00005,measured,quantity,duration_s,795.59,s,,,provider_reported,,,COS-PRC-00010,,,,,,2026-11-23T20:56:46+00:00
+COS-PRP-00013,COS-SRC-00005,,interpreted,bodily_action,research_relevance_class,collective_movement,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'collective_movement'); metadata-based, not verified.",2026-11-23T20:56:46+00:00
+COS-PRP-00014,COS-SRC-00006,COS-FIL-00006,measured,quantity,duration_s,640.5,s,,,provider_reported,,,COS-PRC-00012,,,,,,2026-11-23T20:59:24+00:00
+COS-PRP-00015,COS-SRC-00006,,interpreted,bodily_action,research_relevance_class,everyday_movement,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'everyday_movement'); metadata-based, not verified.",2026-11-23T20:59:24+00:00
+COS-PRP-00016,COS-SRC-00007,COS-FIL-00007,measured,quantity,duration_s,79.44,s,,,provider_reported,,,COS-PRC-00014,,,,,,2026-11-23T20:59:36+00:00
+COS-PRP-00017,COS-SRC-00007,,interpreted,bodily_action,research_relevance_class,everyday_movement,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'everyday_movement'); metadata-based, not verified.",2026-11-23T20:59:36+00:00
+COS-PRP-00018,COS-SRC-00008,COS-FIL-00008,measured,quantity,duration_s,512.07,s,,,provider_reported,,,COS-PRC-00016,,,,,,2026-11-23T20:59:55+00:00
+COS-PRP-00019,COS-SRC-00008,,interpreted,bodily_action,research_relevance_class,everyday_movement,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'everyday_movement'); metadata-based, not verified.",2026-11-23T20:59:55+00:00
+COS-PRP-00020,COS-SRC-00009,COS-FIL-00009,measured,quantity,duration_s,603.17,s,,,provider_reported,,,COS-PRC-00018,,,,,,2026-11-23T21:01:52+00:00
+COS-PRP-00021,COS-SRC-00009,,interpreted,bodily_action,research_relevance_class,everyday_movement,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'everyday_movement'); metadata-based, not verified.",2026-11-23T21:01:52+00:00
+COS-PRP-00022,COS-SRC-00010,COS-FIL-00010,measured,quantity,duration_s,530.03,s,,,provider_reported,,,COS-PRC-00020,,,,,,2026-11-23T21:03:59+00:00
+COS-PRP-00023,COS-SRC-00010,,interpreted,bodily_action,research_relevance_class,everyday_movement,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'everyday_movement'); metadata-based, not verified.",2026-11-23T21:03:59+00:00
+COS-PRP-00024,COS-SRC-00011,COS-FIL-00011,measured,quantity,duration_s,590.62,s,,,provider_reported,,,COS-PRC-00022,,,,,,2026-11-23T21:06:00+00:00
+COS-PRP-00025,COS-SRC-00011,,interpreted,bodily_action,research_relevance_class,everyday_movement,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'everyday_movement'); metadata-based, not verified.",2026-11-23T21:06:00+00:00
+AOS-PRP-00040,AOS-SRC-00014,AOS-FIL-00014,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00028,,,,,,2026-11-23T21:07:14+00:00
+AOS-PRP-00041,AOS-SRC-00014,AOS-FIL-00014,measured,quantity,height_px,1627,px,,,direct,,,AOS-PRC-00028,,,,,,2026-11-23T21:07:14+00:00
+AOS-PRP-00042,AOS-SRC-00014,,interpreted,element_type,research_relevance_class,threshold_portal,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'stage design'); metadata-based, not verified.",2026-11-23T21:07:14+00:00
+AOS-PRP-00043,AOS-SRC-00015,AOS-FIL-00015,measured,quantity,width_px,843,px,,,direct,,,AOS-PRC-00030,,,,,,2026-11-23T21:07:16+00:00
+AOS-PRP-00044,AOS-SRC-00015,AOS-FIL-00015,measured,quantity,height_px,633,px,,,direct,,,AOS-PRC-00030,,,,,,2026-11-23T21:07:16+00:00
+AOS-PRP-00045,AOS-SRC-00015,,interpreted,element_type,research_relevance_class,temporary_structure,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'stage design'); metadata-based, not verified.",2026-11-23T21:07:16+00:00
+AOS-PRP-00046,AOS-SRC-00016,AOS-FIL-00016,measured,quantity,width_px,1175,px,,,direct,,,AOS-PRC-00032,,,,,,2026-11-23T21:07:18+00:00
+AOS-PRP-00047,AOS-SRC-00016,AOS-FIL-00016,measured,quantity,height_px,893,px,,,direct,,,AOS-PRC-00032,,,,,,2026-11-23T21:07:18+00:00
+AOS-PRP-00048,AOS-SRC-00016,,interpreted,element_type,research_relevance_class,scenography,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'stage design'); metadata-based, not verified.",2026-11-23T21:07:18+00:00
+AOS-PRP-00049,AOS-SRC-00017,AOS-FIL-00017,measured,quantity,width_px,626,px,,,direct,,,AOS-PRC-00034,,,,,,2026-11-23T21:07:21+00:00
+AOS-PRP-00050,AOS-SRC-00017,AOS-FIL-00017,measured,quantity,height_px,893,px,,,direct,,,AOS-PRC-00034,,,,,,2026-11-23T21:07:21+00:00
+AOS-PRP-00051,AOS-SRC-00017,,interpreted,element_type,research_relevance_class,spatial_fragment,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'stage design'); metadata-based, not verified.",2026-11-23T21:07:21+00:00
+AOS-PRP-00052,AOS-SRC-00018,AOS-FIL-00018,measured,quantity,width_px,1384,px,,,direct,,,AOS-PRC-00036,,,,,,2026-11-23T21:07:22+00:00
+AOS-PRP-00053,AOS-SRC-00018,AOS-FIL-00018,measured,quantity,height_px,2250,px,,,direct,,,AOS-PRC-00036,,,,,,2026-11-23T21:07:22+00:00
+AOS-PRP-00054,AOS-SRC-00018,,interpreted,element_type,research_relevance_class,scenography,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'theater'); metadata-based, not verified.",2026-11-23T21:07:22+00:00
+AOS-PRP-00055,AOS-SRC-00019,AOS-FIL-00019,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00038,,,,,,2026-11-23T21:07:24+00:00
+AOS-PRP-00056,AOS-SRC-00019,AOS-FIL-00019,measured,quantity,height_px,1920,px,,,direct,,,AOS-PRC-00038,,,,,,2026-11-23T21:07:24+00:00
+AOS-PRP-00057,AOS-SRC-00019,,interpreted,element_type,research_relevance_class,scenography,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'theater'); metadata-based, not verified.",2026-11-23T21:07:24+00:00
+AOS-PRP-00058,AOS-SRC-00020,AOS-FIL-00020,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00040,,,,,,2026-11-23T21:07:27+00:00
+AOS-PRP-00059,AOS-SRC-00020,AOS-FIL-00020,measured,quantity,height_px,1152,px,,,direct,,,AOS-PRC-00040,,,,,,2026-11-23T21:07:27+00:00
+AOS-PRP-00060,AOS-SRC-00020,,interpreted,element_type,research_relevance_class,scenography,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'theater'); metadata-based, not verified.",2026-11-23T21:07:27+00:00
+AOS-PRP-00061,AOS-SRC-00021,AOS-FIL-00021,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00042,,,,,,2026-11-23T21:07:28+00:00
+AOS-PRP-00062,AOS-SRC-00021,AOS-FIL-00021,measured,quantity,height_px,2568,px,,,direct,,,AOS-PRC-00042,,,,,,2026-11-23T21:07:28+00:00
+AOS-PRP-00063,AOS-SRC-00021,,interpreted,element_type,research_relevance_class,scenography,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'theater'); metadata-based, not verified.",2026-11-23T21:07:28+00:00
+AOS-PRP-00064,AOS-SRC-00022,AOS-FIL-00022,measured,quantity,width_px,1379,px,,,direct,,,AOS-PRC-00044,,,,,,2026-11-23T21:07:30+00:00
+AOS-PRP-00065,AOS-SRC-00022,AOS-FIL-00022,measured,quantity,height_px,2250,px,,,direct,,,AOS-PRC-00044,,,,,,2026-11-23T21:07:30+00:00
+AOS-PRP-00066,AOS-SRC-00022,,interpreted,element_type,research_relevance_class,scenography,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'theater'); metadata-based, not verified.",2026-11-23T21:07:30+00:00
+AOS-PRP-00067,AOS-SRC-00023,AOS-FIL-00023,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00046,,,,,,2026-11-23T21:07:32+00:00
+AOS-PRP-00068,AOS-SRC-00023,AOS-FIL-00023,measured,quantity,height_px,2253,px,,,direct,,,AOS-PRC-00046,,,,,,2026-11-23T21:07:32+00:00
+AOS-PRP-00069,AOS-SRC-00023,,interpreted,element_type,research_relevance_class,scenography,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'theater'); metadata-based, not verified.",2026-11-23T21:07:32+00:00
+AOS-PRP-00070,AOS-SRC-00024,AOS-FIL-00024,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00048,,,,,,2026-11-23T21:07:34+00:00
+AOS-PRP-00071,AOS-SRC-00024,AOS-FIL-00024,measured,quantity,height_px,1886,px,,,direct,,,AOS-PRC-00048,,,,,,2026-11-23T21:07:34+00:00
+AOS-PRP-00072,AOS-SRC-00024,,interpreted,element_type,research_relevance_class,scenography,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'theater'); metadata-based, not verified.",2026-11-23T21:07:34+00:00
+AOS-PRP-00073,AOS-SRC-00025,AOS-FIL-00025,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00050,,,,,,2026-11-23T21:07:36+00:00
+AOS-PRP-00074,AOS-SRC-00025,AOS-FIL-00025,measured,quantity,height_px,1327,px,,,direct,,,AOS-PRC-00050,,,,,,2026-11-23T21:07:36+00:00
+AOS-PRP-00075,AOS-SRC-00025,,interpreted,element_type,research_relevance_class,scenography,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'theater'); metadata-based, not verified.",2026-11-23T21:07:36+00:00
+AOS-PRP-00076,AOS-SRC-00026,AOS-FIL-00026,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00052,,,,,,2026-11-23T21:07:38+00:00
+AOS-PRP-00077,AOS-SRC-00026,AOS-FIL-00026,measured,quantity,height_px,1287,px,,,direct,,,AOS-PRC-00052,,,,,,2026-11-23T21:07:38+00:00
+AOS-PRP-00078,AOS-SRC-00026,,interpreted,element_type,research_relevance_class,scenography,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'theater'); metadata-based, not verified.",2026-11-23T21:07:38+00:00
+AOS-PRP-00079,AOS-SRC-00027,AOS-FIL-00027,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00054,,,,,,2026-11-23T21:07:40+00:00
+AOS-PRP-00080,AOS-SRC-00027,AOS-FIL-00027,measured,quantity,height_px,2282,px,,,direct,,,AOS-PRC-00054,,,,,,2026-11-23T21:07:40+00:00
+AOS-PRP-00081,AOS-SRC-00027,,interpreted,element_type,research_relevance_class,scenography,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'theater'); metadata-based, not verified.",2026-11-23T21:07:40+00:00
+AOS-PRP-00082,AOS-SRC-00028,AOS-FIL-00028,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00056,,,,,,2026-11-23T21:07:42+00:00
+AOS-PRP-00083,AOS-SRC-00028,AOS-FIL-00028,measured,quantity,height_px,2652,px,,,direct,,,AOS-PRC-00056,,,,,,2026-11-23T21:07:42+00:00
+AOS-PRP-00084,AOS-SRC-00028,,interpreted,element_type,research_relevance_class,scenography,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'theater'); metadata-based, not verified.",2026-11-23T21:07:42+00:00
+AOS-PRP-00085,AOS-SRC-00029,AOS-FIL-00029,measured,quantity,width_px,890,px,,,direct,,,AOS-PRC-00058,,,,,,2026-11-23T21:07:44+00:00
+AOS-PRP-00086,AOS-SRC-00029,AOS-FIL-00029,measured,quantity,height_px,900,px,,,direct,,,AOS-PRC-00058,,,,,,2026-11-23T21:07:44+00:00
+AOS-PRP-00087,AOS-SRC-00029,,interpreted,element_type,research_relevance_class,curtain_membrane,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'theatre'); metadata-based, not verified.",2026-11-23T21:07:44+00:00
+AOS-PRP-00088,AOS-SRC-00030,AOS-FIL-00030,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00060,,,,,,2026-11-23T21:07:46+00:00
+AOS-PRP-00089,AOS-SRC-00030,AOS-FIL-00030,measured,quantity,height_px,1957,px,,,direct,,,AOS-PRC-00060,,,,,,2026-11-23T21:07:46+00:00
+AOS-PRP-00090,AOS-SRC-00030,,interpreted,element_type,research_relevance_class,spatial_fragment,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'proscenium'); metadata-based, not verified.",2026-11-23T21:07:46+00:00
+AOS-PRP-00091,AOS-SRC-00031,AOS-FIL-00031,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00062,,,,,,2026-11-23T21:07:48+00:00
+AOS-PRP-00092,AOS-SRC-00031,AOS-FIL-00031,measured,quantity,height_px,3307,px,,,direct,,,AOS-PRC-00062,,,,,,2026-11-23T21:07:48+00:00
+AOS-PRP-00093,AOS-SRC-00031,,interpreted,element_type,research_relevance_class,curtain_membrane,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'curtain'); metadata-based, not verified.",2026-11-23T21:07:48+00:00
+AOS-PRP-00094,AOS-SRC-00032,AOS-FIL-00032,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00064,,,,,,2026-11-23T21:07:50+00:00
+AOS-PRP-00095,AOS-SRC-00032,AOS-FIL-00032,measured,quantity,height_px,2529,px,,,direct,,,AOS-PRC-00064,,,,,,2026-11-23T21:07:50+00:00
+AOS-PRP-00096,AOS-SRC-00032,,interpreted,element_type,research_relevance_class,curtain_membrane,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'curtain'); metadata-based, not verified.",2026-11-23T21:07:50+00:00
+AOS-PRP-00097,AOS-SRC-00033,AOS-FIL-00033,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00066,,,,,,2026-11-23T21:07:52+00:00
+AOS-PRP-00098,AOS-SRC-00033,AOS-FIL-00033,measured,quantity,height_px,2123,px,,,direct,,,AOS-PRC-00066,,,,,,2026-11-23T21:07:52+00:00
+AOS-PRP-00099,AOS-SRC-00033,,interpreted,element_type,research_relevance_class,curtain_membrane,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'curtain'); metadata-based, not verified.",2026-11-23T21:07:52+00:00
+AOS-PRP-00100,AOS-SRC-00034,AOS-FIL-00034,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00068,,,,,,2026-11-23T21:07:54+00:00
+AOS-PRP-00101,AOS-SRC-00034,AOS-FIL-00034,measured,quantity,height_px,3690,px,,,direct,,,AOS-PRC-00068,,,,,,2026-11-23T21:07:54+00:00
+AOS-PRP-00102,AOS-SRC-00034,,interpreted,element_type,research_relevance_class,curtain_membrane,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'curtain'); metadata-based, not verified.",2026-11-23T21:07:54+00:00
+AOS-PRP-00103,AOS-SRC-00035,AOS-FIL-00035,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00070,,,,,,2026-11-23T21:07:56+00:00
+AOS-PRP-00104,AOS-SRC-00035,AOS-FIL-00035,measured,quantity,height_px,2207,px,,,direct,,,AOS-PRC-00070,,,,,,2026-11-23T21:07:56+00:00
+AOS-PRP-00105,AOS-SRC-00035,,interpreted,element_type,research_relevance_class,curtain_membrane,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'curtain'); metadata-based, not verified.",2026-11-23T21:07:56+00:00
+AOS-PRP-00106,AOS-SRC-00036,AOS-FIL-00036,measured,quantity,width_px,1241,px,,,direct,,,AOS-PRC-00072,,,,,,2026-11-23T21:07:59+00:00
+AOS-PRP-00107,AOS-SRC-00036,AOS-FIL-00036,measured,quantity,height_px,2249,px,,,direct,,,AOS-PRC-00072,,,,,,2026-11-23T21:07:59+00:00
+AOS-PRP-00108,AOS-SRC-00036,,interpreted,element_type,research_relevance_class,curtain_membrane,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'curtain'); metadata-based, not verified.",2026-11-23T21:07:59+00:00
+AOS-PRP-00109,AOS-SRC-00037,AOS-FIL-00037,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00074,,,,,,2026-11-23T21:08:00+00:00
+AOS-PRP-00110,AOS-SRC-00037,AOS-FIL-00037,measured,quantity,height_px,1350,px,,,direct,,,AOS-PRC-00074,,,,,,2026-11-23T21:08:00+00:00
+AOS-PRP-00111,AOS-SRC-00037,,interpreted,element_type,research_relevance_class,curtain_membrane,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'curtain'); metadata-based, not verified.",2026-11-23T21:08:00+00:00
+AOS-PRP-00112,AOS-SRC-00038,AOS-FIL-00038,measured,quantity,width_px,370,px,,,direct,,,AOS-PRC-00076,,,,,,2026-11-23T21:08:02+00:00
+AOS-PRP-00113,AOS-SRC-00038,AOS-FIL-00038,measured,quantity,height_px,768,px,,,direct,,,AOS-PRC-00076,,,,,,2026-11-23T21:08:02+00:00
+AOS-PRP-00114,AOS-SRC-00038,,interpreted,element_type,research_relevance_class,curtain_membrane,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'curtain'); metadata-based, not verified.",2026-11-23T21:08:02+00:00
+AOS-PRP-00115,AOS-SRC-00039,AOS-FIL-00039,measured,quantity,width_px,539,px,,,direct,,,AOS-PRC-00078,,,,,,2026-11-23T21:08:05+00:00
+AOS-PRP-00116,AOS-SRC-00039,AOS-FIL-00039,measured,quantity,height_px,900,px,,,direct,,,AOS-PRC-00078,,,,,,2026-11-23T21:08:05+00:00
+AOS-PRP-00117,AOS-SRC-00039,,interpreted,element_type,research_relevance_class,curtain_membrane,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'curtain'); metadata-based, not verified.",2026-11-23T21:08:05+00:00
+AOS-PRP-00118,AOS-SRC-00040,AOS-FIL-00040,measured,quantity,width_px,376,px,,,direct,,,AOS-PRC-00080,,,,,,2026-11-23T21:08:06+00:00
+AOS-PRP-00119,AOS-SRC-00040,AOS-FIL-00040,measured,quantity,height_px,893,px,,,direct,,,AOS-PRC-00080,,,,,,2026-11-23T21:08:06+00:00
+AOS-PRP-00120,AOS-SRC-00040,,interpreted,element_type,research_relevance_class,curtain_membrane,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'curtain'); metadata-based, not verified.",2026-11-23T21:08:06+00:00
+AOS-PRP-00121,AOS-SRC-00041,AOS-FIL-00041,measured,quantity,width_px,573,px,,,direct,,,AOS-PRC-00082,,,,,,2026-11-23T21:08:08+00:00
+AOS-PRP-00122,AOS-SRC-00041,AOS-FIL-00041,measured,quantity,height_px,900,px,,,direct,,,AOS-PRC-00082,,,,,,2026-11-23T21:08:08+00:00
+AOS-PRP-00123,AOS-SRC-00041,,interpreted,element_type,research_relevance_class,curtain_membrane,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'curtain'); metadata-based, not verified.",2026-11-23T21:08:08+00:00
+AOS-PRP-00124,AOS-SRC-00042,AOS-FIL-00042,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00084,,,,,,2026-11-23T21:08:10+00:00
+AOS-PRP-00125,AOS-SRC-00042,AOS-FIL-00042,measured,quantity,height_px,1124,px,,,direct,,,AOS-PRC-00084,,,,,,2026-11-23T21:08:10+00:00
+AOS-PRP-00126,AOS-SRC-00042,,interpreted,element_type,research_relevance_class,partition_screen,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'folding screen'); metadata-based, not verified.",2026-11-23T21:08:10+00:00
+AOS-PRP-00127,AOS-SRC-00043,AOS-FIL-00043,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00086,,,,,,2026-11-23T21:08:12+00:00
+AOS-PRP-00128,AOS-SRC-00043,AOS-FIL-00043,measured,quantity,height_px,1193,px,,,direct,,,AOS-PRC-00086,,,,,,2026-11-23T21:08:12+00:00
+AOS-PRP-00129,AOS-SRC-00043,,interpreted,element_type,research_relevance_class,partition_screen,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'folding screen'); metadata-based, not verified.",2026-11-23T21:08:12+00:00
+AOS-PRP-00130,AOS-SRC-00044,AOS-FIL-00044,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00088,,,,,,2026-11-23T21:08:14+00:00
+AOS-PRP-00131,AOS-SRC-00044,AOS-FIL-00044,measured,quantity,height_px,1899,px,,,direct,,,AOS-PRC-00088,,,,,,2026-11-23T21:08:14+00:00
+AOS-PRP-00132,AOS-SRC-00044,,interpreted,element_type,research_relevance_class,partition_screen,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'folding screen'); metadata-based, not verified.",2026-11-23T21:08:14+00:00
+AOS-PRP-00133,AOS-SRC-00045,AOS-FIL-00045,measured,quantity,width_px,843,px,,,direct,,,AOS-PRC-00090,,,,,,2026-11-23T21:08:16+00:00
+AOS-PRP-00134,AOS-SRC-00045,AOS-FIL-00045,measured,quantity,height_px,551,px,,,direct,,,AOS-PRC-00090,,,,,,2026-11-23T21:08:16+00:00
+AOS-PRP-00135,AOS-SRC-00045,,interpreted,element_type,research_relevance_class,partition_screen,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'folding screen'); metadata-based, not verified.",2026-11-23T21:08:16+00:00
+AOS-PRP-00136,AOS-SRC-00046,AOS-FIL-00046,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00092,,,,,,2026-11-23T21:08:18+00:00
+AOS-PRP-00137,AOS-SRC-00046,AOS-FIL-00046,measured,quantity,height_px,1939,px,,,direct,,,AOS-PRC-00092,,,,,,2026-11-23T21:08:18+00:00
+AOS-PRP-00138,AOS-SRC-00046,,interpreted,element_type,research_relevance_class,partition_screen,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'folding screen'); metadata-based, not verified.",2026-11-23T21:08:18+00:00
+AOS-PRP-00139,AOS-SRC-00047,AOS-FIL-00047,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00094,,,,,,2026-11-23T21:08:20+00:00
+AOS-PRP-00140,AOS-SRC-00047,AOS-FIL-00047,measured,quantity,height_px,1842,px,,,direct,,,AOS-PRC-00094,,,,,,2026-11-23T21:08:20+00:00
+AOS-PRP-00141,AOS-SRC-00047,,interpreted,element_type,research_relevance_class,partition_screen,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'folding screen'); metadata-based, not verified.",2026-11-23T21:08:20+00:00
+AOS-PRP-00142,AOS-SRC-00048,AOS-FIL-00048,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00096,,,,,,2026-11-23T21:08:22+00:00
+AOS-PRP-00143,AOS-SRC-00048,AOS-FIL-00048,measured,quantity,height_px,724,px,,,direct,,,AOS-PRC-00096,,,,,,2026-11-23T21:08:22+00:00
+AOS-PRP-00144,AOS-SRC-00048,,interpreted,element_type,research_relevance_class,partition_screen,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'folding screen'); metadata-based, not verified.",2026-11-23T21:08:22+00:00
+AOS-PRP-00145,AOS-SRC-00049,AOS-FIL-00049,measured,quantity,width_px,843,px,,,direct,,,AOS-PRC-00098,,,,,,2026-11-23T21:08:24+00:00
+AOS-PRP-00146,AOS-SRC-00049,AOS-FIL-00049,measured,quantity,height_px,432,px,,,direct,,,AOS-PRC-00098,,,,,,2026-11-23T21:08:24+00:00
+AOS-PRP-00147,AOS-SRC-00049,,interpreted,element_type,research_relevance_class,partition_screen,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'folding screen'); metadata-based, not verified.",2026-11-23T21:08:24+00:00
+AOS-PRP-00148,AOS-SRC-00050,AOS-FIL-00050,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00100,,,,,,2026-11-23T21:08:26+00:00
+AOS-PRP-00149,AOS-SRC-00050,AOS-FIL-00050,measured,quantity,height_px,1536,px,,,direct,,,AOS-PRC-00100,,,,,,2026-11-23T21:08:26+00:00
+AOS-PRP-00150,AOS-SRC-00050,,interpreted,element_type,research_relevance_class,partition_screen,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'folding screen'); metadata-based, not verified.",2026-11-23T21:08:26+00:00
+AOS-PRP-00151,AOS-SRC-00051,AOS-FIL-00051,measured,quantity,width_px,739,px,,,direct,,,AOS-PRC-00102,,,,,,2026-11-23T21:08:28+00:00
+AOS-PRP-00152,AOS-SRC-00051,AOS-FIL-00051,measured,quantity,height_px,768,px,,,direct,,,AOS-PRC-00102,,,,,,2026-11-23T21:08:28+00:00
+AOS-PRP-00153,AOS-SRC-00051,,interpreted,element_type,research_relevance_class,partition_screen,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'folding screen'); metadata-based, not verified.",2026-11-23T21:08:28+00:00
+AOS-PRP-00154,AOS-SRC-00052,AOS-FIL-00052,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00104,,,,,,2026-11-23T21:08:30+00:00
+AOS-PRP-00155,AOS-SRC-00052,AOS-FIL-00052,measured,quantity,height_px,348,px,,,direct,,,AOS-PRC-00104,,,,,,2026-11-23T21:08:30+00:00
+AOS-PRP-00156,AOS-SRC-00052,,interpreted,element_type,research_relevance_class,partition_screen,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'folding screen'); metadata-based, not verified.",2026-11-23T21:08:30+00:00
+AOS-PRP-00157,AOS-SRC-00053,AOS-FIL-00053,measured,quantity,width_px,1024,px,,,direct,,,AOS-PRC-00106,,,,,,2026-11-23T21:08:32+00:00
+AOS-PRP-00158,AOS-SRC-00053,AOS-FIL-00053,measured,quantity,height_px,488,px,,,direct,,,AOS-PRC-00106,,,,,,2026-11-23T21:08:32+00:00
+AOS-PRP-00159,AOS-SRC-00053,,interpreted,element_type,research_relevance_class,partition_screen,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'folding screen'); metadata-based, not verified.",2026-11-23T21:08:32+00:00
+AOS-PRP-00160,AOS-SRC-00054,AOS-FIL-00054,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00108,,,,,,2026-11-23T21:08:34+00:00
+AOS-PRP-00161,AOS-SRC-00054,AOS-FIL-00054,measured,quantity,height_px,2529,px,,,direct,,,AOS-PRC-00108,,,,,,2026-11-23T21:08:34+00:00
+AOS-PRP-00162,AOS-SRC-00054,,interpreted,element_type,research_relevance_class,threshold_portal,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doorway'); metadata-based, not verified.",2026-11-23T21:08:34+00:00
+AOS-PRP-00163,AOS-SRC-00055,AOS-FIL-00055,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00110,,,,,,2026-11-23T21:08:36+00:00
+AOS-PRP-00164,AOS-SRC-00055,AOS-FIL-00055,measured,quantity,height_px,1660,px,,,direct,,,AOS-PRC-00110,,,,,,2026-11-23T21:08:36+00:00
+AOS-PRP-00165,AOS-SRC-00055,,interpreted,element_type,research_relevance_class,threshold_portal,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doorway'); metadata-based, not verified.",2026-11-23T21:08:36+00:00
+AOS-PRP-00166,AOS-SRC-00056,AOS-FIL-00056,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00112,,,,,,2026-11-23T21:08:39+00:00
+AOS-PRP-00167,AOS-SRC-00056,AOS-FIL-00056,measured,quantity,height_px,1228,px,,,direct,,,AOS-PRC-00112,,,,,,2026-11-23T21:08:39+00:00
+AOS-PRP-00168,AOS-SRC-00056,,interpreted,element_type,research_relevance_class,threshold_portal,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doorway'); metadata-based, not verified.",2026-11-23T21:08:39+00:00
+AOS-PRP-00169,AOS-SRC-00057,AOS-FIL-00057,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00114,,,,,,2026-11-23T21:08:40+00:00
+AOS-PRP-00170,AOS-SRC-00057,AOS-FIL-00057,measured,quantity,height_px,2422,px,,,direct,,,AOS-PRC-00114,,,,,,2026-11-23T21:08:40+00:00
+AOS-PRP-00171,AOS-SRC-00057,,interpreted,element_type,research_relevance_class,threshold_portal,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doorway'); metadata-based, not verified.",2026-11-23T21:08:40+00:00
+AOS-PRP-00172,AOS-SRC-00058,AOS-FIL-00058,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00116,,,,,,2026-11-23T21:08:42+00:00
+AOS-PRP-00173,AOS-SRC-00058,AOS-FIL-00058,measured,quantity,height_px,1009,px,,,direct,,,AOS-PRC-00116,,,,,,2026-11-23T21:08:42+00:00
+AOS-PRP-00174,AOS-SRC-00058,,interpreted,element_type,research_relevance_class,threshold_portal,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doorway'); metadata-based, not verified.",2026-11-23T21:08:42+00:00
+AOS-PRP-00175,AOS-SRC-00059,AOS-FIL-00059,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00118,,,,,,2026-11-23T21:08:44+00:00
+AOS-PRP-00176,AOS-SRC-00059,AOS-FIL-00059,measured,quantity,height_px,1944,px,,,direct,,,AOS-PRC-00118,,,,,,2026-11-23T21:08:44+00:00
+AOS-PRP-00177,AOS-SRC-00059,,interpreted,element_type,research_relevance_class,threshold_portal,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doorway'); metadata-based, not verified.",2026-11-23T21:08:44+00:00
+AOS-PRP-00178,AOS-SRC-00060,AOS-FIL-00060,measured,quantity,width_px,542,px,,,direct,,,AOS-PRC-00120,,,,,,2026-11-23T21:08:46+00:00
+AOS-PRP-00179,AOS-SRC-00060,AOS-FIL-00060,measured,quantity,height_px,768,px,,,direct,,,AOS-PRC-00120,,,,,,2026-11-23T21:08:46+00:00
+AOS-PRP-00180,AOS-SRC-00060,,interpreted,element_type,research_relevance_class,threshold_portal,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doorway'); metadata-based, not verified.",2026-11-23T21:08:46+00:00
+AOS-PRP-00181,AOS-SRC-00061,AOS-FIL-00061,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00122,,,,,,2026-11-23T21:08:48+00:00
+AOS-PRP-00182,AOS-SRC-00061,AOS-FIL-00061,measured,quantity,height_px,2074,px,,,direct,,,AOS-PRC-00122,,,,,,2026-11-23T21:08:48+00:00
+AOS-PRP-00183,AOS-SRC-00061,,interpreted,element_type,research_relevance_class,threshold_portal,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doorway'); metadata-based, not verified.",2026-11-23T21:08:48+00:00
+AOS-PRP-00184,AOS-SRC-00062,AOS-FIL-00062,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00124,,,,,,2026-11-23T21:08:50+00:00
+AOS-PRP-00185,AOS-SRC-00062,AOS-FIL-00062,measured,quantity,height_px,2333,px,,,direct,,,AOS-PRC-00124,,,,,,2026-11-23T21:08:50+00:00
+AOS-PRP-00186,AOS-SRC-00062,,interpreted,element_type,research_relevance_class,threshold_portal,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doorway'); metadata-based, not verified.",2026-11-23T21:08:50+00:00
+AOS-PRP-00187,AOS-SRC-00063,AOS-FIL-00063,measured,quantity,width_px,592,px,,,direct,,,AOS-PRC-00126,,,,,,2026-11-23T21:08:52+00:00
+AOS-PRP-00188,AOS-SRC-00063,AOS-FIL-00063,measured,quantity,height_px,768,px,,,direct,,,AOS-PRC-00126,,,,,,2026-11-23T21:08:52+00:00
+AOS-PRP-00189,AOS-SRC-00063,,interpreted,element_type,research_relevance_class,threshold_portal,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doorway'); metadata-based, not verified.",2026-11-23T21:08:52+00:00
+AOS-PRP-00190,AOS-SRC-00064,AOS-FIL-00064,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00128,,,,,,2026-11-23T21:08:54+00:00
+AOS-PRP-00191,AOS-SRC-00064,AOS-FIL-00064,measured,quantity,height_px,1135,px,,,direct,,,AOS-PRC-00128,,,,,,2026-11-23T21:08:54+00:00
+AOS-PRP-00192,AOS-SRC-00064,,interpreted,element_type,research_relevance_class,threshold_portal,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doorway'); metadata-based, not verified.",2026-11-23T21:08:54+00:00
+AOS-PRP-00193,AOS-SRC-00065,AOS-FIL-00065,measured,quantity,width_px,593,px,,,direct,,,AOS-PRC-00130,,,,,,2026-11-23T21:08:57+00:00
+AOS-PRP-00194,AOS-SRC-00065,AOS-FIL-00065,measured,quantity,height_px,893,px,,,direct,,,AOS-PRC-00130,,,,,,2026-11-23T21:08:57+00:00
+AOS-PRP-00195,AOS-SRC-00065,,interpreted,element_type,research_relevance_class,spatial_fragment,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doorway'); metadata-based, not verified.",2026-11-23T21:08:57+00:00
+AOS-PRP-00196,AOS-SRC-00066,AOS-FIL-00066,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00132,,,,,,2026-11-23T21:08:58+00:00
+AOS-PRP-00197,AOS-SRC-00066,AOS-FIL-00066,measured,quantity,height_px,3636,px,,,direct,,,AOS-PRC-00132,,,,,,2026-11-23T21:08:58+00:00
+AOS-PRP-00198,AOS-SRC-00066,,interpreted,element_type,research_relevance_class,temporary_structure,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'pavilion'); metadata-based, not verified.",2026-11-23T21:08:58+00:00
+AOS-PRP-00199,AOS-SRC-00067,AOS-FIL-00067,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00134,,,,,,2026-11-23T21:09:00+00:00
+AOS-PRP-00200,AOS-SRC-00067,AOS-FIL-00067,measured,quantity,height_px,1398,px,,,direct,,,AOS-PRC-00134,,,,,,2026-11-23T21:09:00+00:00
+AOS-PRP-00201,AOS-SRC-00067,,interpreted,element_type,research_relevance_class,temporary_structure,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'pavilion'); metadata-based, not verified.",2026-11-23T21:09:00+00:00
+AOS-PRP-00202,AOS-SRC-00068,AOS-FIL-00068,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00136,,,,,,2026-11-23T21:09:02+00:00
+AOS-PRP-00203,AOS-SRC-00068,AOS-FIL-00068,measured,quantity,height_px,487,px,,,direct,,,AOS-PRC-00136,,,,,,2026-11-23T21:09:02+00:00
+AOS-PRP-00204,AOS-SRC-00068,,interpreted,element_type,research_relevance_class,temporary_structure,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'pavilion'); metadata-based, not verified.",2026-11-23T21:09:02+00:00
+AOS-PRP-00205,AOS-SRC-00069,AOS-FIL-00069,measured,quantity,width_px,290,px,,,direct,,,AOS-PRC-00138,,,,,,2026-11-23T21:09:04+00:00
+AOS-PRP-00206,AOS-SRC-00069,AOS-FIL-00069,measured,quantity,height_px,768,px,,,direct,,,AOS-PRC-00138,,,,,,2026-11-23T21:09:04+00:00
+AOS-PRP-00207,AOS-SRC-00069,,interpreted,element_type,research_relevance_class,temporary_structure,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'pavilion'); metadata-based, not verified.",2026-11-23T21:09:04+00:00
+AOS-PRP-00208,AOS-SRC-00070,AOS-FIL-00070,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00140,,,,,,2026-11-23T21:09:06+00:00
+AOS-PRP-00209,AOS-SRC-00070,AOS-FIL-00070,measured,quantity,height_px,859,px,,,direct,,,AOS-PRC-00140,,,,,,2026-11-23T21:09:06+00:00
+AOS-PRP-00210,AOS-SRC-00070,,interpreted,element_type,research_relevance_class,temporary_structure,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'pavilion'); metadata-based, not verified.",2026-11-23T21:09:06+00:00
+AOS-PRP-00211,AOS-SRC-00071,AOS-FIL-00071,measured,quantity,width_px,843,px,,,direct,,,AOS-PRC-00142,,,,,,2026-11-23T21:09:08+00:00
+AOS-PRP-00212,AOS-SRC-00071,AOS-FIL-00071,measured,quantity,height_px,427,px,,,direct,,,AOS-PRC-00142,,,,,,2026-11-23T21:09:08+00:00
+AOS-PRP-00213,AOS-SRC-00071,,interpreted,element_type,research_relevance_class,temporary_structure,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'pavilion'); metadata-based, not verified.",2026-11-23T21:09:08+00:00
+AOS-PRP-00214,AOS-SRC-00072,AOS-FIL-00072,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00144,,,,,,2026-11-23T21:09:10+00:00
+AOS-PRP-00215,AOS-SRC-00072,AOS-FIL-00072,measured,quantity,height_px,4151,px,,,direct,,,AOS-PRC-00144,,,,,,2026-11-23T21:09:10+00:00
+AOS-PRP-00216,AOS-SRC-00072,,interpreted,element_type,research_relevance_class,temporary_structure,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'pavilion'); metadata-based, not verified.",2026-11-23T21:09:10+00:00
+AOS-PRP-00217,AOS-SRC-00073,AOS-FIL-00073,measured,quantity,width_px,1686,px,,,direct,,,AOS-PRC-00146,,,,,,2026-11-23T21:09:12+00:00
+AOS-PRP-00218,AOS-SRC-00073,AOS-FIL-00073,measured,quantity,height_px,1765,px,,,direct,,,AOS-PRC-00146,,,,,,2026-11-23T21:09:12+00:00
+AOS-PRP-00219,AOS-SRC-00073,,interpreted,element_type,research_relevance_class,temporary_structure,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'pavilion'); metadata-based, not verified.",2026-11-23T21:09:12+00:00
+ASC-PRP-00005,ASC-SRC-00003,ASC-FIL-00003,measured,quantity,duration_s,134.57,s,,,provider_reported,,,ASC-PRC-00006,,,,,,2026-11-23T21:09:50+00:00
+ASC-PRP-00006,ASC-SRC-00003,,interpreted,acoustic_invitation,research_relevance_class,footsteps,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'footsteps'); metadata-based, not verified.",2026-11-23T21:09:50+00:00
+ASC-PRP-00007,ASC-SRC-00004,ASC-FIL-00004,measured,quantity,duration_s,140.61,s,,,provider_reported,,,ASC-PRC-00008,,,,,,2026-11-23T21:09:55+00:00
+ASC-PRP-00008,ASC-SRC-00004,,interpreted,acoustic_invitation,research_relevance_class,footsteps,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'footsteps'); metadata-based, not verified.",2026-11-23T21:09:55+00:00
+ASC-PRP-00009,ASC-SRC-00005,ASC-FIL-00005,measured,quantity,duration_s,70.27,s,,,provider_reported,,,ASC-PRC-00010,,,,,,2026-11-23T21:09:59+00:00
+ASC-PRP-00010,ASC-SRC-00005,,interpreted,acoustic_invitation,research_relevance_class,resonance_echo,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'footsteps'); metadata-based, not verified.",2026-11-23T21:09:59+00:00
+ASC-PRP-00011,ASC-SRC-00006,ASC-FIL-00006,measured,quantity,duration_s,911.76,s,,,provider_reported,,,ASC-PRC-00012,,,,,,2026-11-23T21:10:33+00:00
+ASC-PRP-00012,ASC-SRC-00006,,interpreted,acoustic_invitation,research_relevance_class,footsteps,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'footsteps'); metadata-based, not verified.",2026-11-23T21:10:33+00:00
+ASC-PRP-00013,ASC-SRC-00007,ASC-FIL-00007,measured,quantity,duration_s,145.63,s,,,provider_reported,,,ASC-PRC-00014,,,,,,2026-11-23T21:10:45+00:00
+ASC-PRP-00014,ASC-SRC-00007,,interpreted,acoustic_invitation,research_relevance_class,doors_partitions,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'footsteps'); metadata-based, not verified.",2026-11-23T21:10:45+00:00
+ASC-PRP-00015,ASC-SRC-00008,ASC-FIL-00008,measured,quantity,duration_s,724.03,s,,,provider_reported,,,ASC-PRC-00016,,,,,,2026-11-23T21:10:53+00:00
+ASC-PRP-00016,ASC-SRC-00008,,interpreted,acoustic_invitation,research_relevance_class,footsteps,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:10:53+00:00
+ASC-PRP-00017,ASC-SRC-00009,ASC-FIL-00009,measured,quantity,duration_s,239.75,s,,,provider_reported,,,ASC-PRC-00018,,,,,,2026-11-23T21:10:57+00:00
+ASC-PRP-00018,ASC-SRC-00009,,interpreted,acoustic_invitation,research_relevance_class,doors_partitions,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:10:57+00:00
+ASC-PRP-00019,ASC-SRC-00010,ASC-FIL-00010,measured,quantity,duration_s,140.96,s,,,provider_reported,,,ASC-PRC-00020,,,,,,2026-11-23T21:11:02+00:00
+ASC-PRP-00020,ASC-SRC-00010,,interpreted,acoustic_invitation,research_relevance_class,environment,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:11:02+00:00
+ASC-PRP-00021,ASC-SRC-00011,ASC-FIL-00011,measured,quantity,duration_s,1448.99,s,,,provider_reported,,,ASC-PRC-00022,,,,,,2026-11-23T21:11:07+00:00
+ASC-PRP-00022,ASC-SRC-00011,,interpreted,acoustic_invitation,research_relevance_class,environment,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:11:07+00:00
+ASC-PRP-00023,ASC-SRC-00012,ASC-FIL-00012,measured,quantity,duration_s,104.83,s,,,provider_reported,,,ASC-PRC-00024,,,,,,2026-11-23T21:11:10+00:00
+ASC-PRP-00024,ASC-SRC-00012,,interpreted,acoustic_invitation,research_relevance_class,room_tone,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:11:10+00:00
+ASC-PRP-00025,ASC-SRC-00013,ASC-FIL-00013,measured,quantity,duration_s,372.01,s,,,provider_reported,,,ASC-PRC-00026,,,,,,2026-11-23T21:11:15+00:00
+ASC-PRP-00026,ASC-SRC-00013,,interpreted,acoustic_invitation,research_relevance_class,environment,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:11:15+00:00
+ASC-PRP-00027,ASC-SRC-00014,ASC-FIL-00014,measured,quantity,duration_s,180.04,s,,,provider_reported,,,ASC-PRC-00028,,,,,,2026-11-23T21:11:20+00:00
+ASC-PRP-00028,ASC-SRC-00014,,interpreted,acoustic_invitation,research_relevance_class,doors_partitions,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:11:20+00:00
+ASC-PRP-00029,ASC-SRC-00015,ASC-FIL-00015,measured,quantity,duration_s,228.12,s,,,provider_reported,,,ASC-PRC-00030,,,,,,2026-11-23T21:11:23+00:00
+ASC-PRP-00030,ASC-SRC-00015,,interpreted,acoustic_invitation,research_relevance_class,doors_partitions,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:11:23+00:00
+ASC-PRP-00031,ASC-SRC-00016,ASC-FIL-00016,measured,quantity,duration_s,165.1,s,,,provider_reported,,,ASC-PRC-00032,,,,,,2026-11-23T21:11:27+00:00
+ASC-PRP-00032,ASC-SRC-00016,,interpreted,acoustic_invitation,research_relevance_class,doors_partitions,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:11:27+00:00
+ASC-PRP-00033,ASC-SRC-00017,ASC-FIL-00017,measured,quantity,duration_s,123.74,s,,,provider_reported,,,ASC-PRC-00034,,,,,,2026-11-23T21:11:30+00:00
+ASC-PRP-00034,ASC-SRC-00017,,interpreted,acoustic_invitation,research_relevance_class,room_tone,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:11:30+00:00
+ASC-PRP-00035,ASC-SRC-00018,ASC-FIL-00018,measured,quantity,duration_s,139.86,s,,,provider_reported,,,ASC-PRC-00036,,,,,,2026-11-23T21:11:33+00:00
+ASC-PRP-00036,ASC-SRC-00018,,interpreted,acoustic_invitation,research_relevance_class,resonance_echo,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:11:33+00:00
+ASC-PRP-00037,ASC-SRC-00019,ASC-FIL-00019,measured,quantity,duration_s,122.2,s,,,provider_reported,,,ASC-PRC-00038,,,,,,2026-11-23T21:11:37+00:00
+ASC-PRP-00038,ASC-SRC-00019,,interpreted,acoustic_invitation,research_relevance_class,doors_partitions,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:11:37+00:00
+ASC-PRP-00039,ASC-SRC-00020,ASC-FIL-00020,measured,quantity,duration_s,255.94,s,,,provider_reported,,,ASC-PRC-00040,,,,,,2026-11-23T21:11:59+00:00
+ASC-PRP-00040,ASC-SRC-00020,,interpreted,acoustic_invitation,research_relevance_class,environment,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:11:59+00:00
+ASC-PRP-00041,ASC-SRC-00021,ASC-FIL-00021,measured,quantity,duration_s,853.34,s,,,provider_reported,,,ASC-PRC-00042,,,,,,2026-11-23T21:13:20+00:00
+ASC-PRP-00042,ASC-SRC-00021,,interpreted,acoustic_invitation,research_relevance_class,doors_partitions,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:13:20+00:00
+ASC-PRP-00043,ASC-SRC-00022,ASC-FIL-00022,measured,quantity,duration_s,240.05,s,,,provider_reported,,,ASC-PRC-00044,,,,,,2026-11-23T21:13:24+00:00
+ASC-PRP-00044,ASC-SRC-00022,,interpreted,acoustic_invitation,research_relevance_class,environment,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:13:24+00:00
+ASC-PRP-00045,ASC-SRC-00023,,interpreted,acoustic_invitation,research_relevance_class,environment,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:14:12+00:00
+ASC-PRP-00046,ASC-SRC-00024,ASC-FIL-00024,measured,quantity,duration_s,839.52,s,,,provider_reported,,,ASC-PRC-00048,,,,,,2026-11-23T21:14:21+00:00
+ASC-PRP-00047,ASC-SRC-00024,,interpreted,acoustic_invitation,research_relevance_class,doors_partitions,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:14:21+00:00
+ASC-PRP-00048,ASC-SRC-00025,ASC-FIL-00025,measured,quantity,duration_s,194.0,s,,,provider_reported,,,ASC-PRC-00050,,,,,,2026-11-23T21:14:28+00:00
+ASC-PRP-00049,ASC-SRC-00025,,interpreted,acoustic_invitation,research_relevance_class,doors_partitions,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:14:28+00:00
+ASC-PRP-00050,ASC-SRC-00026,ASC-FIL-00026,measured,quantity,duration_s,300.0,s,,,provider_reported,,,ASC-PRC-00052,,,,,,2026-11-23T21:14:33+00:00
+ASC-PRP-00051,ASC-SRC-00026,,interpreted,acoustic_invitation,research_relevance_class,environment,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:14:33+00:00
+ASC-PRP-00052,ASC-SRC-00027,ASC-FIL-00027,measured,quantity,duration_s,420.08,s,,,provider_reported,,,ASC-PRC-00054,,,,,,2026-11-23T21:14:37+00:00
+ASC-PRP-00053,ASC-SRC-00027,,interpreted,acoustic_invitation,research_relevance_class,environment,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:14:37+00:00
+ASC-PRP-00054,ASC-SRC-00028,ASC-FIL-00028,measured,quantity,duration_s,60.34,s,,,provider_reported,,,ASC-PRC-00056,,,,,,2026-11-23T21:14:41+00:00
+ASC-PRP-00055,ASC-SRC-00028,,interpreted,acoustic_invitation,research_relevance_class,footsteps,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:14:41+00:00
+ASC-PRP-00056,ASC-SRC-00029,ASC-FIL-00029,measured,quantity,duration_s,124.01,s,,,provider_reported,,,ASC-PRC-00058,,,,,,2026-11-23T21:14:44+00:00
+ASC-PRP-00057,ASC-SRC-00029,,interpreted,acoustic_invitation,research_relevance_class,environment,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:14:44+00:00
+ASC-PRP-00058,ASC-SRC-00030,ASC-FIL-00030,measured,quantity,duration_s,34.01,s,,,provider_reported,,,ASC-PRC-00060,,,,,,2026-11-23T21:14:47+00:00
+ASC-PRP-00059,ASC-SRC-00030,,interpreted,acoustic_invitation,research_relevance_class,environment,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:14:47+00:00
+ASC-PRP-00060,ASC-SRC-00031,ASC-FIL-00031,measured,quantity,duration_s,320.06,s,,,provider_reported,,,ASC-PRC-00062,,,,,,2026-11-23T21:14:51+00:00
+ASC-PRP-00061,ASC-SRC-00031,,interpreted,acoustic_invitation,research_relevance_class,resonance_echo,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:14:51+00:00
+ASC-PRP-00062,ASC-SRC-00032,ASC-FIL-00032,measured,quantity,duration_s,85.43,s,,,provider_reported,,,ASC-PRC-00064,,,,,,2026-11-23T21:14:56+00:00
+ASC-PRP-00063,ASC-SRC-00032,,interpreted,acoustic_invitation,research_relevance_class,resonance_echo,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'doors_partitions'); metadata-based, not verified.",2026-11-23T21:14:56+00:00
+ASC-PRP-00064,ASC-SRC-00033,ASC-FIL-00033,measured,quantity,duration_s,183.14,s,,,provider_reported,,,ASC-PRC-00066,,,,,,2026-11-23T21:14:59+00:00
+ASC-PRP-00065,ASC-SRC-00033,,interpreted,acoustic_invitation,research_relevance_class,fabric,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'fabric'); metadata-based, not verified.",2026-11-23T21:14:59+00:00
+ASC-PRP-00066,ASC-SRC-00034,ASC-FIL-00034,measured,quantity,duration_s,210.03,s,,,provider_reported,,,ASC-PRC-00068,,,,,,2026-11-23T21:15:03+00:00
+ASC-PRP-00067,ASC-SRC-00034,,interpreted,acoustic_invitation,research_relevance_class,fabric,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'fabric'); metadata-based, not verified.",2026-11-23T21:15:03+00:00
+ASC-PRP-00068,ASC-SRC-00035,ASC-FIL-00035,measured,quantity,duration_s,356.93,s,,,provider_reported,,,ASC-PRC-00070,,,,,,2026-11-23T21:15:10+00:00
+ASC-PRP-00069,ASC-SRC-00035,,interpreted,acoustic_invitation,research_relevance_class,resonance_echo,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'fabric'); metadata-based, not verified.",2026-11-23T21:15:10+00:00
+ASC-PRP-00070,ASC-SRC-00036,ASC-FIL-00036,measured,quantity,duration_s,216.24,s,,,provider_reported,,,ASC-PRC-00072,,,,,,2026-11-23T21:15:14+00:00
+ASC-PRP-00071,ASC-SRC-00036,,interpreted,acoustic_invitation,research_relevance_class,fabric,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'fabric'); metadata-based, not verified.",2026-11-23T21:15:14+00:00
+ASC-PRP-00072,ASC-SRC-00037,ASC-FIL-00037,measured,quantity,duration_s,848.57,s,,,provider_reported,,,ASC-PRC-00074,,,,,,2026-11-23T21:15:22+00:00
+ASC-PRP-00073,ASC-SRC-00037,,interpreted,acoustic_invitation,research_relevance_class,fabric,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'fabric'); metadata-based, not verified.",2026-11-23T21:15:22+00:00
+ASC-PRP-00074,ASC-SRC-00038,ASC-FIL-00038,measured,quantity,duration_s,90.02,s,,,provider_reported,,,ASC-PRC-00076,,,,,,2026-11-23T21:15:26+00:00
+ASC-PRP-00075,ASC-SRC-00038,,interpreted,acoustic_invitation,research_relevance_class,room_tone,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'fabric'); metadata-based, not verified.",2026-11-23T21:15:26+00:00
+ASC-PRP-00076,ASC-SRC-00039,ASC-FIL-00039,measured,quantity,duration_s,163.94,s,,,provider_reported,,,ASC-PRC-00078,,,,,,2026-11-23T21:15:30+00:00
+ASC-PRP-00077,ASC-SRC-00039,,interpreted,acoustic_invitation,research_relevance_class,fabric,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'fabric'); metadata-based, not verified.",2026-11-23T21:15:30+00:00
+ASC-PRP-00078,ASC-SRC-00040,ASC-FIL-00040,measured,quantity,duration_s,111.27,s,,,provider_reported,,,ASC-PRC-00080,,,,,,2026-11-23T21:15:34+00:00
+ASC-PRP-00079,ASC-SRC-00040,,interpreted,acoustic_invitation,research_relevance_class,fabric,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'fabric'); metadata-based, not verified.",2026-11-23T21:15:34+00:00
+ASC-PRP-00080,ASC-SRC-00041,ASC-FIL-00041,measured,quantity,duration_s,239.99,s,,,provider_reported,,,ASC-PRC-00082,,,,,,2026-11-23T21:15:38+00:00
+ASC-PRP-00081,ASC-SRC-00041,,interpreted,acoustic_invitation,research_relevance_class,resonance_echo,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'fabric'); metadata-based, not verified.",2026-11-23T21:15:38+00:00
+ASC-PRP-00082,ASC-SRC-00042,ASC-FIL-00042,measured,quantity,duration_s,1941.89,s,,,provider_reported,,,ASC-PRC-00084,,,,,,2026-11-23T21:16:01+00:00
+ASC-PRP-00083,ASC-SRC-00042,,interpreted,acoustic_invitation,research_relevance_class,material_impact,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'fabric'); metadata-based, not verified.",2026-11-23T21:16:01+00:00
+ASC-PRP-00084,ASC-SRC-00043,ASC-FIL-00043,measured,quantity,duration_s,108.05,s,,,provider_reported,,,ASC-PRC-00086,,,,,,2026-11-23T21:16:05+00:00
+ASC-PRP-00085,ASC-SRC-00043,,interpreted,acoustic_invitation,research_relevance_class,fabric,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'fabric'); metadata-based, not verified.",2026-11-23T21:16:05+00:00
+ASC-PRP-00086,ASC-SRC-00044,ASC-FIL-00044,measured,quantity,duration_s,298.58,s,,,provider_reported,,,ASC-PRC-00088,,,,,,2026-11-23T21:16:09+00:00
+ASC-PRP-00087,ASC-SRC-00044,,interpreted,acoustic_invitation,research_relevance_class,fabric,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'fabric'); metadata-based, not verified.",2026-11-23T21:16:09+00:00
+ASC-PRP-00088,ASC-SRC-00045,ASC-FIL-00045,measured,quantity,duration_s,200.08,s,,,provider_reported,,,ASC-PRC-00090,,,,,,2026-11-23T21:16:15+00:00
+ASC-PRP-00089,ASC-SRC-00045,,interpreted,acoustic_invitation,research_relevance_class,fabric,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'fabric'); metadata-based, not verified.",2026-11-23T21:16:15+00:00
+ASC-PRP-00090,ASC-SRC-00046,ASC-FIL-00046,measured,quantity,duration_s,319.69,s,,,provider_reported,,,ASC-PRC-00092,,,,,,2026-11-23T21:16:21+00:00
+ASC-PRP-00091,ASC-SRC-00046,,interpreted,acoustic_invitation,research_relevance_class,resonance_echo,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'fabric'); metadata-based, not verified.",2026-11-23T21:16:21+00:00
+ASC-PRP-00092,ASC-SRC-00047,ASC-FIL-00047,measured,quantity,duration_s,150.43,s,,,provider_reported,,,ASC-PRC-00094,,,,,,2026-11-23T21:16:29+00:00
+ASC-PRP-00093,ASC-SRC-00047,,interpreted,acoustic_invitation,research_relevance_class,surface_friction,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'surface_friction'); metadata-based, not verified.",2026-11-23T21:16:29+00:00
+ASC-PRP-00094,ASC-SRC-00048,ASC-FIL-00048,measured,quantity,duration_s,238.47,s,,,provider_reported,,,ASC-PRC-00096,,,,,,2026-11-23T21:16:34+00:00
+ASC-PRP-00095,ASC-SRC-00048,,interpreted,acoustic_invitation,research_relevance_class,material_impact,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'surface_friction'); metadata-based, not verified.",2026-11-23T21:16:34+00:00
+ASC-PRP-00096,ASC-SRC-00049,ASC-FIL-00049,measured,quantity,duration_s,281.81,s,,,provider_reported,,,ASC-PRC-00098,,,,,,2026-11-23T21:16:39+00:00
+ASC-PRP-00097,ASC-SRC-00049,,interpreted,acoustic_invitation,research_relevance_class,surface_friction,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'surface_friction'); metadata-based, not verified.",2026-11-23T21:16:39+00:00
+ASC-PRP-00098,ASC-SRC-00050,ASC-FIL-00050,measured,quantity,duration_s,322.03,s,,,provider_reported,,,ASC-PRC-00100,,,,,,2026-11-23T21:16:44+00:00
+ASC-PRP-00099,ASC-SRC-00050,,interpreted,acoustic_invitation,research_relevance_class,surface_friction,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'surface_friction'); metadata-based, not verified.",2026-11-23T21:16:44+00:00
+ASC-PRP-00100,ASC-SRC-00051,ASC-FIL-00051,measured,quantity,duration_s,180.03,s,,,provider_reported,,,ASC-PRC-00102,,,,,,2026-11-23T21:16:49+00:00
+ASC-PRP-00101,ASC-SRC-00051,,interpreted,acoustic_invitation,research_relevance_class,surface_friction,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'surface_friction'); metadata-based, not verified.",2026-11-23T21:16:49+00:00
+ASC-PRP-00102,ASC-SRC-00052,ASC-FIL-00052,measured,quantity,duration_s,764.69,s,,,provider_reported,,,ASC-PRC-00104,,,,,,2026-11-23T21:18:11+00:00
+ASC-PRP-00103,ASC-SRC-00052,,interpreted,acoustic_invitation,research_relevance_class,surface_friction,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'surface_friction'); metadata-based, not verified.",2026-11-23T21:18:11+00:00
+ASC-PRP-00104,ASC-SRC-00053,ASC-FIL-00053,measured,quantity,duration_s,319.27,s,,,provider_reported,,,ASC-PRC-00106,,,,,,2026-11-23T21:18:21+00:00
+ASC-PRP-00105,ASC-SRC-00053,,interpreted,acoustic_invitation,research_relevance_class,surface_friction,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'surface_friction'); metadata-based, not verified.",2026-11-23T21:18:21+00:00
+ASC-PRP-00106,ASC-SRC-00054,ASC-FIL-00054,measured,quantity,duration_s,128.59,s,,,provider_reported,,,ASC-PRC-00108,,,,,,2026-11-23T21:18:24+00:00
+ASC-PRP-00107,ASC-SRC-00054,,interpreted,acoustic_invitation,research_relevance_class,surface_friction,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'surface_friction'); metadata-based, not verified.",2026-11-23T21:18:24+00:00
+ASC-PRP-00108,ASC-SRC-00055,ASC-FIL-00055,measured,quantity,duration_s,240.04,s,,,provider_reported,,,ASC-PRC-00110,,,,,,2026-11-23T21:18:28+00:00
+ASC-PRP-00109,ASC-SRC-00055,,interpreted,acoustic_invitation,research_relevance_class,surface_friction,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'surface_friction'); metadata-based, not verified.",2026-11-23T21:18:28+00:00
+ASC-PRP-00110,ASC-SRC-00056,ASC-FIL-00056,measured,quantity,duration_s,304.58,s,,,provider_reported,,,ASC-PRC-00112,,,,,,2026-11-23T21:18:35+00:00
+ASC-PRP-00111,ASC-SRC-00056,,interpreted,acoustic_invitation,research_relevance_class,surface_friction,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'surface_friction'); metadata-based, not verified.",2026-11-23T21:18:35+00:00
+ASC-PRP-00112,ASC-SRC-00057,ASC-FIL-00057,measured,quantity,duration_s,200.57,s,,,provider_reported,,,ASC-PRC-00114,,,,,,2026-11-23T21:18:38+00:00
+ASC-PRP-00113,ASC-SRC-00057,,interpreted,acoustic_invitation,research_relevance_class,resonance_echo,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'surface_friction'); metadata-based, not verified.",2026-11-23T21:18:38+00:00
+ASC-PRP-00114,ASC-SRC-00058,ASC-FIL-00058,measured,quantity,duration_s,414.47,s,,,provider_reported,,,ASC-PRC-00116,,,,,,2026-11-23T21:20:25+00:00
+ASC-PRP-00115,ASC-SRC-00058,,interpreted,acoustic_invitation,research_relevance_class,surface_friction,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'surface_friction'); metadata-based, not verified.",2026-11-23T21:20:25+00:00
+ASC-PRP-00116,ASC-SRC-00059,ASC-FIL-00059,measured,quantity,duration_s,309.86,s,,,provider_reported,,,ASC-PRC-00118,,,,,,2026-11-23T21:20:29+00:00
+ASC-PRP-00117,ASC-SRC-00059,,interpreted,acoustic_invitation,research_relevance_class,material_impact,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'surface_friction'); metadata-based, not verified.",2026-11-23T21:20:29+00:00
+ASC-PRP-00118,ASC-SRC-00060,ASC-FIL-00060,measured,quantity,duration_s,190.8,s,,,provider_reported,,,ASC-PRC-00120,,,,,,2026-11-23T21:20:33+00:00
+ASC-PRP-00119,ASC-SRC-00060,,interpreted,acoustic_invitation,research_relevance_class,material_impact,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'material_impact'); metadata-based, not verified.",2026-11-23T21:20:33+00:00
+ASC-PRP-00120,ASC-SRC-00061,,interpreted,acoustic_invitation,research_relevance_class,material_impact,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'material_impact'); metadata-based, not verified.",2026-11-23T21:20:36+00:00
+ASC-PRP-00121,ASC-SRC-00062,ASC-FIL-00062,measured,quantity,duration_s,184.42,s,,,provider_reported,,,ASC-PRC-00124,,,,,,2026-11-23T21:20:41+00:00
+ASC-PRP-00122,ASC-SRC-00062,,interpreted,acoustic_invitation,research_relevance_class,room_tone,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'material_impact'); metadata-based, not verified.",2026-11-23T21:20:41+00:00
+ASC-PRP-00123,ASC-SRC-00063,ASC-FIL-00063,measured,quantity,duration_s,33.96,s,,,provider_reported,,,ASC-PRC-00126,,,,,,2026-11-23T21:20:44+00:00
+ASC-PRP-00124,ASC-SRC-00063,,interpreted,acoustic_invitation,research_relevance_class,material_impact,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'material_impact'); metadata-based, not verified.",2026-11-23T21:20:44+00:00
+ASC-PRP-00125,ASC-SRC-00064,ASC-FIL-00064,measured,quantity,duration_s,1189.33,s,,,provider_reported,,,ASC-PRC-00128,,,,,,2026-11-23T21:20:51+00:00
+ASC-PRP-00126,ASC-SRC-00064,,interpreted,acoustic_invitation,research_relevance_class,material_impact,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'material_impact'); metadata-based, not verified.",2026-11-23T21:20:51+00:00
+ASC-PRP-00127,ASC-SRC-00065,ASC-FIL-00065,measured,quantity,duration_s,920.95,s,,,provider_reported,,,ASC-PRC-00130,,,,,,2026-11-23T21:20:58+00:00
+ASC-PRP-00128,ASC-SRC-00065,,interpreted,acoustic_invitation,research_relevance_class,resonance_echo,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'material_impact'); metadata-based, not verified.",2026-11-23T21:20:58+00:00
+ASC-PRP-00129,ASC-SRC-00066,ASC-FIL-00066,measured,quantity,duration_s,120.94,s,,,provider_reported,,,ASC-PRC-00132,,,,,,2026-11-23T21:21:02+00:00
+ASC-PRP-00130,ASC-SRC-00066,,interpreted,acoustic_invitation,research_relevance_class,material_impact,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'material_impact'); metadata-based, not verified.",2026-11-23T21:21:02+00:00
+ASC-PRP-00131,ASC-SRC-00067,ASC-FIL-00067,measured,quantity,duration_s,244.95,s,,,provider_reported,,,ASC-PRC-00134,,,,,,2026-11-23T21:21:06+00:00
+ASC-PRP-00132,ASC-SRC-00067,,interpreted,acoustic_invitation,research_relevance_class,material_impact,,,,,,,,,proposed,,Claude Code (proposal),"PROPOSED by keyword rule (query 'material_impact'); metadata-based, not verified.",2026-11-23T21:21:06+00:00

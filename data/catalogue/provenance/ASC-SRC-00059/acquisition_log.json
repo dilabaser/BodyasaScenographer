@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00059",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by-sa/3.0/",
+  "media_url": "https://archive.org/download/CloseCoppiceWoodsOnTheMoselle/close%20coppice%20woods%20on%20the%20Moselle.ogg",
+  "bytes": 3047124,
+  "sha256": "20c5ab83f94b83bcb380d17aac925e730b8e6465520947b695713dcbe41be5ed",
+  "provider_derivative": true,
+  "relevance_class": "material_impact",
+  "query": "surface_friction"
+}

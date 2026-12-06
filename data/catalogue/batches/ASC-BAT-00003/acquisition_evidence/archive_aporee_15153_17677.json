@@ -1,0 +1,156 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710904.ca.archive.org",
+    "dir": "/0/items/aporee_15153_17677"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710904.ca.archive.org",
+    "dir": "/0/items/aporee_15153_17677"
+   }
+  ]
+ },
+ "created": 1795468500,
+ "d1": "dn601309.us.archive.org",
+ "dir": "/0/items/aporee_15153_17677",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711589161",
+   "size": "2320",
+   "md5": "44f8c2753363075333a3cc569433bfb6",
+   "crc32": "4c40ae7a",
+   "sha1": "b36ce2e50c2660998ab3cdd1850e42e528f42807",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_15153_17677_archive.torrent",
+   "source": "metadata",
+   "btih": "1851ca44ffa4a257405ad27756e1b3f1833bb713",
+   "mtime": "1474912403",
+   "size": "2363",
+   "md5": "9456f9674a368a887b2fdd6037219d5b",
+   "crc32": "2a9fee13",
+   "sha1": "c301a23998587d14981db6c8716a323977652da5",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_15153_17677_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "d5a414e50d9c2bde5f8eeddf75a078b2",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_15153_17677_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1788922242",
+   "size": "1708",
+   "md5": "723d7cc2510b80c8df7248b25c1fb1fe",
+   "crc32": "3779dc3d",
+   "sha1": "86b1b165cf17a2a0dbbe188f381713a9a0047a53"
+  },
+  {
+   "name": "berlinTempelhofFlugsicherungZaun281012b.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "210.05",
+   "mtime": "1361533409",
+   "size": "8407292",
+   "md5": "33bf8840a33016540a4398d9969203c8",
+   "crc32": "153a6ff4",
+   "sha1": "5b081606deaf6131752bf1c01d3316dadb35c81b",
+   "title": "wind in fence, paper stripes / flight control point, Tempelhofer Feld, Berlin",
+   "artist": "udo noll",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "berlinTempelhofFlugsicherungZaun281012b.mp3_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1361533410",
+   "size": "1590",
+   "md5": "ec46d9eab97ed4df8adda6347b6d3a61",
+   "crc32": "c5b96fec",
+   "sha1": "87e4174bb7d6a515c631b8fa7abd8087d4b0f6ad"
+  },
+  {
+   "name": "berlinTempelhofFlugsicherungZaun281012b.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "berlinTempelhofFlugsicherungZaun281012b.mp3",
+   "mtime": "1361533472",
+   "size": "2621964",
+   "md5": "b3288612e411c58c8d6132fa748bb2ae",
+   "crc32": "5698dbe1",
+   "sha1": "9afab36ce82ccd8c23d6f5798839fbb2eb42f04e",
+   "length": "210.03",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "berlinTempelhofFlugsicherungZaun281012b.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "berlinTempelhofFlugsicherungZaun281012b.mp3",
+   "mtime": "1415610789",
+   "size": "7258",
+   "md5": "eaeee4aac9d8489c4478e31513090df2",
+   "crc32": "156d2654",
+   "sha1": "8840e9464af21b22adadf72e3b2acb276feddd99"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1788922243,
+ "item_size": 11044495,
+ "metadata": {
+  "identifier": "aporee_15153_17677",
+  "altitude": "49",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=52.473095159973; longitude=13.405098618078; elevation=49; name=Tempelhofer Airport, Berlin, Germany; date=2012-10-28 10:25:00 Europe/Berlin;",
+  "creator": "udo noll",
+  "date": "2012-10-28 10:25:00",
+  "description": "former flight control point on Tempelhof airport, the fence is covered with a lot of paper stripes fluttering in the wind.<br />(SD702, AT BP4025)",
+  "latitude": "52.473095159973",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "longitude": "13.405098618078",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=15153\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Berlin",
+  "title": "flight control point, Tempelhofer Feld, Berlin - wind in fence, paper stripes",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-02-22 11:43:30",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-02-22 11:43:30",
+  "boxid": "OL100020604",
+  "backup_location": "ia905607_14"
+ },
+ "server": "dn601309.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601309": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5618322100"
+    },
+    "sys_last_changed": "2026-09-09 02:50:58.162752"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 365211805,
+ "workable_servers": [
+  "dn601309.us.archive.org"
+ ]
+}

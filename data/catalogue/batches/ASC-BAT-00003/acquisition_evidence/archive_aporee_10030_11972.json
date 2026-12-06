@@ -1,0 +1,151 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711001.ca.archive.org",
+    "dir": "/0/items/aporee_10030_11972"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711001.ca.archive.org",
+    "dir": "/0/items/aporee_10030_11972"
+   }
+  ]
+ },
+ "created": 1795468484,
+ "d1": "dn801708.us.archive.org",
+ "dir": "/0/items/aporee_10030_11972",
+ "files": [
+  {
+   "name": "Tamworthtrainstation2.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "34.01",
+   "mtime": "1361474826",
+   "size": "1360352",
+   "md5": "0b76c07eafd532cce6ec81641f1d8a70",
+   "crc32": "1d6902c1",
+   "sha1": "c39c3bc455e15bd9da6552e3876583d10cc2d4f7",
+   "external-identifier": "urn:acoustid:unknown",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Tamworthtrainstation2.mp3_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1361474826",
+   "size": "1470",
+   "md5": "096ab611c424c434ad254442fd80a292",
+   "crc32": "3ca778c6",
+   "sha1": "17a734fff8ed694cecf63824d88a3ceb5e782d8f"
+  },
+  {
+   "name": "Tamworthtrainstation2.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "Tamworthtrainstation2.mp3",
+   "mtime": "1361474878",
+   "size": "342486",
+   "md5": "d1440545f5affd267a9efb95d94314e6",
+   "crc32": "02064839",
+   "sha1": "64271e5aa78cb96c59809157701b01ea3b1247b7",
+   "length": "34.01",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Tamworthtrainstation2.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "Tamworthtrainstation2.mp3",
+   "mtime": "1414749510",
+   "size": "10733",
+   "md5": "123bf08abf20686fb76556129e699046",
+   "crc32": "0ba7a57c",
+   "sha1": "0657b4e24fc888cb531064d434554c1d6a9551a9"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711237438",
+   "size": "3665",
+   "md5": "1450a2934e78d33d60f36789689e4f1c",
+   "crc32": "e435cb2b",
+   "sha1": "84e0af90135807bb80ea196b7ca4e16a3a63236e",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_10030_11972_archive.torrent",
+   "source": "metadata",
+   "btih": "dd37b174657dcef8ca6855e90da2623b1e4e9232",
+   "mtime": "1711237439",
+   "size": "2117",
+   "md5": "19643176b47c8480ff39c327f1d9665f",
+   "crc32": "c57cc246",
+   "sha1": "5449eb8fc0636dec86b68f6aa6bfb5610113e141",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_10030_11972_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "65777aa7d5841740739ccbca0c0edeb3",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_10030_11972_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1788915006",
+   "size": "1582",
+   "md5": "b764b1b5011ad596dedde65c94f0bf9c",
+   "crc32": "5c87c51d",
+   "sha1": "08bc0990aa6a69378bbea328c6ccc26adb5b4618"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1788915006,
+ "item_size": 1722405,
+ "metadata": {
+  "identifier": "aporee_10030_11972",
+  "altitude": "67",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=52.6373553972; longitude=-1.68656766415; elevation=67; name=Station Fields, Tamworth, Staffordshire B79 7, UK; date=2010-02-03 09:08:00 Europe/London;",
+  "creator": "martin hogg",
+  "date": "2010-02-03 09:08:00",
+  "description": "Vibrating heater above the door in the waiting room",
+  "latitude": "52.6373553972",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "longitude": "-1.68656766415",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=10030\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/London",
+  "title": "Tamworth train station, Tamworth, Heater#2",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-02-21 19:27:06",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-02-21 19:27:06",
+  "boxid": "OL100020603",
+  "backup_location": "ia905607_13"
+ },
+ "server": "dn801708.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801708": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5618047863"
+    },
+    "sys_last_changed": "2026-09-09 00:50:13.120756"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 683038935,
+ "workable_servers": [
+  "dn801708.us.archive.org"
+ ]
+}

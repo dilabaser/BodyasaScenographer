@@ -1,0 +1,155 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711001.ca.archive.org",
+    "dir": "/0/items/aporee_16672_19372"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711001.ca.archive.org",
+    "dir": "/0/items/aporee_16672_19372"
+   }
+  ]
+ },
+ "created": 1795468705,
+ "d1": "dn601302.us.archive.org",
+ "dir": "/0/items/aporee_16672_19372",
+ "files": [
+  {
+   "name": "Heebner35pm.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "240.14",
+   "mtime": "1361552217",
+   "size": "9605792",
+   "md5": "cd04b873924491121616f12090cf9efa",
+   "crc32": "e4b2c33e",
+   "sha1": "5260ee7a6979a534ff89427a6a8e4146e2d96255",
+   "title": "Alleyway Drag / Goss - Grove, Boulder, CO, USA",
+   "artist": "bethanie.heebner@yahoo.com",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Heebner35pm.mp3_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1361552217",
+   "size": "1414",
+   "md5": "c3e86df7c96c41911f2cdce3b0b7f316",
+   "crc32": "8e6e0a7c",
+   "sha1": "ffad3d1c80e5476100553fafeaed8cf0a5657649"
+  },
+  {
+   "name": "Heebner35pm.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "Heebner35pm.mp3",
+   "mtime": "1361552284",
+   "size": "3020860",
+   "md5": "9ec9a2a2cb3a34a7faf80df68a711e28",
+   "crc32": "d1c0c3a6",
+   "sha1": "46c676d85b7cb68388d15436658e03dcc71db9c5",
+   "length": "240.04",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Heebner35pm.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "Heebner35pm.mp3",
+   "mtime": "1415282356",
+   "size": "9512",
+   "md5": "d41cd111da19e1f081aa42b7e1f224b7",
+   "crc32": "adc25889",
+   "sha1": "da01d8569584c2cbe9f8ee8f0dcd5eb206ac2222"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711545394",
+   "size": "2744",
+   "md5": "c833476b3c9fe1176137af5e8dc7e0ab",
+   "crc32": "a37e885c",
+   "sha1": "ff85ac527961cb4efe1700ce18699a7983d63a2e",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_16672_19372_archive.torrent",
+   "source": "metadata",
+   "btih": "ec36fb4c37a0b2c96f73bcb917e43f5e128f85b5",
+   "mtime": "1476167918",
+   "size": "2341",
+   "md5": "be13c6091afa1e7d2f2bb9c95eff81a0",
+   "crc32": "48fda1ae",
+   "sha1": "8f86d2693cd0430f9bf35a7aa35844befbef1fd9",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_16672_19372_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "e5e18a37ad1f0ff0135476ae28c97e25",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_16672_19372_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1738217642",
+   "size": "1525",
+   "md5": "00e684c3cd73eff5351cedead500a387",
+   "crc32": "f314c146",
+   "sha1": "490073e26d20100d9dd7d36ab0d6a9d57894fdcb"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1738217642,
+ "item_size": 12644188,
+ "metadata": {
+  "identifier": "aporee_16672_19372",
+  "altitude": "1621",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=40.016741856323; longitude=-105.26826225221; elevation=1621; name=2075 Goss Street, Boulder, CO 80302, USA; date=2013-02-06 07:00:00 America/Denver;",
+  "creator": "bethanie.heebner@yah...",
+  "date": "2013-02-06 07:00:00",
+  "latitude": "40.016741856323",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "-105.26826225221",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=16672\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "America/Denver",
+  "title": "Goss - Grove, Boulder, CO, USA - Alleyway Drag",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-02-22 16:56:57",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-02-22 16:56:57",
+  "boxid": "OL100020602",
+  "backup_location": "ia905607_14"
+ },
+ "server": "dn601302.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601302": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5621192786"
+    },
+    "sys_last_changed": "2026-09-10 03:12:29.585509"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 549220820,
+ "workable_servers": [
+  "dn601302.us.archive.org"
+ ]
+}

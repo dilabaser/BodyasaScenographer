@@ -1,0 +1,155 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710706.ca.archive.org",
+    "dir": "/0/items/aporee_9403_11303"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710706.ca.archive.org",
+    "dir": "/0/items/aporee_9403_11303"
+   }
+  ]
+ },
+ "created": 1795468535,
+ "d1": "dn601302.us.archive.org",
+ "dir": "/0/items/aporee_9403_11303",
+ "files": [
+  {
+   "name": "CityCountryMeHerzbergstrDongXuanCenterHalle302OL.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "240.01",
+   "mtime": "1361468081",
+   "size": "9605790",
+   "md5": "737e56ff8a7c69becb85482bc4808465",
+   "crc32": "f0976b9a",
+   "sha1": "64182419594efb43b4be9b39e9c4945f5d34e912",
+   "title": "herzbergstr.: dong xuan center",
+   "artist": "recorded by henrik schröder",
+   "album": "radio aporee ::: maps",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "CityCountryMeHerzbergstrDongXuanCenterHalle302OL.mp3_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1361468081",
+   "size": "1810",
+   "md5": "54486c39edcaa16ac401ae1d9dff9d2b",
+   "crc32": "115293b3",
+   "sha1": "955c37dde7b45250fb38473a4673726984dd3bb3"
+  },
+  {
+   "name": "CityCountryMeHerzbergstrDongXuanCenterHalle302OL.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "CityCountryMeHerzbergstrDongXuanCenterHalle302OL.mp3",
+   "mtime": "1361468159",
+   "size": "2807391",
+   "md5": "03eb202242e53e364bff453257cbc487",
+   "crc32": "7d20bc49",
+   "sha1": "b2f68a4a35ebe4617fb9f744e028af0552f8f060",
+   "length": "239.99",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "CityCountryMeHerzbergstrDongXuanCenterHalle302OL.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "CityCountryMeHerzbergstrDongXuanCenterHalle302OL.mp3",
+   "mtime": "1415613296",
+   "size": "7526",
+   "md5": "8c513bb9b36c853f362daedfc41cead6",
+   "crc32": "0b463ddc",
+   "sha1": "27da50ba3a26cbb8bdd045b6d5cf37be45eff2b3"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711635793",
+   "size": "2335",
+   "md5": "dd66441b61e65457191179c153097f1c",
+   "crc32": "7624627f",
+   "sha1": "b4bd36489e87669c2e98b8e5628d6d49de9f0e35",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_9403_11303_archive.torrent",
+   "source": "metadata",
+   "btih": "80051c8b76a08937bda18c8a1aba3abcc852d890",
+   "mtime": "1711635793",
+   "size": "2591",
+   "md5": "b79b374bbdf83dcbb8e1c2a2215e3516",
+   "crc32": "55a98709",
+   "sha1": "85b73b6500fab7ebff06b5ef218568165f80c441",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_9403_11303_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "d07d8b851e3e5b8c0e3eeeeae3e3b755",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_9403_11303_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1789035715",
+   "size": "1941",
+   "md5": "652d24e749baea7d8c9b3014fce4bd59",
+   "crc32": "507f0675",
+   "sha1": "d5fbf133a9b601f1917407e8162b4af175f471e8"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1789035716,
+ "item_size": 12429384,
+ "metadata": {
+  "identifier": "aporee_9403_11303",
+  "altitude": "52",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=52.5289764661; longitude=13.4886440635; elevation=52; name=Herzbergstraße 128, 10365 Berlin, Deutschland; date=2011-03-06 17:22:00 Europe/Berlin;",
+  "creator": "henrik schröder",
+  "date": "2011-03-06 17:22:00",
+  "description": "soundwalk through hall 3 of the dong xuan center, a vietnamese indoor market with hundreds of shops where you will find everything and anything (food, clothes, shoes, electrical appliance, toys, videos, hairdressers, betting offices, nail and beauty studios, restaurants etc.)<br /><br />the city, the country & me: march 6, 2011",
+  "latitude": "52.5289764661",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "longitude": "13.4886440635",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=9403\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Berlin",
+  "title": "berlin, herzbergstraße: dong xuan center, halle 3 - the city, the country & me: dong xuan center, hall 3",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-02-21 17:34:41",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-02-21 17:34:41",
+  "boxid": "OL100020602",
+  "backup_location": "ia905607_13"
+ },
+ "server": "dn601302.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601302": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5622117854"
+    },
+    "sys_last_changed": "2026-09-10 10:21:58.644976"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 956527639,
+ "workable_servers": [
+  "dn601302.us.archive.org"
+ ]
+}

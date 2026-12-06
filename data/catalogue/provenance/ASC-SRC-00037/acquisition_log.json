@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00037",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_48307_54949/41Shortwalkandpapermail.mp3",
+  "bytes": 33947904,
+  "sha256": "cf4c8d8ec3135476a624c04cf4a3046109f5905c62e270d11cc3b51c885f267f",
+  "provider_derivative": false,
+  "relevance_class": "fabric",
+  "query": "fabric"
+}

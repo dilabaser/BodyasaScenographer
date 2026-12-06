@@ -1,0 +1,41 @@
+{
+  "fragment_id": "FRG-013",
+  "session": "AUTOTEST",
+  "source_item_id": "AOS-SRC-00001",
+  "source_file": "data/anatomy_of_space/raw/drawing/AOS-SRC-00001/DP807882.jpg",
+  "source_sha256": "f98f83cebe75674198390ca89df1725c956eab95e7b6580b92af9dd96e10485d",
+  "method": "manual_rectangle",
+  "model": {
+    "note": "manual fallback; no model used"
+  },
+  "prompt": {
+    "rect": [
+      95.75,
+      91.65,
+      1723.5,
+      549.9
+    ]
+  },
+  "measured_features": {
+    "bbox": [
+      96,
+      92,
+      1724,
+      550
+    ],
+    "aspect_w_h": 3.135,
+    "fill_ratio": 1.0,
+    "porosity": 0.0,
+    "solidity": 1.0,
+    "edge_density": 0.185,
+    "vertical_structure": 0.479,
+    "lower_centre_fill": 1.0,
+    "upper_band_fill": 1.0,
+    "mean_luminance": 0.662
+  },
+  "measurement_basis": "direct (mask geometry + pixel statistics)",
+  "suggested_affordance": "obstructs",
+  "suggestion_rule": "wide and solid",
+  "suggestion_status": "rule-based suggestion; designer decides",
+  "created": "2026-11-24T00:25:19"
+}

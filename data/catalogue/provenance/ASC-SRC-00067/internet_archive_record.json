@@ -1,0 +1,152 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710907.ca.archive.org",
+    "dir": "/0/items/aporee_11012_13028"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710907.ca.archive.org",
+    "dir": "/0/items/aporee_11012_13028"
+   }
+  ]
+ },
+ "created": 1795468863,
+ "d1": "dn601700.us.archive.org",
+ "dir": "/0/items/aporee_11012_13028",
+ "files": [
+  {
+   "name": "MorilleArtgraveyard.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "244.98",
+   "mtime": "1361485100",
+   "size": "9800328",
+   "md5": "3fa91123f1aebbc736b90604e5bb1087",
+   "crc32": "b0faa4f9",
+   "sha1": "4816911f90170cd7fdaf8021a48416e4404d0f44",
+   "title": "Morille_art_graveyard",
+   "artist": "Carlos Santos",
+   "external-identifier": "urn:acoustid:unknown",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "MorilleArtgraveyard.mp3_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1361485100",
+   "size": "1452",
+   "md5": "a265af0f4da0cdc03050985e8955424e",
+   "crc32": "5935a510",
+   "sha1": "fb57dd98d385123fef0999c1186f5ed2a3980f08"
+  },
+  {
+   "name": "MorilleArtgraveyard.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "MorilleArtgraveyard.mp3",
+   "mtime": "1361485164",
+   "size": "2274683",
+   "md5": "2f695741175736ac86277d2c5f90e8b4",
+   "crc32": "5b59f186",
+   "sha1": "838320191eae06ed59d461158b70594cc9cc78c2",
+   "length": "244.95",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "MorilleArtgraveyard.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "MorilleArtgraveyard.mp3",
+   "mtime": "1415328786",
+   "size": "9085",
+   "md5": "f84d231885bd957cc64a7a83fccbc6f1",
+   "crc32": "229f44a4",
+   "sha1": "81d7791a4b5786800351ae7082d8498b2474b226"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711271277",
+   "size": "2713",
+   "md5": "42245ca02638e78ccce089d5d6610ca3",
+   "crc32": "c98a802f",
+   "sha1": "53004689a29fafa62f668fed69a0e039d134d97a",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_11012_13028_archive.torrent",
+   "source": "metadata",
+   "btih": "bef013be6dbaec45ab3824ed57a2c6f038442c67",
+   "mtime": "1711271278",
+   "size": "2512",
+   "md5": "49c0fbd0f6a3af7ed9afa4247e681d56",
+   "crc32": "fe128aec",
+   "sha1": "511d25b5e239a8057bdb2e6820ef8b8344b3d82c",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_11012_13028_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "459d5a07e26dc1cf36aa71dfe1c74d38",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_11012_13028_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1789041043",
+   "size": "1566",
+   "md5": "f53b7e2edc8e2dfcd68781c9ed454ffa",
+   "crc32": "2e588806",
+   "sha1": "05188751caca3fdc2cd0f69c884913a9f29ea1d9"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1789041043,
+ "item_size": 12092339,
+ "metadata": {
+  "identifier": "aporee_11012_13028",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=40.8064033901; longitude=-5.69074630737; elevation=0; name=Calle de Goya, 37183 Morille, Spain; date=2011-07-09 15:13:00 Europe/Madrid;",
+  "creator": "Carlos Santos",
+  "date": "2011-07-09 15:13:00",
+  "description": "Morille-Salamanca, Metal sculpture spinning, wind, birds, flies",
+  "latitude": "40.8064033901",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "longitude": "-5.69074630737",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=11012\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Madrid",
+  "title": "Morille-Salamanca, Art_Graveyard, metal piece spinnig",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-02-21 22:18:21",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-02-21 22:18:21",
+  "boxid": "OL100020108",
+  "backup_location": "ia905607_13"
+ },
+ "server": "dn601700.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601700": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5622324881"
+    },
+    "sys_last_changed": "2026-09-10 11:50:47.289923"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1887838484,
+ "workable_servers": [
+  "dn601700.us.archive.org"
+ ]
+}

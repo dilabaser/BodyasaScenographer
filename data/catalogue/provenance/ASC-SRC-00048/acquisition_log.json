@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00048",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_15001_17482/bokstas20.ogg",
+  "bytes": 2742665,
+  "sha256": "fa12abc762edc1a8f65db2459835815c3829937fda72be1bd0d30d731d80edfa",
+  "provider_derivative": true,
+  "relevance_class": "material_impact",
+  "query": "surface_friction"
+}

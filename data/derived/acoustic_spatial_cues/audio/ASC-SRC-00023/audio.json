@@ -1,0 +1,71 @@
+{
+ "item_id": "ASC-SRC-00023",
+ "title": "Broadway Market, Hackney, London E8 4PH, UK - Walk Through Broadway Market to Regents Canal (17.10.10)",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00023/WalkThroughBroadwayMarkettoRegentsCanal.mp3",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Speech",
+   "mean_score": 0.7595
+  },
+  {
+   "label": "Silence",
+   "mean_score": 0.0299
+  },
+  {
+   "label": "Inside, public space",
+   "mean_score": 0.0178
+  },
+  {
+   "label": "Outside, urban or manmade",
+   "mean_score": 0.0166
+  },
+  {
+   "label": "Clip-clop",
+   "mean_score": 0.0161
+  },
+  {
+   "label": "Chatter",
+   "mean_score": 0.0128
+  },
+  {
+   "label": "Horse",
+   "mean_score": 0.0123
+  },
+  {
+   "label": "Noise",
+   "mean_score": 0.0075
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.01997,
+  "rms_p95": 0.03615,
+  "onsets_per_s": 1.117,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "environment",
+ "tag_check": {
+  "expected_labels": [
+   "Outside, urban or manmade",
+   "Outside, rural or natural",
+   "Rain",
+   "Wind",
+   "Vehicle",
+   "Traffic noise, roadway noise",
+   "Water"
+  ],
+  "agreeing_top5": [
+   "Outside, urban or manmade"
+  ],
+  "verdict": "confirmed"
+ }
+}

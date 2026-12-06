@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00002",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/walking-on-leaves-with-wind-sound-d.-d.-teoli-jr./Walking%20on%20leaves%20with%20wind%20sound%20D.D.Teoli%20Jr..mp3",
+  "bytes": 1189011,
+  "sha256": "2acf63f2b7c18c1eb48899937bd0d29083f6c75f7735fc0edc0d73935ddf738d",
+  "provider_derivative": false,
+  "relevance_class": "footsteps",
+  "query": "footsteps"
+}

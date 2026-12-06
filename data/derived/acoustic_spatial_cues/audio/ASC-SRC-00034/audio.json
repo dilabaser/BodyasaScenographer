@@ -1,0 +1,66 @@
+{
+ "item_id": "ASC-SRC-00034",
+ "title": "flight control point, Tempelhofer Feld, Berlin - wind in fence, paper stripes",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00034/berlinTempelhofFlugsicherungZaun281012b.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Fire",
+   "mean_score": 0.1614
+  },
+  {
+   "label": "Animal",
+   "mean_score": 0.1557
+  },
+  {
+   "label": "Insect",
+   "mean_score": 0.1283
+  },
+  {
+   "label": "Outside, rural or natural",
+   "mean_score": 0.1158
+  },
+  {
+   "label": "Rain",
+   "mean_score": 0.1128
+  },
+  {
+   "label": "Wild animals",
+   "mean_score": 0.0945
+  },
+  {
+   "label": "Rain on surface",
+   "mean_score": 0.0817
+  },
+  {
+   "label": "Bee, wasp, etc.",
+   "mean_score": 0.08
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.00844,
+  "rms_p95": 0.01476,
+  "onsets_per_s": 1.433,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "fabric",
+ "tag_check": {
+  "expected_labels": [
+   "Rustle",
+   "Crumpling, crinkling",
+   "Zipper (clothing)",
+   "Rub"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

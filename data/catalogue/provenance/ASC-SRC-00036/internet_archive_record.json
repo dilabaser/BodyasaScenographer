@@ -1,0 +1,169 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711309.ca.archive.org",
+    "dir": "/0/items/aporee_34042_39144"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711309.ca.archive.org",
+    "dir": "/0/items/aporee_34042_39144"
+   }
+  ]
+ },
+ "created": 1795468511,
+ "d1": "dn601300.us.archive.org",
+ "dir": "/0/items/aporee_34042_39144",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1535562746",
+   "size": "2234",
+   "md5": "30f1e1f7179e2297e2b4c082b38e28ad",
+   "crc32": "c352b95c",
+   "sha1": "d4999e684873ffb496e951addb018e441c49d372",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_34042_39144_archive.torrent",
+   "source": "metadata",
+   "btih": "2f404fc71f2a81ca2dd9c2f973e28532224388d1",
+   "mtime": "1553695815",
+   "size": "2793",
+   "md5": "2beef270cc4997c3eae75756f741d63f",
+   "crc32": "5fa2d5f0",
+   "sha1": "2cb34244bc230def5ba33c65911ce83e046da669",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_34042_39144_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "e5b927d183722f8129a8cd6972bed0d2",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_34042_39144_meta.sqlite",
+   "source": "original",
+   "mtime": "1479380879",
+   "size": "11264",
+   "md5": "2b288f7a2e94750959582f3daf3bfe2b",
+   "crc32": "8e68a190",
+   "sha1": "e5c879827ca828bfab3253a6586f08a4c25624dc",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_34042_39144_meta.xml",
+   "source": "original",
+   "mtime": "1789050874",
+   "size": "1866",
+   "format": "Metadata",
+   "md5": "e139f58dec2a14767b3fe71c75857ca2",
+   "crc32": "f2a799ec",
+   "sha1": "e19477db664448a64cd3d563e161d4b9fa8f746d"
+  },
+  {
+   "name": "soundmap201609162.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "soundmap201609162.mp3",
+   "mtime": "1479380915",
+   "size": "44672",
+   "md5": "9e50d57e1b50f263b5f98837f2270b5b",
+   "crc32": "2511c0cf",
+   "sha1": "39b877fabd98b2354922c15c37844950dfde1edd"
+  },
+  {
+   "name": "soundmap201609162.mp3",
+   "source": "original",
+   "mtime": "1479380864",
+   "size": "8653824",
+   "md5": "1d12e4b6d6d72c9d9c22b1af9fa02ca7",
+   "crc32": "4ee81a51",
+   "sha1": "f9fdfb88951cbb7f5ed7310783128c204f5a49b9",
+   "format": "VBR MP3",
+   "length": "216.24",
+   "height": "0",
+   "width": "0",
+   "title": "Press conference / Paper Dome,桃米里 Puli Township",
+   "artist": "Wu,Tsan-Cheng",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier-match-date": "acoustid:2019-03-27T14:09:50Z",
+   "external-identifier": "urn:acoustid:37d6a14b-2163-4dac-8873-8811713c7257"
+  },
+  {
+   "name": "soundmap201609162.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "soundmap201609162.mp3",
+   "mtime": "1479380896",
+   "size": "2528985",
+   "md5": "44af429e3e920994201362cfcdd7a0e5",
+   "crc32": "27177404",
+   "sha1": "75ebff3cca7dc48e50789c2e6d5e20334b64d1be",
+   "length": "216.24",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "soundmap201609162.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "soundmap201609162.mp3",
+   "mtime": "1479380907",
+   "size": "9347",
+   "md5": "e1c2a110651269c06a3dd1ee1cf33527",
+   "crc32": "96be2382",
+   "sha1": "5216cea32f2ca7943ab637d637f5a881b12d9f8b"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1789050875,
+ "item_size": 11254985,
+ "metadata": {
+  "identifier": "aporee_34042_39144",
+  "altitude": "472",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=23.941408957943; longitude=120.92706888914; elevation=472; name=545, Taiwan, Nantou County, Puli Township, 桃米巷52-12號; date=2016-09-16 10:46:00 Asia/Taipei;",
+  "creator": "Wu,Tsan-Cheng",
+  "date": "2016-09-16 10:46:00",
+  "description": "Old people introduce traditional fishing tools, Cicadas sound,Traffic sound,<br />Binaural recordings ,Best with Headphone, Proposal to turn up the volume ,<br />Sony PCM D100+ Soundman OKM II ( SoundMap20150916-2) , recorded by Wu,Tsan-Cheng 吳燦政",
+  "latitude": "23.941408957943",
+  "licenseurl": "http://creativecommons.org/licenses/by/3.0/",
+  "longitude": "120.92706888914",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=34042\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Asia/Taipei",
+  "title": "Paper Dome,桃米里 Puli Township - Press conference",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2016-11-17 11:07:45",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2016-11-17 11:07:45",
+  "backup_location": "ia906301_6",
+  "external_metadata_update": "2019-03-27T14:09:50Z"
+ },
+ "server": "dn601300.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601300": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5622689441"
+    },
+    "sys_last_changed": "2026-09-10 14:34:38.037829"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1111434520,
+ "workable_servers": [
+  "dn601300.us.archive.org"
+ ]
+}

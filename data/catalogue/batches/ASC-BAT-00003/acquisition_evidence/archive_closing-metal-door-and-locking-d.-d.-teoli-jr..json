@@ -1,0 +1,149 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn721608.ca.archive.org",
+    "dir": "/0/items/closing-metal-door-and-locking-d.-d.-teoli-jr."
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn721608.ca.archive.org",
+    "dir": "/0/items/closing-metal-door-and-locking-d.-d.-teoli-jr."
+   }
+  ]
+ },
+ "created": 1795468252,
+ "d1": "ia601001.us.archive.org",
+ "d2": "ia801001.us.archive.org",
+ "dir": "/17/items/closing-metal-door-and-locking-d.-d.-teoli-jr.",
+ "files": [
+  {
+   "name": "Closing metal door and locking D.D.Teoli Jr..afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "Closing metal door and locking D.D.Teoli Jr..mp3",
+   "mtime": "1610211789",
+   "size": "1552",
+   "md5": "8a71d201cf8344e564fd8e420a27dc13",
+   "crc32": "274f8256",
+   "sha1": "13e672b739f7333243000bd938668d6ee60e061c"
+  },
+  {
+   "name": "Closing metal door and locking D.D.Teoli Jr..mp3",
+   "source": "original",
+   "mtime": "1610211508",
+   "size": "175042",
+   "md5": "d1ac324cb10142a3c8a67aab579edbde",
+   "crc32": "2a32cb71",
+   "sha1": "d63dbfffa47564cc37a1300a4a168e3b9c394d61",
+   "format": "VBR MP3",
+   "length": "10.68",
+   "height": "0",
+   "width": "0",
+   "title": "190303_0310",
+   "creator": "My Recording",
+   "track": "01",
+   "artist": "My Recording"
+  },
+  {
+   "name": "Closing metal door and locking D.D.Teoli Jr..png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "Closing metal door and locking D.D.Teoli Jr..mp3",
+   "mtime": "1610211722",
+   "size": "21542",
+   "md5": "bd8b52f556347fcc246ff8637fff16d2",
+   "crc32": "4ee8d7bc",
+   "sha1": "703a88b7342634205e580c3e8432c97618615e16"
+  },
+  {
+   "name": "Closing metal door and locking D.D.Teoli Jr._spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "Closing metal door and locking D.D.Teoli Jr..mp3",
+   "mtime": "1610211736",
+   "size": "309443",
+   "md5": "e7fd6d36db7e022cdabaec064f93d98c",
+   "crc32": "cc01fc10",
+   "sha1": "9e14eacfcbc30f39214d3a3d03e6c9b67d9c98c6"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1770234100",
+   "size": "2982",
+   "md5": "4fa66feb0fe631b204dd96c9314579e8",
+   "crc32": "1cf2af18",
+   "sha1": "3bb561135cb56a65f4d1aeb730ef61405bbdc295",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "closing-metal-door-and-locking-d.-d.-teoli-jr._archive.torrent",
+   "source": "metadata",
+   "btih": "2be0a2e8ac41f4610361b0cd893e44318cbb77fb",
+   "mtime": "1770234101",
+   "size": "2774",
+   "md5": "3f91b4161be1aa9dc0a683f88d07c925",
+   "crc32": "a361acf0",
+   "sha1": "b2df1171843d08d39d8cf59be7b7b8daf6164847",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "closing-metal-door-and-locking-d.-d.-teoli-jr._files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "e46ff84b7114753889d1ea3b629dc48d",
+   "summation": "md5"
+  },
+  {
+   "name": "closing-metal-door-and-locking-d.-d.-teoli-jr._meta.sqlite",
+   "source": "original",
+   "mtime": "1610211524",
+   "size": "11264",
+   "md5": "b990a786408edba3a00beeb02e2aff1c",
+   "crc32": "c215dd91",
+   "sha1": "72c3ea3983a9036b5b458af99b2fb959d04c1b76",
+   "format": "Metadata"
+  },
+  {
+   "name": "closing-metal-door-and-locking-d.-d.-teoli-jr._meta.xml",
+   "source": "original",
+   "mtime": "1770234099",
+   "size": "990",
+   "md5": "2cab8788f56d47be32dc1c2ef15dbc89",
+   "crc32": "6eb5c47e",
+   "sha1": "a727609d818e4347f0881fa98a8ae95c4fcc0a15",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1770234101,
+ "item_size": 525589,
+ "metadata": {
+  "identifier": "closing-metal-door-and-locking-d.-d.-teoli-jr.",
+  "mediatype": "audio",
+  "collection": [
+   "danieldteolijr",
+   "individual-image-collections"
+  ],
+  "creator": "D.D.Teoli Jr.",
+  "description": "Closing Metal Door And Locking",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "scanner": "Internet Archive HTML5 Uploader 1.6.4",
+  "subject": "sound effects;audio recording;D.D.Teoli Jr.;foley;field recording;door;keys",
+  "title": "Closing Metal Door And Locking D. D. Teoli Jr.",
+  "uploader": "shiroplum1@gmail.com",
+  "publicdate": "2021-01-09 16:58:39",
+  "addeddate": "2021-01-09 16:58:39",
+  "curation": "[curator]validator@archive.org[/curator][date]20210109170105[/date][comment]checked for malware[/comment]",
+  "collection_added": "individual-image-collections"
+ },
+ "server": "ia801001.us.archive.org",
+ "uniq": 1437890473,
+ "workable_servers": [
+  "ia801001.us.archive.org",
+  "ia601001.us.archive.org"
+ ]
+}

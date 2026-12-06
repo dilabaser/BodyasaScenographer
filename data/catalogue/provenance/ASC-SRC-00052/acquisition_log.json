@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00052",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_50125_57184/blkcapwindcreakytreecrowshedit.mp3",
+  "bytes": 30591744,
+  "sha256": "f4a5121914069991a1a5447e092947f0641e45867451f6114a4176a0cc7cc1a5",
+  "provider_derivative": false,
+  "relevance_class": "surface_friction",
+  "query": "surface_friction"
+}

@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00041",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by-sa/3.0/",
+  "media_url": "https://archive.org/download/aporee_9403_11303/CityCountryMeHerzbergstrDongXuanCenterHalle302OL.ogg",
+  "bytes": 2807391,
+  "sha256": "674d717abe38fb4b2bc4180a3d05b2acf08382fe9c8839616094e0df44dd355a",
+  "provider_derivative": true,
+  "relevance_class": "resonance_echo",
+  "query": "fabric"
+}

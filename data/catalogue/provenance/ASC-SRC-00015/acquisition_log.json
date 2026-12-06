@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00015",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by-sa/3.0/",
+  "media_url": "https://archive.org/download/aporee_20938_26119/nov1120131248TokyoStation.ogg",
+  "bytes": 2671334,
+  "sha256": "95e775f067b454a09143a820004559f35adc914d7e27bf814b751a1df32ac0c9",
+  "provider_derivative": true,
+  "relevance_class": "doors_partitions",
+  "query": "doors_partitions"
+}

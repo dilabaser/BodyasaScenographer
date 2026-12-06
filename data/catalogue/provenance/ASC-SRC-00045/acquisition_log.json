@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00045",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_14993_19077/snezinkenapapirju1.flac",
+  "bytes": 14942404,
+  "sha256": "2532a0d322022efb137fda7fb8771a77cf823c3273311a366183bebf6c4cdee3",
+  "provider_derivative": true,
+  "relevance_class": "fabric",
+  "query": "fabric"
+}

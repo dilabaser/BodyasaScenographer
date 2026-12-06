@@ -1,0 +1,1465 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn790002.ca.archive.org",
+    "dir": "/0/items/ChineseL1925"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn790002.ca.archive.org",
+    "dir": "/0/items/ChineseL1925"
+   }
+  ]
+ },
+ "created": 1795466424,
+ "d1": "dn801203.us.archive.org",
+ "dir": "/0/items/ChineseL1925",
+ "files": [
+  {
+   "name": "ChineseL1925.asr.js",
+   "source": "original",
+   "format": "Unknown",
+   "mtime": "1472354959",
+   "size": "4151",
+   "md5": "55d5754507e08461bdb62cfd9d5ab40d",
+   "crc32": "49d82b3f",
+   "sha1": "b72e53d48a3db7e4acebc41762084639b8a50faa"
+  },
+  {
+   "name": "ChineseL1925.asr.srt",
+   "source": "original",
+   "format": "SubRip",
+   "mtime": "1472354958",
+   "size": "74",
+   "md5": "6ea7e09fb0317a1a56a59c55e1fa3d75",
+   "crc32": "d8744130",
+   "sha1": "fc8b41aa5d18b929cac16d7470f1256bfea16939"
+  },
+  {
+   "name": "ChineseL1925.avi",
+   "source": "original",
+   "format": "Cinepack",
+   "md5": "ddb4ab17a032c2f59d91665bcaa5ccd5",
+   "mtime": "1046151739",
+   "size": "34796698",
+   "crc32": "c4607554",
+   "sha1": "af2e5fa94936b13cb0e08bb3811d81c1fe325829",
+   "length": "589.75",
+   "height": "240",
+   "width": "320"
+  },
+  {
+   "name": "ChineseL1925.gif",
+   "source": "derivative",
+   "format": "Animated GIF",
+   "original": "ChineseL1925.mpeg",
+   "md5": "e002332a0dfcc5a2248d6b1fe05c4851",
+   "mtime": "1227431506",
+   "size": "256997",
+   "crc32": "c85ca2b7",
+   "sha1": "d40109e9d38de985f97526d68d4d2353839c46c6"
+  },
+  {
+   "name": "ChineseL1925.mp3",
+   "source": "derivative",
+   "bitrate": "64",
+   "length": "09:49",
+   "format": "MP3",
+   "original": "ChineseL1925.mpeg",
+   "mtime": "1472141686",
+   "size": "4713472",
+   "md5": "6d9014ccff36b0971dee2f6bdf82ce44",
+   "crc32": "6cf723c3",
+   "sha1": "a56f318664878bf46f469184ffa4fe5b6aa65d26",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "ChineseL1925.mp4",
+   "source": "derivative",
+   "format": "h.264",
+   "original": "ChineseL1925.mpeg",
+   "mtime": "1472143074",
+   "size": "61295621",
+   "md5": "50d27cbeccf53ca0e54e2748dafb51c0",
+   "crc32": "63f53ccf",
+   "sha1": "7ee961d312f07a01f14d2b752e6eaa53f566d4e3",
+   "length": "589.49",
+   "height": "480",
+   "width": "640"
+  },
+  {
+   "name": "ChineseL1925.mpeg",
+   "source": "original",
+   "format": "MPEG2",
+   "md5": "5f5a4121c76b05813e3f832bfb16b6e8",
+   "mtime": "1046151882",
+   "size": "272181655",
+   "crc32": "bcc549e1",
+   "sha1": "4d58cd22eba23cc00e466f20aca3c75c3ef307ca",
+   "length": "589.45",
+   "height": "480",
+   "width": "640"
+  },
+  {
+   "name": "ChineseL1925.ogv",
+   "source": "derivative",
+   "format": "Ogg Video",
+   "original": "ChineseL1925.mpeg",
+   "md5": "62ccecf8a1d6b15eaae1ebf36a8d9863",
+   "mtime": "1227431430",
+   "size": "41316847",
+   "crc32": "75d2ed12",
+   "sha1": "7c236c6520654f2916f2d30651134421e71f372c",
+   "length": "589.48",
+   "height": "304",
+   "width": "400"
+  },
+  {
+   "name": "ChineseL1925.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "ChineseL1925.mp3",
+   "mtime": "1472143131",
+   "size": "4433",
+   "md5": "0e922d877874427bfb6db998de463714",
+   "crc32": "4713f2c2",
+   "sha1": "25dfd8bbff1ae88a8ebbb165db64f76bbcd746f1"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000001.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "03db0efc05f4f38f3486208174eecbd6",
+   "mtime": "1227431507",
+   "size": "899",
+   "crc32": "f0b9099a",
+   "sha1": "07462b0103c846b3d2debe362fa29de5739a8fbd"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000030.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "9450cd38461547de384cc06b410e3ce4",
+   "mtime": "1227431510",
+   "size": "4160",
+   "crc32": "af1dba9c",
+   "sha1": "ab82b215091770c52ccb1507e7d280458f396b9e"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000060.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "2f0fc9756b5f0f5d4a98cab361294b93",
+   "mtime": "1227431514",
+   "size": "6316",
+   "crc32": "2ab005b2",
+   "sha1": "2a6b6f825771a26a1bd2f7c94d94d7991b673017"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000090.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "965640868c3be84c68da870242b69346",
+   "mtime": "1227431517",
+   "size": "6491",
+   "crc32": "3410f63d",
+   "sha1": "2de37fa621b2903585087aa682334eea115b868e"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000120.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "7e4ce76cc97e45f780be9634391cb516",
+   "mtime": "1227431520",
+   "size": "6069",
+   "crc32": "3b269279",
+   "sha1": "ceebf847e19814e170828b0cbc6a3e70ab56d1a4"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000150.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "1bbcd0e64f50427cfe323890062cb6a5",
+   "mtime": "1227431523",
+   "size": "7497",
+   "crc32": "40e1c328",
+   "sha1": "6cb4d43aa906d7177220beffc09a718e0e35167a"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000180.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "b709d1acbb70458589c099f325bd9c4c",
+   "mtime": "1227431526",
+   "size": "6325",
+   "crc32": "47f04d0d",
+   "sha1": "c483b9f0842ff36bc2efbee0d2122dccd2b07724"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000210.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "7b4a274dc4ceaa9e38e2d4db74ee540a",
+   "mtime": "1227431529",
+   "size": "5314",
+   "crc32": "72b1044c",
+   "sha1": "54885d09b5f8475fc915f5aaae9c4d3730f0b2a0"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000240.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "0d58413cbec513f93c477188611159a9",
+   "mtime": "1227431532",
+   "size": "7337",
+   "crc32": "81d7314b",
+   "sha1": "0da3e07cd2400d760d623109c4d421d1179b6f62"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000270.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "d12e129ad7fe7f7cee8550115c2f5a8f",
+   "mtime": "1227431536",
+   "size": "6720",
+   "crc32": "2cf73cd3",
+   "sha1": "e751d5b11e14c0876e196725375c3a6b9531d759"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000300.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "cbbe8d6bb53415d67425e298e7f913cf",
+   "mtime": "1227431539",
+   "size": "6044",
+   "crc32": "e2a7615",
+   "sha1": "3c7e43fe14f2fe5f59a034e180b1b64f71fe6040"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000330.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "073af40dd1bc032996643baf9bd85edd",
+   "mtime": "1227431542",
+   "size": "5418",
+   "crc32": "dfcc130a",
+   "sha1": "7a044c4fa221e1bfc551aa301c25f0a913ba9e90"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000360.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "5f0086e37164382e9844318c445ef327",
+   "mtime": "1227431545",
+   "size": "6496",
+   "crc32": "93d241f1",
+   "sha1": "16e15ed1ea4f29aaa070f8b6f1a8e9d2915ea0d6"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000390.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "3763db1e5a071431ff07597cadf47960",
+   "mtime": "1227431548",
+   "size": "7141",
+   "crc32": "45fd0d1e",
+   "sha1": "12c0300043f71208575543568658ccb1bedd8528"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000420.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "2a7ae34334b24671b445b853b0716e96",
+   "mtime": "1227431551",
+   "size": "4966",
+   "crc32": "3a97f8b1",
+   "sha1": "632ac400a152c8c306fcb2a265e52f9b20bbb54d"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000450.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "653d651b7151754c1565edcc04b901e0",
+   "mtime": "1227431554",
+   "size": "5870",
+   "crc32": "c518c4cd",
+   "sha1": "189cc2b5cdd1ea71ac60279652e82984a4722b81"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000480.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "2ab9d8929e33e5eae3c8179c36e86cfc",
+   "mtime": "1227431558",
+   "size": "6006",
+   "crc32": "de9517f4",
+   "sha1": "956ef16f597cba2dab1036d9adf838aa10bb777e"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000510.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "028f8d89e915d4b96bdfa4479aebb9d0",
+   "mtime": "1227431561",
+   "size": "5342",
+   "crc32": "b7a354f3",
+   "sha1": "d620bb5375b989844923dd74b55510015d859579"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000540.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "1be2a7f1ee961d6b940466cc7696003d",
+   "mtime": "1227431564",
+   "size": "5251",
+   "crc32": "346de10e",
+   "sha1": "b3e3d394caa15311029da8b1de0af3b526780cac"
+  },
+  {
+   "name": "ChineseL1925.thumbs/ChineseL1925_000570.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ChineseL1925.mpeg",
+   "md5": "e1522ceba01ca82e1c587572f60cf34f",
+   "mtime": "1227431567",
+   "size": "6023",
+   "crc32": "c54f0e39",
+   "sha1": "355f9871c02601e9bccd28d85ee64dd31c89075c"
+  },
+  {
+   "name": "ChineseL1925_256kb.rm",
+   "source": "original",
+   "format": "256Kb Real Media",
+   "md5": "3a8c8ba406a053d79b715da4b1e7ebdc",
+   "mtime": "1046151729",
+   "size": "103276634",
+   "crc32": "989fd24c",
+   "sha1": "fab48341032dd7a741ef13651c5e5b59ee40983c",
+   "length": "590.71",
+   "height": "240",
+   "width": "320"
+  },
+  {
+   "name": "ChineseL1925_512kb.mp4",
+   "source": "derivative",
+   "format": "512Kb MPEG4",
+   "original": "ChineseL1925.mpeg",
+   "md5": "51298ff77e5fe6c03ce51a4059908361",
+   "mtime": "1227432671",
+   "size": "41525125",
+   "crc32": "75e67fb8",
+   "sha1": "3a135a1180573c3d14848bd2365ca18d10d69491",
+   "length": "589.49",
+   "height": "240",
+   "width": "320"
+  },
+  {
+   "name": "ChineseL1925_64kb.rm",
+   "source": "original",
+   "format": "64Kb Real Media",
+   "md5": "c0ce96ae17d0f37bc60c0b0003909f11",
+   "mtime": "1046151734",
+   "size": "43318007",
+   "crc32": "4d6cd7d9",
+   "sha1": "b75136b202e41997525769b12bf884d85345a9b5",
+   "length": "590.71",
+   "height": "120",
+   "width": "160"
+  },
+  {
+   "name": "ChineseL1925_archive.torrent",
+   "source": "metadata",
+   "btih": "5fd9eee6e092811d090634542493d8431a8d16f7",
+   "mtime": "1691226476",
+   "size": "34118",
+   "md5": "8b302d9c7316d668dbb303995ac41f29",
+   "crc32": "ca06a197",
+   "sha1": "461840445dae18e873a04444651f873cc4fba4fc",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "ChineseL1925_edit.mp4",
+   "source": "original",
+   "format": "HiRes MPEG4",
+   "md5": "9792247ca90b6dd1acb6c9db2042b006",
+   "mtime": "1057709433",
+   "size": "189088875",
+   "crc32": "7944c70c",
+   "sha1": "ca90b468aaaabfd3a04627b51f308e3bd451c1ac",
+   "length": "589.42",
+   "height": "240",
+   "width": "320"
+  },
+  {
+   "name": "ChineseL1925_files.xml",
+   "source": "metadata",
+   "format": "Metadata",
+   "md5": "ec7c935401f19d5bb54c60d9438e29b8",
+   "summation": "md5"
+  },
+  {
+   "name": "ChineseL1925_meta.xml",
+   "source": "metadata",
+   "format": "Metadata",
+   "mtime": "1691226340",
+   "size": "1402",
+   "md5": "a5daf3f4f0b4fcc7c364d4386f2c5b0d",
+   "crc32": "e37d233d",
+   "sha1": "051990238466e5918eb57f9a5794e5c0f11c3b1f"
+  },
+  {
+   "name": "ChineseL1925_reviews.xml",
+   "source": "metadata",
+   "format": "Metadata",
+   "mtime": "1782050073",
+   "size": "5147",
+   "md5": "956ac93a253dff282e84e569e701258c",
+   "crc32": "5d916f02",
+   "sha1": "77270b1bc072b172d8f9b9a53b722f2aaeebfa0c"
+  },
+  {
+   "name": "ChineseL1925_whisper_asr.json",
+   "source": "derivative",
+   "whisper_asr_module_version": "20230731.02",
+   "whisper_version": "20230314",
+   "whisper_model_name": "small.en",
+   "whisper_model_hash": "sha256:f953ad0fd29cacd07d5a9eda5624af0f6bcf2258be67c92b79389873d91e0872",
+   "asr_detected_lang": "en",
+   "asr_detected_lang_conf": "0.49797824025154",
+   "asr_transcribed_lang": "en",
+   "format": "Whisper ASR JSON",
+   "original": "ChineseL1925.mp4",
+   "mtime": "1691226232",
+   "size": "10156",
+   "md5": "e1250d916df76b84a80c0fcc583861bb",
+   "crc32": "208b16ee",
+   "sha1": "68bd92575f8349e222a430a3daa3235172302225"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1691225847",
+   "size": "5271",
+   "format": "JPEG Thumb",
+   "rotation": "0",
+   "md5": "2217827b57e779a55055b90322904fb7",
+   "crc32": "402da851",
+   "sha1": "bfe3024c7505cd70764e7c5a9484b07e1a4bf04f"
+  }
+ ],
+ "files_count": 39,
+ "item_last_updated": 1782050075,
+ "item_size": 791950368,
+ "metadata": {
+  "mediatype": "movies",
+  "identifier": "ChineseL1925",
+  "publicdate": "2002-07-16 00:00:00",
+  "creator": "N/A",
+  "description": "Bok Kai Festival crowds, games, parade and fireworks.",
+  "date": "1925",
+  "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
+  "color": "B&W",
+  "sound": "Si",
+  "collection": "prelinger",
+  "title": "[Chinese Lion Dance: Marysville, California]",
+  "addeddate": "2002-07-16 00:00:00",
+  "sponsor": "N/A",
+  "pick": "0",
+  "runtime": "9:48",
+  "shotlist": "MARYSVILLE, CALIFORNIA: Chinese Lion Dance: Views of the crowds and stores in Marysville, parade / fireworks / Chinese Ring game / CU dragon as city celebrates Bok Kai Festival\n\n\nChinatowns Chinese Americans\n<BR>",
+  "updatedate": "2005-01-13 09:36:44",
+  "country": "United States",
+  "subject": "Chinese Americans;California: Marysville;Celebrations",
+  "numeric_id": "264",
+  "type": "MovingImage",
+  "proddate": "1925",
+  "collectionid": "19828",
+  "backup_location": "ia903600_3",
+  "closed_captioning": "no",
+  "whisper_asr_module_version": "20230731.02",
+  "ccnum": "asr"
+ },
+ "reviews": [
+  {
+   "review_id": "1988",
+   "reviewbody": "This is footage from a mid-1920s Chinese New Year celebration in Marysville, California, complete with dragon (though here, it's referred to as a lion) and lots of fireworks. A historically interesting slice of 20s immigrant life.\nRatings: Camp/Humor Value: *. Weirdness: **. Historical Interest: ****. Overall Rating: **.",
+   "reviewtitle": "Chinese Lion Dance, Marysville, California",
+   "reviewer": "Christine Hennig",
+   "reviewdate": "2003-04-19 18:01:58",
+   "createdate": "2003-04-19 18:01:58",
+   "stars": "2"
+  },
+  {
+   "reviewbody": "Fairly meandering piece with a LOT of chinese dragon dancing and neat looking fireworks that probably are banned now since they look to do more harm then good. But mostly it's just the dragon, the long.. repititive dragon..",
+   "reviewtitle": "More dragon footage!",
+   "stars": "2",
+   "reviewer": "Spuzz",
+   "createdate": "2005-12-13 21:46:28",
+   "reviewdate": "2005-12-13 21:46:28"
+  },
+  {
+   "reviewbody": "This year (2006) will mark the 126th Annual Bomb Day/Bok Kai Festival.  The Bok Kai Parade will be on Saturday, March 4th @11:00AM, and Bomb Day will be on Sunday March 5th @4:00PM.  There's not much of a difference between the footage captured of this event in the 1920's to how it is done today.  Here is a breakdown to the best of my knowledge of this footage so you'll perhaps have a better understanding of what you are watching.  Hope this helps.\n(0:00-0:46)-Men carrying whole roasted pigs into the Bok Kai Temple as an offering to the Gods.\n(0:47-0:59)-People standing on a balcony which appears to be the \"C\" Street side of the Suey Sing Society Buliding.  They are holding strings with green cabbage and money attatched for the Lion Dancers.\n(1:00-1:12)-Lion Dancers going after the green cabbage and money hanging on the string.\n(1:13-1:26)-Drumming the beat for the \"Lion Dance\".\n(1:27-1:58)-Ceremonial \"Firing of the Rings\" (AKA:Bomb Day)  Held at the intersection of 1st. & \"C\" Streets. The same logs are used to fire off the bombs to this day.  This footage shows two bombs fired off at the same time.  Now the bombs are fired off one at a time and not as fast or rapid as the footage shows.  There is about a 0:30-0:45 delay between the firings of each bomb.\n(1:59-2:13)-Lion Dance being performed in front of the Bok Kai Temple.  Tablet representing Bok Kai that watched over the \"Firing of the Rings\" is being carried back into the temple.\n(2:14-2:27)-Lion Dancing and man lighting packs of firecrackers in front of the Bok Kai Temple.\n(2:28-3:09)-Performing a Lion Dance\n(3:10-3:13-BLANK\n(3:14-3:38)-People gathered in front of the Suey Sing Building (1st. Street) watching the Lion Dance.\n(3:39-3:59)-Close-up of Lion \"eating\" the green cabbage and money dangled from a string.\n(4:00-4:09)-Wiew of people in front of the Suey Sing Building (1st. Street)\n(4:10-4:17)-Close-up of the Lion.\n(4:18-4:24)-(Suey Sing Society?) banner\n(4:25-5:33)-Lion Dance Performed at the intersection of 1st. & \"C\" Streets\n(5:34-5:43)-Close-up of the \"Firing of the Rings\" followed by a scramble for the ring.  (Much of the same thing is seen today.  Only the style of clothing is different.) \n(5:44-9:49)-Various Views of the \"Lion Dance\"",
+   "reviewtitle": "Somethings never change!!",
+   "stars": "5",
+   "reviewer": "Marysville Native",
+   "createdate": "2006-01-01 11:02:59",
+   "reviewdate": "2006-01-01 11:02:59"
+  },
+  {
+   "reviewbody": "I have been going up to Marysville to lion dance and photograph the Bok Kai Festival almost every year since 1967.  Things SURE haven't changed much!\n\nCheck out my images:  \n\n2004\nhttp://www.lwongphoto.com/weddings/album_c.html\n\n2005\nhttp://www.sanfranciscoweddingphoto.com/preview/preview_a.html",
+   "reviewtitle": "wow!",
+   "stars": "5",
+   "reviewer": "lakman tom",
+   "createdate": "2006-10-31 16:32:53",
+   "reviewdate": "2006-10-31 16:32:53"
+  },
+  {
+   "reviewbody": "Aside from the somewhat misleading title (where did they get the idea that was a lion?), it's actually a pretty good dance.  I've never watched a dragon dance for more than a minute before, and those guys seem quite good at their moves.  At times, you will see some people hold up or lower some \"food\" on a string for the dragon to munch on, which makes the performance more entertaining as it's gobbled up.",
+   "reviewtitle": "I ain't lion, that dragon's hungry!",
+   "reviewer": "No School Like The Old School",
+   "reviewer_itemname": "@no_school_like_the_old_school",
+   "reviewdate": "2018-06-17 04:01:05",
+   "createdate": "2018-06-17 04:01:05",
+   "stars": "3"
+  }
+ ],
+ "server": "dn801203.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801203": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5456300958"
+    },
+    "sys_last_changed": "2026-06-21 13:54:42.029909"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1788680461,
+ "whisper_asr": {
+  "module-version": "20230731.02",
+  "data-type": "default whisper output",
+  "whisper-version": "20230314",
+  "source-file": "ChineseL1925.mp4",
+  "detected-languages": {
+   "model": {
+    "name": "small",
+    "hash": "sha256:9ecf779972d90ba49c06d968637d720dd632c55bbf19d441fb42bf17a411e794"
+   },
+   "data": [
+    [
+     "en",
+     0.49797824025154114
+    ],
+    [
+     "cy",
+     0.25721341371536255
+    ],
+    [
+     "nn",
+     0.09535694122314453
+    ],
+    [
+     "zh",
+     0.02076585963368416
+    ],
+    [
+     "fr",
+     0.01766582392156124
+    ],
+    [
+     "ru",
+     0.014342832379043102
+    ],
+    [
+     "ko",
+     0.012820002622902393
+    ],
+    [
+     "es",
+     0.010778561234474182
+    ],
+    [
+     "ja",
+     0.010342308320105076
+    ],
+    [
+     "la",
+     0.008310951292514801
+    ],
+    [
+     "tr",
+     0.007910031825304031
+    ],
+    [
+     "pt",
+     0.006835176609456539
+    ],
+    [
+     "pl",
+     0.004987205378711224
+    ],
+    [
+     "de",
+     0.004938014317303896
+    ],
+    [
+     "ar",
+     0.003858966287225485
+    ],
+    [
+     "vi",
+     0.002470628824084997
+    ],
+    [
+     "it",
+     0.0021184145007282495
+    ],
+    [
+     "nl",
+     0.0020502284169197083
+    ],
+    [
+     "hu",
+     0.001297920709475875
+    ],
+    [
+     "km",
+     0.001240399549715221
+    ],
+    [
+     "sv",
+     0.0011896324576810002
+    ],
+    [
+     "haw",
+     0.0011495979269966483
+    ],
+    [
+     "el",
+     0.0010376089485362172
+    ],
+    [
+     "jw",
+     0.0010270453058183193
+    ],
+    [
+     "hi",
+     0.0009691559243947268
+    ],
+    [
+     "id",
+     0.000912452582269907
+    ],
+    [
+     "ml",
+     0.0008630528463982046
+    ],
+    [
+     "ms",
+     0.0008508416940458119
+    ],
+    [
+     "sn",
+     0.0007532922318205237
+    ],
+    [
+     "mi",
+     0.0007486521499231458
+    ],
+    [
+     "cs",
+     0.0007013017311692238
+    ],
+    [
+     "th",
+     0.0006136599695309997
+    ],
+    [
+     "br",
+     0.0006078783771954477
+    ],
+    [
+     "fa",
+     0.0005889546009711921
+    ],
+    [
+     "fi",
+     0.0005616361158899963
+    ],
+    [
+     "tl",
+     0.0004373459378257394
+    ],
+    [
+     "he",
+     0.0003208289563190192
+    ],
+    [
+     "ro",
+     0.00026662059826776385
+    ],
+    [
+     "ta",
+     0.00025425056810490787
+    ],
+    [
+     "ur",
+     0.0002526781754568219
+    ],
+    [
+     "te",
+     0.00023950071772560477
+    ],
+    [
+     "gl",
+     0.0002299327461514622
+    ],
+    [
+     "si",
+     0.00022670954058412462
+    ],
+    [
+     "ca",
+     0.00021305189875420183
+    ],
+    [
+     "da",
+     0.0001790985988918692
+    ],
+    [
+     "no",
+     0.00016429793322458863
+    ],
+    [
+     "yo",
+     0.00013464337098412216
+    ],
+    [
+     "uk",
+     0.00013368351210374385
+    ],
+    [
+     "bg",
+     9.870514622889459e-05
+    ],
+    [
+     "bn",
+     9.25474232644774e-05
+    ],
+    [
+     "bs",
+     8.301279012812302e-05
+    ],
+    [
+     "sa",
+     7.791721145622432e-05
+    ],
+    [
+     "hr",
+     7.702707080170512e-05
+    ],
+    [
+     "sw",
+     7.479445775970817e-05
+    ],
+    [
+     "eu",
+     7.201183325378224e-05
+    ],
+    [
+     "sl",
+     6.379030673997477e-05
+    ],
+    [
+     "mn",
+     6.249942816793919e-05
+    ],
+    [
+     "my",
+     4.1146940930048004e-05
+    ],
+    [
+     "ht",
+     3.8037425838410854e-05
+    ],
+    [
+     "sk",
+     3.727120565599762e-05
+    ],
+    [
+     "oc",
+     3.0075161703280173e-05
+    ],
+    [
+     "be",
+     2.6922176402877085e-05
+    ],
+    [
+     "fo",
+     2.6746596631710418e-05
+    ],
+    [
+     "bo",
+     2.364968713663984e-05
+    ],
+    [
+     "af",
+     1.9736888134502806e-05
+    ],
+    [
+     "yi",
+     1.9039283870370127e-05
+    ],
+    [
+     "ne",
+     1.8906059267465025e-05
+    ],
+    [
+     "az",
+     1.5928244465612806e-05
+    ],
+    [
+     "is",
+     1.2788380445272196e-05
+    ],
+    [
+     "ps",
+     9.746651812747587e-06
+    ],
+    [
+     "sr",
+     6.8439458118518814e-06
+    ],
+    [
+     "lv",
+     6.835850399511401e-06
+    ],
+    [
+     "hy",
+     6.779581781302113e-06
+    ],
+    [
+     "et",
+     6.5164786064997315e-06
+    ],
+    [
+     "sq",
+     5.858030363015132e-06
+    ],
+    [
+     "sd",
+     5.676076398231089e-06
+    ],
+    [
+     "lt",
+     5.553422397497343e-06
+    ],
+    [
+     "lo",
+     5.514563326869393e-06
+    ],
+    [
+     "mr",
+     3.179972509315121e-06
+    ],
+    [
+     "kk",
+     2.3465320282411994e-06
+    ],
+    [
+     "pa",
+     2.2226772671274375e-06
+    ],
+    [
+     "ka",
+     2.1945711523585487e-06
+    ],
+    [
+     "mk",
+     2.139204298146069e-06
+    ],
+    [
+     "mt",
+     1.813376798054378e-06
+    ],
+    [
+     "as",
+     1.4926364428902161e-06
+    ],
+    [
+     "kn",
+     1.3117575008436688e-06
+    ],
+    [
+     "ln",
+     1.0421315437270096e-06
+    ],
+    [
+     "am",
+     4.613031023836811e-07
+    ],
+    [
+     "gu",
+     2.7177719630344654e-07
+    ],
+    [
+     "so",
+     1.3719733260586509e-07
+    ],
+    [
+     "su",
+     3.687323157919309e-08
+    ],
+    [
+     "tg",
+     3.354196920213326e-08
+    ],
+    [
+     "lb",
+     1.91707449914702e-08
+    ],
+    [
+     "tt",
+     7.31764737693652e-09
+    ],
+    [
+     "tk",
+     4.8180890388493935e-09
+    ],
+    [
+     "ha",
+     4.290588773159243e-09
+    ],
+    [
+     "ba",
+     4.2889847229332645e-09
+    ],
+    [
+     "mg",
+     1.3977859980585094e-09
+    ],
+    [
+     "uz",
+     6.910547689642499e-10
+    ]
+   ]
+  },
+  "model": {
+   "name": "small.en",
+   "hash": "sha256:f953ad0fd29cacd07d5a9eda5624af0f6bcf2258be67c92b79389873d91e0872"
+  },
+  "data": {
+   "text": " . . . . . . . . . . . . . . . . . . . .",
+   "segments": [
+    {
+     "id": 0,
+     "seek": 0,
+     "start": 0.0,
+     "end": 7.58,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.9795892834663391,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.8841177225112915,
+     "words": [
+      {
+       "word": " .",
+       "start": 0.0,
+       "end": 7.58,
+       "probability": 0.05534183606505394
+      }
+     ]
+    },
+    {
+     "id": 1,
+     "seek": 3000,
+     "start": 30.0,
+     "end": 59.18,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.36666375398635864,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.8358389139175415,
+     "words": [
+      {
+       "word": " .",
+       "start": 30.0,
+       "end": 59.18,
+       "probability": 0.07934308797121048
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "seek": 6000,
+     "start": 60.0,
+     "end": 89.16,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.29950252175331116,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.6926509737968445,
+     "words": [
+      {
+       "word": " .",
+       "start": 60.0,
+       "end": 89.16,
+       "probability": 0.07365135103464127
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "seek": 9000,
+     "start": 90.0,
+     "end": 119.1,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.28041011095046997,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.6028006076812744,
+     "words": [
+      {
+       "word": " .",
+       "start": 90.0,
+       "end": 119.1,
+       "probability": 0.07875373214483261
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "seek": 12000,
+     "start": 120.0,
+     "end": 149.14,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2753642499446869,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.5308215022087097,
+     "words": [
+      {
+       "word": " .",
+       "start": 120.0,
+       "end": 149.14,
+       "probability": 0.06923481822013855
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "seek": 15000,
+     "start": 150.0,
+     "end": 179.1,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2633558511734009,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.5128836631774902,
+     "words": [
+      {
+       "word": " .",
+       "start": 150.0,
+       "end": 179.1,
+       "probability": 0.08344834297895432
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "seek": 18000,
+     "start": 180.0,
+     "end": 209.58,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2514185607433319,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.4927752614021301,
+     "words": [
+      {
+       "word": " .",
+       "start": 180.0,
+       "end": 209.58,
+       "probability": 0.08515150099992752
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "seek": 21000,
+     "start": 210.0,
+     "end": 239.14,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2500550448894501,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.5025461316108704,
+     "words": [
+      {
+       "word": " .",
+       "start": 210.0,
+       "end": 239.14,
+       "probability": 0.09315014630556107
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "seek": 24000,
+     "start": 240.0,
+     "end": 269.1,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2513118088245392,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.4983338415622711,
+     "words": [
+      {
+       "word": " .",
+       "start": 240.0,
+       "end": 269.1,
+       "probability": 0.09726844727993011
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "seek": 27000,
+     "start": 270.0,
+     "end": 299.6,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2455369085073471,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.522705078125,
+     "words": [
+      {
+       "word": " .",
+       "start": 270.0,
+       "end": 299.6,
+       "probability": 0.0866113156080246
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "seek": 30000,
+     "start": 300.0,
+     "end": 328.98,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2330019772052765,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.5219082832336426,
+     "words": [
+      {
+       "word": " .",
+       "start": 300.0,
+       "end": 328.98,
+       "probability": 0.0921049639582634
+      }
+     ]
+    },
+    {
+     "id": 11,
+     "seek": 33000,
+     "start": 330.0,
+     "end": 359.14,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2297964096069336,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.5302019119262695,
+     "words": [
+      {
+       "word": " .",
+       "start": 330.0,
+       "end": 359.14,
+       "probability": 0.07665206491947174
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "seek": 36000,
+     "start": 360.0,
+     "end": 389.14,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.224126935005188,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.5334302186965942,
+     "words": [
+      {
+       "word": " .",
+       "start": 360.0,
+       "end": 389.14,
+       "probability": 0.08016287535429001
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "seek": 39000,
+     "start": 390.0,
+     "end": 419.04,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.21717952191829681,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.5578490495681763,
+     "words": [
+      {
+       "word": " .",
+       "start": 390.0,
+       "end": 419.04,
+       "probability": 0.08461467176675797
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "seek": 42000,
+     "start": 420.0,
+     "end": 449.08,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.22543443739414215,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.5709767937660217,
+     "words": [
+      {
+       "word": " .",
+       "start": 420.0,
+       "end": 449.08,
+       "probability": 0.07902366667985916
+      }
+     ]
+    },
+    {
+     "id": 15,
+     "seek": 45000,
+     "start": 450.0,
+     "end": 479.58,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.21777215600013733,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.5858555436134338,
+     "words": [
+      {
+       "word": " .",
+       "start": 450.0,
+       "end": 479.58,
+       "probability": 0.08508329093456268
+      }
+     ]
+    },
+    {
+     "id": 16,
+     "seek": 48000,
+     "start": 480.0,
+     "end": 509.04,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2166248857975006,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.5722140669822693,
+     "words": [
+      {
+       "word": " .",
+       "start": 480.0,
+       "end": 509.04,
+       "probability": 0.07666925340890884
+      }
+     ]
+    },
+    {
+     "id": 17,
+     "seek": 51000,
+     "start": 510.0,
+     "end": 539.1,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2162039875984192,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.5900047421455383,
+     "words": [
+      {
+       "word": " .",
+       "start": 510.0,
+       "end": 539.1,
+       "probability": 0.08456286787986755
+      }
+     ]
+    },
+    {
+     "id": 18,
+     "seek": 54000,
+     "start": 540.0,
+     "end": 569.1,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.21393781900405884,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.6120696067810059,
+     "words": [
+      {
+       "word": " .",
+       "start": 540.0,
+       "end": 569.1,
+       "probability": 0.08070602267980576
+      }
+     ]
+    },
+    {
+     "id": 19,
+     "seek": 57000,
+     "start": 570.0,
+     "end": 589.0,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.1981673240661621,
+     "compression_ratio": 0.1111111111111111,
+     "no_speech_prob": 0.6212062239646912,
+     "words": [
+      {
+       "word": " .",
+       "start": 570.0,
+       "end": 589.0,
+       "probability": 0.10682976245880127
+      }
+     ]
+    }
+   ],
+   "language": "en"
+  }
+ },
+ "workable_servers": [
+  "dn801203.us.archive.org"
+ ]
+}

@@ -1,0 +1,351 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710606.ca.archive.org",
+    "dir": "/0/items/AForestPlayground1936"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710606.ca.archive.org",
+    "dir": "/0/items/AForestPlayground1936"
+   }
+  ]
+ },
+ "created": 1795464206,
+ "d1": "dn601209.us.archive.org",
+ "dir": "/0/items/AForestPlayground1936",
+ "files": [
+  {
+   "name": "48.34 A Forest Playground 1936.gif",
+   "source": "derivative",
+   "format": "Animated GIF",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423034897",
+   "size": "144860",
+   "md5": "83cbfc7be7027b58a0f1d573f64681ba",
+   "crc32": "03123b44",
+   "sha1": "08289718147c4813654e3fb497be1cbd9a66115d"
+  },
+  {
+   "name": "48.34 A Forest Playground 1936.mp4",
+   "source": "derivative",
+   "format": "h.264",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423039460",
+   "size": "53536671",
+   "md5": "3d98e442d656810ede650588751a0cc1",
+   "crc32": "31290c24",
+   "sha1": "3117a106992e6029404f2ce41e3852197a7791bd",
+   "length": "512.07",
+   "height": "480",
+   "width": "640"
+  },
+  {
+   "name": "48.34 A Forest Playground 1936.ogv",
+   "source": "derivative",
+   "format": "Ogg Video",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423041048",
+   "size": "37303552",
+   "md5": "68b7b1c1f2dc5619e1b32c30a1f8ef3c",
+   "crc32": "623a551c",
+   "sha1": "bb1d6343348189566bc87a533f0c9008d4645164",
+   "length": "512.04",
+   "height": "300",
+   "width": "400"
+  },
+  {
+   "name": "48.34 A Forest Playground 1936.wmv",
+   "source": "original",
+   "mtime": "1423034092",
+   "size": "72744469",
+   "md5": "fefa30cdd2bbfc8d27e2fd08ef1ebce7",
+   "crc32": "8a078ebe",
+   "sha1": "6979a6562e767fd919139020e831c8e8564e1eaf",
+   "format": "Windows Media",
+   "length": "512.04",
+   "height": "480",
+   "width": "640"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000001.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423034906",
+   "size": "6165",
+   "md5": "fa0a6eaf2e33ed2e0f5af2ba01d9b87d",
+   "crc32": "dc6349f9",
+   "sha1": "576d79a194b17c1ae3c7cd283986de44e52fdc07"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000045.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423034921",
+   "size": "4969",
+   "md5": "1b31f7ac6b20ace8a2c3be82cddeb089",
+   "crc32": "4938f22b",
+   "sha1": "3ccf88934aefeac03dda8022b7e8be905e0b4f2d"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000075.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423034943",
+   "size": "4101",
+   "md5": "31c7de4cc8679f102aaaba8a4c659713",
+   "crc32": "6692fc1a",
+   "sha1": "3b398c7d120fb382ee897cc9ced81a92ba06aad7"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000105.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423034957",
+   "size": "5832",
+   "md5": "0c962cd3db382ca6e3311201c9a2bc5c",
+   "crc32": "4920466a",
+   "sha1": "8a7977df715f73be49f309b37be25273e746f67d"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000135.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423034972",
+   "size": "4452",
+   "md5": "88e5de58d7f2b2c2afd7fad188b04b00",
+   "crc32": "f6accea0",
+   "sha1": "b3585eea51c2db542e5cdd36b137c447a50ec58d"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000165.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423034985",
+   "size": "4433",
+   "md5": "c6fd21494313ca4418ee92d27af59504",
+   "crc32": "24e8573a",
+   "sha1": "bb317970a3300edb18841c17881fb06394e93582"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000195.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423035000",
+   "size": "2644",
+   "md5": "b9781559f851f25047ba5f4bf009f6db",
+   "crc32": "b6eafb7a",
+   "sha1": "6e7d8d63f5e0ff6b1e376ed5a549b9a29d169406"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000225.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423035016",
+   "size": "2828",
+   "md5": "3d9edf94960a6fcb3b00ee00ed45d433",
+   "crc32": "ce006e61",
+   "sha1": "86aaf4682b82959dd3f9431de488cf078dc3182b"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000255.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423035032",
+   "size": "2772",
+   "md5": "94166699761f19ee65259715f23accf6",
+   "crc32": "192412b5",
+   "sha1": "f1698d119043f4e139354c82fcf0570565e63111"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000285.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423035045",
+   "size": "3702",
+   "md5": "ac266b07b3bebbcda75ed434200d0ebc",
+   "crc32": "8500a61c",
+   "sha1": "a240b736af2f67a0e246264e64c0917737bed658"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000315.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423035060",
+   "size": "4346",
+   "md5": "49275cb09ae93de11873901a321900e6",
+   "crc32": "4154bec6",
+   "sha1": "7a1420e0a49e85de549c7523df672c0eaa444019"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000345.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423035073",
+   "size": "3518",
+   "md5": "1db226806587dea21957c4dbd71e734b",
+   "crc32": "9ade9153",
+   "sha1": "3f1ff0a372965a13bfe82ae04a3245276d3d7868"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000375.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423035087",
+   "size": "2929",
+   "md5": "80e11be7b4061e6507258c96455da4c2",
+   "crc32": "4dc535f2",
+   "sha1": "f3e456b963942f883a079da35144237e324ef893"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000405.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423035102",
+   "size": "5225",
+   "md5": "b6ea244e7e1b98f455c163299b9488b0",
+   "crc32": "87047f70",
+   "sha1": "6e9e8f955c1a1c401df1cfe4d785d4d1148dc1bd"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000435.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423035117",
+   "size": "4760",
+   "md5": "5834d687219b3135c1998eadb9bec6ec",
+   "crc32": "ed622f75",
+   "sha1": "39019bfb47766c0dc6fb078f56ccd903db0d5705"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000465.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423035136",
+   "size": "2476",
+   "md5": "741b82ad9d2f7411233cbb6298d2b02e",
+   "crc32": "4791fbab",
+   "sha1": "fdf0f5dc4e642c96615d1e407d6628e2bbd007df"
+  },
+  {
+   "name": "AForestPlayground1936.thumbs/48.34 A Forest Playground 1936_000495.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "48.34 A Forest Playground 1936.wmv",
+   "mtime": "1423035149",
+   "size": "4382",
+   "md5": "035a033bea2443fd06f2576915a0c49d",
+   "crc32": "13a08618",
+   "sha1": "79694efb0a2af4d7d93094e07d726fdd0a85b613"
+  },
+  {
+   "name": "AForestPlayground1936_archive.torrent",
+   "source": "metadata",
+   "btih": "2076f6530b477de8ea45d42b143758bb6d8ce9c7",
+   "mtime": "1482163834",
+   "size": "8565",
+   "md5": "0585b9e1cbbd5b88b063109c92300f9f",
+   "crc32": "0de06d39",
+   "sha1": "fdff6a707f38261098bea4f405da65f8991fe854",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "AForestPlayground1936_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "266dff7652b7b8cf9c08021f96969bd3",
+   "summation": "md5"
+  },
+  {
+   "name": "AForestPlayground1936_meta.sqlite",
+   "source": "original",
+   "mtime": "1423034109",
+   "size": "15360",
+   "md5": "65def5e4c12a59eca3bd1910df0b628b",
+   "crc32": "6ae0d67b",
+   "sha1": "b6d4da51584bf6f328037809f1d0536891c61c89",
+   "format": "Metadata"
+  },
+  {
+   "name": "AForestPlayground1936_meta.xml",
+   "source": "original",
+   "mtime": "1482163828",
+   "size": "2412",
+   "format": "Metadata",
+   "md5": "9b61a09fecb78e399fe3e5966fa6f9ca",
+   "crc32": "277dfe3c",
+   "sha1": "625ce4db590e895e82f8c61f210d9be5b880f1a8"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711250244",
+   "size": "6033",
+   "md5": "7967826994bd105a96304088ac4135c3",
+   "crc32": "62e85117",
+   "sha1": "af08b5e6ea33ccf60153513e3b9279f7237ff5a4",
+   "format": "Item Tile"
+  }
+ ],
+ "files_count": 26,
+ "item_last_updated": 1711250244,
+ "item_size": 163831456,
+ "metadata": {
+  "identifier": "AForestPlayground1936",
+  "mediatype": "movies",
+  "collection": [
+   "living_new_deal_project",
+   "ephemera"
+  ],
+  "creator": "Department of the Interior. Division of Motion Pictures.",
+  "date": "1936",
+  "description": "<div>This film is on Maryland's Patapsco Forest State Park. The footage shows the park's forests and streams and a close-up of Avalon Dam on the Patapsco River. Scenes show Civilian Conservation Corps (CCC) men as they worked on the park's roads with picks and shovels, cleared the banks and drained swampy areas, laid out trails, drilled and broke rock, and slept in outdoor quarters. The footage includes a panoramic view of Baltimore, Maryland.</div><div>National Archives Identifier: 11665</div><div>Local Identifier: 48.34</div><div>Creator(s): Department of the Interior. Division of Motion Pictures. (? - ?) (Most Recent)</div><div>From: Series : Motion Picture Film Documentation of the Diverse Activities of the Department of the Interior, compiled 1916 - 1976</div><div>* Record Group 48: Records of the Office of the Secretary of the Interior, 1826 - 2009</div><div><br /></div><div>Level of Description: Item</div><div>Type(s) of Archival Materials: Moving Images</div><div>This item was produced or created: 1936</div><div>The creator compiled or maintained the series between: 1916 - 1976</div><div>Access Restriction(s): Unrestricted</div><div>Use Restriction(s): Unrestricted</div><div>Sound Type: Silent</div><div>Accession Number(s): III-NAV-193</div><div> <br /></div><div><br /></div>",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "scanner": "Internet Archive HTML5 Uploader 1.6.1",
+  "subject": [
+   "Baltimore (Md.)",
+   "Civilian Conservation Corps. (1937 - 07/01/1939)",
+   "Patapsco Valley State Park (Md.)"
+  ],
+  "title": "A Forest Playground 1936",
+  "publicdate": "2015-02-04 07:14:53",
+  "uploader": "ccarlsson@shapingsf.org",
+  "addeddate": "2015-02-04 07:14:53",
+  "backup_location": "ia905300_24"
+ },
+ "server": "dn601209.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601209": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5447794477"
+    },
+    "sys_last_changed": "2026-06-18 03:45:12.175523"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 131291487,
+ "workable_servers": [
+  "dn601209.us.archive.org"
+ ]
+}

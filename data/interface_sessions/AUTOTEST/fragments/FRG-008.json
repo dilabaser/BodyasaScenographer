@@ -1,0 +1,48 @@
+{
+  "fragment_id": "FRG-008",
+  "session": "AUTOTEST",
+  "source_item_id": "AOS-SRC-00004",
+  "source_file": "data/anatomy_of_space/raw/drawing/AOS-SRC-00004/DP812979.jpg",
+  "source_sha256": "27379f572e7aebfa8d3094c1e35506b85bcaffc883532b8c9edacfea97f00a84",
+  "method": "sam2.1_point_prompt",
+  "model": {
+    "model": "sam2.1_b.pt",
+    "library": "ultralytics 8.4.183",
+    "device": "cpu",
+    "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+    "seconds": 3.47
+  },
+  "prompt": {
+    "points": [
+      [
+        200,
+        200
+      ]
+    ],
+    "labels": [
+      1
+    ]
+  },
+  "measured_features": {
+    "bbox": [
+      183,
+      150,
+      103,
+      2186
+    ],
+    "aspect_w_h": 0.047,
+    "fill_ratio": 0.883,
+    "porosity": 0.0,
+    "solidity": 0.92,
+    "edge_density": 0.036,
+    "vertical_structure": 0.565,
+    "lower_centre_fill": 0.996,
+    "upper_band_fill": 0.911,
+    "mean_luminance": 0.856
+  },
+  "measurement_basis": "direct (mask geometry + pixel statistics)",
+  "suggested_affordance": "invites_circling",
+  "suggestion_rule": "tall, narrow, free-standing silhouette (column-like)",
+  "suggestion_status": "rule-based suggestion; designer decides",
+  "created": "2026-11-24T00:25:11"
+}

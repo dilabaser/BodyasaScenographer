@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00057",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by/3.0/",
+  "media_url": "https://archive.org/download/aporee_17492_20369/20130214London0104StPancrasInternationalAnkunftEuroStarDo1159Uhr.ogg",
+  "bytes": 2208362,
+  "sha256": "e592173856cbf493a49dfe299cda27aab9481ed454af48254c9735652bd22f6d",
+  "provider_derivative": true,
+  "relevance_class": "resonance_echo",
+  "query": "surface_friction"
+}

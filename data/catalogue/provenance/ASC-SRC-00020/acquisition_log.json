@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00020",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl https://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_65317_75436/birdsincage.mp3",
+  "bytes": 10242624,
+  "sha256": "c724663e5cc61f3840e4e7b1b352893a035dd00e044c4e2e54848889df03937c",
+  "provider_derivative": false,
+  "relevance_class": "environment",
+  "query": "doors_partitions"
+}

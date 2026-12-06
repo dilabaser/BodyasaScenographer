@@ -1,0 +1,14 @@
+{
+  "item_id": "AOS-SRC-00027",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "AIC is_public_domain=true (CC0)",
+  "media_url": "https://www.artic.edu/iiif/2/91e0f1cb-6fc8-e4fd-74fa-e8b1798ae876/full/1686,/0/default.jpg",
+  "bytes": 1354212,
+  "sha256": "06a00ef7b91d94d215fe22a4d4cd06c65fc4f25b21a59dce1658f4ce76c12fcd",
+  "provider_derivative": false,
+  "relevance_class": "scenography",
+  "query": "theater"
+}

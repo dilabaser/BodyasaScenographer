@@ -1,0 +1,156 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710309.ca.archive.org",
+    "dir": "/0/items/aporee_21033_24435"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710309.ca.archive.org",
+    "dir": "/0/items/aporee_21033_24435"
+   }
+  ]
+ },
+ "created": 1795467072,
+ "d1": "dn601707.us.archive.org",
+ "dir": "/0/items/aporee_21033_24435",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711888685",
+   "size": "2108",
+   "md5": "e5e97592dc1573e81bcec645dcbe44ee",
+   "crc32": "ee9f9c0c",
+   "sha1": "345bd2b001e078a341d5fbd8146d865c083ea350",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_21033_24435_archive.torrent",
+   "source": "metadata",
+   "btih": "855f3c6778c34399d293e26e92d0e1a4868f2266",
+   "mtime": "1471342209",
+   "size": "2426",
+   "md5": "3df38cc2154b2b643397f1203502d45f",
+   "crc32": "d2af82cd",
+   "sha1": "1a914dc8b57103ecd0ea378023327ab171865e22",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_21033_24435_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "5b3562d194759d18dbdce15e78a6c139",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_21033_24435_meta.sqlite",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1388228748",
+   "size": "11264",
+   "md5": "430407a1997da7009e91aef1c2455b92",
+   "crc32": "5aa4bd13",
+   "sha1": "27203d4b53d0a7585b8c6868fcc6359512647c65"
+  },
+  {
+   "name": "aporee_21033_24435_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1781537129",
+   "size": "1661",
+   "md5": "ceebf9bcf3e36a1124b98238abca4a85",
+   "crc32": "4aeb212b",
+   "sha1": "94f2e9c39965b9f3a070eb7289d039a145b12449"
+  },
+  {
+   "name": "berlinTempelhofAlmendeTuer131227.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "165.12",
+   "height": "0",
+   "width": "0",
+   "mtime": "1388228737",
+   "size": "6610068",
+   "md5": "2e2967c84094fcfc5762062871f01c0d",
+   "crc32": "ae50b092",
+   "sha1": "450cf23c9be73db30fea60df8b76c9a92f1fede0",
+   "title": "wooden box, squeaking door / Allmende, Tempelhofer Feld, Berlin",
+   "artist": "udo noll",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown"
+  },
+  {
+   "name": "berlinTempelhofAlmendeTuer131227.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "berlinTempelhofAlmendeTuer131227.mp3",
+   "mtime": "1388228772",
+   "size": "1965048",
+   "md5": "a83034b84804bc783ab0d7afc1285e57",
+   "crc32": "9921b61f",
+   "sha1": "b7c80ede16b5f6768dd6764ed4e7a813fedc7fec",
+   "length": "165.1",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "berlinTempelhofAlmendeTuer131227.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "berlinTempelhofAlmendeTuer131227.mp3",
+   "mtime": "1415387025",
+   "size": "6152",
+   "md5": "87881b388f08c6fe81d5d427ea23ec2f",
+   "crc32": "fc07821c",
+   "sha1": "5f5af53ef155c4a5456359eb0bc8ae68a4593376"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1781537130,
+ "item_size": 8598727,
+ "metadata": {
+  "identifier": "aporee_21033_24435",
+  "altitude": "53",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=52.474599886375; longitude=13.417215496302; elevation=53; name=Herrfurthstraße 1, 12049 Berlin, Germany; date=2013-12-27 12:55:00 Europe/Berlin;",
+  "creator": "udo noll",
+  "date": "2013-12-27 12:55:00",
+  "description": "urban gardening area on the former Tempelhof airfield. microphone in a wooden box, squeaking door<br />(PCM D50)",
+  "latitude": "52.474599886375",
+  "licenseurl": "http://creativecommons.org/licenses/by/3.0/",
+  "longitude": "13.417215496302",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=21033\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Berlin",
+  "title": "Allmende, Tempelhofer Feld, Berlin - wooden box, squeaking door",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-12-28 11:05:38",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-12-28 11:05:38",
+  "boxid": "OL100020604",
+  "backup_location": "ia905802_2"
+ },
+ "server": "dn601707.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601707": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5620309510"
+    },
+    "sys_last_changed": "2026-09-09 17:09:47.139639"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 2082859606,
+ "workable_servers": [
+  "dn601707.us.archive.org"
+ ]
+}

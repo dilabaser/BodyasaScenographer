@@ -1,0 +1,243 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/c864656eb0d74816b7b8b5d81b0917aa",
+  "uid": "c864656eb0d74816b7b8b5d81b0917aa",
+  "name": "Japanese Screen Divider (game ready asset)",
+  "staffpickedAt": null,
+  "viewCount": 6862,
+  "likeCount": 373,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/none-c864656eb0d74816b7b8b5d81b0917aa",
+  "embedUrl": "https://sketchfab.com/models/c864656eb0d74816b7b8b5d81b0917aa/embed",
+  "commentCount": 0,
+  "isDownloadable": true,
+  "publishedAt": "2023-11-09T17:57:35.867679",
+  "tags": [
+    {
+      "name": "rpg",
+      "slug": "rpg",
+      "uri": "https://api.sketchfab.com/v3/tags/rpg"
+    },
+    {
+      "name": "medieval",
+      "slug": "medieval",
+      "uri": "https://api.sketchfab.com/v3/tags/medieval"
+    },
+    {
+      "name": "furniture",
+      "slug": "furniture",
+      "uri": "https://api.sketchfab.com/v3/tags/furniture"
+    },
+    {
+      "name": "game-ready",
+      "slug": "game-ready",
+      "uri": "https://api.sketchfab.com/v3/tags/game-ready"
+    },
+    {
+      "name": "oriental",
+      "slug": "oriental",
+      "uri": "https://api.sketchfab.com/v3/tags/oriental"
+    },
+    {
+      "name": "room-divider",
+      "slug": "room-divider",
+      "uri": "https://api.sketchfab.com/v3/tags/room-divider"
+    },
+    {
+      "name": "japanese-culture",
+      "slug": "japanese-culture",
+      "uri": "https://api.sketchfab.com/v3/tags/japanese-culture"
+    },
+    {
+      "name": "biombo",
+      "slug": "biombo",
+      "uri": "https://api.sketchfab.com/v3/tags/biombo"
+    },
+    {
+      "name": "game",
+      "slug": "game",
+      "uri": "https://api.sketchfab.com/v3/tags/game"
+    },
+    {
+      "name": "pbr",
+      "slug": "pbr",
+      "uri": "https://api.sketchfab.com/v3/tags/pbr"
+    },
+    {
+      "name": "gameasset",
+      "slug": "gameasset",
+      "uri": "https://api.sketchfab.com/v3/tags/gameasset"
+    },
+    {
+      "name": "decoration",
+      "slug": "decoration",
+      "uri": "https://api.sketchfab.com/v3/tags/decoration"
+    },
+    {
+      "name": "fantasy",
+      "slug": "fantasy",
+      "uri": "https://api.sketchfab.com/v3/tags/fantasy"
+    },
+    {
+      "name": "screen",
+      "slug": "screen",
+      "uri": "https://api.sketchfab.com/v3/tags/screen"
+    },
+    {
+      "name": "japanese",
+      "slug": "japanese",
+      "uri": "https://api.sketchfab.com/v3/tags/japanese"
+    },
+    {
+      "name": "pixel-life",
+      "slug": "pixel-life",
+      "uri": "https://api.sketchfab.com/v3/tags/pixel-life"
+    },
+    {
+      "name": "japanese-screen",
+      "slug": "japanese-screen",
+      "uri": "https://api.sketchfab.com/v3/tags/japanese-screen"
+    },
+    {
+      "name": "screen-divider",
+      "slug": "screen-divider",
+      "uri": "https://api.sketchfab.com/v3/tags/screen-divider"
+    },
+    {
+      "name": "oriental-divider",
+      "slug": "oriental-divider",
+      "uri": "https://api.sketchfab.com/v3/tags/oriental-divider"
+    },
+    {
+      "name": "japanese-divider",
+      "slug": "japanese-divider",
+      "uri": "https://api.sketchfab.com/v3/tags/japanese-divider"
+    }
+  ],
+  "categories": [
+    {
+      "name": "architecture"
+    },
+    {
+      "name": "furniture-home"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "19a013dbbb1c4fc9aadd8c91248f7d76",
+        "size": 1308,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/c864656eb0d74816b7b8b5d81b0917aa/thumbnails/1f30631a548b44ea838d8303b8ebfc21/d8b28efdbeef4d71945fa6b02b29b33d.jpeg",
+        "height": 36
+      },
+      {
+        "uid": "d7b60ca32bdc4726b5836afc48e0f0b0",
+        "size": 7338,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/c864656eb0d74816b7b8b5d81b0917aa/thumbnails/1f30631a548b44ea838d8303b8ebfc21/ebd5add7cf634fe4a2ee577e10956d19.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "4326293dd97a47f591846cdad2fbedcf",
+        "size": 40528,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/c864656eb0d74816b7b8b5d81b0917aa/thumbnails/1f30631a548b44ea838d8303b8ebfc21/63a768910c6f46fbb4e36d25d50ca8f3.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "d64398a20f774043865da8b2b4d1c8de",
+        "size": 74925,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/c864656eb0d74816b7b8b5d81b0917aa/thumbnails/1f30631a548b44ea838d8303b8ebfc21/cafbe7b02ef04fd4ac07babbd00804be.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "dbb750bd0f704e6f8ace322cc8b99b92",
+        "size": 285516,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/c864656eb0d74816b7b8b5d81b0917aa/thumbnails/1f30631a548b44ea838d8303b8ebfc21/7383ab9ea4b545778915869d714553f9.jpeg",
+        "height": 1080
+      }
+    ]
+  },
+  "user": {
+    "uid": "fede2795cb77491cb8df056551be9ce5",
+    "username": "apariciosilva3D",
+    "displayName": "Aparicio Silva 3D",
+    "profileUrl": "https://sketchfab.com/apariciosilva3D",
+    "account": "basic",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/bbe2756c7d38447186480c3d23a78b3f",
+      "images": [
+        {
+          "size": 2794,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/bbe2756c7d38447186480c3d23a78b3f/0b3c7cf5aa79477faf6c04d10529529e.png",
+          "height": 32
+        },
+        {
+          "size": 5757,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/bbe2756c7d38447186480c3d23a78b3f/721135dd7d2e48878ccc4554d024ecb5.png",
+          "height": 48
+        },
+        {
+          "size": 18083,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/bbe2756c7d38447186480c3d23a78b3f/64987e6d7ffd4c5c88c60a2871f9e750.png",
+          "height": 90
+        },
+        {
+          "size": 21981,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/bbe2756c7d38447186480c3d23a78b3f/98771a8af32c464cab548f4c340321ae.png",
+          "height": 100
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/fede2795cb77491cb8df056551be9ce5"
+  },
+  "description": "Simple japanese screen divider scene or game project.\n(game ready asset)\n\nTris: 2.888\n\n* Textures 2k\n* PBR Material.\n* No internal or hidden geometry.\n* Hand painted.\n\nIf you need a personal customization please let me know in the comments.\nDon't forget to check out our other uploads.",
+  "faceCount": 2888,
+  "createdAt": "2023-11-09T17:43:59.385692",
+  "vertexCount": 1704,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 3,
+      "size": 7222084,
+      "type": "glb",
+      "textureMaxResolution": 2048,
+      "faceCount": 2888,
+      "vertexCount": 3544
+    },
+    "gltf": {
+      "textureCount": 3,
+      "size": 6984628,
+      "type": "gltf",
+      "textureMaxResolution": 2048,
+      "faceCount": 2888,
+      "vertexCount": 3544
+    },
+    "source": {
+      "textureCount": null,
+      "size": 10789582,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 3647822,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": {
+    "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution"
+  }
+}

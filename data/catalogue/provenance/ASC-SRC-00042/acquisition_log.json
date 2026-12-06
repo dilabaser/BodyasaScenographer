@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00042",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl https://creativecommons.org/licenses/by/3.0/",
+  "media_url": "https://archive.org/download/aporee_33334_38340/LS114196.ogg",
+  "bytes": 22126561,
+  "sha256": "29581d77f154180349c8cb00ef3656cab1b79aeaab5e1020d066954dce768a5c",
+  "provider_derivative": true,
+  "relevance_class": "material_impact",
+  "query": "fabric"
+}

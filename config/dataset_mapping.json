@@ -1,0 +1,15 @@
+{
+  "_note": "Rules that relate the designer's folder hierarchies. Read by src/analysis/dataset_map.py at server start. Edit this file (no code change) to add or redirect a mapping. Folder names are compared after Unicode NFC normalisation and case folding.",
+  "choreography_folder_suffixes": ["_chare"],
+  "fragment_folder_overrides": {
+    "_example": "\"<IDE folder>\": \"<Choregrophy folder>\" — use when a Choregrophy fragment folder does not share the IDE folder name"
+  },
+  "element_category_overrides": {
+    "_example": "\"<IDE folder>\": \"<vocabulary element_types key>\" — use when the IDE folder name is not a prefix-match of a vocabulary category"
+  },
+  "colour_folders": "auto: every Choregrophy folder whose name equals a key of config/choreography_vocabulary.json light_colours",
+  "frame_link": {
+    "_note": "An image named <video stem>_frame_<n>.<ext> (n = position in the video, first frame = 1) is linked to the pose segment of that video that contains frame n-1; if none contains it, to the nearest segment within max_gap_s.",
+    "max_gap_s": 3.0
+  }
+}

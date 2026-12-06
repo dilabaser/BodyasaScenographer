@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00005",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by-sa/3.0/",
+  "media_url": "https://archive.org/download/aporee_5863_7348/BeijingBookingHallOfMainStation.ogg",
+  "bytes": 856209,
+  "sha256": "78c458379e8eed917fb710f6fc1f091a81682466420d7ebaeb9b6605231c5421",
+  "provider_derivative": true,
+  "relevance_class": "resonance_echo",
+  "query": "footsteps"
+}

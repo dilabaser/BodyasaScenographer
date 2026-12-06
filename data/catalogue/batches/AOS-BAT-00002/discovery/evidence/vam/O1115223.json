@@ -1,0 +1,34 @@
+{
+  "systemNumber": "O1115223",
+  "accessionNumber": "E.184-1934",
+  "objectType": "Set model",
+  "availableToBook": true,
+  "_currentLocation": {
+    "id": "THES396979",
+    "displayName": "",
+    "type": "storage",
+    "site": "SR011 (V4)",
+    "onDisplay": false,
+    "detail": {
+      "free": "",
+      "case": "",
+      "shelf": "",
+      "box": ""
+    }
+  },
+  "_primaryTitle": "set model",
+  "_primaryMaker": {
+    "name": "Oliver Messel",
+    "association": "artist"
+  },
+  "_primaryImageId": "2017JV9240",
+  "_primaryDate": "20/02/1932",
+  "_primaryPlace": "London",
+  "_warningTypes": [],
+  "_images": {
+    "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2017JV9240/full/!100,100/0/default.jpg",
+    "_iiif_image_base_url": "https://framemark.vam.ac.uk/collections/2017JV9240/",
+    "_iiif_presentation_url": null,
+    "imageResolution": "low"
+  }
+}

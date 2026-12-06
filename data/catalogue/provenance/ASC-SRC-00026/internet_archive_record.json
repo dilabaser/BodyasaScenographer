@@ -1,0 +1,180 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710308.ca.archive.org",
+    "dir": "/0/items/aporee_41179_46992"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710308.ca.archive.org",
+    "dir": "/0/items/aporee_41179_46992"
+   }
+  ]
+ },
+ "created": 1795468468,
+ "d1": "dn801706.us.archive.org",
+ "dir": "/0/items/aporee_41179_46992",
+ "files": [
+  {
+   "name": "MatthewWordBainWindOverJordanRoad5.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "MatthewWordBainWindOverJordanRoad5.mp3",
+   "mtime": "1536228574",
+   "size": "130000",
+   "md5": "f55e8453bf8b8e3819494416f23a115b",
+   "crc32": "3e8d344a",
+   "sha1": "ecf547d90f3aef70b7ed7d3bc52df08810b273cc"
+  },
+  {
+   "name": "MatthewWordBainWindOverJordanRoad5.mp3",
+   "source": "original",
+   "mtime": "1536228479",
+   "size": "12006966",
+   "md5": "783410ad62a90f69daa591bb8750d3a5",
+   "crc32": "59b6ba02",
+   "sha1": "deda8af6eace75cabaf640ee75a35508588c3644",
+   "format": "VBR MP3",
+   "length": "300.04",
+   "height": "0",
+   "width": "0",
+   "title": "Wind Over Jordan Road / Jordan Rd, Buena Vista, VA 24416, USA",
+   "artist": "zeroderivation@gmail.com",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "ambient phonography",
+   "external-identifier-match-date": "acoustid:2019-04-16T09:01:32Z",
+   "external-identifier": "urn:acoustid:1653caba-8161-4257-8d1a-c334a6eb61df"
+  },
+  {
+   "name": "MatthewWordBainWindOverJordanRoad5.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "MatthewWordBainWindOverJordanRoad5.mp3",
+   "mtime": "1536228552",
+   "size": "3416584",
+   "md5": "68fa6443754a5dfa5322e54530a0c9d3",
+   "crc32": "482ea153",
+   "sha1": "50b66522f67fb159419e5ea6434919b15a27ce78",
+   "length": "300",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "MatthewWordBainWindOverJordanRoad5.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "MatthewWordBainWindOverJordanRoad5.mp3",
+   "mtime": "1536228565",
+   "size": "6348",
+   "md5": "19db8c1be2ffc4d5b2530b461bcb7854",
+   "crc32": "b9ea46d3",
+   "sha1": "1b09033dac381a4bd2753792d0f3b43fb253e6d3"
+  },
+  {
+   "name": "MatthewWordBainWindOverJordanRoad5_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "MatthewWordBainWindOverJordanRoad5.mp3",
+   "mtime": "1536228568",
+   "size": "221489",
+   "md5": "16eb65d2edc6c2a5e432a1ab5be65bbb",
+   "crc32": "2d108ff5",
+   "sha1": "b174f8e7013a69a1c4ba269482427c94c04aecc1"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1536228579",
+   "size": "2042",
+   "md5": "e126166f00e0a1cb3e09dbd30ca68d2a",
+   "crc32": "a9b28a9f",
+   "sha1": "fb4e2c79a7da47ecdd6f76f008536b5b1e41475b",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_41179_46992_archive.torrent",
+   "source": "metadata",
+   "btih": "3493b536d25d803bdd92fc615266555237382f7d",
+   "mtime": "1592861656",
+   "size": "3251",
+   "md5": "365fc539b1ea36a7cc805ef6120a671e",
+   "crc32": "64dfd975",
+   "sha1": "07001cc69526c371fd8a469bda6b17da68856792",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_41179_46992_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "45844357b37018b64ca9177af0287e61",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_41179_46992_meta.sqlite",
+   "source": "original",
+   "mtime": "1536228522",
+   "size": "12288",
+   "md5": "2907d29898300b17c013a73f783a29cd",
+   "crc32": "9c37187f",
+   "sha1": "3f161ec9e01886f6393c77cdfbc12c09adf1a49a",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_41179_46992_meta.xml",
+   "source": "original",
+   "mtime": "1789164823",
+   "size": "1968",
+   "format": "Metadata",
+   "md5": "c8d4843446affca07f87fabcb60769cb",
+   "crc32": "07de395c",
+   "sha1": "5b1c27f424b82c61e3445149a377bab7ee0b91e4"
+  }
+ ],
+ "files_count": 10,
+ "item_last_updated": 1789164823,
+ "item_size": 15800936,
+ "metadata": {
+  "identifier": "aporee_41179_46992",
+  "altitude": "487",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=37.764938761499; longitude=-79.320486635474; elevation=487; name=Jordan Rd, Buena Vista, VA 24416, USA; date=2018-07-13 03:15:00 GMT+1;",
+  "creator": "zeroderivation",
+  "date": "2018-07-13 03:15:00",
+  "description": "Jordan Road is a gated Forest Service Road in the George Washington National Forest. Recorded half a mile or so past the western gate, on the southern slope just below the road. Tascam DR-05; Manfrotto tabletop tripod; Rycote windscreen. Mics angled upward to catch the rustle of the wind in the canopy. Percussive sound is hickory nuts dropping in the wind. Attribution: Matthew Word Bain",
+  "latitude": "37.764938761499",
+  "licenseurl": "http://creativecommons.org/licenses/by/3.0/",
+  "longitude": "-79.320486635474",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=41179\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "GMT+1",
+  "title": "Jordan Rd, Buena Vista, VA 24416, USA - Wind Over Jordan Road",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2018-09-06 10:08:00",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2018-09-06 10:08:00",
+  "external_metadata_update": "2019-04-16T09:01:32Z",
+  "backup_location": "ia906801_24"
+ },
+ "server": "dn801706.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801706": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5625695008"
+    },
+    "sys_last_changed": "2026-09-11 22:13:51.566551"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 231142297,
+ "workable_servers": [
+  "dn801706.us.archive.org"
+ ]
+}

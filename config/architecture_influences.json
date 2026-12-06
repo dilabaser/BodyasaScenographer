@@ -1,0 +1,764 @@
+{
+  "_note": "Influence matrix of the GENERATE stage (src/interface/static/generate_b.js, influence field). Served at /api/arch/influences. Every row is a vector over the shared parameter set (values -1..1; missing = 0). The trajectory decides WHERE; fragments give the primary geometric language; performed movements, movement qualities, the colour that acted on the performer and sound-caused orientation changes decide HOW, all on the SAME geometry. Edit values here without code changes; the generated components record which channel contributed which parameter.",
+  "version": "2026-12-06",
+  "parameters": {
+    "height": "section / component height",
+    "width": "section half-width",
+    "depth": "depth of pockets, ledges, landings",
+    "curvature": "roundness (superellipse exponent)",
+    "twist": "progressive rotation of the section along the path",
+    "inclination": "lean of the section / component",
+    "rotation": "sectional rotation (asymmetric section)",
+    "thickness": "shell / wall thickness",
+    "porosity": "perforation and translucency",
+    "amplitude": "surface undulation amplitude",
+    "continuity": "smoothness / continuity of the surface",
+    "density": "number of structural members",
+    "spacing": "interval between members",
+    "layering": "additional offset layers",
+    "elevation": "ground elevation",
+    "ceiling": "ceiling height",
+    "compression": "local compression of the section",
+    "expansion": "local expansion of the section",
+    "enclosure": "how far surfaces wrap the body",
+    "section_var": "cross-sectional variation",
+    "opening": "opening size",
+    "branching": "branching of structural members",
+    "clearance": "overhead clearance",
+    "angularity": "faceting / sharp breaks"
+  },
+  "channel_weights": {
+    "fragment": 1.0,
+    "movement": 0.8,
+    "quality": 0.45,
+    "colour": 0.75,
+    "sound": 0.75
+  },
+  "combination": {
+    "_note": "fragment = primary language (strength-weighted mean of the nearby fragment rows). Modifier channels (movement, quality, colour, sound) are combined per parameter by SOFT UNION per sign: same-sign pushes saturate (1 - prod(1 - a)) instead of adding, so red light + an impulsive movement do not double the angularity; opposite signs subtract. Result = tanh(gain * (fragment + modifiers)), bounded to -1..1.",
+    "gain": 1.25
+  },
+  "temporal": {
+    "ramp_s": 0.8,
+    "abrupt_ramp_s": 0.1,
+    "abrupt_qualities": [
+      "sharp",
+      "impulsive"
+    ],
+    "saturation_s": 3.0,
+    "_note": "intensity = 1 - exp(-T / saturation_s), T = sum(dt * envelope * strength * spatial kernel): staying in place makes the influence stronger (saturating), not longer; travel spreads it along the path; repeated visits accumulate within the same bound."
+  },
+  "spatial": {
+    "sigma_m": 0.7,
+    "cell_m": 0.35,
+    "radius_sigmas": 2.2,
+    "fragment_reach_m": 1.2
+  },
+  "geometry_gains": {
+    "_note": "how a bounded parameter value (-1..1) changes the geometry (relative unless marked m / rad)",
+    "width": 0.3,
+    "expansion": 0.22,
+    "compression": 0.25,
+    "height": 0.28,
+    "ceiling": 0.18,
+    "elevation_m": 0.45,
+    "inclination_rad": 0.32,
+    "twist_rad": 0.28,
+    "rotation": 0.45,
+    "amplitude_m": 0.16,
+    "thickness_m": 0.1,
+    "curvature_exp": 4.0,
+    "section_var": 0.25,
+    "porosity": 0.35,
+    "enclosure": 0.3,
+    "opening": 0.3,
+    "density": 0.5,
+    "spacing": 0.35,
+    "layering_threshold": 0.3,
+    "clearance_m": 0.5
+  },
+  "fragments": {
+    "surface_boundary": {
+      "height": 0.5,
+      "width": 0.3,
+      "curvature": 0.8,
+      "twist": 0,
+      "porosity": -0.4,
+      "density": 0.2,
+      "elevation": 0,
+      "enclosure": 0.6,
+      "thickness": 0.4,
+      "continuity": 0.5
+    },
+    "curtain_membrane": {
+      "height": 0.2,
+      "width": 0.4,
+      "curvature": 0.8,
+      "twist": 0.5,
+      "porosity": 0.9,
+      "density": 0.2,
+      "elevation": 0,
+      "amplitude": 0.6,
+      "layering": 0.4,
+      "thickness": -0.5
+    },
+    "furniture": {
+      "height": 0.2,
+      "width": 0.9,
+      "curvature": 0.3,
+      "twist": 0,
+      "porosity": 0,
+      "density": 0.2,
+      "elevation": 0.3,
+      "depth": 0.6,
+      "ceiling": -0.2
+    },
+    "vertical_circulation": {
+      "height": 0.5,
+      "width": 0.2,
+      "curvature": 0.3,
+      "twist": 0.1,
+      "porosity": 0,
+      "density": 0.3,
+      "elevation": 1.0,
+      "inclination": 0.3,
+      "section_var": 0.4
+    },
+    "platform_floor": {
+      "height": 0.1,
+      "width": 0.8,
+      "curvature": 0.3,
+      "twist": 0,
+      "porosity": 0,
+      "density": 0.1,
+      "elevation": 0.9,
+      "layering": 0.3,
+      "depth": 0.5
+    },
+    "structural_sculptural": {
+      "height": 0.6,
+      "width": 0.3,
+      "curvature": 0.4,
+      "twist": 0.4,
+      "porosity": 0.2,
+      "density": 1.0,
+      "elevation": 0,
+      "branching": 0.8,
+      "thickness": 0.3
+    },
+    "suspended_element": {
+      "height": 0.9,
+      "width": 0.2,
+      "curvature": 0.7,
+      "twist": 0.3,
+      "porosity": 0.3,
+      "density": 0.2,
+      "elevation": 0,
+      "ceiling": -0.4,
+      "clearance": -0.3,
+      "layering": 0.3
+    }
+  },
+  "subtypes": {
+    "_note": "added to the category row: differentiates subtypes inside a category (e.g. stair stepped vs ramp continuous). Subtype ids of config/choreography_vocabulary.json element_types.",
+    "wall": {
+      "thickness": 0.3,
+      "porosity": -0.2,
+      "angularity": 0.2
+    },
+    "partition": {
+      "thickness": -0.2,
+      "height": -0.2
+    },
+    "screen": {
+      "porosity": 0.6,
+      "thickness": -0.3,
+      "layering": 0.3
+    },
+    "curved_surface": {
+      "curvature": 0.4,
+      "inclination": 0.3,
+      "continuity": 0.3
+    },
+    "curtain": {
+      "amplitude": 0.3
+    },
+    "hanging_fabric": {
+      "amplitude": 0.4,
+      "inclination": 0.2
+    },
+    "flexible_membrane": {
+      "continuity": 0.4,
+      "curvature": 0.2
+    },
+    "soft_boundary": {
+      "porosity": 0.2,
+      "enclosure": 0.2
+    },
+    "chair": {
+      "depth": -0.2,
+      "elevation": 0.1
+    },
+    "bench": {
+      "width": 0.2,
+      "depth": 0.1
+    },
+    "stool": {
+      "width": -0.3
+    },
+    "table": {
+      "elevation": 0.4,
+      "ceiling": -0.2
+    },
+    "stair": {
+      "angularity": 0.6,
+      "section_var": 0.3,
+      "spacing": -0.3,
+      "continuity": -0.4
+    },
+    "ramp": {
+      "continuity": 0.7,
+      "inclination": 0.4,
+      "angularity": -0.5
+    },
+    "stepped_platform": {
+      "angularity": 0.4,
+      "layering": 0.4
+    },
+    "platform": {
+      "width": 0.2
+    },
+    "floor_element": {
+      "elevation": -0.3,
+      "continuity": 0.3
+    },
+    "sculptural": {
+      "twist": 0.3,
+      "curvature": 0.2
+    },
+    "column": {
+      "height": 0.3,
+      "branching": 0.2,
+      "twist": -0.2
+    },
+    "suspended": {
+      "amplitude": 0.3
+    },
+    "suspended_ceiling": {
+      "ceiling": -0.3,
+      "clearance": -0.3,
+      "continuity": 0.4
+    }
+  },
+  "colours": {
+    "_note": "Only where an ACTIVE light cone acted on the performer (sample.lz, i.e. light strength x sensory responsiveness > 0.15). Opposing colours blend by their strength. 'grey' is the vocabulary's neutral light (white in the brief). 2026-12-07: red + rotation / section variation, blue + enclosure / depth / reduced amplitude, yellow + depth (inhabitable volume), purple + inclination / angularity (asymmetric, angular displacement) — per the solid-massing brief.",
+    "red": {
+      "height": 0.8,
+      "width": 0.2,
+      "curvature": 0.2,
+      "twist": 0.7,
+      "porosity": -0.2,
+      "density": 0.5,
+      "elevation": 0,
+      "angularity": 0.7,
+      "continuity": -0.3,
+      "rotation": 0.4,
+      "section_var": 0.5
+    },
+    "yellow": {
+      "height": 0.3,
+      "width": 0.9,
+      "curvature": 0.5,
+      "twist": 0.2,
+      "porosity": 0.8,
+      "density": -0.2,
+      "elevation": 0,
+      "opening": 0.7,
+      "expansion": 0.5,
+      "enclosure": -0.3,
+      "depth": 0.3
+    },
+    "blue": {
+      "height": -0.7,
+      "width": -0.4,
+      "curvature": 0.3,
+      "twist": -0.2,
+      "porosity": -0.3,
+      "density": 0,
+      "elevation": 0,
+      "compression": 0.7,
+      "ceiling": -0.5,
+      "enclosure": 0.5,
+      "amplitude": -0.4,
+      "depth": 0.5
+    },
+    "green": {
+      "height": 0.1,
+      "width": 0.2,
+      "curvature": 0.3,
+      "twist": 0,
+      "porosity": 0.2,
+      "density": 0,
+      "elevation": 0,
+      "continuity": 0.8,
+      "amplitude": -0.4,
+      "angularity": -0.5
+    },
+    "purple": {
+      "height": 0.3,
+      "width": 0.2,
+      "curvature": 0.5,
+      "twist": 0.9,
+      "porosity": 0.3,
+      "density": 0.2,
+      "elevation": 0,
+      "layering": 0.7,
+      "rotation": 0.5,
+      "inclination": 0.3,
+      "angularity": 0.3
+    },
+    "grey": {}
+  },
+  "colour_dataset_refinement": {
+    "_note": "the magnitude of a colour row is scaled by 0.75 + 0.5 x the mean rank of its signature features in that colour's Choregrophy folder (data/derived/choreography/dataset_map.json colours -> pose segment ranks). A feature prefixed with '-' counts as 1 - rank.",
+    "red": [
+      "speed",
+      "jerk",
+      "accel_peak"
+    ],
+    "yellow": [
+      "expansion",
+      "arm_span",
+      "dir_changes"
+    ],
+    "blue": [
+      "stillness",
+      "low_level",
+      "-speed"
+    ],
+    "green": [
+      "directness",
+      "-jerk"
+    ],
+    "purple": [
+      "twist",
+      "rotation",
+      "hesitation"
+    ],
+    "grey": []
+  },
+  "sound": {
+    "_note": "Only the facing offset the sound CAUSED (sample.sdeg, signed degrees; 0 without an active sound zone). Magnitude is continuous: |sdeg| <= min_deg -> 0, 15 deg subtle, >= full_deg strong. Signed parameters (twist, inclination, rotation) take the direction of the turn.",
+    "row": {
+      "height": 0.6,
+      "width": 0,
+      "curvature": 0.5,
+      "twist": 0.7,
+      "porosity": 0,
+      "density": 0,
+      "elevation": 0,
+      "inclination": 0.6,
+      "rotation": 0.6
+    },
+    "signed": [
+      "twist",
+      "inclination",
+      "rotation"
+    ],
+    "min_deg": 4,
+    "full_deg": 90
+  },
+  "movements": {
+    "_note": "performed interactions only (sample.ia). 'ctx' adds a fragment-category-specific effect (the same movement means something different at a stair and at a curtain).",
+    "approach": {
+      "row": {
+        "enclosure": 0.3,
+        "compression": 0.2
+      }
+    },
+    "move_away": {
+      "row": {
+        "expansion": 0.4,
+        "opening": 0.4,
+        "enclosure": -0.3
+      }
+    },
+    "circle_around": {
+      "row": {
+        "curvature": 0.9,
+        "enclosure": 0.6,
+        "rotation": 0.2
+      }
+    },
+    "pass_through": {
+      "row": {
+        "opening": 0.8,
+        "porosity": 0.4,
+        "layering": 0.3
+      },
+      "ctx": {
+        "curtain_membrane": {
+          "layering": 0.4,
+          "amplitude": 0.3
+        }
+      }
+    },
+    "pass_under": {
+      "row": {
+        "ceiling": -0.7,
+        "clearance": -0.6,
+        "continuity": 0.3
+      }
+    },
+    "move_under": {
+      "row": {
+        "ceiling": -0.6,
+        "clearance": -0.5
+      },
+      "ctx": {
+        "furniture": {
+          "elevation": 0.3,
+          "depth": 0.3
+        }
+      }
+    },
+    "move_between": {
+      "row": {
+        "compression": 0.5,
+        "height": 0.2,
+        "width": -0.3
+      }
+    },
+    "move_over": {
+      "row": {
+        "elevation": 0.6,
+        "inclination": 0.2
+      }
+    },
+    "move_behind": {
+      "row": {
+        "layering": 0.7,
+        "enclosure": 0.4,
+        "porosity": -0.2
+      }
+    },
+    "follow_edge": {
+      "row": {
+        "continuity": 0.7,
+        "curvature": 0.3
+      },
+      "ctx": {
+        "surface_boundary": {
+          "height": 0.2,
+          "enclosure": 0.3
+        }
+      }
+    },
+    "change_direction": {
+      "row": {
+        "angularity": 0.6,
+        "inclination": 0.3,
+        "continuity": -0.3
+      }
+    },
+    "spiral": {
+      "row": {
+        "twist": 0.9,
+        "curvature": 0.6,
+        "elevation": 0.3,
+        "rotation": 0.4
+      }
+    },
+    "reveal_conceal": {
+      "row": {
+        "layering": 0.6,
+        "porosity": 0.5,
+        "opening": 0.3
+      }
+    },
+    "push_against": {
+      "row": {
+        "thickness": 0.6,
+        "compression": 0.4,
+        "inclination": 0.3
+      }
+    },
+    "climb_stairs": {
+      "row": {
+        "elevation": 0.8,
+        "section_var": 0.4,
+        "angularity": 0.4
+      }
+    },
+    "descend_stairs": {
+      "row": {
+        "elevation": 0.5,
+        "section_var": 0.3,
+        "inclination": -0.2
+      }
+    },
+    "walk_ramp": {
+      "row": {
+        "elevation": 0.6,
+        "inclination": 0.5,
+        "continuity": 0.6
+      }
+    },
+    "step_onto": {
+      "row": {
+        "elevation": 0.6,
+        "angularity": 0.3
+      },
+      "ctx": {
+        "platform_floor": {
+          "layering": 0.4
+        }
+      }
+    },
+    "stand": {
+      "row": {
+        "height": 0.2
+      }
+    },
+    "jump": {
+      "row": {
+        "height": 0.7,
+        "ceiling": 0.6,
+        "expansion": 0.3,
+        "angularity": 0.3
+      }
+    },
+    "crawl": {
+      "row": {
+        "ceiling": -0.8,
+        "clearance": -0.8,
+        "compression": 0.6,
+        "width": 0.3
+      }
+    },
+    "crouch": {
+      "row": {
+        "ceiling": -0.6,
+        "compression": 0.5,
+        "height": -0.3
+      }
+    },
+    "kneel": {
+      "row": {
+        "ceiling": -0.4,
+        "compression": 0.3,
+        "elevation": -0.2
+      }
+    },
+    "floorwork": {
+      "row": {
+        "elevation": -0.3,
+        "width": 0.6,
+        "ceiling": -0.3,
+        "continuity": 0.4
+      }
+    },
+    "controlled_fall": {
+      "row": {
+        "inclination": 0.6,
+        "elevation": -0.3,
+        "angularity": 0.3
+      }
+    },
+    "rotate": {
+      "row": {
+        "rotation": 0.8,
+        "twist": 0.5,
+        "curvature": 0.4
+      }
+    },
+    "contract": {
+      "row": {
+        "compression": 0.8,
+        "width": -0.4,
+        "thickness": 0.3
+      }
+    },
+    "extend": {
+      "row": {
+        "expansion": 0.8,
+        "height": 0.4,
+        "width": 0.3,
+        "opening": 0.3
+      }
+    },
+    "twist": {
+      "row": {
+        "twist": 0.9,
+        "rotation": 0.4
+      }
+    },
+    "bend": {
+      "row": {
+        "inclination": 0.6,
+        "curvature": 0.4
+      }
+    },
+    "swing": {
+      "row": {
+        "amplitude": 0.7,
+        "curvature": 0.4,
+        "rotation": 0.3
+      }
+    },
+    "undulate": {
+      "row": {
+        "amplitude": 0.9,
+        "continuity": 0.4,
+        "curvature": 0.4
+      },
+      "ctx": {
+        "curtain_membrane": {
+          "amplitude": 0.2,
+          "layering": 0.2
+        }
+      }
+    },
+    "pause": {
+      "row": {
+        "thickness": 0.4,
+        "enclosure": 0.4,
+        "depth": 0.3
+      }
+    },
+    "sit": {
+      "row": {
+        "elevation": 0.3,
+        "depth": 0.5,
+        "enclosure": 0.3,
+        "ceiling": -0.2
+      }
+    },
+    "lean": {
+      "row": {
+        "inclination": 0.6,
+        "thickness": 0.3
+      },
+      "ctx": {
+        "surface_boundary": {
+          "inclination": 0.2
+        }
+      }
+    },
+    "touch": {
+      "row": {
+        "amplitude": 0.4,
+        "porosity": 0.2
+      }
+    },
+    "reach": {
+      "row": {
+        "height": 0.6,
+        "ceiling": 0.4,
+        "branching": 0.3
+      },
+      "ctx": {
+        "suspended_element": {
+          "clearance": 0.3
+        }
+      }
+    },
+    "wrap_around": {
+      "row": {
+        "curvature": 0.8,
+        "enclosure": 0.7,
+        "layering": 0.3
+      }
+    },
+    "balance": {
+      "row": {
+        "section_var": 0.4,
+        "width": -0.4,
+        "elevation": 0.3,
+        "density": 0.2
+      }
+    }
+  },
+  "qualities": {
+    "_note": "secondary modifiers. Score from the executed dataset ranks (sample.rk) with the vocabulary quality profiles; during travel without a dataset segment, from the measured speed, acceleration and heading change of the trajectory.",
+    "fluid": {
+      "continuity": 0.6,
+      "curvature": 0.4,
+      "angularity": -0.5,
+      "amplitude": 0.2
+    },
+    "sharp": {
+      "angularity": 0.7,
+      "continuity": -0.5,
+      "thickness": -0.1
+    },
+    "sustained": {
+      "continuity": 0.5,
+      "thickness": 0.3,
+      "amplitude": -0.2
+    },
+    "impulsive": {
+      "angularity": 0.5,
+      "section_var": 0.5,
+      "height": 0.2
+    },
+    "repetitive": {
+      "density": 0.6,
+      "spacing": -0.4,
+      "layering": 0.2
+    },
+    "expansive": {
+      "width": 0.5,
+      "expansion": 0.6,
+      "height": 0.3,
+      "opening": 0.3
+    },
+    "restrained": {
+      "compression": 0.5,
+      "width": -0.3,
+      "porosity": -0.3
+    },
+    "fragmented": {
+      "angularity": 0.5,
+      "porosity": 0.4,
+      "continuity": -0.6
+    },
+    "slow": {
+      "thickness": 0.3,
+      "continuity": 0.4,
+      "spacing": 0.2
+    },
+    "energetic": {
+      "amplitude": 0.5,
+      "height": 0.3,
+      "spacing": 0.3,
+      "density": -0.2
+    }
+  },
+  "mass": {
+    "_note": "SOLID ARCHITECTURAL MASSING (generate_b.js buildMass, rules B17 additive / B18 subtractive), since 2026-12-07. The spatial domain (all fragment footprints + the explored area) is divided into structural bays on its principal axis; the bays the performance occupied form ONE primary mass; each bay is a volumetric region transformed by the influence field and by the operations of the engaged fragments and performed movements, located where they happened. Per-cell solid height intervals (exact union / subtraction) -> one closed, validated mesh; continuous per-bay deformation (rotation, shear, taper, fold, ramp), scaled down until nothing inverts or self-intersects. Metres.",
+    "bays_target": 16,
+    "bay_min": 3.0,
+    "bay_max": 4.8,
+    "sub": 4,
+    "occupancy": 0.42,
+    "storey": 3.0,
+    "min_h": 3.0,
+    "max_h": 12,
+    "height_gain": 0.5,
+    "level_step": 0.5,
+    "slab": 0.6,
+    "clearance": 2.6,
+    "sill": 0.9,
+    "head": 2.6,
+    "cant_z": 3.0,
+    "min_solid": 0.4,
+    "max_span_cells": 3,
+    "shear_gain": 2.2,
+    "twist_gain": 0.5,
+    "taper_gain": 0.12,
+    "fold_gain": 0.9,
+    "ramp_gain": 0.35,
+    "_operations": "fragments: stair -> discrete stepped section; ramp -> continuous inclined mass; platform / floor -> podium + terrace; column / sculptural -> solid core (+ storey), circling it -> courtyard ring with a bridge turned by the sound; wall / partition / screen -> raised volumetric boundary (screen perforated); curtain / membrane -> layered stepped edge + deep recesses + folded roof; suspended element -> lowered roof + overhead canopy; furniture -> habitable recess + roof terrace. movements: pass through / move between / reveal-conceal -> through-passage; pass under / move under / crawl -> covered passage with lowered roof; start / goal -> entrances; holds -> atrium or loggia with local expansion; circling a non-structural fragment -> courtyard; reach / extend / move away -> directional extension. field per bay: height / ceiling / compression / expansion / elevation -> bay height; continuity -> blended heights; angularity -> coarser steps + chamfered corners; compression -> upper setbacks + taper; expansion / width -> projecting volumes; porosity / opening -> deep facade openings; twist / rotation -> rotation; inclination -> shear (direction: heading, or the sound-caused facing where sound acted); layering -> fold. sound with a strong facing offset -> extension in its direction."
+  }
+}

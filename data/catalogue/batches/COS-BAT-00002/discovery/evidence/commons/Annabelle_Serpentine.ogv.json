@@ -1,0 +1,95 @@
+{
+  "pageid": 8949168,
+  "ns": 6,
+  "title": "File:Annabelle Serpentine.ogv",
+  "index": 5,
+  "imagerepository": "local",
+  "imageinfo": [
+    {
+      "size": 1946161,
+      "width": 384,
+      "height": 288,
+      "duration": 36.08,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Annabelle_Serpentine.ogv/330px--Annabelle_Serpentine.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "thumbwidth": 330,
+      "thumbheight": 248,
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Annabelle_Serpentine.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Annabelle_Serpentine.ogv",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/8949168",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2010-01-10 00:00:53",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Annabelle Serpentine",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Annabelle Butterfly Dance|Films by William Kennedy Dickson|Videos from Edison Manufacturing|PD Old|Ogv videos|CC-PD-Mark|Videos of 1894|Silent films videos|Video display resolution 384 x 288|Silent era dance videos|Hand-coloured videos|Videos with extracted images",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "<i>Serpentine Dances</i>, ausgeführt von Annabelle Whitford. Ein Kurzfilm der Edison Manufacturing Company von 1894",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "1894",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "DVD <i>Edison: The Invention of the Movies</i>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"https://de.wikipedia.org/wiki/William_K._L._Dickson\" class=\"extiw\" title=\"de:William K. L. Dickson\">William K. L. Dickson</a> (1860–1935)",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "mime": "application/ogg",
+      "mediatype": "VIDEO"
+    }
+  ]
+}

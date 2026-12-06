@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00056",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_53006_60574/ZOOM0018TrLR.mp3",
+  "bytes": 6912360,
+  "sha256": "a690840c382f3ef1ac22fc1afc9d6f5c837b9584915b2baf3403e199e8da3402",
+  "provider_derivative": true,
+  "relevance_class": "surface_friction",
+  "query": "surface_friction"
+}

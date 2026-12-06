@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 127724,
+  "title": "Bamboo and Fences",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhCgAFAPUAAIx7ZaGCWaaGWpaEbJqJcZqKdZeLeq2NYKiMZq2Qaa2Sa6SRdKWUf6qWeayYfbeZcLufc7ufdL2gdr2jfMShbcGjc8eldH+AgYSFhYaHiIeHiJOVmJiZnK+dgKmdiKqdjrOfgLemiLypir2qj6+ikL+rkp2eoZ2eoqKho6ysrsWpgcarhNGyhdS3icSylcWymMy6nNC9oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAKAAUAAAYuQIxh0RCFOiAPJ0M4WFitCsVx0hQQEtVq8mCYLgBBIgJRBAYb1Kf0isFcI1IqCAA7",
+   "width": 3000,
+   "height": 1539,
+   "alt_text": "A work made of one of a pair of six-fold screens, ink and light color on paper."
+  },
+  "date_display": "1654/81",
+  "artist_display": "Tosa Mitsuoki\nJapanese, 1617-1691",
+  "is_public_domain": true,
+  "image_id": "2cb5b35b-9dce-96c9-5dd4-fc761c776e0e"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

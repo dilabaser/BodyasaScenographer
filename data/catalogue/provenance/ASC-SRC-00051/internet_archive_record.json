@@ -1,0 +1,202 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710603.ca.archive.org",
+    "dir": "/0/items/aporee_27347_31504"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710603.ca.archive.org",
+    "dir": "/0/items/aporee_27347_31504"
+   }
+  ]
+ },
+ "created": 1795468605,
+ "d1": "dn601703.us.archive.org",
+ "dir": "/0/items/aporee_27347_31504",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1554995585",
+   "size": "2556",
+   "md5": "83f916006e739d056a780d572ec7442c",
+   "crc32": "c5414c3c",
+   "sha1": "8f05ed7a957cdcc9205729752a3d82209fa6e2de",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_27347_31504_archive.torrent",
+   "source": "metadata",
+   "btih": "102f3a312197a26771b3dd40b0756b983a8c6f66",
+   "mtime": "1554995589",
+   "size": "3225",
+   "md5": "b8f1729004785ddd7292669709b16afd",
+   "crc32": "9925868d",
+   "sha1": "b0564ba9726b3eeeaf6495bcd79e8fb86db6ef75",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_27347_31504_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "f2af79f1d5d1d01bcbb5b80b1872bae9",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_27347_31504_meta.sqlite",
+   "source": "original",
+   "mtime": "1425899244",
+   "size": "9216",
+   "md5": "594d99e2dae6d2808d43d8221e2cdda2",
+   "crc32": "f45adc15",
+   "sha1": "522b4ad6b503da53ea7cf03dcb6105d2ba42f8c6",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_27347_31504_meta.xml",
+   "source": "original",
+   "mtime": "1776104612",
+   "size": "1715",
+   "format": "Metadata",
+   "md5": "480ea448798b3da1fc1136c6dae3c4d7",
+   "crc32": "f92a2746",
+   "sha1": "45c681789ef8ac1d43fb93bd8b2d7d891510f216"
+  },
+  {
+   "name": "rubbery.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "rubbery.mp3",
+   "mtime": "1425899533",
+   "size": "37008",
+   "md5": "ef631246617db9e4543b4e872c20da6d",
+   "crc32": "39086725",
+   "sha1": "56300500a8fef45d54af53cd5b6b2b3f2a1c7f5d"
+  },
+  {
+   "name": "rubbery.mp3",
+   "source": "original",
+   "mtime": "1425899231",
+   "size": "7207104",
+   "md5": "5bfcab80a68a1b0efaaf0321c5fbf514",
+   "crc32": "2a47395a",
+   "sha1": "c38aadfc983b5bfddffc17a7e21f542dbd9b4535",
+   "format": "VBR MP3",
+   "length": "180.05",
+   "height": "0",
+   "width": "0",
+   "title": "rubbery trunks / Morasko nature reserve, among trees",
+   "artist": "maciej janasik",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:60ef3fa1-1ae0-48ee-bb6d-c3551fc0d352",
+   "external-identifier-match-date": "acoustid:2019-04-11T15:13:00Z"
+  },
+  {
+   "name": "rubbery.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "rubbery.mp3",
+   "mtime": "1425899452",
+   "size": "2147357",
+   "md5": "693cea80ff29cceda8d9c1ddb4ea494c",
+   "crc32": "0ccadab1",
+   "sha1": "250c9d63e967d8bd246323055ebe01e1bf295b11",
+   "length": "180.03",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "rubbery.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "rubbery.mp3",
+   "mtime": "1425899462",
+   "size": "9470",
+   "md5": "2b0176a0ab84a0d898b749844acbd624",
+   "crc32": "c0958208",
+   "sha1": "4e2d6d5c2c22f52a4b3ef2848e73c82042116acb"
+  },
+  {
+   "name": "rubbery_esshigh.json.gz",
+   "source": "derivative",
+   "format": "Essentia High GZ",
+   "original": "rubbery_esslow.json.gz",
+   "mtime": "1425899548",
+   "size": "1981",
+   "md5": "16deb71d6d990eac9cc6a8f8964cdd2f",
+   "crc32": "da4ca909",
+   "sha1": "9c0844042576e2492d5e690345788f750f47a8c5"
+  },
+  {
+   "name": "rubbery_esslow.json.gz",
+   "source": "derivative",
+   "format": "Essentia Low GZ",
+   "original": "rubbery.mp3",
+   "mtime": "1425899515",
+   "size": "23209",
+   "md5": "bb135f96a1fbf04bd95e1e170b638758",
+   "crc32": "ddd9504f",
+   "sha1": "ee703d4a20fa3b149ebd2c4b3e1b5e595ae8e39c"
+  },
+  {
+   "name": "rubbery_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "rubbery.mp3",
+   "mtime": "1425899466",
+   "size": "256640",
+   "md5": "0b60b603fda0e0655ec08a913e1c4ac5",
+   "crc32": "19370024",
+   "sha1": "931b1d1ca57bd6fc44391b50ddfd690415d2b490"
+  }
+ ],
+ "files_count": 12,
+ "item_last_updated": 1776104614,
+ "item_size": 9699481,
+ "metadata": {
+  "identifier": "aporee_27347_31504",
+  "altitude": "132",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=52.483067710953; longitude=16.896575689316; elevation=132; name=Unnamed Road, Poznań, Poland; date=2015-03-01 14:12:00 Europe/Warsaw;",
+  "creator": "maciej janasik",
+  "date": "2015-03-01 14:12:00",
+  "description": "a tree leaning on a different, very tall tree that is swung by strong wind. trunks rubbing against each other making a rubbery squeak.",
+  "latitude": "52.483067710953",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "16.896575689316",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=27347\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Warsaw",
+  "title": "Morasko nature reserve, among trees - rubbery trunks",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2015-03-09 11:07:12",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2015-03-09 11:07:12",
+  "backup_location": "ia905302_3",
+  "external_metadata_update": "2019-04-11T15:13:00Z"
+ },
+ "server": "dn601703.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601703": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5619855504"
+    },
+    "sys_last_changed": "2026-09-09 13:30:47.488192"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 512327537,
+ "workable_servers": [
+  "dn601703.us.archive.org"
+ ]
+}

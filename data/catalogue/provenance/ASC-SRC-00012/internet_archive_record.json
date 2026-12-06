@@ -1,0 +1,156 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711007.ca.archive.org",
+    "dir": "/0/items/aporee_19161_22247"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711007.ca.archive.org",
+    "dir": "/0/items/aporee_19161_22247"
+   }
+  ]
+ },
+ "created": 1795468267,
+ "d1": "dn801707.us.archive.org",
+ "dir": "/0/items/aporee_19161_22247",
+ "files": [
+  {
+   "name": "FrankfurtMAKOfficewLobby.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "104.96",
+   "height": "0",
+   "width": "0",
+   "mtime": "1376388629",
+   "size": "3358765",
+   "md5": "66ce6df7a54013daa2fec367269898bc",
+   "crc32": "89063d23",
+   "sha1": "f45479779f751080b2159ea6b14b8c2516b89654",
+   "title": "Frankfurt, museum office / Sachsenhausen-Nord, Frankfurt am Main, Deutschland",
+   "artist": "Frank Schulte",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown"
+  },
+  {
+   "name": "FrankfurtMAKOfficewLobby.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "FrankfurtMAKOfficewLobby.mp3",
+   "mtime": "1376388659",
+   "size": "1080565",
+   "md5": "b236127445286f8a51d10b45c4472337",
+   "crc32": "e1b34995",
+   "sha1": "aca881f65c060f50e7de0469fea4e7d700bdcc5a",
+   "length": "104.83",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "FrankfurtMAKOfficewLobby.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "FrankfurtMAKOfficewLobby.mp3",
+   "mtime": "1415611503",
+   "size": "5627",
+   "md5": "334a86ce4887bd5d7ae68386570d758f",
+   "crc32": "cb2d5396",
+   "sha1": "f180751f381a196569dc2c95a9e8731a95e18968"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711874071",
+   "size": "2064",
+   "md5": "d34eb3105449702441c2a4157faaa99b",
+   "crc32": "ccc313f5",
+   "sha1": "401903b4f88cc5f11104dfbef738220e78efcded",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_19161_22247_archive.torrent",
+   "source": "metadata",
+   "btih": "aff3ed4dbc445fd2d5ae8375c44f3125517941d1",
+   "mtime": "1711874071",
+   "size": "2409",
+   "md5": "6d1164f9d3b08bec8a8a48e11cd9f4e3",
+   "crc32": "07a55043",
+   "sha1": "22114b52af633f5078a36f7df39831cf2bb76997",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_19161_22247_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "9d12233dee4ecc1a5031cce1abf7eb2a",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_19161_22247_meta.sqlite",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1376388644",
+   "size": "11264",
+   "md5": "4b59d4e8025a419f98174ab42e0da68b",
+   "crc32": "4ba24ddb",
+   "sha1": "82a607bd6314ad8adf444d53b5b8d95f45eb928e"
+  },
+  {
+   "name": "aporee_19161_22247_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1739049850",
+   "size": "1792",
+   "md5": "9c7734df1a8acf2ccf8e4e03793b34c0",
+   "crc32": "a263f569",
+   "sha1": "e5136a549a150f889ca6b13096716a6fdf0a2d16"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1739049851,
+ "item_size": 4462486,
+ "metadata": {
+  "identifier": "aporee_19161_22247",
+  "altitude": "105",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=50.106032284297; longitude=8.6815602332354; elevation=105; name=Schaumainkai 15-17, 60594 Frankfurt, Germany; date=2013-07-26 13:00:00 Europe/Berlin;",
+  "creator": "Frank Schulte",
+  "date": "2013-07-26 13:00:00",
+  "description": "At the office of the museum. The silence of the working space with door sounds, distant phone signals, foot steps and conversations.<br /><br />soundmap d - social ambiences and topographic field recordings",
+  "latitude": "50.106032284297",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "8.6815602332354",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=19161\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Berlin",
+  "title": "Sachsenhausen-Nord, Frankfurt am Main, Deutschland - Frankfurt, museum office",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-08-13 10:10:30",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-08-13 10:10:30",
+  "boxid": "OL100020209",
+  "backup_location": "ia905704_32"
+ },
+ "server": "dn801707.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801707": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5616901641"
+    },
+    "sys_last_changed": "2026-09-08 16:01:30.113833"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 665425749,
+ "workable_servers": [
+  "dn801707.us.archive.org"
+ ]
+}

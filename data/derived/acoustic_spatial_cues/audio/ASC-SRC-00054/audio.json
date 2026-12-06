@@ -1,0 +1,67 @@
+{
+ "item_id": "ASC-SRC-00054",
+ "title": "South West coast path, Dorset, UK - Squeaky ash twig and gale-force wind",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00054/Squeakytwig.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Water",
+   "mean_score": 0.3001
+  },
+  {
+   "label": "Stream",
+   "mean_score": 0.1908
+  },
+  {
+   "label": "Ocean",
+   "mean_score": 0.1802
+  },
+  {
+   "label": "Waves, surf",
+   "mean_score": 0.1726
+  },
+  {
+   "label": "Waterfall",
+   "mean_score": 0.1215
+  },
+  {
+   "label": "Vehicle",
+   "mean_score": 0.0655
+  },
+  {
+   "label": "Boat, Water vehicle",
+   "mean_score": 0.0511
+  },
+  {
+   "label": "Rain",
+   "mean_score": 0.0491
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.08426,
+  "rms_p95": 0.17379,
+  "onsets_per_s": 1.283,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "surface_friction",
+ "tag_check": {
+  "expected_labels": [
+   "Squeak",
+   "Creak",
+   "Scrape",
+   "Rub",
+   "Sanding"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

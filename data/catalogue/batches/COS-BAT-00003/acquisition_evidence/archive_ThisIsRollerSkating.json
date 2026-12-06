@@ -1,0 +1,488 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711204.ca.archive.org",
+    "dir": "/0/items/ThisIsRollerSkating"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711204.ca.archive.org",
+    "dir": "/0/items/ThisIsRollerSkating"
+   }
+  ]
+ },
+ "created": 1795467959,
+ "d1": "dn601203.us.archive.org",
+ "dir": "/0/items/ThisIsRollerSkating",
+ "files": [
+  {
+   "name": "ThisIsRollerSkating.gif",
+   "source": "derivative",
+   "format": "Animated GIF",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737404",
+   "size": "327366",
+   "md5": "96c93001c811d4448e311318e7262be0",
+   "crc32": "bd69ad22",
+   "sha1": "fb2cb26f367372119c9953fc83e4a5354fe42be9"
+  },
+  {
+   "name": "ThisIsRollerSkating.m4v",
+   "source": "original",
+   "format": "MPEG4",
+   "length": "884.62",
+   "height": "480",
+   "width": "640",
+   "mtime": "1360445616",
+   "size": "461566594",
+   "md5": "43c380663b8c8f2850744b85d00e6715",
+   "crc32": "07a820b2",
+   "sha1": "33893c418ccc31870fe08aa464cbff2138d80d53"
+  },
+  {
+   "name": "ThisIsRollerSkating.mp4",
+   "source": "derivative",
+   "format": "h.264",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361738244",
+   "size": "91524191",
+   "md5": "e74283a4a950f4b99043b8a15bd0fffb",
+   "crc32": "ae1275b3",
+   "sha1": "5f90862d1173e163688c4a733e379dfa33b5e37b",
+   "length": "884.63",
+   "height": "480",
+   "width": "640"
+  },
+  {
+   "name": "ThisIsRollerSkating.ogv",
+   "source": "derivative",
+   "format": "Ogg Video",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361739183",
+   "size": "65798262",
+   "md5": "2f1c2d3d93e029bfeb844ea09ab69192",
+   "crc32": "45d36086",
+   "sha1": "071cf6575f7c26b182e111e0ededcbf85aa9fdb3",
+   "length": "884.62",
+   "height": "300",
+   "width": "400"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000001.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737407",
+   "size": "1117",
+   "md5": "8e5c92d4d2933d87b439bdb7961bc751",
+   "crc32": "8c2727d6",
+   "sha1": "aec01ff93b79f81ff3edd1bfccc1acd5f2e7e996"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000045.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737411",
+   "size": "4404",
+   "md5": "cd9a311e4e4d9a23541cfdbfe2e6c085",
+   "crc32": "d3bace70",
+   "sha1": "eff46f81fc54588c6e7e2d6234bd0f62cc4d1bc2"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000075.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737415",
+   "size": "4512",
+   "md5": "7cdfe3322b196055a9ab16a355cc772e",
+   "crc32": "dae47ac9",
+   "sha1": "69b8241d1b73587b69d780dd245752f9812cdbd0"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000105.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737419",
+   "size": "4596",
+   "md5": "850ecee533130a96b11bb134bcc9839e",
+   "crc32": "0b77cf86",
+   "sha1": "dce8f7963ae976dfe582841ec9bd07b2e29457dd"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000135.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737423",
+   "size": "4372",
+   "md5": "804d61dbe542444a662ae9308f478ac4",
+   "crc32": "8d489cee",
+   "sha1": "2ad78a526085d923531eacad4f8b87c2c8332055"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000165.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737427",
+   "size": "2443",
+   "md5": "1cfc4d1f86b233d7f44dbca7efca3314",
+   "crc32": "4fe85c41",
+   "sha1": "b1bb004943b222c001f743ef9bd2691928bcb040"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000195.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737431",
+   "size": "7091",
+   "md5": "c7d0fb4c3cb3837cb7e95d08ffb24aba",
+   "crc32": "4ef9a9ca",
+   "sha1": "0862bf664e151c425f0511efee7796e02428ed49"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000225.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737435",
+   "size": "6002",
+   "md5": "841527362294faff6c2a48b72e6b9973",
+   "crc32": "e377487d",
+   "sha1": "fcc7bd41b7c12d1d718d47fffcd3ec41fd5f7021"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000255.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737440",
+   "size": "5801",
+   "md5": "fa02bbc4a8e0923f77a7af47da524942",
+   "crc32": "70ac6c06",
+   "sha1": "3c1f14d932341b09905e7437b1f4e76810c38be8"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000285.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737444",
+   "size": "5404",
+   "md5": "91dcbaa4f2035ceb6065c33d8ebc3350",
+   "crc32": "a1967a8b",
+   "sha1": "6226565bf0172fd2e1b4eb6865a845f52aa5c16b"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000315.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737448",
+   "size": "3761",
+   "md5": "6e843ba6aefe8c107db83a78d0265fc1",
+   "crc32": "9e13db4a",
+   "sha1": "fb3a098ce0c5f7ea0db3cbe675ba60066b67cbcd"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000345.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737452",
+   "size": "5175",
+   "md5": "b05eee4f8258efd63e447cdeac8c1429",
+   "crc32": "fde889fe",
+   "sha1": "b5fafe7b57e16257a44062e5536e7aa2c2d51284"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000375.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737456",
+   "size": "4342",
+   "md5": "3f415052fbe9efa8c62f39d3701ad282",
+   "crc32": "a7341d1e",
+   "sha1": "3c4167171adbc854fe9353e23cc87fc180f9b484"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000405.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737461",
+   "size": "4149",
+   "md5": "9333af6a6fb3e909a685149c338fbae8",
+   "crc32": "58183179",
+   "sha1": "aa639d4a1486b74b34d854b4ae007f79ccc99281"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000435.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737466",
+   "size": "4512",
+   "md5": "fad810fdc6f56b714fc63243583e4524",
+   "crc32": "69ee8132",
+   "sha1": "ed55c648179385f1a94f68597772eaa7ee02316d"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000465.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737470",
+   "size": "4761",
+   "md5": "0421c9d758bc991d5f9fd6794ea8dbf2",
+   "crc32": "d70dcbb0",
+   "sha1": "725cd7cf0e2ddd717fef3ba524c8d53ff241b7c2"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000495.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737474",
+   "size": "4909",
+   "md5": "543e25d281491d042b21b13642537165",
+   "crc32": "1f2649d1",
+   "sha1": "91644685708613eecacdecc264c9d532a85d0e5e"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000525.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737478",
+   "size": "4971",
+   "md5": "45e19fc37fbe2c8ac26bd1971c1c2f77",
+   "crc32": "d457f940",
+   "sha1": "7b3a45a207f4ade297cd1155a99a8b08521da1cf"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000555.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737482",
+   "size": "6086",
+   "md5": "3c3527cc6e455f0ba8dd7b86ee1ed689",
+   "crc32": "a47056fc",
+   "sha1": "586cdacf748ae3fafb31a690fcb1b0faa6e8d632"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000585.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737487",
+   "size": "5093",
+   "md5": "74d3d7a353509f7102a41cf8cbaff7ab",
+   "crc32": "800d8d6b",
+   "sha1": "985041477a1aecdf914910ba086524cbe716c958"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000615.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737491",
+   "size": "5944",
+   "md5": "26cb28f67a3d0ad5894095020f53de1f",
+   "crc32": "bb170d24",
+   "sha1": "9fba989e1cc260a62e94326cf195621ba19d11f2"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000645.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737495",
+   "size": "2850",
+   "md5": "3f56c6482ef69a2cd732c8515cef7504",
+   "crc32": "8906469c",
+   "sha1": "dcfb2b5a3fec5da190587d60fae297f623261323"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000675.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737500",
+   "size": "3498",
+   "md5": "04ffab5e284679665b8ca68d98ff1b5c",
+   "crc32": "a3f26b0a",
+   "sha1": "a87f52ce172f9e22489e197845d0b23591e2e5d0"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000705.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737504",
+   "size": "3678",
+   "md5": "999ed1e4f7da1da014e9310641e1e452",
+   "crc32": "b7dff4f1",
+   "sha1": "87652c642525e251b3039826a1390737d75b6c63"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000735.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737508",
+   "size": "5617",
+   "md5": "6f9e973cb68cb54dcd8ea8262ab890d2",
+   "crc32": "dd691b7b",
+   "sha1": "0618af63d441cf765a189145b039044b23b66c77"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000765.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737512",
+   "size": "5290",
+   "md5": "a2bd30792a4e3ee1e40a2f6a6bf191b6",
+   "crc32": "66e83aab",
+   "sha1": "f9e39aafedb269a78b655344b77d8e4fe437aa05"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000795.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737516",
+   "size": "5368",
+   "md5": "58d31d1beebec7dea849adf5747010fa",
+   "crc32": "f4f1a140",
+   "sha1": "37278a29133446503522f4e33f7f65a82e2b718f"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000825.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737520",
+   "size": "5349",
+   "md5": "f1fa4cf7484628384cb2bcc596584688",
+   "crc32": "35f1ff77",
+   "sha1": "3d8ae1a14fcde18484473c90fe20527d7dd759cc"
+  },
+  {
+   "name": "ThisIsRollerSkating.thumbs/ThisIsRollerSkating_000855.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "ThisIsRollerSkating.m4v",
+   "mtime": "1361737524",
+   "size": "5558",
+   "md5": "7fcfd3390a000359fafeb64cd1ac4511",
+   "crc32": "45f0403c",
+   "sha1": "949f42ef77e8532d8e49b62fec0b6fc7f8c1a1e9"
+  },
+  {
+   "name": "ThisIsRollerSkating_archive.torrent",
+   "source": "metadata",
+   "btih": "d56e7a0e7e9d021694b89023e2c6a8d999e000c2",
+   "mtime": "1711259184",
+   "size": "25866",
+   "md5": "53f17833c140fb43a8459d5b9c121103",
+   "crc32": "6ea2a86d",
+   "sha1": "473f5a0d4d8e82e84ab0cf6fcd8ae228a7e0267b",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "ThisIsRollerSkating_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "98d98962188a05ab638363cf103806c9",
+   "summation": "md5"
+  },
+  {
+   "name": "ThisIsRollerSkating_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1473476328",
+   "size": "743",
+   "md5": "b3d2e2660194e6b0bfe82ce5bc2218cc",
+   "crc32": "03ae1692",
+   "sha1": "a175935033ca8a69e151a24a2d697c46f15d9d5f"
+  },
+  {
+   "name": "ThisIsRollerSkating_reviews.xml",
+   "source": "original",
+   "mtime": "1459047995",
+   "size": "703",
+   "md5": "89c9ddfd409db3f9f2f43e6014e64832",
+   "crc32": "fb436064",
+   "sha1": "ffd787e2fb6eddab1e6b9833a46ae55f41dcfef6",
+   "format": "Metadata"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711259175",
+   "size": "5563",
+   "md5": "d2673f0f0a80f7b3c4da577bb6db17da",
+   "crc32": "3cceafa8",
+   "sha1": "239315aec308aa0ac102d22800d4df9685c74f1c",
+   "format": "Item Tile"
+  }
+ ],
+ "files_count": 38,
+ "item_last_updated": 1711259185,
+ "item_size": 619385941,
+ "metadata": {
+  "identifier": "ThisIsRollerSkating",
+  "uploader": "skip@avgeeks.com",
+  "addeddate": "2013-02-24 20:18:46",
+  "title": "This Is Roller Skating",
+  "creator": "Roller Skating Foundation of America",
+  "mediatype": "movies",
+  "collection": [
+   "avgeeks",
+   "ephemera"
+  ],
+  "description": "Chicago Roller Skate Co, Pepsi-Cola Co.\tA promotional film extolling the virtues of roller skating.",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "sound": "sound",
+  "color": "color",
+  "publicdate": "2013-02-24 20:53:10",
+  "backup_location": "ia905607_18"
+ },
+ "reviews": [
+  {
+   "reviewbody": "Lovely movie about roller skating ehich can't stress enough what a CLEAN and WHOLESOME sport this is! Why even grandpa and grandpa do it! Great footage of old style roller rinks. Hella busy there! This was all lovely until the word \"Boogie\" was added.",
+   "reviewtitle": "HEY WHAT'S LINDA BLAIR DOING HERE?",
+   "reviewer": "Spuzz",
+   "reviewdate": "2016-03-27 03:06:30",
+   "createdate": "2016-03-27 03:06:30",
+   "stars": "4"
+  }
+ ],
+ "server": "dn601203.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601203": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5461079953"
+    },
+    "sys_last_changed": "2026-06-23 11:26:18.790458"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1470452012,
+ "workable_servers": [
+  "dn601203.us.archive.org"
+ ]
+}

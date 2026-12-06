@@ -1,0 +1,67 @@
+{
+ "item_id": "ASC-SRC-00049",
+ "title": "two trees, piramida - trees creak, may winds, walk around",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00049/maj42014skripDrevesaPiramida1648.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Animal",
+   "mean_score": 0.1605
+  },
+  {
+   "label": "Wind",
+   "mean_score": 0.0772
+  },
+  {
+   "label": "Outside, rural or natural",
+   "mean_score": 0.0687
+  },
+  {
+   "label": "Rustling leaves",
+   "mean_score": 0.0659
+  },
+  {
+   "label": "Rustle",
+   "mean_score": 0.054
+  },
+  {
+   "label": "Wild animals",
+   "mean_score": 0.0517
+  },
+  {
+   "label": "Livestock, farm animals, working animals",
+   "mean_score": 0.0483
+  },
+  {
+   "label": "Domestic animals, pets",
+   "mean_score": 0.0417
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.01964,
+  "rms_p95": 0.04948,
+  "onsets_per_s": 2.317,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "surface_friction",
+ "tag_check": {
+  "expected_labels": [
+   "Squeak",
+   "Creak",
+   "Scrape",
+   "Rub",
+   "Sanding"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710201.ca.archive.org",
+    "dir": "/0/items/aporee_50125_57184"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710201.ca.archive.org",
+    "dir": "/0/items/aporee_50125_57184"
+   }
+  ]
+ },
+ "created": 1795463419,
+ "d1": "dn801705.us.archive.org",
+ "dir": "/0/items/aporee_50125_57184",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1594203321",
+   "size": "3539",
+   "md5": "8aa24322d5f3d64c3d5ac5754ff36e32",
+   "crc32": "057281c1",
+   "sha1": "2e7a5d39e2cbdac219322656a999332e18e96716",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_50125_57184_archive.torrent",
+   "source": "metadata",
+   "btih": "95b4bf67893b27942dba5bedb968036bcc7e79bd",
+   "mtime": "1594203327",
+   "size": "3623",
+   "md5": "1632b72ef9d2f11e7321d0fb3684d94b",
+   "crc32": "c7e81fe1",
+   "sha1": "b68230cd7fc01ec86c9c77862bbd1a6693bb80da",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_50125_57184_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "78354f98c638e16a69c041f6818eb978",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_50125_57184_meta.sqlite",
+   "source": "original",
+   "mtime": "1594203173",
+   "size": "12288",
+   "md5": "28987f99718365af7945613cb98f52b5",
+   "crc32": "49ed09c5",
+   "sha1": "cd875591661e7b1437575cd359ec59202bdafbdb",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_50125_57184_meta.xml",
+   "source": "original",
+   "mtime": "1789026214",
+   "size": "2048",
+   "md5": "f7b4baafe0ccf64448d0ebc94686b775",
+   "crc32": "8d45451d",
+   "sha1": "e4582d0487f7a191d7aa6b539d3a92bd6ef32741",
+   "format": "Metadata"
+  },
+  {
+   "name": "blkcapwindcreakytreecrowshedit.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "blkcapwindcreakytreecrowshedit.mp3",
+   "mtime": "1594203308",
+   "size": "276544",
+   "md5": "f32a2fe44eba3b56a3c6a79fe63aa786",
+   "crc32": "17751a9c",
+   "sha1": "b9698a0eba883de96894e86d93b1f304483ed410"
+  },
+  {
+   "name": "blkcapwindcreakytreecrowshedit.mp3",
+   "source": "original",
+   "mtime": "1594202977",
+   "size": "30591744",
+   "md5": "3b5fd1c3184de83ace317cc360a9fbc4",
+   "crc32": "cf3f19be",
+   "sha1": "b9a5ce6f5691700509b2749339809a62848cd3fd",
+   "format": "VBR MP3",
+   "length": "764.69",
+   "height": "0",
+   "width": "0",
+   "title": "Ancient wetland wood in a gale; inside and outside a creaky tree / Fen Covert IP19 9NF, UK",
+   "creator": "Peter Cusack",
+   "album": "radio aporee",
+   "track": "1/1",
+   "artist": "Peter Cusack",
+   "genre": "ambient phonography"
+  },
+  {
+   "name": "blkcapwindcreakytreecrowshedit.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "blkcapwindcreakytreecrowshedit.mp3",
+   "mtime": "1594203275",
+   "size": "34363",
+   "md5": "5628fb31544aaf9f9e209cd12944f0b8",
+   "crc32": "14a1cd95",
+   "sha1": "29e9bd7c79cc7f90ecd6e96b478afae4aa5dd692"
+  },
+  {
+   "name": "blkcapwindcreakytreecrowshedit_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "blkcapwindcreakytreecrowshedit.mp3",
+   "mtime": "1594203287",
+   "size": "251142",
+   "md5": "8ab3ea5444b0749016b22262920b44f1",
+   "crc32": "b85bcec8",
+   "sha1": "2c685d3ace01688ab958c8691f4b9767ec6d41d5"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1789026214,
+ "item_size": 31175291,
+ "metadata": {
+  "identifier": "aporee_50125_57184",
+  "altitude": "10",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=52.297646875664; longitude=1.5983554511631; elevation=10; name=East Suffolk, Suffolk, East of England, England, United Kingdom; date=2020-07-05 16:42:00 Europe/London;",
+  "creator": "Peter Cusack",
+  "date": "2020-07-05 16:42:00",
+  "description": "A snippet from several days of gales. Fen covert is a very atmospheric old wetland wood, left untouched for decades. The birches and alders have fallen, slanted, grown and died into fantastic mossy shapes and sculptures. A dead tree, cracked but still upright leans on another. They move together in the wind. The creak is faintly audible to the ear amongst the hiss and swell of leaves and branches, but very loud and close to the contact mic placed in the trunk. This track is a mix of the outer and inner sounds in sync.",
+  "latitude": "52.297646875664",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "1.5983554511631",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=50125\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/London",
+  "title": "Fen Covert IP19 9NF, UK - Ancient wetland wood in a gale; inside and outside a creaky tree",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2020-07-08 10:12:06",
+  "addeddate": "2020-07-08 10:12:06"
+ },
+ "server": "dn801705.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801705": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5621774971"
+    },
+    "sys_last_changed": "2026-09-10 07:43:38.193889"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1736820562,
+ "workable_servers": [
+  "dn801705.us.archive.org"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 15804,
+  "title": "Perspective Picture of a Kabuki Theater (Uki-e Kabuki shibai no zu)",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBwAFAPUAAKV9XKl7W5R9YLKBXZaAY56Mb5uOcZ6NcauHZrODYbWEYbSEYrqLZ7OLaK6TcqiWdbyWdLqad7ibebuaecuQaMyXb8+Wbs6ZctCed8Sjf8+ie9ilfNumftynfrqjgMqtiN+pgNWxjeCqgQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAHAAUAAAYhwBBHBOpsPhqKBXOpZCCJgGLBkEwGAAGhEXEgCgfDwxMEADs=",
+   "width": 3000,
+   "height": 2049,
+   "alt_text": "A work made of color woodblock print; oban."
+  },
+  "date_display": "c. 1776",
+  "artist_display": "Utagawa Toyoharu\nJapanese, 1735-1814",
+  "is_public_domain": true,
+  "image_id": "22e03cc0-d3cb-26e5-c024-167f8e22c55f"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

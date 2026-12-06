@@ -1,0 +1,30 @@
+{
+  "id": "goal",
+  "name": "Goal-Oriented Explorer",
+  "color": "#5fb3ff",
+  "status": "EXPERIMENTAL behavioural model (project-defined parameters, not a validated psychological profile)",
+  "summary": "Approaches relevant fragments, selects and completes one particular interaction, then redirects. Direct trajectories, little exploration; interest decays quickly and a more interesting fragment or a strong directional stimulus can interrupt it.",
+  "parameters": {
+    "goal_orientation": 0.85,
+    "curiosity": 0.35,
+    "novelty_sensitivity": 0.85,
+    "interest_decay": 0.55,
+    "interaction_duration_s": [2.0, 4.5],
+    "repetition": 0.05,
+    "sensory_responsiveness": 0.9,
+    "secondary_affordance": 0.05,
+    "revisit_probability": 0.05,
+    "interruption_tendency": 0.55,
+    "interactions_per_visit": [1, 1],
+    "level_variation": 0.15
+  },
+  "locomotion": {
+    "speed_mps": 1.25,
+    "turn_cost": 0.5,
+    "noise": 0.05,
+    "path_directness": 0.9,
+    "choreography_mix": 0.45,
+    "stimulus_bias": 0.55
+  },
+  "body": "simulated articulation (procedural skeleton driven by the interaction and the assumed body)"
+}

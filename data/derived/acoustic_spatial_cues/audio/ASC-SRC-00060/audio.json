@@ -1,0 +1,70 @@
+{
+ "item_id": "ASC-SRC-00060",
+ "title": "Rooms [01-08]",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00060/Catenation - Rooms 01-08 - 01 Room 01.mp3",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Walk, footsteps",
+   "mean_score": 0.4003
+  },
+  {
+   "label": "Crumpling, crinkling",
+   "mean_score": 0.193
+  },
+  {
+   "label": "Inside, small room",
+   "mean_score": 0.1325
+  },
+  {
+   "label": "Tearing",
+   "mean_score": 0.0713
+  },
+  {
+   "label": "Crackle",
+   "mean_score": 0.0631
+  },
+  {
+   "label": "Outside, rural or natural",
+   "mean_score": 0.0531
+  },
+  {
+   "label": "Fire",
+   "mean_score": 0.0519
+  },
+  {
+   "label": "Crunch",
+   "mean_score": 0.0456
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.00382,
+  "rms_p95": 0.01087,
+  "onsets_per_s": 2.75,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "material_impact",
+ "tag_check": {
+  "expected_labels": [
+   "Knock",
+   "Tap",
+   "Wood",
+   "Glass",
+   "Clang",
+   "Thump, thud",
+   "Clatter",
+   "Chink, clink"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

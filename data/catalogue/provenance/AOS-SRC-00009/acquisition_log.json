@@ -1,0 +1,15 @@
+{
+  "item_id": "AOS-SRC-00009",
+  "cand_id": "AOS-BAT-00002-C014",
+  "tool": "acquire_images.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "decision_file_sha256": "1062b0d9c8021fbd9ab3deff799b5134f930014ea9232e5bd4a13872b5b3d95e",
+  "designer_decision": "select",
+  "licence_recheck": "share_license_status=CC0, image present",
+  "media_url": "https://openaccess-cdn.clevelandart.org/1948.205/1948.205_print.jpg",
+  "bytes": 3494936,
+  "sha256": "fdc9d86459f6659dcd122107d566fa68ad7c277889b22c8678c1bdf2a1a21fcc",
+  "width_px": 2734,
+  "height_px": 3400
+}

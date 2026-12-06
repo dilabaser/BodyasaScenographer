@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 86235,
+  "title": "The theater manager Shinozuka Uraemon reading the program for the Miayako Theater",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAAIxgTpJqVJBsWJZ2W5x+YZ2BZaKLZKGIZqKIZqyYfbalc7ioiL2tiL2vkMCzjcOzj8W0kcO2lsa7n8zFpQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAEAAUAAAUR4AM1TCQlhTMtBkIcigAEQwgAOw==",
+   "width": 2216,
+   "height": 3000,
+   "alt_text": "A work made of color woodblock print; oban."
+  },
+  "date_display": "1794",
+  "artist_display": "Toshusai Sharaku 東洲斎 写楽 \nJapanese, active 1794-95",
+  "is_public_domain": true,
+  "image_id": "91e0f1cb-6fc8-e4fd-74fa-e8b1798ae876"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

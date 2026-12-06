@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00009",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by-sa/3.0/",
+  "media_url": "https://archive.org/download/aporee_5862_7347/neoscenes1130399gate.ogg",
+  "bytes": 2533669,
+  "sha256": "07d2d5360261bd2e68537de60886b6360b88a2712aacceb11047fc4e4495b705",
+  "provider_derivative": true,
+  "relevance_class": "doors_partitions",
+  "query": "doors_partitions"
+}

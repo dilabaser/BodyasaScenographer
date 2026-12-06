@@ -1,0 +1,166 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710005.ca.archive.org",
+    "dir": "/0/items/aporee_33334_38340"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710005.ca.archive.org",
+    "dir": "/0/items/aporee_33334_38340"
+   }
+  ]
+ },
+ "created": 1795468539,
+ "d1": "dn601302.us.archive.org",
+ "dir": "/0/items/aporee_33334_38340",
+ "files": [
+  {
+   "name": "LS114196.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "LS114196.mp3",
+   "mtime": "1473070461",
+   "size": "466160",
+   "md5": "e8b8250a19474d29862203fca9b6f5f3",
+   "crc32": "c36247e0",
+   "sha1": "e87b4e1572e1a9c4339957257343ab3433d21a30"
+  },
+  {
+   "name": "LS114196.mp3",
+   "source": "original",
+   "mtime": "1473070292",
+   "size": "77681664",
+   "md5": "8aee1c3b1f7dfd028cffe5677ecb462d",
+   "crc32": "ca653d33",
+   "sha1": "d906c18148905e680671acbc2947c6aa3aebd3e0",
+   "format": "VBR MP3",
+   "length": "1941.91",
+   "height": "0",
+   "width": "0",
+   "title": "British M'cycle GP '16 / Lillingstone Dayrell with Luffield Abbey, UK",
+   "artist": "david m",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:3c56c3e1-edd2-4993-ae29-53099fb187cc",
+   "external-identifier-match-date": "acoustid:2019-03-31T05:14:03Z"
+  },
+  {
+   "name": "LS114196.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "LS114196.mp3",
+   "mtime": "1473070388",
+   "size": "22126561",
+   "md5": "329e7e193c455f5f3d0b271166db18e0",
+   "crc32": "cdaac6e5",
+   "sha1": "e109c03ed50ea0ef44f506fe6f2f2d75cfe67e7c",
+   "length": "1941.89",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "LS114196.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "LS114196.mp3",
+   "mtime": "1473070428",
+   "size": "11716",
+   "md5": "5c614a5ef862ebc085e4f0378a3f5d7c",
+   "crc32": "03a3e399",
+   "sha1": "6dee97dcd184d4fd931587e07e998bb759801bba"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1660212644",
+   "size": "3722",
+   "md5": "48f8d549433c220292e9a12420eb3aff",
+   "crc32": "064d1349",
+   "sha1": "40ebb2f78ac37db1c863501335873ccee232c915",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_33334_38340_archive.torrent",
+   "source": "metadata",
+   "btih": "0694cfd48b67e8528a650b7557fb83dfcbe63aee",
+   "mtime": "1660212647",
+   "size": "6162",
+   "md5": "0f5c196513f3de2e1c8b3419d83815cd",
+   "crc32": "32f85642",
+   "sha1": "4e92d21888f6213a4255aac00c8ffeecc250e817",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_33334_38340_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "623a0985d11e7ddbae832a12bd9c51d0",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_33334_38340_meta.sqlite",
+   "source": "original",
+   "mtime": "1660212613",
+   "size": "11264",
+   "md5": "e78e01dc53539cd96caea8323f862caa",
+   "crc32": "6d6f0740",
+   "sha1": "be9bcb57806f6e1250db75bc517c7599854f7e64",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_33334_38340_meta.xml",
+   "source": "original",
+   "mtime": "1788956159",
+   "size": "1738",
+   "format": "Metadata",
+   "md5": "f19650af95cc0b0af596b3270aa9e583",
+   "crc32": "aa317771",
+   "sha1": "bda5e73d73bc9f0b6e15e08f3259005deb6c265e"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1788956159,
+ "item_size": 100308987,
+ "metadata": {
+  "identifier": "aporee_33334_38340",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=52.065560849547; longitude=-1.0209741443396; elevation=0; name=Silverstone Circuit, Towcester NN12, UK; date=2016-09-03 13:30:00 Europe/London;",
+  "creator": "david m",
+  "date": "2016-09-03 13:30:00",
+  "description": "moto grand prix free practice ... Vale ... Silverstone ... open lavalier mics clipped to clothes pegs fastened to sandwich box on collapsible chair ... umbrella keeping the rain off ... very wet ... associated sounds ... rain on umbrella ...",
+  "latitude": "52.065560849547",
+  "licenseurl": "https://creativecommons.org/licenses/by/3.0/",
+  "longitude": "-1.0209741443396",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"https://aporee.org/maps/?loc=33334&snd=38340\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"https://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/London",
+  "title": "Lillingstone Dayrell with Luffield Abbey, UK - british motorcycle grand prix 2016 ... moto grand prix ...",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2022-08-11 10:10:43",
+  "addeddate": "2022-08-11 10:10:43"
+ },
+ "server": "dn601302.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601302": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5619678255"
+    },
+    "sys_last_changed": "2026-09-09 12:16:03.890535"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1879271492,
+ "workable_servers": [
+  "dn601302.us.archive.org"
+ ]
+}

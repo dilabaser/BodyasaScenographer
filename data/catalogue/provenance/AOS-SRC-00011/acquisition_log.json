@@ -1,0 +1,15 @@
+{
+  "item_id": "AOS-SRC-00011",
+  "cand_id": "AOS-BAT-00002-C024",
+  "tool": "acquire_images.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "decision_file_sha256": "1062b0d9c8021fbd9ab3deff799b5134f930014ea9232e5bd4a13872b5b3d95e",
+  "designer_decision": "select",
+  "licence_recheck": "share_license_status=CC0, image present",
+  "media_url": "https://openaccess-cdn.clevelandart.org/1959.342/1959.342_print.jpg",
+  "bytes": 1390359,
+  "sha256": "dc96924c7a05ccde0dcbc158df1aa58a2893024052cf6ad3ae358e6c22e21ac2",
+  "width_px": 2769,
+  "height_px": 3400
+}

@@ -1,0 +1,99 @@
+{
+  "pageid": 93552,
+  "ns": 6,
+  "title": "File:Floor tom.ogg",
+  "index": 4,
+  "imagerepository": "local",
+  "imageinfo": [
+    {
+      "size": 39894,
+      "width": 0,
+      "height": 0,
+      "duration": 3.7805668934240364,
+      "thumburl": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+      "thumbwidth": 330,
+      "thumbheight": 330,
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Floor_tom.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Floor_tom.ogg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/93552",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2005-03-31 23:31:27",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Floor tom",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "GFDL|Files with no machine-readable source|License migration redundant|Floor toms|Self-published work|Assumed own work|Sounds of drums|Sounds of drum-kit instruments",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "<p>An audio sample of a floor tom being hit \n</p>\nCreated on March 31, 2005, by myself, Clngre.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "31 March 2005 (original upload date)",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:Clngre~commonswiki\" title=\"User:Clngre~commonswiki\">Clngre~commonswiki</a> assumed (based on copyright claims).",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 3.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 3.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-3.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "mime": "application/ogg",
+      "mediatype": "AUDIO"
+    }
+  ]
+}

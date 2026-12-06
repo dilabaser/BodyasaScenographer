@@ -1,0 +1,34 @@
+{
+  "systemNumber": "O1682147",
+  "accessionNumber": "S.13:1, 2-2022",
+  "objectType": "Set model",
+  "availableToBook": false,
+  "_currentLocation": {
+    "id": "THES402711",
+    "displayName": "in storage",
+    "type": "storage - not bookable",
+    "site": "VA",
+    "onDisplay": false,
+    "detail": {
+      "free": "",
+      "case": "",
+      "shelf": "",
+      "box": ""
+    }
+  },
+  "_primaryTitle": "set model",
+  "_primaryMaker": {
+    "name": "Christie, Bunny",
+    "association": "designer"
+  },
+  "_primaryImageId": "2022NG4314",
+  "_primaryDate": "2018",
+  "_primaryPlace": "",
+  "_warningTypes": [],
+  "_images": {
+    "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2022NG4314/full/!100,100/0/default.jpg",
+    "_iiif_image_base_url": "https://framemark.vam.ac.uk/collections/2022NG4314/",
+    "_iiif_presentation_url": null,
+    "imageResolution": "low"
+  }
+}

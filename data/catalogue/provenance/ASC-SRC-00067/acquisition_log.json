@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00067",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by-sa/3.0/",
+  "media_url": "https://archive.org/download/aporee_11012_13028/MorilleArtgraveyard.ogg",
+  "bytes": 2274683,
+  "sha256": "3831c3f4393fd76e3e36e358901b94deb114dd802b2933e4eaecec9926dd65c2",
+  "provider_derivative": true,
+  "relevance_class": "material_impact",
+  "query": "material_impact"
+}

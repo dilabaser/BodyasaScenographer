@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00039",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by/3.0/",
+  "media_url": "https://archive.org/download/aporee_31616_36322/soundmap201603247.ogg",
+  "bytes": 2426007,
+  "sha256": "b44a2f6c77284caab0c985a30612513a5d32269f72d001d7f4d43945ce165532",
+  "provider_derivative": true,
+  "relevance_class": "fabric",
+  "query": "fabric"
+}

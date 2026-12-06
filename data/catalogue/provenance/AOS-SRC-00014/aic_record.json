@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 45401,
+  "title": "A31: Tennessee Entrance Hall, 1835",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBQAFAPQAAFJENVNIOVdJO1VOPWhROU9PSVpbWFhfWWNaRWdhVGZmVWJnWXRtWHZuWEhZaU9kbFdncmxvY21wa355Znt8bYJ6XYF5XoJyYJCFbQAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9MC40NTQ1NDUALAAAAAAFAAUAAAUV4FJVTfEoEeRQx2RIDYIBySBcRBACADs=",
+   "width": 6408,
+   "height": 6183,
+   "alt_text": "Miniature room featuring walls decorated with a tropical landscape, a spiral staircase, a crystal chandelier, and two rugs."
+  },
+  "date_display": "c. 1940",
+  "artist_display": "Designed by Narcissa Niblack Thorne\nAmerican, 1882–1966",
+  "is_public_domain": true,
+  "image_id": "832e689a-9b1f-6edf-da22-a1374b5fb6dc"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

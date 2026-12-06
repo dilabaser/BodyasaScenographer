@@ -1,0 +1,14 @@
+{
+  "item_id": "COS-SRC-00007",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/publicdomain/",
+  "media_url": "https://archive.org/download/AmateurS1950/AmateurS1950_512kb.mp4",
+  "bytes": 5627708,
+  "sha256": "2f020d937173543732d94b98a071dfe0836783090f6fd90a097dd761066c47f9",
+  "provider_derivative": true,
+  "relevance_class": "everyday_movement",
+  "query": "everyday_movement"
+}

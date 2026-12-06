@@ -1,0 +1,13 @@
+# materials: cutout textures from SAM fragments
+newmtl FRG_001_EXAMPLE_DOOR_STAIR_TENT
+Kd 1 1 1
+map_Kd fragments/FRG-001.png
+
+newmtl FRG_002_EXAMPLE_DOOR_STAIR_TENT
+Kd 1 1 1
+map_Kd fragments/FRG-002.png
+
+newmtl FRG_003_EXAMPLE_DOOR_STAIR_TENT
+Kd 1 1 1
+map_Kd fragments/FRG-003.png
+

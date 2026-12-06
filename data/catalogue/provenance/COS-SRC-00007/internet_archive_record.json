@@ -1,0 +1,2027 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn790001.ca.archive.org",
+    "dir": "/0/items/AmateurS1950"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn790001.ca.archive.org",
+    "dir": "/0/items/AmateurS1950"
+   }
+  ]
+ },
+ "created": 1795464679,
+ "d1": "dn800309.us.archive.org",
+ "dir": "/0/items/AmateurS1950",
+ "files": [
+  {
+   "name": "AmateurS1950.asr.js",
+   "source": "original",
+   "format": "Unknown",
+   "mtime": "1472353136",
+   "size": "9275",
+   "md5": "e498cdcf034c26c67af4e007a20d129d",
+   "crc32": "639f9f94",
+   "sha1": "83239ec779b19a5ca61b22c3dca2ba15c5dd8b1e"
+  },
+  {
+   "name": "AmateurS1950.asr.srt",
+   "source": "original",
+   "format": "SubRip",
+   "mtime": "1472353136",
+   "size": "960",
+   "md5": "2c98fd680c8c5f78451ef95649d7e3fe",
+   "crc32": "85b6948a",
+   "sha1": "7ed4fc17f4374d85d7f913b46ce461406546d03e"
+  },
+  {
+   "name": "AmateurS1950.asr.vtt",
+   "source": "derivative",
+   "format": "Web Video Text Tracks",
+   "original": "AmateurS1950_intermediate_asr.json",
+   "mtime": "1691221564",
+   "size": "1118",
+   "md5": "4da9d6f06fa7980a7fff00267f7411d2",
+   "crc32": "0c5f5ded",
+   "sha1": "aa3e35f6c3af3d32be55d2b6572026c1dd396f68"
+  },
+  {
+   "name": "AmateurS1950.gif",
+   "source": "derivative",
+   "format": "Animated GIF",
+   "original": "AmateurS1950.mpeg",
+   "md5": "78f9d30235050f4263753eb2aa9b6e5f",
+   "mtime": "1227415922",
+   "size": "170620",
+   "crc32": "5de76f63",
+   "sha1": "166b6c9611b82d93ba637f9613f33d877c60a8da"
+  },
+  {
+   "name": "AmateurS1950.mp3",
+   "source": "derivative",
+   "bitrate": "64",
+   "length": "01:18",
+   "format": "MP3",
+   "original": "AmateurS1950.mpeg",
+   "mtime": "1472140632",
+   "size": "632320",
+   "md5": "621570f94afcb0fdc519bbe3e643f829",
+   "crc32": "75a5a33d",
+   "sha1": "44ba33dbaa4a0a0b47a523f847d624aa38d9e06f",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "AmateurS1950.mp4",
+   "source": "derivative",
+   "format": "h.264",
+   "original": "AmateurS1950.mpeg",
+   "mtime": "1472140827",
+   "size": "8168577",
+   "md5": "8e0e8e00837718a862e473305f15f9e7",
+   "crc32": "a6dcca14",
+   "sha1": "eab6a660ab916463f29b54f414eee988222ce0a4",
+   "length": "79.45",
+   "height": "480",
+   "width": "640"
+  },
+  {
+   "name": "AmateurS1950.mpeg",
+   "source": "original",
+   "format": "MPEG2",
+   "md5": "70be2a04d7119109493ffd15123ef2f2",
+   "mtime": "1046123967",
+   "size": "31573385",
+   "crc32": "4647eec2",
+   "sha1": "bd6c5b243d91893a01d7ff7d529256538afc51e0",
+   "length": "79.41",
+   "height": "480",
+   "width": "640"
+  },
+  {
+   "name": "AmateurS1950.ogv",
+   "source": "derivative",
+   "format": "Ogg Video",
+   "original": "AmateurS1950.mpeg",
+   "md5": "80a3fa37c37d8aecf4d581d009e0f26d",
+   "mtime": "1227416209",
+   "size": "5584019",
+   "crc32": "966813e5",
+   "sha1": "dcb8c0cc31c1d925792dc8bbfe07f177f4769793",
+   "length": "79.44",
+   "height": "304",
+   "width": "400"
+  },
+  {
+   "name": "AmateurS1950.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "AmateurS1950.mp3",
+   "mtime": "1472140881",
+   "size": "11701",
+   "md5": "65be62e581038ab56bf71fdbb0c9e36a",
+   "crc32": "f37558a0",
+   "sha1": "a023e1ceea69a74733a9d8c69ffe5f7d1a9e6bd9"
+  },
+  {
+   "name": "AmateurS1950.storj-store.log",
+   "source": "derivative",
+   "storj_toolchain": "rclone,uplink",
+   "storj_store_module_version": "1.0.0",
+   "rclone_version": "rclone v1.57.0\n- os/version: alpine 3.14.2 (64 bit)\n- os/kernel: 5.4.0-42-generic (x86_64)\n- os/type: linux\n- os/arch: amd64\n- go/version: go1.17.2\n- go/linking: static\n- go/tags: none",
+   "uplink_version": "Release build\nVersion: v1.44.1\nBuild timestamp: 29 Nov 21 15:31 UTC\nGit commit: 492d0276d6b4e5bfbcac98872cf5abfd5cab3d11",
+   "remote_path": "storj-native:archive.org/AmateurS1950",
+   "format": "Storj Upload Log",
+   "original": "AmateurS1950.storj-store.trigger",
+   "mtime": "1643011990",
+   "size": "0",
+   "md5": "d41d8cd98f00b204e9800998ecf8427e",
+   "crc32": "00000000",
+   "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+   "name": "AmateurS1950.storj-store.trigger",
+   "source": "original",
+   "mtime": "1643011807",
+   "size": "0",
+   "md5": "d41d8cd98f00b204e9800998ecf8427e",
+   "crc32": "00000000",
+   "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "format": "Storj Upload Trigger"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000001.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "7827e030c2f3fa885a75dcde7dadb7e1",
+   "mtime": "1227415902",
+   "size": "4615",
+   "crc32": "152c2dbd",
+   "sha1": "145da3a4be186d1012d3898c26ae02d1326b4f6c"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000005.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "90a177fc09b90e83873227f554cadd07",
+   "mtime": "1227415903",
+   "size": "5423",
+   "crc32": "53b6de98",
+   "sha1": "564ee48bb73364e98e5d097ed22f46fe9bbbb5a1"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000010.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "5de431e66928e3794b88c7a53569b29c",
+   "mtime": "1227415903",
+   "size": "5828",
+   "crc32": "536420e7",
+   "sha1": "83c58041c51bdabd6f3df3879a6f255c58bd94ce"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000015.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "7efa13078e2e43f82652584b748d7b39",
+   "mtime": "1227415904",
+   "size": "5950",
+   "crc32": "3575c98c",
+   "sha1": "c9cf5030a9777634622ddb5489f5e5560bdcbc6b"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000020.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "273df3a4057c6a95dd23e33658439bc3",
+   "mtime": "1227415904",
+   "size": "6699",
+   "crc32": "fa46853c",
+   "sha1": "77d8aa4aed872c21316fc8742292cd0c4b3613ff"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000025.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "4604d22f835d1fd196576f505618c965",
+   "mtime": "1227415905",
+   "size": "4869",
+   "crc32": "38f75ccb",
+   "sha1": "47f9ab6ec317d03322c3cdee0f6e0f66babb60b0"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000030.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "3e22d6a18890f315b588c1693e52c592",
+   "mtime": "1227415905",
+   "size": "4578",
+   "crc32": "5e45ed11",
+   "sha1": "fa53cd409a285632e28342cc5ce59c1d021b4923"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000035.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "2217da7fb307c2696082d7ab31f9daec",
+   "mtime": "1227415906",
+   "size": "4645",
+   "crc32": "702085cd",
+   "sha1": "ac79a2c121081cec6606ce2e7041bdf307069bea"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000040.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "0ab2e44f699066b08a3336bacba87beb",
+   "mtime": "1227415906",
+   "size": "4660",
+   "crc32": "374b8dc4",
+   "sha1": "e238188b82d7d1576982c70ff95f69a799feac30"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000045.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "2c03b4355bc2877c3ceb2abf779b5c90",
+   "mtime": "1227415906",
+   "size": "4013",
+   "crc32": "f658dc08",
+   "sha1": "d2a3c58f67729e3e39bc1e8d009cc1376b093e80"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000050.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "2db914c994867a97ae69de69922eac20",
+   "mtime": "1227415907",
+   "size": "3249",
+   "crc32": "1b78e28e",
+   "sha1": "7e2c4cc9e3705dd43ef52bcf02a4cfa026b9639f"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000055.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "0d5a9b4a15a22505e12d59a745ef8b80",
+   "mtime": "1227415907",
+   "size": "3634",
+   "crc32": "a5a4d6b1",
+   "sha1": "491257a86b330e807756e800b6842ca63919ac74"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000060.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "089a8e931eb892f822c7401f35e529d8",
+   "mtime": "1227415908",
+   "size": "4088",
+   "crc32": "87413fa2",
+   "sha1": "cfe0927558659a59b9da0a08956f190cac4baef4"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000065.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "e91eed937533a2ac8cafc75916e193ac",
+   "mtime": "1227415908",
+   "size": "3475",
+   "crc32": "8b4d6622",
+   "sha1": "94320b8c9b8007ef634b3511dc1ba78445db491e"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000070.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "a91cbc8034782ab5750c8cbf5f8dac04",
+   "mtime": "1227415909",
+   "size": "4179",
+   "crc32": "b5380d79",
+   "sha1": "2791cd070bed8c0790e690ca572348aa7f49f1d7"
+  },
+  {
+   "name": "AmateurS1950.thumbs/AmateurS1950_000075.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "AmateurS1950.mpeg",
+   "md5": "5b9c4b087ddde0342e0bea50c89433fd",
+   "mtime": "1227415909",
+   "size": "6567",
+   "crc32": "efa17f80",
+   "sha1": "8c8538ccd60bda70820a4a40638657781b78bdbe"
+  },
+  {
+   "name": "AmateurS1950_256kb.rm",
+   "source": "original",
+   "format": "256Kb Real Media",
+   "md5": "dbb63c8d58316e57a1f1f98f963bcd4c",
+   "mtime": "1046123947",
+   "size": "14168485",
+   "crc32": "9e1e0d04",
+   "sha1": "c793bb4bc816f0f2c5715ff434e5ffbd99275460",
+   "length": "79.87",
+   "height": "240",
+   "width": "320"
+  },
+  {
+   "name": "AmateurS1950_512kb.mp4",
+   "source": "derivative",
+   "format": "512Kb MPEG4",
+   "original": "AmateurS1950.mpeg",
+   "md5": "4f11a81d4b81b749d055385340d35b9a",
+   "mtime": "1227416132",
+   "size": "5627708",
+   "crc32": "59a9882c",
+   "sha1": "62f00b6baf3e2eddd70a5851f6634890cb09624e",
+   "length": "79.44",
+   "height": "240",
+   "width": "320"
+  },
+  {
+   "name": "AmateurS1950_64kb.rm",
+   "source": "original",
+   "format": "64Kb Real Media",
+   "md5": "32d48ac1963b99fb2672fd4dec017d3b",
+   "mtime": "1046123948",
+   "size": "5874621",
+   "crc32": "f39f29b7",
+   "sha1": "984c3a8c11416d1074a3f3d9a6c47439dac39c41",
+   "length": "81.26",
+   "height": "120",
+   "width": "160"
+  },
+  {
+   "name": "AmateurS1950_archive.torrent",
+   "source": "metadata",
+   "btih": "26d60e30a6f30c129b109c0b5f84871b6fe28fe2",
+   "mtime": "1691221791",
+   "size": "8176",
+   "md5": "8b143d5e2cef98e088b667c6756a3869",
+   "crc32": "a44d4983",
+   "sha1": "4d600848c36f5efc9983667c021bcdc444f39fa3",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "AmateurS1950_edit.mp4",
+   "source": "original",
+   "format": "HiRes MPEG4",
+   "md5": "817a5a1341605b929c72bcead3809037",
+   "mtime": "1057715309",
+   "size": "21179588",
+   "crc32": "37e3d085",
+   "sha1": "e1a1ed5196d5e082d1a1236cef1b39cc00c00eef",
+   "length": "79.37",
+   "height": "240",
+   "width": "320"
+  },
+  {
+   "name": "AmateurS1950_files.xml",
+   "source": "metadata",
+   "format": "Metadata",
+   "md5": "0358e993e8f624c6f1438f416ef76a33",
+   "summation": "md5"
+  },
+  {
+   "name": "AmateurS1950_intermediate_asr.json",
+   "source": "derivative",
+   "format": "Intermediate ASR JSON",
+   "original": "AmateurS1950_whisper_asr.json",
+   "mtime": "1691221273",
+   "size": "1409",
+   "md5": "46de8c33a867f6d62c6cdc21d92080ec",
+   "crc32": "ab617c11",
+   "sha1": "ce6c3f1a780589cc0de0aa049708e14ffab60256"
+  },
+  {
+   "name": "AmateurS1950_meta.sqlite",
+   "source": "original",
+   "mtime": "1643011817",
+   "size": "20480",
+   "md5": "4a90981042995893f0415bdae9d20d2f",
+   "crc32": "26687337",
+   "sha1": "63939031f9f24cf5c93bf48f589b1def679fad63",
+   "format": "Metadata"
+  },
+  {
+   "name": "AmateurS1950_meta.xml",
+   "source": "metadata",
+   "format": "Metadata",
+   "mtime": "1691221664",
+   "size": "1613",
+   "md5": "f9bf02a351109f936f1045d856dee92d",
+   "crc32": "9c2bfe3c",
+   "sha1": "b1539ab95ae110382802cc2ebc82ac788bd2e168"
+  },
+  {
+   "name": "AmateurS1950_reviews.xml",
+   "source": "metadata",
+   "format": "Metadata",
+   "md5": "819d805cf6a78a699139d097bb36dc9e",
+   "mtime": "1135750004",
+   "size": "1381",
+   "crc32": "28f17f6d",
+   "sha1": "cf6d4e691f5c2f27e574e9a8e4c21adfb8903687"
+  },
+  {
+   "name": "AmateurS1950_whisper_asr.json",
+   "source": "derivative",
+   "whisper_asr_module_version": "20230731.02",
+   "whisper_version": "20230314",
+   "whisper_model_name": "small.en",
+   "whisper_model_hash": "sha256:f953ad0fd29cacd07d5a9eda5624af0f6bcf2258be67c92b79389873d91e0872",
+   "asr_detected_lang": "en",
+   "asr_detected_lang_conf": "0.99420630931854",
+   "asr_transcribed_lang": "en",
+   "format": "Whisper ASR JSON",
+   "original": "AmateurS1950.mp4",
+   "mtime": "1691221005",
+   "size": "17519",
+   "md5": "265a1d9464a61f5123a5be052ea5be1b",
+   "crc32": "d1cd4c1c",
+   "sha1": "3dad575e34a91b197e5f849caa70c08dc2e8b86d"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1643011852",
+   "size": "6590",
+   "md5": "d02185a40cf9cf04a02e06a85fd88908",
+   "crc32": "06fa4a16",
+   "sha1": "0da2e88f5b7f2cc0f6d1810355c8036e560bc16c",
+   "format": "Item Tile",
+   "rotation": "0"
+  }
+ ],
+ "files_count": 39,
+ "intermediate_asr": {
+  "language": "en",
+  "segments": [
+   {
+    "text": " Come on kids, let's go.",
+    "start": 4.72,
+    "stop": 6.46,
+    "id": 0
+   },
+   {
+    "text": " And the national roller skating championships get underway in the",
+    "start": 6.78,
+    "stop": 9.58,
+    "id": 1
+   },
+   {
+    "text": " Oakland, California auditorium.",
+    "start": 9.58,
+    "stop": 11.34,
+    "id": 2
+   },
+   {
+    "text": " Picking up the coveted trophy is Queen Marjorie Chicancione, a 17-year-old blonde",
+    "start": 11.82,
+    "stop": 16.02,
+    "id": 3
+   },
+   {
+    "text": " from Long Island who gets a large round of applause from a thousand youngsters,",
+    "start": 16.02,
+    "stop": 19.92,
+    "id": 4
+   },
+   {
+    "text": " amateurs all on hand for the big show.",
+    "start": 20.24,
+    "stop": 22.38,
+    "id": 5
+   },
+   {
+    "text": " Roller skating, one of America's popular youthful pastimes, is a real art as",
+    "start": 25.9,
+    "stop": 30.58,
+    "id": 6
+   },
+   {
+    "text": " demonstrated by the competitors in the various classes.",
+    "start": 30.58,
+    "stop": 33.14,
+    "id": 7
+   },
+   {
+    "text": " The biggest little trooper of all wins the hearts",
+    "start": 34.04,
+    "stop": 44.64,
+    "id": 8
+   },
+   {
+    "text": " of the thousands watching the tournament.",
+    "start": 44.64,
+    "stop": 46.34,
+    "id": 9
+   },
+   {
+    "text": " She's cute, she's talented, and what a smile.",
+    "start": 46.46,
+    "stop": 50.5,
+    "id": 10
+   },
+   {
+    "text": " Last year's champions in the intermediate pairs twirl and dance their way through",
+    "start": 54.74,
+    "stop": 61.38,
+    "id": 11
+   },
+   {
+    "text": " an",
+    "start": 61.38,
+    "stop": 76.32,
+    "id": 12
+   }
+  ]
+ },
+ "item_last_updated": 1691221794,
+ "item_size": 93136017,
+ "metadata": {
+  "mediatype": "movies",
+  "identifier": "AmateurS1950",
+  "publicdate": "2002-07-16 00:00:00",
+  "creator": "Universal-International Newsreel",
+  "description": "National Rollerskating Championships get under way in Oakland Auditorium. Newsreel story.",
+  "date": "ca. 1950s",
+  "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
+  "color": "B&W",
+  "sound": "Sd",
+  "collection": "prelinger",
+  "title": "[Amateur Skating Champs]",
+  "addeddate": "2002-07-16 00:00:00",
+  "pick": "0",
+  "runtime": "1:19",
+  "shotlist": "National Rollerskating Championships get under way in Oakland Auditorium.\nLots of kids skating into room\nApplause (dark)\nVS skaters, alone, in pairs and in groups\nOblique shot of judges in white jackets sitting in line on stage (good but short)\nLittle girl in black suit skating, CU she smiles at camera\nCrowds applaud\n\n\n\n<BR>",
+  "updatedate": "2005-01-13 09:36:44",
+  "subject": "Newsreels;Sports: Rollerskating;Oakland, California",
+  "numeric_id": "102",
+  "type": "MovingImage",
+  "proddate": "ca. 1950s",
+  "collectionid": "skating",
+  "backup_location": "ia903600_3",
+  "closed_captioning": "no",
+  "external-identifier": "urn:storj:bucket:jvrrslrv7u4ubxymktudgzt3hnpq:AmateurS1950",
+  "whisper_asr_module_version": "20230731.02",
+  "ccnum": "asr"
+ },
+ "reviews": [
+  {
+   "review_id": "1325",
+   "reviewbody": "Roller skating champs, that is. This brief newsreel clip shows the highlights of a roller skating contest, complete with beauty queen, child star, and romantic couples on wheels. Gives a brief glimpse of the roller skating craze of the 50s.\nRatings: Camp/Humor Value: **. Weirdness: **. Historical Interest: ****. Overall Rating: ***.",
+   "reviewtitle": "Amateur Skating Champs",
+   "reviewer": "Christine Hennig",
+   "reviewdate": "2003-02-15 19:50:49",
+   "createdate": "2003-02-15 19:50:17",
+   "stars": "3"
+  },
+  {
+   "reviewbody": "Fun little newsreel story here about a rollerskating championship! Back then of course, Rollerskating was peachy keen, everyone was doing it.. The skating competition, opened by a local beauty queen has skaters of all ages and sizes, and some of these performers are quite good, rivaling their adversaries on the ice. \n",
+   "reviewtitle": "Before Olivia Newton-John came around.. Or, What would Brian Boitano do? ",
+   "stars": "4",
+   "reviewer": "Spuzz",
+   "createdate": "2005-12-27 22:06:39",
+   "reviewdate": "2005-12-27 22:06:39"
+  }
+ ],
+ "server": "dn800309.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn800309": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5450159509"
+    },
+    "sys_last_changed": "2026-06-19 00:51:09.40076"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 118340848,
+ "whisper_asr": {
+  "module-version": "20230731.02",
+  "data-type": "default whisper output",
+  "whisper-version": "20230314",
+  "source-file": "AmateurS1950.mp4",
+  "detected-languages": {
+   "model": {
+    "name": "small",
+    "hash": "sha256:9ecf779972d90ba49c06d968637d720dd632c55bbf19d441fb42bf17a411e794"
+   },
+   "data": [
+    [
+     "en",
+     0.9942063093185425
+    ],
+    [
+     "ru",
+     0.0006958881276659667
+    ],
+    [
+     "pt",
+     0.0006746528670191765
+    ],
+    [
+     "ja",
+     0.0005822020466439426
+    ],
+    [
+     "es",
+     0.0005240829777903855
+    ],
+    [
+     "fr",
+     0.00043177203042432666
+    ],
+    [
+     "ko",
+     0.00039727194234728813
+    ],
+    [
+     "it",
+     0.0002714926959015429
+    ],
+    [
+     "hu",
+     0.00025167755666188896
+    ],
+    [
+     "la",
+     0.0002457920927554369
+    ],
+    [
+     "vi",
+     0.00023557526583317667
+    ],
+    [
+     "cy",
+     0.00016714539378881454
+    ],
+    [
+     "zh",
+     0.00015917002747301012
+    ],
+    [
+     "de",
+     0.00014463739353232086
+    ],
+    [
+     "th",
+     0.00013667898019775748
+    ],
+    [
+     "nn",
+     0.00011229619121877477
+    ],
+    [
+     "id",
+     8.444069680990651e-05
+    ],
+    [
+     "tr",
+     8.259570313384756e-05
+    ],
+    [
+     "pl",
+     7.715736865065992e-05
+    ],
+    [
+     "nl",
+     4.6515942813130096e-05
+    ],
+    [
+     "ar",
+     4.463699588086456e-05
+    ],
+    [
+     "km",
+     4.3964457290712744e-05
+    ],
+    [
+     "br",
+     4.321227970649488e-05
+    ],
+    [
+     "ml",
+     4.1280662117060274e-05
+    ],
+    [
+     "hi",
+     3.716101127793081e-05
+    ],
+    [
+     "cs",
+     2.33404862228781e-05
+    ],
+    [
+     "el",
+     2.288271025463473e-05
+    ],
+    [
+     "fi",
+     1.940671427291818e-05
+    ],
+    [
+     "haw",
+     1.785921813279856e-05
+    ],
+    [
+     "tl",
+     1.612321284483187e-05
+    ],
+    [
+     "jw",
+     1.5230703866109252e-05
+    ],
+    [
+     "ms",
+     1.5113098925212398e-05
+    ],
+    [
+     "sn",
+     1.3122238669893704e-05
+    ],
+    [
+     "mi",
+     1.2120483916078229e-05
+    ],
+    [
+     "sv",
+     1.0919920896412805e-05
+    ],
+    [
+     "ro",
+     9.728304576128721e-06
+    ],
+    [
+     "ur",
+     9.04734042705968e-06
+    ],
+    [
+     "ta",
+     7.597046533192042e-06
+    ],
+    [
+     "ca",
+     7.017206826276379e-06
+    ],
+    [
+     "te",
+     6.686963388347067e-06
+    ],
+    [
+     "he",
+     5.933282864134526e-06
+    ],
+    [
+     "bg",
+     4.696232281276025e-06
+    ],
+    [
+     "bn",
+     4.4726971282216255e-06
+    ],
+    [
+     "gl",
+     4.4203316065249965e-06
+    ],
+    [
+     "fa",
+     3.266492512921104e-06
+    ],
+    [
+     "hr",
+     3.0642079309473047e-06
+    ],
+    [
+     "sl",
+     3.0190647066774545e-06
+    ],
+    [
+     "sw",
+     2.9368040941335494e-06
+    ],
+    [
+     "uk",
+     2.8362030661810422e-06
+    ],
+    [
+     "si",
+     2.3137863536248915e-06
+    ],
+    [
+     "no",
+     2.2124568204162642e-06
+    ],
+    [
+     "sa",
+     1.9934122974518687e-06
+    ],
+    [
+     "da",
+     1.820672537178325e-06
+    ],
+    [
+     "my",
+     1.4712077245349064e-06
+    ],
+    [
+     "yo",
+     1.3699686860491056e-06
+    ],
+    [
+     "sk",
+     1.2823428505726042e-06
+    ],
+    [
+     "bs",
+     1.085363464881084e-06
+    ],
+    [
+     "yi",
+     9.192089009957272e-07
+    ],
+    [
+     "eu",
+     8.423896247222729e-07
+    ],
+    [
+     "ht",
+     6.143267228253535e-07
+    ],
+    [
+     "sr",
+     5.52356254956976e-07
+    ],
+    [
+     "bo",
+     5.460960323944164e-07
+    ],
+    [
+     "lv",
+     5.310326969265589e-07
+    ],
+    [
+     "sq",
+     3.920615370134328e-07
+    ],
+    [
+     "mn",
+     3.561704602361715e-07
+    ],
+    [
+     "be",
+     3.462264146492089e-07
+    ],
+    [
+     "hy",
+     3.024544525942474e-07
+    ],
+    [
+     "af",
+     2.944658206160966e-07
+    ],
+    [
+     "oc",
+     2.9041910920568625e-07
+    ],
+    [
+     "is",
+     2.847758366897324e-07
+    ],
+    [
+     "ne",
+     2.2496170970498497e-07
+    ],
+    [
+     "lt",
+     2.0541918388516933e-07
+    ],
+    [
+     "mr",
+     1.949445191939958e-07
+    ],
+    [
+     "mk",
+     1.90970780522548e-07
+    ],
+    [
+     "lo",
+     1.7988597278417728e-07
+    ],
+    [
+     "et",
+     1.3808272569804103e-07
+    ],
+    [
+     "as",
+     1.3391799313922093e-07
+    ],
+    [
+     "sd",
+     1.2266478677247505e-07
+    ],
+    [
+     "az",
+     1.042957435970493e-07
+    ],
+    [
+     "ps",
+     1.0301167208126571e-07
+    ],
+    [
+     "fo",
+     8.915019122923695e-08
+    ],
+    [
+     "kn",
+     7.155144032822136e-08
+    ],
+    [
+     "pa",
+     5.1203826956225384e-08
+    ],
+    [
+     "gu",
+     4.431879929711613e-08
+    ],
+    [
+     "mt",
+     3.1457858540306916e-08
+    ],
+    [
+     "ka",
+     2.7082547759960107e-08
+    ],
+    [
+     "kk",
+     2.6755950344181656e-08
+    ],
+    [
+     "ln",
+     9.518116961260148e-09
+    ],
+    [
+     "so",
+     6.585981537909902e-09
+    ],
+    [
+     "am",
+     6.134654562117703e-09
+    ],
+    [
+     "su",
+     4.5333498066568723e-10
+    ],
+    [
+     "tg",
+     3.679631044306575e-10
+    ],
+    [
+     "lb",
+     1.9540584428323626e-10
+    ],
+    [
+     "tt",
+     1.6464270224947342e-10
+    ],
+    [
+     "ba",
+     1.5702018851815325e-10
+    ],
+    [
+     "tk",
+     1.5138723608032478e-10
+    ],
+    [
+     "ha",
+     1.120568499102248e-10
+    ],
+    [
+     "mg",
+     2.6340846170924692e-11
+    ],
+    [
+     "uz",
+     9.9906142386752e-12
+    ]
+   ]
+  },
+  "model": {
+   "name": "small.en",
+   "hash": "sha256:f953ad0fd29cacd07d5a9eda5624af0f6bcf2258be67c92b79389873d91e0872"
+  },
+  "data": {
+   "text": " Come on kids, let's go. And the national roller skating championships get underway in the Oakland, California auditorium. Picking up the coveted trophy is Queen Marjorie Chicancione, a 17-year-old blonde from Long Island who gets a large round of applause from a thousand youngsters, amateurs all on hand for the big show. Roller skating, one of America's popular youthful pastimes, is a real art as demonstrated by the competitors in the various classes. The biggest little trooper of all wins the hearts of the thousands watching the tournament. She's cute, she's talented, and what a smile. Last year's champions in the intermediate pairs twirl and dance their way through an",
+   "segments": [
+    {
+     "id": 0,
+     "seek": 0,
+     "start": 4.72,
+     "end": 6.46,
+     "text": " Come on kids, let's go.",
+     "tokens": [
+      50363,
+      7911,
+      319,
+      3988,
+      11,
+      1309,
+      338,
+      467,
+      13,
+      50703
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2377696899046381,
+     "compression_ratio": 1.431111111111111,
+     "no_speech_prob": 0.04187725484371185,
+     "words": [
+      {
+       "word": " Come",
+       "start": 4.72,
+       "end": 5.28,
+       "probability": 0.1129116639494896
+      },
+      {
+       "word": " on",
+       "start": 5.28,
+       "end": 5.56,
+       "probability": 0.9940418601036072
+      },
+      {
+       "word": " kids,",
+       "start": 5.56,
+       "end": 5.84,
+       "probability": 0.632101833820343
+      },
+      {
+       "word": " let's",
+       "start": 6.0,
+       "end": 6.18,
+       "probability": 0.9769334495067596
+      },
+      {
+       "word": " go.",
+       "start": 6.18,
+       "end": 6.46,
+       "probability": 0.998985230922699
+      }
+     ]
+    },
+    {
+     "id": 1,
+     "seek": 0,
+     "start": 6.78,
+     "end": 11.34,
+     "text": " And the national roller skating championships get underway in the Oakland, California auditorium.",
+     "tokens": [
+      50703,
+      843,
+      262,
+      2260,
+      24471,
+      33051,
+      27459,
+      651,
+      17715,
+      287,
+      262,
+      12369,
+      11,
+      3442,
+      30625,
+      1505,
+      13,
+      50961
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2377696899046381,
+     "compression_ratio": 1.431111111111111,
+     "no_speech_prob": 0.04187725484371185,
+     "words": [
+      {
+       "word": " And",
+       "start": 6.78,
+       "end": 6.82,
+       "probability": 0.9135393500328064
+      },
+      {
+       "word": " the",
+       "start": 6.82,
+       "end": 6.94,
+       "probability": 0.9851158261299133
+      },
+      {
+       "word": " national",
+       "start": 6.94,
+       "end": 7.34,
+       "probability": 0.5124107003211975
+      },
+      {
+       "word": " roller",
+       "start": 7.34,
+       "end": 7.52,
+       "probability": 0.8361735343933105
+      },
+      {
+       "word": " skating",
+       "start": 7.52,
+       "end": 7.88,
+       "probability": 0.8982517719268799
+      },
+      {
+       "word": " championships",
+       "start": 7.88,
+       "end": 8.56,
+       "probability": 0.9754839539527893
+      },
+      {
+       "word": " get",
+       "start": 8.56,
+       "end": 8.86,
+       "probability": 0.9553208947181702
+      },
+      {
+       "word": " underway",
+       "start": 8.86,
+       "end": 9.18,
+       "probability": 0.9284716844558716
+      },
+      {
+       "word": " in",
+       "start": 9.18,
+       "end": 9.48,
+       "probability": 0.9653352499008179
+      },
+      {
+       "word": " the",
+       "start": 9.48,
+       "end": 9.58,
+       "probability": 0.9824942946434021
+      },
+      {
+       "word": " Oakland,",
+       "start": 9.58,
+       "end": 9.88,
+       "probability": 0.999518632888794
+      },
+      {
+       "word": " California",
+       "start": 10.02,
+       "end": 10.44,
+       "probability": 0.9735602736473083
+      },
+      {
+       "word": " auditorium.",
+       "start": 10.44,
+       "end": 11.34,
+       "probability": 0.8741920590400696
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "seek": 0,
+     "start": 11.82,
+     "end": 16.44,
+     "text": " Picking up the coveted trophy is Queen Marjorie Chicancione, a 17-year-old blonde from Long",
+     "tokens": [
+      50961,
+      350,
+      7958,
+      510,
+      262,
+      34707,
+      16383,
+      318,
+      7542,
+      1526,
+      73,
+      19257,
+      48854,
+      1192,
+      7935,
+      11,
+      257,
+      1596,
+      12,
+      1941,
+      12,
+      727,
+      21541,
+      422,
+      5882,
+      51183
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2377696899046381,
+     "compression_ratio": 1.431111111111111,
+     "no_speech_prob": 0.04187725484371185,
+     "words": [
+      {
+       "word": " Picking",
+       "start": 11.82,
+       "end": 11.98,
+       "probability": 0.9702671766281128
+      },
+      {
+       "word": " up",
+       "start": 11.98,
+       "end": 12.16,
+       "probability": 0.9939226508140564
+      },
+      {
+       "word": " the",
+       "start": 12.16,
+       "end": 12.32,
+       "probability": 0.9944181442260742
+      },
+      {
+       "word": " coveted",
+       "start": 12.32,
+       "end": 12.56,
+       "probability": 0.9956583976745605
+      },
+      {
+       "word": " trophy",
+       "start": 12.56,
+       "end": 12.96,
+       "probability": 0.9652422070503235
+      },
+      {
+       "word": " is",
+       "start": 12.96,
+       "end": 13.26,
+       "probability": 0.9476867914199829
+      },
+      {
+       "word": " Queen",
+       "start": 13.26,
+       "end": 13.46,
+       "probability": 0.9549990892410278
+      },
+      {
+       "word": " Marjorie",
+       "start": 13.46,
+       "end": 13.94,
+       "probability": 0.9335521459579468
+      },
+      {
+       "word": " Chicancione,",
+       "start": 13.94,
+       "end": 14.62,
+       "probability": 0.6820293863614401
+      },
+      {
+       "word": " a",
+       "start": 14.96,
+       "end": 15.02,
+       "probability": 0.9715620875358582
+      },
+      {
+       "word": " 17",
+       "start": 15.02,
+       "end": 15.38,
+       "probability": 0.9257020950317383
+      },
+      {
+       "word": "-year",
+       "start": 15.38,
+       "end": 15.58,
+       "probability": 0.8067608177661896
+      },
+      {
+       "word": "-old",
+       "start": 15.58,
+       "end": 15.76,
+       "probability": 0.9293859302997589
+      },
+      {
+       "word": " blonde",
+       "start": 15.76,
+       "end": 16.02,
+       "probability": 0.9629772901535034
+      },
+      {
+       "word": " from",
+       "start": 16.02,
+       "end": 16.26,
+       "probability": 0.9939431548118591
+      },
+      {
+       "word": " Long",
+       "start": 16.26,
+       "end": 16.44,
+       "probability": 0.9904232025146484
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "seek": 0,
+     "start": 16.44,
+     "end": 21.22,
+     "text": " Island who gets a large round of applause from a thousand youngsters, amateurs all on",
+     "tokens": [
+      51183,
+      5451,
+      508,
+      3011,
+      257,
+      1588,
+      2835,
+      286,
+      28445,
+      422,
+      257,
+      7319,
+      33167,
+      11,
+      716,
+      45211,
+      477,
+      319,
+      51421
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2377696899046381,
+     "compression_ratio": 1.431111111111111,
+     "no_speech_prob": 0.04187725484371185,
+     "words": [
+      {
+       "word": " Island",
+       "start": 16.44,
+       "end": 16.8,
+       "probability": 0.997996985912323
+      },
+      {
+       "word": " who",
+       "start": 16.8,
+       "end": 17.4,
+       "probability": 0.3529151380062103
+      },
+      {
+       "word": " gets",
+       "start": 17.4,
+       "end": 17.6,
+       "probability": 0.990498960018158
+      },
+      {
+       "word": " a",
+       "start": 17.6,
+       "end": 17.74,
+       "probability": 0.9970597624778748
+      },
+      {
+       "word": " large",
+       "start": 17.74,
+       "end": 17.96,
+       "probability": 0.9956091046333313
+      },
+      {
+       "word": " round",
+       "start": 17.96,
+       "end": 18.24,
+       "probability": 0.9972122311592102
+      },
+      {
+       "word": " of",
+       "start": 18.24,
+       "end": 18.34,
+       "probability": 0.9982109069824219
+      },
+      {
+       "word": " applause",
+       "start": 18.34,
+       "end": 18.66,
+       "probability": 0.9975239634513855
+      },
+      {
+       "word": " from",
+       "start": 18.66,
+       "end": 18.94,
+       "probability": 0.9926660656929016
+      },
+      {
+       "word": " a",
+       "start": 18.94,
+       "end": 19.08,
+       "probability": 0.5300199389457703
+      },
+      {
+       "word": " thousand",
+       "start": 19.08,
+       "end": 19.44,
+       "probability": 0.9771166443824768
+      },
+      {
+       "word": " youngsters,",
+       "start": 19.44,
+       "end": 19.92,
+       "probability": 0.9989863038063049
+      },
+      {
+       "word": " amateurs",
+       "start": 20.24,
+       "end": 20.56,
+       "probability": 0.8606567084789276
+      },
+      {
+       "word": " all",
+       "start": 20.56,
+       "end": 20.96,
+       "probability": 0.8353695273399353
+      },
+      {
+       "word": " on",
+       "start": 20.96,
+       "end": 21.22,
+       "probability": 0.8419965505599976
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "seek": 0,
+     "start": 21.22,
+     "end": 22.38,
+     "text": " hand for the big show.",
+     "tokens": [
+      51421,
+      1021,
+      329,
+      262,
+      1263,
+      905,
+      13,
+      51691
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2377696899046381,
+     "compression_ratio": 1.431111111111111,
+     "no_speech_prob": 0.04187725484371185,
+     "words": [
+      {
+       "word": " hand",
+       "start": 21.22,
+       "end": 21.48,
+       "probability": 0.5506480932235718
+      },
+      {
+       "word": " for",
+       "start": 21.48,
+       "end": 21.74,
+       "probability": 0.9742624163627625
+      },
+      {
+       "word": " the",
+       "start": 21.74,
+       "end": 21.88,
+       "probability": 0.875343382358551
+      },
+      {
+       "word": " big",
+       "start": 21.88,
+       "end": 22.04,
+       "probability": 0.9258008003234863
+      },
+      {
+       "word": " show.",
+       "start": 22.04,
+       "end": 22.38,
+       "probability": 0.9983799457550049
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "seek": 2238,
+     "start": 25.9,
+     "end": 31.02,
+     "text": " Roller skating, one of America's popular youthful pastimes, is a real art as demonstrated",
+     "tokens": [
+      50363,
+      24945,
+      33051,
+      11,
+      530,
+      286,
+      2253,
+      338,
+      2968,
+      35444,
+      1613,
+      999,
+      11,
+      318,
+      257,
+      1103,
+      1242,
+      355,
+      9555,
+      50803
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2192487144470215,
+     "compression_ratio": 1.4088050314465408,
+     "no_speech_prob": 0.050685275346040726,
+     "words": [
+      {
+       "word": " Roller",
+       "start": 25.9,
+       "end": 26.58,
+       "probability": 0.561991274356842
+      },
+      {
+       "word": " skating,",
+       "start": 26.58,
+       "end": 26.94,
+       "probability": 0.7938578724861145
+      },
+      {
+       "word": " one",
+       "start": 27.22,
+       "end": 27.3,
+       "probability": 0.9945705533027649
+      },
+      {
+       "word": " of",
+       "start": 27.3,
+       "end": 27.44,
+       "probability": 0.9948104619979858
+      },
+      {
+       "word": " America's",
+       "start": 27.44,
+       "end": 27.92,
+       "probability": 0.9887345433235168
+      },
+      {
+       "word": " popular",
+       "start": 27.92,
+       "end": 28.3,
+       "probability": 0.9677320122718811
+      },
+      {
+       "word": " youthful",
+       "start": 28.3,
+       "end": 28.74,
+       "probability": 0.8953753709793091
+      },
+      {
+       "word": " pastimes,",
+       "start": 28.74,
+       "end": 29.38,
+       "probability": 0.908240556716919
+      },
+      {
+       "word": " is",
+       "start": 29.4,
+       "end": 29.6,
+       "probability": 0.9873645901679993
+      },
+      {
+       "word": " a",
+       "start": 29.6,
+       "end": 29.72,
+       "probability": 0.7859161496162415
+      },
+      {
+       "word": " real",
+       "start": 29.72,
+       "end": 29.96,
+       "probability": 0.9977049231529236
+      },
+      {
+       "word": " art",
+       "start": 29.96,
+       "end": 30.3,
+       "probability": 0.9972278475761414
+      },
+      {
+       "word": " as",
+       "start": 30.3,
+       "end": 30.58,
+       "probability": 0.6744987964630127
+      },
+      {
+       "word": " demonstrated",
+       "start": 30.58,
+       "end": 31.02,
+       "probability": 0.9992014765739441
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "seek": 2238,
+     "start": 31.02,
+     "end": 33.14,
+     "text": " by the competitors in the various classes.",
+     "tokens": [
+      50803,
+      416,
+      262,
+      13861,
+      287,
+      262,
+      2972,
+      6097,
+      13,
+      51333
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2192487144470215,
+     "compression_ratio": 1.4088050314465408,
+     "no_speech_prob": 0.050685275346040726,
+     "words": [
+      {
+       "word": " by",
+       "start": 31.02,
+       "end": 31.36,
+       "probability": 0.9988628625869751
+      },
+      {
+       "word": " the",
+       "start": 31.36,
+       "end": 31.5,
+       "probability": 0.9947509169578552
+      },
+      {
+       "word": " competitors",
+       "start": 31.5,
+       "end": 31.9,
+       "probability": 0.9947043061256409
+      },
+      {
+       "word": " in",
+       "start": 31.9,
+       "end": 32.18,
+       "probability": 0.9893072247505188
+      },
+      {
+       "word": " the",
+       "start": 32.18,
+       "end": 32.28,
+       "probability": 0.9965448975563049
+      },
+      {
+       "word": " various",
+       "start": 32.28,
+       "end": 32.6,
+       "probability": 0.9984563589096069
+      },
+      {
+       "word": " classes.",
+       "start": 32.6,
+       "end": 33.14,
+       "probability": 0.9942265748977661
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "seek": 2238,
+     "start": 34.04,
+     "end": 46.34,
+     "text": " The biggest little trooper of all wins the hearts of the thousands watching the tournament.",
+     "tokens": [
+      51333,
+      383,
+      4094,
+      1310,
+      41967,
+      286,
+      477,
+      7864,
+      262,
+      11954,
+      286,
+      262,
+      4138,
+      4964,
+      262,
+      7756,
+      13,
+      51595
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2192487144470215,
+     "compression_ratio": 1.4088050314465408,
+     "no_speech_prob": 0.050685275346040726,
+     "words": [
+      {
+       "word": " The",
+       "start": 34.04,
+       "end": 41.86,
+       "probability": 0.7994372844696045
+      },
+      {
+       "word": " biggest",
+       "start": 41.86,
+       "end": 42.34,
+       "probability": 0.9910318851470947
+      },
+      {
+       "word": " little",
+       "start": 42.34,
+       "end": 42.7,
+       "probability": 0.9869547486305237
+      },
+      {
+       "word": " trooper",
+       "start": 42.7,
+       "end": 43.04,
+       "probability": 0.9925060868263245
+      },
+      {
+       "word": " of",
+       "start": 43.04,
+       "end": 43.34,
+       "probability": 0.9960145950317383
+      },
+      {
+       "word": " all",
+       "start": 43.34,
+       "end": 43.68,
+       "probability": 0.9992145299911499
+      },
+      {
+       "word": " wins",
+       "start": 43.68,
+       "end": 44.16,
+       "probability": 0.89200758934021
+      },
+      {
+       "word": " the",
+       "start": 44.16,
+       "end": 44.44,
+       "probability": 0.9982038736343384
+      },
+      {
+       "word": " hearts",
+       "start": 44.44,
+       "end": 44.64,
+       "probability": 0.997490406036377
+      },
+      {
+       "word": " of",
+       "start": 44.64,
+       "end": 44.88,
+       "probability": 0.9984421133995056
+      },
+      {
+       "word": " the",
+       "start": 44.88,
+       "end": 45.02,
+       "probability": 0.9849485754966736
+      },
+      {
+       "word": " thousands",
+       "start": 45.02,
+       "end": 45.4,
+       "probability": 0.983890950679779
+      },
+      {
+       "word": " watching",
+       "start": 45.4,
+       "end": 45.78,
+       "probability": 0.9960845708847046
+      },
+      {
+       "word": " the",
+       "start": 45.78,
+       "end": 46.06,
+       "probability": 0.9983909130096436
+      },
+      {
+       "word": " tournament.",
+       "start": 46.06,
+       "end": 46.34,
+       "probability": 0.9938554167747498
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "seek": 4634,
+     "start": 46.46,
+     "end": 50.5,
+     "text": " She's cute, she's talented, and what a smile.",
+     "tokens": [
+      50363,
+      1375,
+      338,
+      13779,
+      11,
+      673,
+      338,
+      12356,
+      11,
+      290,
+      644,
+      257,
+      8212,
+      13,
+      50947
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2890310559953962,
+     "compression_ratio": 1.2380952380952381,
+     "no_speech_prob": 0.5430333018302917,
+     "words": [
+      {
+       "word": " She's",
+       "start": 46.46,
+       "end": 47.1,
+       "probability": 0.8438758552074432
+      },
+      {
+       "word": " cute,",
+       "start": 47.1,
+       "end": 47.36,
+       "probability": 0.9846348166465759
+      },
+      {
+       "word": " she's",
+       "start": 47.76,
+       "end": 48.04,
+       "probability": 0.9956030547618866
+      },
+      {
+       "word": " talented,",
+       "start": 48.04,
+       "end": 48.42,
+       "probability": 0.9982840418815613
+      },
+      {
+       "word": " and",
+       "start": 49.0,
+       "end": 49.42,
+       "probability": 0.9883018136024475
+      },
+      {
+       "word": " what",
+       "start": 49.42,
+       "end": 49.86,
+       "probability": 0.9404582381248474
+      },
+      {
+       "word": " a",
+       "start": 49.86,
+       "end": 50.1,
+       "probability": 0.9924389123916626
+      },
+      {
+       "word": " smile.",
+       "start": 50.1,
+       "end": 50.5,
+       "probability": 0.9974701404571533
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "seek": 4634,
+     "start": 54.74,
+     "end": 76.32,
+     "text": " Last year's champions in the intermediate pairs twirl and dance their way through an",
+     "tokens": [
+      50947,
+      4586,
+      614,
+      338,
+      7827,
+      287,
+      262,
+      19898,
+      14729,
+      665,
+      1901,
+      290,
+      9280,
+      511,
+      835,
+      832,
+      281,
+      51123
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.2890310559953962,
+     "compression_ratio": 1.2380952380952381,
+     "no_speech_prob": 0.5430333018302917,
+     "words": [
+      {
+       "word": " Last",
+       "start": 54.74,
+       "end": 57.98,
+       "probability": 0.8114705681800842
+      },
+      {
+       "word": " year's",
+       "start": 57.98,
+       "end": 58.38,
+       "probability": 0.9827107191085815
+      },
+      {
+       "word": " champions",
+       "start": 58.38,
+       "end": 58.68,
+       "probability": 0.927552342414856
+      },
+      {
+       "word": " in",
+       "start": 58.68,
+       "end": 58.94,
+       "probability": 0.46899905800819397
+      },
+      {
+       "word": " the",
+       "start": 58.94,
+       "end": 59.04,
+       "probability": 0.9916336536407471
+      },
+      {
+       "word": " intermediate",
+       "start": 59.04,
+       "end": 59.34,
+       "probability": 0.7907030582427979
+      },
+      {
+       "word": " pairs",
+       "start": 59.34,
+       "end": 59.9,
+       "probability": 0.8621564507484436
+      },
+      {
+       "word": " twirl",
+       "start": 59.9,
+       "end": 60.22,
+       "probability": 0.6616278141736984
+      },
+      {
+       "word": " and",
+       "start": 60.22,
+       "end": 60.44,
+       "probability": 0.9191657304763794
+      },
+      {
+       "word": " dance",
+       "start": 60.44,
+       "end": 60.66,
+       "probability": 0.9679132699966431
+      },
+      {
+       "word": " their",
+       "start": 60.66,
+       "end": 60.9,
+       "probability": 0.9949093461036682
+      },
+      {
+       "word": " way",
+       "start": 60.9,
+       "end": 61.1,
+       "probability": 0.5619379878044128
+      },
+      {
+       "word": " through",
+       "start": 61.1,
+       "end": 61.38,
+       "probability": 0.5608963966369629
+      },
+      {
+       "word": " an",
+       "start": 61.38,
+       "end": 76.32,
+       "probability": 0.9768327474594116
+      }
+     ]
+    }
+   ],
+   "language": "en"
+  }
+ },
+ "workable_servers": [
+  "dn800309.us.archive.org"
+ ]
+}

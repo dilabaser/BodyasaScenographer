@@ -1,0 +1,181 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn720307.ca.archive.org",
+    "dir": "/0/items/aporee_55967_63970"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn720307.ca.archive.org",
+    "dir": "/0/items/aporee_55967_63970"
+   }
+  ]
+ },
+ "created": 1795468692,
+ "d1": "dn601702.us.archive.org",
+ "dir": "/0/items/aporee_55967_63970",
+ "files": [
+  {
+   "name": "BostonPleasantStreet.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "BostonPleasantStreet.wav",
+   "mtime": "1647688535",
+   "size": "41704",
+   "md5": "a2fa9a2f5d1384a9af15c1d73d1df948",
+   "crc32": "a5ad4a45",
+   "sha1": "4449a6682ceb77db7f0599634ae99414c4d3f800"
+  },
+  {
+   "name": "BostonPleasantStreet.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "BostonPleasantStreet.wav",
+   "mtime": "1647688364",
+   "size": "55675519",
+   "md5": "271a7da4b472ba76c7f4d5b4b1fe3409",
+   "crc32": "fbda8e57",
+   "sha1": "c82e875fc6644f3bbb30eab97a7fea24a3bae3c3",
+   "length": "319.23"
+  },
+  {
+   "name": "BostonPleasantStreet.mp3",
+   "source": "derivative",
+   "bitrate": "260",
+   "format": "VBR MP3",
+   "original": "BostonPleasantStreet.wav",
+   "mtime": "1647688293",
+   "size": "10396731",
+   "md5": "cc3298749e166e4b935443b0dddab690",
+   "crc32": "3c975783",
+   "sha1": "762062b7b0bff62f123f59ac7e26755e0b74caef",
+   "length": "319.27"
+  },
+  {
+   "name": "BostonPleasantStreet.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "BostonPleasantStreet.wav",
+   "mtime": "1647688431",
+   "size": "22651",
+   "md5": "e20f4a0d124d68f3616e99e04457114e",
+   "crc32": "9d074759",
+   "sha1": "be22693eeff15e3df00faf642a50ea60cce16e22"
+  },
+  {
+   "name": "BostonPleasantStreet.wav",
+   "source": "original",
+   "mtime": "1647688109",
+   "size": "122584052",
+   "md5": "e1bd80cfc77dc678ef2aec72bfc74135",
+   "crc32": "28c56e74",
+   "sha1": "15b05d57984035fb017faaf8ab25c557ca8d1243",
+   "format": "WAVE",
+   "length": "319.23",
+   "track": "01"
+  },
+  {
+   "name": "BostonPleasantStreet_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "BostonPleasantStreet.wav",
+   "mtime": "1647688461",
+   "size": "346259",
+   "md5": "29fbe1ae2927d27f575ef01bfc777b8e",
+   "crc32": "ee302153",
+   "sha1": "9be8e2877fe565819fdf89cfa5c6444871b22ccb"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1647688562",
+   "size": "2784",
+   "md5": "be156ca042066fdd6ed858ffb906cc91",
+   "crc32": "25a04224",
+   "sha1": "3cc76e14c312feb98b62753b8a6b8630ad4bc535",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_55967_63970_archive.torrent",
+   "source": "metadata",
+   "btih": "ffd82a8bc1cf09b8ed20b836e7f95d64f3fb2d60",
+   "mtime": "1647688585",
+   "size": "9966",
+   "md5": "fe8866c7aadf78d6a8d1a9a6636d755b",
+   "crc32": "e362fc96",
+   "sha1": "dbccef1d38e316034c8ea2b9260a93a0a092755a",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_55967_63970_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "482ccbc25901d6ff7f9754b4caac4cb0",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_55967_63970_meta.sqlite",
+   "source": "original",
+   "mtime": "1647688142",
+   "size": "20480",
+   "md5": "afe6fa65dfdd5df5d7a3c12b684f2936",
+   "crc32": "dc5363e3",
+   "sha1": "c4011a3f655031de2ada677f719ce8eb30a88eb8",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_55967_63970_meta.xml",
+   "source": "original",
+   "mtime": "1788927146",
+   "size": "1694",
+   "md5": "041f9df9cddd13b89ca8e8ef5de4704d",
+   "crc32": "3b6ecdaf",
+   "sha1": "3b25b9da1688610298c426479e024bf695085e41",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 11,
+ "item_last_updated": 1788927146,
+ "item_size": 189101840,
+ "metadata": {
+  "identifier": "aporee_55967_63970",
+  "altitude": "16",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=42.351678788684; longitude=-71.118700464908; elevation=16; name=Boston, Suffolk County, Massachusetts, United States; date=2019-09-20 15:54:00 America/New_York;",
+  "creator": "15122127",
+  "date": "2019-09-20 15:54:00",
+  "description": "Recorded as part of the 'Put The Needle On The Record' project by Laurence Colbert in 2019. More details at: http://www.sound-diaries.co.uk/category/put-the-needle-on-the-record/",
+  "latitude": "42.351678788684",
+  "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "-71.118700464908",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"https://aporee.org/maps/?loc=55967&snd=63970\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"https://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "America/New_York",
+  "title": "949 Commonwealth Avenue, Boston, MA 02215, USA - USA Luggage Bag Drag 3",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2022-03-19 11:08:51",
+  "addeddate": "2022-03-19 11:08:51"
+ },
+ "server": "dn601702.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601702": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5618513893"
+    },
+    "sys_last_changed": "2026-09-09 04:12:37.133811"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1229281071,
+ "workable_servers": [
+  "dn601702.us.archive.org"
+ ]
+}

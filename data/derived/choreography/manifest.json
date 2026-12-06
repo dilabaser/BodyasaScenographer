@@ -1,0 +1,22 @@
+{
+ "derived_data": "data/derived/choreography (pose/*.json, index.json)",
+ "inputs": "data/external_register/CHO.csv (videos read in place; rights-unclear, local academic study only)",
+ "model": {
+  "name": "pose_landmarker_full.task",
+  "library": "mediapipe.tasks PoseLandmarker",
+  "version": "1.2.3",
+  "sha256": "4eaa5eb7a98365221087693fcc286334cf0858e2eb6e15b506aa4a7ecdcec4ad",
+  "num_poses": 1
+ },
+ "parameters": {
+  "sample_fps": 5.0,
+  "analysis_width_px": 640,
+  "min_confidence": 0.5,
+  "cut_hist_corr_below": 0.55,
+  "segment_min_s": 2.0,
+  "segment_target_s": 4.0
+ },
+ "random_seed": null,
+ "deterministic": true,
+ "updated": "2026-12-04T17:59:41"
+}

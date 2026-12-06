@@ -1,0 +1,509 @@
+{
+  "batch_id": "AOS-BAT-00001",
+  "run": "2026-11-23T19:31:05+00:00",
+  "plan": {
+    "max_lookups_per_query": 40,
+    "max_3d_bytes": 60000000,
+    "categories": {
+      "A": {
+        "label": "Historical scenographic drawings",
+        "target": 12,
+        "family": "threshold_invitation",
+        "must_mention": [
+          "stage",
+          "theat",
+          "opera",
+          "ballet",
+          "proscenium"
+        ],
+        "must_not_mention": [
+          "landscape"
+        ]
+      },
+      "B": {
+        "label": "Contemporary scenography and immersive installations",
+        "target": 10,
+        "family": "unclassified",
+        "must_mention": null
+      },
+      "C": {
+        "label": "Fabrics, membranes, tents and temporary architecture",
+        "target": 8,
+        "family": "boundary_permeability",
+        "must_mention": [
+          "tent",
+          "canopy",
+          "drap",
+          "curtain",
+          "pavilion",
+          "baldachin",
+          "awning",
+          "veil"
+        ]
+      },
+      "D": {
+        "label": "Spatial objects and 3D",
+        "target": 6,
+        "family": "obstacle_negotiation",
+        "must_mention": null,
+        "must_not_mention": [
+          "sculpture",
+          "statue",
+          "figure",
+          "bust",
+          "dog",
+          "boy",
+          "knabe",
+          "mrs"
+        ]
+      },
+      "E": {
+        "label": "Frames, thresholds and portals",
+        "target": 4,
+        "family": "threshold_invitation",
+        "must_mention": [
+          "portal",
+          "arch",
+          "door",
+          "gate",
+          "proscenium",
+          "entrance",
+          "triumphal"
+        ]
+      }
+    },
+    "steps": [
+      [
+        "A",
+        "met",
+        "design for a stage set",
+        4
+      ],
+      [
+        "A",
+        "aic",
+        "stage design",
+        3
+      ],
+      [
+        "A",
+        "met",
+        "theater design",
+        2
+      ],
+      [
+        "A",
+        "aic",
+        "theater scenery",
+        2
+      ],
+      [
+        "A",
+        "met",
+        "opera stage",
+        2
+      ],
+      [
+        "A",
+        "met",
+        "stage design",
+        2
+      ],
+      [
+        "A",
+        "aic",
+        "theater design",
+        2
+      ],
+      [
+        "E",
+        "met",
+        "design for a portal",
+        2
+      ],
+      [
+        "E",
+        "aic",
+        "triumphal arch design",
+        1
+      ],
+      [
+        "E",
+        "met",
+        "design for a gateway",
+        1
+      ],
+      [
+        "E",
+        "aic",
+        "doorway design",
+        1
+      ],
+      [
+        "E",
+        "met",
+        "proscenium",
+        1
+      ],
+      [
+        "C",
+        "met",
+        "design for a tent",
+        2
+      ],
+      [
+        "C",
+        "met",
+        "canopy design",
+        1
+      ],
+      [
+        "C",
+        "met",
+        "design for a curtain",
+        1
+      ],
+      [
+        "C",
+        "met",
+        "baldachin",
+        1
+      ],
+      [
+        "C",
+        "openverse",
+        "tensile membrane structure",
+        1
+      ],
+      [
+        "C",
+        "openverse",
+        "textile installation",
+        1
+      ],
+      [
+        "C",
+        "openverse",
+        "suspended fabric installation",
+        1
+      ],
+      [
+        "C",
+        "openverse",
+        "fabric pavilion",
+        1
+      ],
+      [
+        "C",
+        "aic",
+        "tent",
+        1
+      ],
+      [
+        "B",
+        "openverse",
+        "immersive installation",
+        2
+      ],
+      [
+        "B",
+        "openverse",
+        "scenography",
+        2
+      ],
+      [
+        "B",
+        "openverse",
+        "stage set design theatre",
+        2
+      ],
+      [
+        "B",
+        "openverse",
+        "light installation",
+        1
+      ],
+      [
+        "B",
+        "openverse",
+        "installation art room",
+        1
+      ],
+      [
+        "B",
+        "openverse",
+        "theatre stage set",
+        1
+      ],
+      [
+        "B",
+        "openverse",
+        "projection mapping installation",
+        1
+      ],
+      [
+        "B",
+        "openverse",
+        "mirror installation",
+        1
+      ],
+      [
+        "D",
+        "sketchfab",
+        "chair",
+        2
+      ],
+      [
+        "D",
+        "sketchfab",
+        "folding screen",
+        1
+      ],
+      [
+        "D",
+        "sketchfab",
+        "stool",
+        1
+      ],
+      [
+        "D",
+        "sketchfab",
+        "room divider screen",
+        1
+      ],
+      [
+        "D",
+        "sketchfab",
+        "theatre seat",
+        1
+      ],
+      [
+        "D",
+        "sketchfab",
+        "stage prop",
+        1
+      ],
+      [
+        "D",
+        "sketchfab",
+        "plinth",
+        1
+      ]
+    ]
+  },
+  "queries": [
+    {
+      "provider": "met",
+      "category": "A",
+      "query": "design for a stage set",
+      "ids": 40
+    },
+    {
+      "provider": "aic",
+      "category": "A",
+      "query": "stage design",
+      "hits": 40
+    },
+    {
+      "provider": "met",
+      "category": "A",
+      "query": "theater design",
+      "ids": 40
+    },
+    {
+      "provider": "aic",
+      "category": "A",
+      "query": "theater scenery",
+      "hits": 40
+    },
+    {
+      "provider": "met",
+      "category": "A",
+      "query": "opera stage",
+      "ids": 40
+    },
+    {
+      "provider": "met",
+      "category": "A",
+      "query": "stage design",
+      "ids": 40
+    },
+    {
+      "provider": "met",
+      "category": "E",
+      "query": "design for a portal",
+      "ids": 40
+    },
+    {
+      "provider": "aic",
+      "category": "E",
+      "query": "triumphal arch design",
+      "hits": 40
+    },
+    {
+      "provider": "met",
+      "category": "E",
+      "query": "design for a gateway",
+      "ids": 40
+    },
+    {
+      "provider": "met",
+      "category": "C",
+      "query": "design for a tent",
+      "ids": 40
+    },
+    {
+      "provider": "met",
+      "category": "C",
+      "query": "canopy design",
+      "ids": 40
+    },
+    {
+      "provider": "met",
+      "category": "C",
+      "query": "design for a curtain",
+      "ids": 40
+    },
+    {
+      "provider": "met",
+      "category": "C",
+      "query": "baldachin",
+      "ids": 40
+    },
+    {
+      "provider": "openverse",
+      "category": "C",
+      "query": "tensile membrane structure",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "C",
+      "query": "textile installation",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "C",
+      "query": "suspended fabric installation",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "C",
+      "query": "fabric pavilion",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "aic",
+      "category": "C",
+      "query": "tent",
+      "hits": 40
+    },
+    {
+      "provider": "openverse",
+      "category": "B",
+      "query": "immersive installation",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "B",
+      "query": "scenography",
+      "result_count": 0
+    },
+    {
+      "provider": "openverse",
+      "category": "B",
+      "query": "stage set design theatre",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "B",
+      "query": "light installation",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "B",
+      "query": "installation art room",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    {
+      "provider": "openverse",
+      "category": "B",
+      "query": "theatre stage set",
+      "result_count": 240
+    },
+    {
+      "provider": "openverse",
+      "category": "B",
+      "query": "projection mapping installation",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "B",
+      "query": "mirror installation",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "sketchfab",
+      "category": "D",
+      "query": "chair [cc0]",
+      "hits": 12
+    },
+    {
+      "provider": "sketchfab",
+      "category": "D",
+      "query": "folding screen [cc0]",
+      "hits": 1
+    },
+    {
+      "provider": "sketchfab",
+      "category": "D",
+      "query": "folding screen [by]",
+      "hits": 12
+    },
+    {
+      "provider": "sketchfab",
+      "category": "D",
+      "query": "stool [cc0]",
+      "hits": 3
+    },
+    {
+      "provider": "sketchfab",
+      "category": "D",
+      "query": "room divider screen [cc0]",
+      "hits": 0
+    },
+    {
+      "provider": "sketchfab",
+      "category": "D",
+      "query": "room divider screen [by]",
+      "hits": 8
+    },
+    {
+      "provider": "sketchfab",
+      "category": "D",
+      "query": "theatre seat [cc0]",
+      "hits": 1
+    },
+    {
+      "provider": "sketchfab",
+      "category": "D",
+      "query": "theatre seat [by]",
+      "hits": 12
+    }
+  ],
+  "rejected": [
+    {
+      "provider": "met",
+      "provider_id": 912350,
+      "reason": "HTTP Error 404: Not Found"
+    }
+  ],
+  "candidates": 29,
+  "retries": 44
+}

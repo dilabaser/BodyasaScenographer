@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00035",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl https://creativecommons.org/licenses/by-sa/4.0/",
+  "media_url": "https://archive.org/download/describe-a-thing_audiorecording/My%20biographic%20object_cw_Arabic.mp3",
+  "bytes": 14278307,
+  "sha256": "ab11743538d7cdeea072d01700acd9e0a7585a0b28226dbe167c2dee6acd0a79",
+  "provider_derivative": false,
+  "relevance_class": "resonance_echo",
+  "query": "fabric"
+}

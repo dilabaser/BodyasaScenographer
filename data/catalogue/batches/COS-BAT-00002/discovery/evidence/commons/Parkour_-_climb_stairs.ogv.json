@@ -1,0 +1,102 @@
+{
+  "pageid": 8827458,
+  "ns": 6,
+  "title": "File:Parkour - climb stairs.ogv",
+  "index": 1,
+  "imagerepository": "local",
+  "imageinfo": [
+    {
+      "size": 1392633,
+      "width": 640,
+      "height": 480,
+      "duration": 9.845260770975056,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Parkour_-_climb_stairs.ogv/330px--Parkour_-_climb_stairs.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "thumbwidth": 330,
+      "thumbheight": 248,
+      "responsiveUrls": {
+        "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Parkour_-_climb_stairs.ogv/500px--Parkour_-_climb_stairs.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+      },
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Parkour_-_climb_stairs.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Parkour_-_climb_stairs.ogv",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/8827458",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2009-12-25 07:16:04",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Parkour - climb stairs",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Parkour|Ogv videos|Video display resolution 640 x 480|Flickr videos reviewed by trusted users|Videos of 2008 from Brazil|Videos of urban climbing|Buildering",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "<p>Fiz o mesmo movimento trocentas vezes, filmei de varios angulos, editei os takes e fiz este video.\n</p><p>O muro tem um pouco menos que o dobro da minha altura, eu meço 1,8 metros. Não é um movimento difícil, costumamos fazer séries dessa escalada, resolvi filmar só pra ter \"pra posteridade\".\n</p><p>Por ser um microvideo, preferi nao colocar música e deixar o som original.\n</p>\nDiz aí o que achou.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2008-04-14 13:32",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/39802787@N00/2414029862/\">Marco Gomes - Parkour - Subida de um pouco mais de 3 metros no Escadao</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/39802787@N00\">Marco Gomes</a> from São Paulo, Brasil",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY 2.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution 2.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by/2.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-2.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "mime": "application/ogg",
+      "mediatype": "VIDEO"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 143172,
+  "title": "Chocolate-Menier Pavilion, World's Columbian Exposition, Chicago, Illinois, Perspective View",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBwAFAPUAAIaKcoiPfY+Td6Gif5Wlkpynm5uqm6OihKKjjaWmkKutkKivl6ywmau0mrSznbW2nLu5npyvqKS4rbW4pr2/rqm9sqC9uqW8urPBr7/BrarAvsXDp8HFsrbJwLfKxrHMybbMybbMyrXOygAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAHAAUAAAYhwIulUfmIQBrJYIHphCIGBkdB8AQAiMRBUJg8Mg7IhhIEADs=",
+   "width": 2995,
+   "height": 2250,
+   "alt_text": "A work made of color lithograph."
+  },
+  "date_display": "1893",
+  "artist_display": "Peter Joseph Weber (American, 1863-1923)\nC. Graham (American)",
+  "is_public_domain": true,
+  "image_id": "16fe7626-81fa-33b6-5144-5bda478ef148"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

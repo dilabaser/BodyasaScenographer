@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00032",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_46891_53254/akihabareptchinkodoorsaporee.flac",
+  "bytes": 8698001,
+  "sha256": "1652deeb3bdb68c582d12d51639d9a9a7811a32258f6c983b516b52a7f1939ad",
+  "provider_derivative": true,
+  "relevance_class": "resonance_echo",
+  "query": "doors_partitions"
+}

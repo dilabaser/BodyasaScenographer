@@ -1,0 +1,10 @@
+{
+  "_note": "Local model weights used by the interface (not downloaded by the project). Edit paths per machine.",
+  "sam": "C:/Users/Dila/Downloads/sam2.1_b.pt",
+  "yolo": "C:/Users/Dila/Downloads/yolo26n.pt",
+  "blender": "C:/Program Files/Blender Foundation/Blender 5.2/blender.exe",
+  "pose": "models/mediapipe/pose_landmarker_full.task",
+  "audio": "models/mediapipe/yamnet.tflite",
+  "clip": "openai/clip-vit-base-patch32 (local Hugging Face cache)",
+  "ollama_model": "qwen3:4b-instruct"
+}

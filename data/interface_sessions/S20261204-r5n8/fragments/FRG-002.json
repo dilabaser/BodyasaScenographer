@@ -1,0 +1,209 @@
+{
+ "fragment_id": "FRG-002",
+ "session": "S20261204-r5n8",
+ "source_item_id": "IDE-00132",
+ "source_file": "external:Immersive_Design_Elements/La Finta Pazza de Sacrati \u00e0 Dijon_ fausse folie, mais pur th\u00e9\u00e2tre ! La mythique Finta Pazza, qui passe pour \u00eatre le premier op\u00e9ra jou\u00e9 en France, conna\u00eet \u00e0 Dijon une recr\u00e9ation retentissante et un\u2026.jpg",
+ "image_size": [
+  735,
+  490
+ ],
+ "source_licence": "rights-unclear - designer-collected for local academic study only; not redistributed",
+ "source_sha256": "21c6c0c0ef03ba7c3d7178c3d047322f8251d61e7a5d520781fbd0ee214ad3bf",
+ "method": "sam2.1_points_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "family": "SAM 2.1",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "seconds": 2.76
+ },
+ "prompt": {
+  "points": [
+   [
+    63.24418604651163,
+    69.3513808139535
+   ]
+  ],
+  "labels": [
+   1
+  ]
+ },
+ "pin": null,
+ "geometry": {
+  "bbox_px": [
+   0,
+   0,
+   735,
+   381
+  ],
+  "aspect_h_over_w": 0.5184,
+  "outers": [
+   [
+    [
+     0.385,
+     0.0
+    ],
+    [
+     0.4544,
+     0.3596
+    ],
+    [
+     0.5061,
+     0.4094
+    ],
+    [
+     0.5605,
+     0.4094
+    ],
+    [
+     0.6177,
+     0.3701
+    ],
+    [
+     0.6789,
+     0.2415
+    ],
+    [
+     0.7347,
+     0.5381
+    ],
+    [
+     0.7755,
+     0.622
+    ],
+    [
+     0.8095,
+     0.6089
+    ],
+    [
+     0.8136,
+     0.6588
+    ],
+    [
+     0.8449,
+     0.6929
+    ],
+    [
+     0.8748,
+     0.8583
+    ],
+    [
+     0.9061,
+     0.9528
+    ],
+    [
+     0.9388,
+     0.9895
+    ],
+    [
+     0.9986,
+     0.9974
+    ],
+    [
+     0.9986,
+     0.0
+    ]
+   ],
+   [
+    [
+     0.351,
+     0.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.9475
+    ],
+    [
+     0.0367,
+     0.8635
+    ],
+    [
+     0.0707,
+     0.7375
+    ],
+    [
+     0.1279,
+     0.6588
+    ],
+    [
+     0.1741,
+     0.5381
+    ],
+    [
+     0.2027,
+     0.3753
+    ],
+    [
+     0.219,
+     0.1732
+    ],
+    [
+     0.2789,
+     0.1732
+    ],
+    [
+     0.302,
+     0.1522
+    ],
+    [
+     0.3333,
+     0.0814
+    ]
+   ]
+  ],
+  "holes": [],
+  "vertices": 28,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-002.png",
+ "mask": "fragments/FRG-002_mask.png",
+ "measured_features": {
+  "bbox": [
+   0,
+   0,
+   735,
+   381
+  ],
+  "aspect_w_h": 1.929,
+  "fill_ratio": 0.5,
+  "porosity": 0.0,
+  "solidity": 0.514,
+  "edge_density": 0.005,
+  "vertical_structure": 0.672,
+  "lower_centre_fill": 0.0,
+  "upper_band_fill": 0.867,
+  "mean_luminance": 0.041
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "pass_beneath",
+ "suggestion_rule": "opening in lower centre under a filled upper band (arch/portal-like)",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-12-04T23:18:22",
+ "type_suggestion": {
+  "model": "openai/clip-vit-base-patch32",
+  "method": "CLIP zero-shot over element subtypes (model-inferred suggestion)",
+  "ranking": [
+   {
+    "category": "curtain_membrane",
+    "subtype": "curtain",
+    "p": 0.864
+   },
+   {
+    "category": "surface_boundary",
+    "subtype": "screen",
+    "p": 0.031
+   },
+   {
+    "category": "curtain_membrane",
+    "subtype": "soft_boundary",
+    "p": 0.026
+   }
+  ]
+ }
+}

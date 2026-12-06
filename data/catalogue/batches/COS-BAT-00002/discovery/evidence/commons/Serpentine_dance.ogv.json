@@ -1,0 +1,99 @@
+{
+  "pageid": 126720203,
+  "ns": 6,
+  "title": "File:Serpentine dance.ogv",
+  "index": 1,
+  "imagerepository": "local",
+  "imageinfo": [
+    {
+      "size": 433489,
+      "width": 384,
+      "height": 288,
+      "duration": 17.08,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Serpentine_dance.ogv/330px--Serpentine_dance.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "thumbwidth": 330,
+      "thumbheight": 248,
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Serpentine_dance.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Serpentine_dance.ogv",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/126720203",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2022-12-17 11:20:17",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Serpentine dance",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "CC-Zero|Serpentine Dance|Ogv videos|Silent films videos|Extracted videos|Silent era dance videos|Hand-coloured videos",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "A dancer of the serpentine dance",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "end 19th century",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "DVD <i>Edison: The Invention of the Movies</i>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "undetermined",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Zero, Public Domain Dedication",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "mime": "application/ogg",
+      "mediatype": "VIDEO"
+    }
+  ]
+}

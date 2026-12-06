@@ -1,0 +1,156 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710800.ca.archive.org",
+    "dir": "/0/items/aporee_15001_17482"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710800.ca.archive.org",
+    "dir": "/0/items/aporee_15001_17482"
+   }
+  ]
+ },
+ "created": 1795468591,
+ "d1": "dn601709.us.archive.org",
+ "dir": "/0/items/aporee_15001_17482",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711440914",
+   "size": "3462",
+   "md5": "aa8762cb4c190423e52fa541891a1e58",
+   "crc32": "0dc6268f",
+   "sha1": "db560f69228d9c393ca443832760152f9a86d9b5",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_15001_17482_archive.torrent",
+   "source": "metadata",
+   "btih": "372fa59b4291753a64274c54ecab7e792e3d12e4",
+   "mtime": "1711440915",
+   "size": "2481",
+   "md5": "53253829ff11f1ef48ef15c38104c8c9",
+   "crc32": "7c8e0126",
+   "sha1": "86c9821e7c6c42ab101a09c56c63203a143c39dd",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_15001_17482_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "eb5ef78c81958f1a2ae88c1606adf9c0",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_15001_17482_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1789012610",
+   "size": "1691",
+   "md5": "66ce94db95c6c5fb018c9f3ff4146fba",
+   "crc32": "e955c356",
+   "sha1": "52f415f5c010ba1df97420633c36635804ed02e5"
+  },
+  {
+   "name": "bokstas20.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "238.58",
+   "mtime": "1361531358",
+   "size": "9543097",
+   "md5": "d81b084a83638aba4230f39972c0772e",
+   "crc32": "a63604dd",
+   "sha1": "b84a923a6845c0e24b1997251798ace02e3dd091",
+   "title": "Lithuania, Utena, metallic cable at TV tower / Lithuania, Utena, metallic cable at TV tower",
+   "artist": "alas23/sala",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "bokstas20.mp3_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1361531358",
+   "size": "1579",
+   "md5": "b8713098c6bdab3b5b97ad2bbf747ede",
+   "crc32": "152b1b2e",
+   "sha1": "d496b4f6a753ed69ea53228c0f5838ce7d29b6ff"
+  },
+  {
+   "name": "bokstas20.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "bokstas20.mp3",
+   "mtime": "1361531419",
+   "size": "2742665",
+   "md5": "6c34163846524e1bd8de60510a295fe9",
+   "crc32": "d22ed0f9",
+   "sha1": "10efad3e4833a57fe55bc05ab804c20049dce318",
+   "length": "238.47",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "bokstas20.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "bokstas20.mp3",
+   "mtime": "1415295028",
+   "size": "12418",
+   "md5": "48b8494914ab5a4580477d80965c595b",
+   "crc32": "dfcd372a",
+   "sha1": "abc10e87978037114bbe067e7a31f47bf7e4db5c"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1789012610,
+ "item_size": 12307393,
+ "metadata": {
+  "identifier": "aporee_15001_17482",
+  "altitude": "135",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=55.506439337181; longitude=25.576792456076; elevation=135; name=118, Utena 28001, Lithuania; date=2012-10-11 15:50:00 Europe/Vilnius;",
+  "creator": "alas23/sala",
+  "date": "2012-10-11 15:50:00",
+  "description": "one of thick metallic cables holding TV tower. contact microphone recording. to my surprise I've discovered not only hum and creak of the cable, but also some radio...",
+  "latitude": "55.506439337181",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "25.576792456076",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=15001\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Vilnius",
+  "title": "Lithuania, Utena, metallic cable at TV tower",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-02-22 11:09:19",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-02-22 11:09:19",
+  "boxid": "OL100020602",
+  "backup_location": "ia905607_14"
+ },
+ "server": "dn601709.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601709": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5621279343"
+    },
+    "sys_last_changed": "2026-09-10 03:56:53.939064"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 524266833,
+ "workable_servers": [
+  "dn601709.us.archive.org"
+ ]
+}

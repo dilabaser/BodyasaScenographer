@@ -1,0 +1,34 @@
+{
+  "systemNumber": "O59419",
+  "accessionNumber": "S.275-2001",
+  "objectType": "Set design",
+  "availableToBook": true,
+  "_currentLocation": {
+    "id": "THES351645",
+    "displayName": "In Store",
+    "type": "storage",
+    "site": "ES",
+    "onDisplay": false,
+    "detail": {
+      "free": "",
+      "case": "",
+      "shelf": "",
+      "box": ""
+    }
+  },
+  "_primaryTitle": "Set Design",
+  "_primaryMaker": {
+    "name": "Warre, Michael",
+    "association": "Set designer"
+  },
+  "_primaryImageId": "2020MT4153",
+  "_primaryDate": "1947",
+  "_primaryPlace": "London",
+  "_warningTypes": [],
+  "_images": {
+    "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2020MT4153/full/!100,100/0/default.jpg",
+    "_iiif_image_base_url": "https://framemark.vam.ac.uk/collections/2020MT4153/",
+    "_iiif_presentation_url": null,
+    "imageResolution": "low"
+  }
+}

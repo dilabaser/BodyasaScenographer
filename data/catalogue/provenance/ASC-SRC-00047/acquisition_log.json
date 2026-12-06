@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00047",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_45853_52078/Gorzwzamociezom130819.flac",
+  "bytes": 14282564,
+  "sha256": "5a5934f2c5efa6b5a268445f93ca872e18cccab2aa8d147e149693ce0993573e",
+  "provider_derivative": true,
+  "relevance_class": "surface_friction",
+  "query": "surface_friction"
+}

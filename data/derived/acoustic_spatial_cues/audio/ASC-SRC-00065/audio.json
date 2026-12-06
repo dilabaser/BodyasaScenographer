@@ -1,0 +1,65 @@
+{
+ "item_id": "ASC-SRC-00065",
+ "title": "Chiqueiro, Lous\u00e3, Portugal - Soft Mountain Rain and Structural Resonances",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00065/202608aporee082008201724chiqueirorain.mp3",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Rain",
+   "mean_score": 0.4132
+  },
+  {
+   "label": "Water",
+   "mean_score": 0.3291
+  },
+  {
+   "label": "Rain on surface",
+   "mean_score": 0.2738
+  },
+  {
+   "label": "Raindrop",
+   "mean_score": 0.2293
+  },
+  {
+   "label": "Rustling leaves",
+   "mean_score": 0.1443
+  },
+  {
+   "label": "Outside, rural or natural",
+   "mean_score": 0.1128
+  },
+  {
+   "label": "Stream",
+   "mean_score": 0.095
+  },
+  {
+   "label": "Wind",
+   "mean_score": 0.0823
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.00752,
+  "rms_p95": 0.00926,
+  "onsets_per_s": 0.183,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "resonance_echo",
+ "tag_check": {
+  "expected_labels": [
+   "Echo",
+   "Reverberation",
+   "Inside, large room or hall"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

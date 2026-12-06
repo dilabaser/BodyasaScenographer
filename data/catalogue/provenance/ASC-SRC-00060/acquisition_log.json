@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00060",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl https://creativecommons.org/publicdomain/zero/1.0/",
+  "media_url": "https://archive.org/download/catenation-rooms-01-08/Catenation%20-%20Rooms%2001-08%20-%2001%20Room%2001.mp3",
+  "bytes": 6436542,
+  "sha256": "9e955747ca4c5a050c71fb56158239a801256a1bcf532520a146da8cb774885f",
+  "provider_derivative": false,
+  "relevance_class": "material_impact",
+  "query": "material_impact"
+}

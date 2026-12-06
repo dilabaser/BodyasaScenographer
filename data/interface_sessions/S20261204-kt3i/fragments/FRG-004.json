@@ -1,0 +1,110 @@
+{
+ "fragment_id": "FRG-004",
+ "session": "S20261204-kt3i",
+ "source_item_id": "IDE-00117",
+ "source_file": "external:Immersive_Design_Elements/image_b611b1e37e20d8f573.jpg",
+ "image_size": [
+  1000,
+  630
+ ],
+ "source_licence": "rights-unclear - designer-collected for local academic study only; not redistributed",
+ "source_sha256": "b611b1e37e20d8f57337345b2b49dbdd725e64a0167768ba3cf3a8fe0084663d",
+ "method": "sam2.1_points_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "family": "SAM 2.1",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "seconds": 2.8
+ },
+ "prompt": {
+  "points": [
+   [
+    544.1860465116279,
+    288.4253875968992
+   ]
+  ],
+  "labels": [
+   1
+  ]
+ },
+ "pin": null,
+ "geometry": {
+  "bbox_px": [
+   489,
+   230,
+   100,
+   121
+  ],
+  "aspect_h_over_w": 1.21,
+  "outers": [
+   [
+    [
+     0.05,
+     0.0
+    ],
+    [
+     0.03,
+     0.0165
+    ],
+    [
+     0.03,
+     0.6942
+    ],
+    [
+     0.0,
+     0.9835
+    ],
+    [
+     0.12,
+     0.9669
+    ],
+    [
+     0.95,
+     0.9752
+    ],
+    [
+     0.97,
+     0.9587
+    ],
+    [
+     0.99,
+     0.0248
+    ],
+    [
+     0.95,
+     0.0083
+    ]
+   ]
+  ],
+  "holes": [],
+  "vertices": 9,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-004.png",
+ "mask": "fragments/FRG-004_mask.png",
+ "measured_features": {
+  "bbox": [
+   489,
+   230,
+   100,
+   121
+  ],
+  "aspect_w_h": 0.826,
+  "fill_ratio": 0.944,
+  "porosity": 0.0,
+  "solidity": 0.991,
+  "edge_density": 0.271,
+  "vertical_structure": 0.674,
+  "lower_centre_fill": 0.949,
+  "upper_band_fill": 0.955,
+  "mean_luminance": 0.412
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "obstructs",
+ "suggestion_rule": "compact solid block",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-12-04T15:53:29"
+}

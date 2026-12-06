@@ -1,0 +1,181 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710002.ca.archive.org",
+    "dir": "/0/items/aporee_55969_63972"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710002.ca.archive.org",
+    "dir": "/0/items/aporee_55969_63972"
+   }
+  ]
+ },
+ "created": 1795463138,
+ "d1": "dn801706.us.archive.org",
+ "dir": "/0/items/aporee_55969_63972",
+ "files": [
+  {
+   "name": "PhiladelphiaSpringGardenStreet.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "PhiladelphiaSpringGardenStreet.wav",
+   "mtime": "1647688394",
+   "size": "49728",
+   "md5": "2a442b8effb909dfdbe52b5af0d0dc49",
+   "crc32": "f756c090",
+   "sha1": "37bf057f07eaa5dab7586fde3cac62867327774e"
+  },
+  {
+   "name": "PhiladelphiaSpringGardenStreet.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "PhiladelphiaSpringGardenStreet.wav",
+   "mtime": "1647688314",
+   "size": "61602499",
+   "md5": "0295c300230be0ad9f18baa0498a6a78",
+   "crc32": "6159aae5",
+   "sha1": "7e7c58f9869354bd7408a4a9c9ca093756f87dc0",
+   "length": "322"
+  },
+  {
+   "name": "PhiladelphiaSpringGardenStreet.mp3",
+   "source": "derivative",
+   "bitrate": "283",
+   "format": "VBR MP3",
+   "original": "PhiladelphiaSpringGardenStreet.wav",
+   "mtime": "1647688289",
+   "size": "11407562",
+   "md5": "a4dc1721fdc9ab67be9f41bb9ff2e927",
+   "crc32": "4f7602e4",
+   "sha1": "e59ed1d3c5d00dc56bddc6f409adf48d781d2ddd",
+   "length": "322.03"
+  },
+  {
+   "name": "PhiladelphiaSpringGardenStreet.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "PhiladelphiaSpringGardenStreet.wav",
+   "mtime": "1647688337",
+   "size": "29302",
+   "md5": "f32d4edeee53d1daf08ed99c32aac961",
+   "crc32": "ffd2dc55",
+   "sha1": "6b2f72d63d368eb2b1b080c5e179dcf1af641ad0"
+  },
+  {
+   "name": "PhiladelphiaSpringGardenStreet.wav",
+   "source": "original",
+   "mtime": "1647688162",
+   "size": "123648044",
+   "md5": "255d39099f58c85f6228dd1dd906f124",
+   "crc32": "a3405220",
+   "sha1": "bb2b73fcc6e96ecdefc229c687a46a9284b9ec29",
+   "format": "WAVE",
+   "length": "322",
+   "track": "01"
+  },
+  {
+   "name": "PhiladelphiaSpringGardenStreet_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "PhiladelphiaSpringGardenStreet.wav",
+   "mtime": "1647688349",
+   "size": "334082",
+   "md5": "eece0ff7a49284d8394a4598b6b9eaaf",
+   "crc32": "d3d57d39",
+   "sha1": "3118b2d3857b38770ad01358d0f790e8e19155cd"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1647688414",
+   "size": "3029",
+   "md5": "3d694254fea52b36ce8d4d27cb0151b0",
+   "crc32": "f8b8038a",
+   "sha1": "80bfb6fed91c69b516324901824c3cc10cb1e37c",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_55969_63972_archive.torrent",
+   "source": "metadata",
+   "btih": "92feb00fcd490845f728a979fed8204e4e07991b",
+   "mtime": "1647688442",
+   "size": "10326",
+   "md5": "dd6e74ff81dd6dd04c949882234ba757",
+   "crc32": "1e39d431",
+   "sha1": "e3aa715db231604c61cba9c3f6ae011ce133e213",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_55969_63972_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "0753bb53aa628c3894c91ad5c380f7ef",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_55969_63972_meta.sqlite",
+   "source": "original",
+   "mtime": "1647688191",
+   "size": "20480",
+   "md5": "0eb76039829749672a1f3a34677246dc",
+   "crc32": "4c39f155",
+   "sha1": "88db6710551e76b0a91b17ceb7b8eb89d3809194",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_55969_63972_meta.xml",
+   "source": "original",
+   "mtime": "1788960721",
+   "size": "1709",
+   "md5": "c907e38a95bbf98e6f593ad217f0dcc2",
+   "crc32": "31970923",
+   "sha1": "5aa04c205a14e4bcafea449f96374590f96248fc",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 11,
+ "item_last_updated": 1788960722,
+ "item_size": 197106761,
+ "metadata": {
+  "identifier": "aporee_55969_63972",
+  "altitude": "16",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=39.961610622569; longitude=-75.155874009594; elevation=16; name=Philadelphia, Philadelphia County, Pennsylvania, United States; date=2019-09-24 13:24:00 America/New_York;",
+  "creator": "15122127",
+  "date": "2019-09-24 13:24:00",
+  "description": "Recorded as part of the 'Put The Needle On The Record' project by Laurence Colbert in 2019. More details at: http://www.sound-diaries.co.uk/category/put-the-needle-on-the-record/",
+  "latitude": "39.961610622569",
+  "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "-75.155874009594",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"https://aporee.org/maps/?loc=55969&snd=63972\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"https://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "America/New_York",
+  "title": "1032 Spring Garden St, Philadelphia, PA 19123, USA - USA Luggage Bag Drag #5",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2022-03-19 11:09:39",
+  "addeddate": "2022-03-19 11:09:39"
+ },
+ "server": "dn801706.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801706": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5619858291"
+    },
+    "sys_last_changed": "2026-09-09 13:32:10.314245"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1700602073,
+ "workable_servers": [
+  "dn801706.us.archive.org"
+ ]
+}

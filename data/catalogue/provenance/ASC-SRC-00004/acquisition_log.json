@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00004",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl https://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_59024_67738/stairswithelevatorblaak.flac",
+  "bytes": 25122388,
+  "sha256": "f2380487d054823cd253ab962e1aea458a0e703b3265d820267412cd810a4ed0",
+  "provider_derivative": true,
+  "relevance_class": "footsteps",
+  "query": "footsteps"
+}

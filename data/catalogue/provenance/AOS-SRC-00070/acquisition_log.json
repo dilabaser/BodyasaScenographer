@@ -1,0 +1,14 @@
+{
+  "item_id": "AOS-SRC-00070",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "AIC is_public_domain=true (CC0)",
+  "media_url": "https://www.artic.edu/iiif/2/8c2c4dfd-39c8-de79-d0e7-3916f75ebf0c/full/1686,/0/default.jpg",
+  "bytes": 800334,
+  "sha256": "daa5eb13a5171a38e532b82b28c057c775e44e2ede328b3140889de04a75fa8d",
+  "provider_derivative": false,
+  "relevance_class": "temporary_structure",
+  "query": "pavilion"
+}

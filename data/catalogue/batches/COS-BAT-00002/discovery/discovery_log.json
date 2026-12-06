@@ -1,0 +1,269 @@
+{
+  "batch_id": "COS-BAT-00002",
+  "run": "2026-11-23T19:49:12+00:00",
+  "plan": {
+    "max_lookups_per_query": 30,
+    "max_3d_bytes": 1,
+    "categories": {
+      "M": {
+        "label": "Archival dance and performance film (pre-1930)",
+        "target": 12,
+        "family": "boundary_permeability",
+        "must_mention": [
+          "dance",
+          "danse",
+          "dancer",
+          "ballet",
+          "serpentine",
+          "skirt",
+          "performance",
+          "acrobat"
+        ],
+        "filetype": "video",
+        "rights_mode": "movement"
+      },
+      "N": {
+        "label": "Traditional and everyday movement in space",
+        "target": 12,
+        "family": "unclassified",
+        "must_mention": [
+          "dance",
+          "procession",
+          "walking",
+          "parade",
+          "crowd",
+          "ritual",
+          "festival",
+          "children",
+          "pedestrian",
+          "parkour",
+          "people"
+        ],
+        "filetype": "video",
+        "rights_mode": "movement"
+      },
+      "O": {
+        "label": "Contemporary performance and choreography (rights check)",
+        "target": 6,
+        "family": "unclassified",
+        "must_mention": [
+          "dance",
+          "performance",
+          "choreograph",
+          "theatre",
+          "theater",
+          "butoh",
+          "contemporary"
+        ],
+        "filetype": "video",
+        "rights_mode": "movement"
+      }
+    },
+    "steps": [
+      [
+        "M",
+        "commons",
+        "Loie Fuller",
+        3
+      ],
+      [
+        "M",
+        "commons",
+        "serpentine dance",
+        3
+      ],
+      [
+        "M",
+        "commons",
+        "Edison dance 1894",
+        3
+      ],
+      [
+        "M",
+        "commons",
+        "Lumière danse",
+        3
+      ],
+      [
+        "M",
+        "commons",
+        "skirt dance",
+        2
+      ],
+      [
+        "M",
+        "commons",
+        "ballet 1900 film",
+        2
+      ],
+      [
+        "N",
+        "commons",
+        "traditional dance",
+        3
+      ],
+      [
+        "N",
+        "commons",
+        "procession",
+        2
+      ],
+      [
+        "N",
+        "commons",
+        "people walking",
+        2
+      ],
+      [
+        "N",
+        "commons",
+        "parade",
+        2
+      ],
+      [
+        "N",
+        "commons",
+        "folk dance",
+        2
+      ],
+      [
+        "N",
+        "commons",
+        "parkour",
+        1
+      ],
+      [
+        "O",
+        "commons",
+        "contemporary dance performance",
+        3
+      ],
+      [
+        "O",
+        "commons",
+        "butoh",
+        2
+      ],
+      [
+        "O",
+        "commons",
+        "theatre performance",
+        2
+      ]
+    ]
+  },
+  "queries": [
+    {
+      "provider": "commons",
+      "category": "M",
+      "query": "Loie Fuller",
+      "hits": 3
+    },
+    {
+      "provider": "commons",
+      "category": "M",
+      "query": "serpentine dance",
+      "hits": 13
+    },
+    {
+      "provider": "commons",
+      "category": "M",
+      "query": "Edison dance 1894",
+      "hits": 14
+    },
+    {
+      "provider": "commons",
+      "category": "M",
+      "query": "Lumière danse",
+      "hits": 15
+    },
+    {
+      "provider": "commons",
+      "category": "N",
+      "query": "traditional dance",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "N",
+      "query": "procession",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "N",
+      "query": "people walking",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "N",
+      "query": "parade",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "N",
+      "query": "folk dance",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "N",
+      "query": "parkour",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "O",
+      "query": "contemporary dance performance",
+      "hits": 8
+    },
+    {
+      "provider": "commons",
+      "category": "O",
+      "query": "butoh",
+      "hits": 10
+    },
+    {
+      "provider": "commons",
+      "category": "O",
+      "query": "theatre performance",
+      "hits": 30
+    }
+  ],
+  "rejected": [
+    {
+      "category": "M",
+      "provider": "commons",
+      "provider_id": "Danse serpentine (Lumière, 1897).webm",
+      "dedup_key": "commons:Danse_serpentine_(Lumière,_1897).webm",
+      "title": "Danse serpentine (Lumière, 1897)",
+      "creator": "Unknown filmmaker, produced by the Lumière brothers",
+      "date": "1897",
+      "media_type": "video (video/webm)",
+      "medium_or_classification": "Serpentine Dance",
+      "page_url": "https://commons.wikimedia.org/wiki/File%3ADanse_serpentine_%28Lumi%C3%A8re%2C_1897%29.webm",
+      "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Danse_serpentine_%28Lumi%C3%A8re%2C_1897%29.webm/330px--Danse_serpentine_%28Lumi%C3%A8re%2C_1897%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "media_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Danse_serpentine_%28Lumi%C3%A8re%2C_1897%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width_px": 1366,
+      "height_px": 1024,
+      "est_size_bytes": 158536940,
+      "licence": "Public domain",
+      "licence_url": "",
+      "licence_basis": "Commons extmetadata LicenseShortName=Public domain; Copyrighted=False",
+      "photo_rights": "Public domain by Unknown filmmaker, produced by the Lumière brothers",
+      "underlying_work_rights": "public_domain (age or PD licence)",
+      "download_eligibility": "eligible_manual_import",
+      "eligibility_reason": "open licence; Commons media via manual import (automated download rate-limited)",
+      "query": "Lumière danse",
+      "relevance_note": "mentions 'dance'",
+      "family_suggestion": "boundary_permeability",
+      "evidence_path": "data/catalogue/batches/COS-BAT-00002/discovery/evidence/commons/Danse_serpentine__Lumi_re__1897_.webm.json",
+      "auto_flag": "",
+      "reason": "already registered as COS-SRC-00001"
+    }
+  ],
+  "candidates": 30,
+  "retries": 1
+}

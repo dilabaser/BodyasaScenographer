@@ -1,0 +1,99 @@
+{
+  "pageid": 126720204,
+  "ns": 6,
+  "title": "File:Annabelle butterfly dance 1894.ogv",
+  "index": 1,
+  "imagerepository": "local",
+  "imageinfo": [
+    {
+      "size": 396348,
+      "width": 384,
+      "height": 288,
+      "duration": 15.04,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Annabelle_butterfly_dance_1894.ogv/330px--Annabelle_butterfly_dance_1894.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "thumbwidth": 330,
+      "thumbheight": 248,
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Annabelle_butterfly_dance_1894.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Annabelle_butterfly_dance_1894.ogv",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/126720204",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2022-12-17 11:20:18",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Annabelle butterfly dance 1894",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Annabelle Butterfly Dance|Films by William Kennedy Dickson|CC-Zero|Videos from Edison Manufacturing|Ogv videos|Videos of 1894|Silent films videos|Extracted videos|Silent era dance videos|Hand-coloured videos",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Excerpt of The Butterfly Dance (1894-1895) by William Kennedy Dickson. Annabelle Moore dancing the butterfly dance",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "1894",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "DVD <i>Edison: The Invention of the Movies</i>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"https://de.wikipedia.org/wiki/William_K._L._Dickson\" class=\"extiw\" title=\"de:William K. L. Dickson\">William K. L. Dickson</a> (1860–1935)",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Zero, Public Domain Dedication",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "mime": "application/ogg",
+      "mediatype": "VIDEO"
+    }
+  ]
+}

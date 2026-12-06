@@ -1,0 +1,90 @@
+{
+  "objectID": 357871,
+  "isHighlight": false,
+  "accessionNumber": "53.529.48",
+  "accessionYear": "1953",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP809810.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP809810.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/dp/original/53.529.48.jpg"
+  ],
+  "constituents": [
+    {
+      "constituentID": 69611,
+      "role": "Artist",
+      "name": "Eugène Cicéri",
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500026146",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q3059780",
+      "gender": ""
+    }
+  ],
+  "department": "Drawings and Prints",
+  "objectName": "Drawing",
+  "title": "Design for a Stage Curtain",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Artist",
+  "artistPrefix": "",
+  "artistDisplayName": "Eugène Cicéri",
+  "artistDisplayBio": "French, Paris 1813–1890 Fontainebleau",
+  "artistSuffix": "",
+  "artistAlphaSort": "Cicéri, Eugène",
+  "artistNationality": "French",
+  "artistBeginDate": "1813",
+  "artistEndDate": "1890",
+  "artistGender": "",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q3059780",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500026146",
+  "objectDate": "1830–90",
+  "objectBeginDate": 1830,
+  "objectEndDate": 1890,
+  "medium": "Watercolor over graphite",
+  "dimensions": "sheet: 9 1/4 x 14 5/16 in. (23.5 x 36.3 cm)",
+  "measurements": [
+    {
+      "elementName": "Sheet",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 23.5,
+        "Width": 36.3
+      }
+    }
+  ],
+  "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1953",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Drawings",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/357871",
+  "tags": [
+    {
+      "term": "Theatre",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300417582",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q11635"
+    },
+    {
+      "term": "Curtains",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300037564",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q49005"
+    }
+  ],
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

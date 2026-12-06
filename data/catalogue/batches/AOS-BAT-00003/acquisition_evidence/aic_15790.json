@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 15790,
+  "title": "Folding Screen (Biombo)",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhCAAFAPUAAJ+EVJSBWJeAWJeBW6KGXKCHXqGIW6eKX6WMXpqFY5mMfaGNYqWQZaaUaqWXbq2UaKiWb6CUcKmVdKqXdKGQeaSVe6eUfKOTgKSYg6mZg6uahauehqKaiqeeiqGclLGhh6+jlK2klrKmk7Gmmruwna+oocS9tM/JvgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAIAAUAAAYlQA/FclFkNCUOAiAYLB4hkaFBODggI1KAUUhEJqCT5LPBdCqmIAA7",
+   "width": 5631,
+   "height": 3754,
+   "alt_text": "A work made of wood, canvas, paper, polychrome colors, and gilding."
+  },
+  "date_display": "17th century",
+  "artist_display": "Sino-Portuguese, Probably Macau",
+  "is_public_domain": true,
+  "image_id": "457077c1-762f-d1c2-be1b-ceca34394e77"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

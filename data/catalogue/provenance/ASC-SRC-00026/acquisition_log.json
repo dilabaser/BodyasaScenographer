@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00026",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by/3.0/",
+  "media_url": "https://archive.org/download/aporee_41179_46992/MatthewWordBainWindOverJordanRoad5.ogg",
+  "bytes": 3416584,
+  "sha256": "4d4117a8ab92cce2f0089a9bebfa9ca8b30e627b3032c96fe713aa8c8d1f78b4",
+  "provider_derivative": true,
+  "relevance_class": "environment",
+  "query": "doors_partitions"
+}

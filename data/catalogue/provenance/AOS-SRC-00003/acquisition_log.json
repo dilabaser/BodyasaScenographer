@@ -1,0 +1,15 @@
+{
+  "item_id": "AOS-SRC-00003",
+  "cand_id": "AOS-BAT-00001-C002",
+  "tool": "acquire_images.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "decision_file_sha256": "b381a5c058a12d46fec1f5325f2c0c7097fffeabf9692f4cba1faa073bf918f7",
+  "designer_decision": "select",
+  "licence_recheck": "isPublicDomain=true, primaryImage present",
+  "media_url": "https://images.metmuseum.org/CRDImages/dp/original/DP819348.jpg",
+  "bytes": 1811216,
+  "sha256": "fec08f6e3537325d5b760e39f26e597081be7f987ac1a9f98603f9d9007190aa",
+  "width_px": 3776,
+  "height_px": 2116
+}

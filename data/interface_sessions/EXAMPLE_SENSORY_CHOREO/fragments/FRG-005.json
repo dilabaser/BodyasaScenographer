@@ -1,0 +1,182 @@
+{
+ "fragment_id": "FRG-005",
+ "session": "EXAMPLE_SENSORY_CHOREO",
+ "source_item_id": "IDE-00010",
+ "source_file": "external:Immersive_Design_Elements/1948.205_print.jpg",
+ "image_size": [
+  2734,
+  3400
+ ],
+ "source_licence": "rights-unclear - designer-collected for local academic study only; not redistributed",
+ "source_sha256": "fdc9d86459f6659dcd122107d566fa68ad7c277889b22c8678c1bdf2a1a21fcc",
+ "method": "sam2.1_points_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "family": "SAM 2.1",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "seconds": 0.25
+ },
+ "prompt": {
+  "points": [
+   [
+    683.5,
+    1700
+   ]
+  ],
+  "labels": [
+   1
+  ]
+ },
+ "pin": 1,
+ "geometry": {
+  "bbox_px": [
+   95,
+   107,
+   2563,
+   3135
+  ],
+  "aspect_h_over_w": 1.2232,
+  "outers": [
+   [
+    [
+     0.4947,
+     0.0
+    ],
+    [
+     0.3773,
+     0.0852
+    ],
+    [
+     0.3121,
+     0.1585
+    ],
+    [
+     0.1924,
+     0.2048
+    ],
+    [
+     0.1565,
+     0.2711
+    ],
+    [
+     0.0874,
+     0.3234
+    ],
+    [
+     0.0683,
+     0.4214
+    ],
+    [
+     0.0195,
+     0.4804
+    ],
+    [
+     0.0,
+     0.547
+    ],
+    [
+     0.0652,
+     0.7486
+    ],
+    [
+     0.2099,
+     0.8788
+    ],
+    [
+     0.2798,
+     0.9018
+    ],
+    [
+     0.3387,
+     0.9601
+    ],
+    [
+     0.4362,
+     0.9997
+    ],
+    [
+     0.5377,
+     0.9888
+    ],
+    [
+     0.792,
+     0.8715
+    ],
+    [
+     0.8467,
+     0.8115
+    ],
+    [
+     0.927,
+     0.7684
+    ],
+    [
+     0.9446,
+     0.6791
+    ],
+    [
+     0.9762,
+     0.6542
+    ],
+    [
+     0.9992,
+     0.5907
+    ],
+    [
+     0.9926,
+     0.5177
+    ],
+    [
+     0.9501,
+     0.4549
+    ],
+    [
+     0.9243,
+     0.3426
+    ],
+    [
+     0.8061,
+     0.222
+    ],
+    [
+     0.7054,
+     0.1735
+    ],
+    [
+     0.6551,
+     0.1033
+    ]
+   ]
+  ],
+  "holes": [],
+  "vertices": 27,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-005.png",
+ "mask": "fragments/FRG-005_mask.png",
+ "measured_features": {
+  "bbox": [
+   95,
+   107,
+   2563,
+   3135
+  ],
+  "aspect_w_h": 0.818,
+  "fill_ratio": 0.665,
+  "porosity": 0.0,
+  "solidity": 0.974,
+  "edge_density": 0.358,
+  "vertical_structure": 0.504,
+  "lower_centre_fill": 0.932,
+  "upper_band_fill": 0.402,
+  "mean_luminance": 0.46
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "invites_pausing",
+ "suggestion_rule": "medium, irregular mass (no stronger rule matched)",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-12-03T19:28:50"
+}

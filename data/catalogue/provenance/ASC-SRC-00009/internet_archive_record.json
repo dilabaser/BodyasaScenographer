@@ -1,0 +1,154 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710707.ca.archive.org",
+    "dir": "/0/items/aporee_5862_7347"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710707.ca.archive.org",
+    "dir": "/0/items/aporee_5862_7347"
+   }
+  ]
+ },
+ "created": 1795468253,
+ "d1": "dn601302.us.archive.org",
+ "dir": "/0/items/aporee_5862_7347",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711440451",
+   "size": "3266",
+   "md5": "2fdf63a75708b3ae755c929719072404",
+   "crc32": "d8236d45",
+   "sha1": "a6f4563663d22ffb27bf615298e2282f0c924455",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_5862_7347_archive.torrent",
+   "source": "metadata",
+   "btih": "74f9d597097a098c2dce1cae18eb13cd3b5ce769",
+   "mtime": "1475042753",
+   "size": "2251",
+   "md5": "bd49404abc3339092c41703a7861fa92",
+   "crc32": "4f9dbd33",
+   "sha1": "cee3779720bf95d68740726719240ea38a7e977b",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_5862_7347_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "4dc1dda49bb4e23438080304a3f18444",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_5862_7347_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1788954701",
+   "size": "1478",
+   "md5": "89d9697a42d502ba1c74a4b28fb1aa7f",
+   "crc32": "61a99479",
+   "sha1": "dbee4c09980e64e92b64460566d1503c08c14c27"
+  },
+  {
+   "name": "neoscenes1130399gate.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "239.82",
+   "mtime": "1361428417",
+   "size": "7674314",
+   "md5": "5245ac48fdd69cafd768fcad0a608f86",
+   "crc32": "64c7f2a4",
+   "sha1": "41a9f00b0949d6411a30a2aeb14d65b2cfc79161",
+   "title": "neoscenes_1130-399_gate",
+   "artist": "hopkins / neoscenes",
+   "album": "neoscenes travelog",
+   "genre": "ambient phonography",
+   "external-identifier": "urn:acoustid:unknown",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "neoscenes1130399gate.mp3_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1361428418",
+   "size": "1369",
+   "md5": "ffc75df1a08d29372bb86d317a0e5d60",
+   "crc32": "be56d218",
+   "sha1": "5ccd9d46da72497f964211ceb1441fe37b0bb9a0"
+  },
+  {
+   "name": "neoscenes1130399gate.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "neoscenes1130399gate.mp3",
+   "mtime": "1361428485",
+   "size": "2533669",
+   "md5": "bef9853422cc6a1f124f75dd6659b0be",
+   "crc32": "179ef440",
+   "sha1": "458a72535f8d967be07ccae18e3c86c6ee2768d5",
+   "length": "239.75",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "neoscenes1130399gate.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "neoscenes1130399gate.mp3",
+   "mtime": "1415169707",
+   "size": "10995",
+   "md5": "aae69feaff8bdf4cf2890d1190ec5c0b",
+   "crc32": "be860e46",
+   "sha1": "c7439beb229ef1d3799af364c8d189931623872b"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1788954702,
+ "item_size": 10227342,
+ "metadata": {
+  "identifier": "aporee_5862_7347",
+  "altitude": "4",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=-33.9398018834841; longitude=151.164962947369; elevation=4; name=Sydney Airport, New South Wales, Australia; date=2009-11-30 14:01:00 Australia/NSW;",
+  "creator": "John Hopkins",
+  "date": "2009-11-30 14:01:00",
+  "latitude": "-33.9398018834841",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "longitude": "151.164962947369",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=5862\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Australia/NSW",
+  "title": "neoscenes: gate 65",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-02-21 06:33:38",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-02-21 06:33:38",
+  "boxid": "OL100020301",
+  "backup_location": "ia905607_12"
+ },
+ "server": "dn601302.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601302": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5619617167"
+    },
+    "sys_last_changed": "2026-09-09 11:51:46.196027"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 2126438963,
+ "workable_servers": [
+  "dn601302.us.archive.org"
+ ]
+}

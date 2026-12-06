@@ -1,0 +1,95 @@
+{
+  "pageid": 1541713,
+  "ns": 6,
+  "title": "File:Kyoto Daikakuji Nightingale Floor SDR008.ogg",
+  "index": 5,
+  "imagerepository": "local",
+  "imageinfo": [
+    {
+      "size": 164497,
+      "width": 0,
+      "height": 0,
+      "duration": 14.792018140589569,
+      "thumburl": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+      "thumbwidth": 330,
+      "thumbheight": 330,
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Kyoto_Daikakuji_Nightingale_Floor_SDR008.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kyoto_Daikakuji_Nightingale_Floor_SDR008.ogg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/1541713",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2007-01-08 04:40:19",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Kyoto Daikakuji Nightingale Floor SDR008",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Daikaku-ji|Ninomaru Palace (Nijō Castle)|Files with no machine-readable source|Self-published work|PD-self|Sounds of Japan|Assumed own work",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "This file is a recording of the sound of a person walking on the \"nightingale floor\" of Daikaku-ji 大覚寺 in <a href=\"//commons.wikimedia.org/wiki/Kyoto\" class=\"mw-redirect\" title=\"Kyoto\">Kyoto</a>, <a href=\"//commons.wikimedia.org/wiki/Japan\" class=\"mw-redirect\" title=\"Japan\">Japan</a>. The Nijō Castle, also in Kyoto, has a similar floor. I made this recording and contribute my rights in the file to the public domain.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "8 January 2007 (original upload date)",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:Fg2\" title=\"User:Fg2\">Fg2</a> assumed (based on copyright claims).",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "mime": "application/ogg",
+      "mediatype": "AUDIO"
+    }
+  ]
+}

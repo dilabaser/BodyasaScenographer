@@ -1,0 +1,39 @@
+﻿cand_id,research_type,quality_flag,note
+AOS-BAT-00002-C001,contemporary_scenography,rights_unclear,Oliver Messel set model 1932 - V&A non-commercial terms; designer d. 1978 (in copyright).
+AOS-BAT-00002-C002,irrelevant,irrelevant,Medieval Barn folding paper model kit - not scenography.
+AOS-BAT-00002-C003,contemporary_scenography,rights_unclear,Bunny Christie set model 2018 - contemporary scenography; V&A terms + designer copyright.
+AOS-BAT-00002-C004,contemporary_scenography,rights_unclear,Michael Warre set design 1947 - V&A terms; designer copyright.
+AOS-BAT-00002-C005,contemporary_scenography,rights_unclear,Michael Warre set design 1947 (second sheet).
+AOS-BAT-00002-C006,contemporary_scenography,rights_unclear,Alix Stone set design 1965.
+AOS-BAT-00002-C007,irrelevant,weak,Souvenir model of Shakespeare's Globe - commercial model.
+AOS-BAT-00002-C008,irrelevant,irrelevant,Low-relief theatre commercial model kit (1993).
+AOS-BAT-00002-C009,historical_scenography_drawing,rights_unclear,Pogedaieff opera design c.1923 - designer copyright unclear.
+AOS-BAT-00002-C010,historical_scenography_drawing,rights_unclear,Pogedaieff (second scene).
+AOS-BAT-00002-C011,historical_scenography_drawing,relevant,Set design c.1794 - work in public domain; only the V&A image terms are restricted.
+AOS-BAT-00002-C012,historical_scenography_model,relevant,De Loutherbourg set model c.1778 - rare 18th-c. 3D scenography; V&A image terms restricted.
+AOS-BAT-00002-C013,material_fragment_textile,relevant,Royal round tent for Muhammad Shah (1834-48) - complete fabric architecture.
+AOS-BAT-00002-C014,material_fragment_textile,relevant,Tent panel (16th c. velvet).
+AOS-BAT-00002-C015,object_screen,relevant,"Muse with Violin screen (1930) - freestanding partition, CC0 by the museum."
+AOS-BAT-00002-C016,irrelevant,irrelevant,View of London (c.1599) - cityscape; no curtain or membrane.
+AOS-BAT-00002-C017,historical_scenography_drawing,relevant,"Hynais, detail of the National Theatre (Prague) curtain - stage curtain image."
+AOS-BAT-00002-C018,contemporary_photograph,rights_unclear,Decorated ceremonial tent - reference only.
+AOS-BAT-00002-C019,contemporary_photograph,rights_unclear,Tensile membrane structure - reference only.
+AOS-BAT-00002-C020,material_fragment_textile,relevant,Portiere (Herter Brothers c.1878) - door curtain: threshold + soft boundary.
+AOS-BAT-00002-C021,architectural_fragment,weak,Carved stone fragment (Ilkhanid) - ornament rather than threshold.
+AOS-BAT-00002-C022,architectural_fragment,weak,Elevator T-plate (Adler & Sullivan) - ornament.
+AOS-BAT-00002-C023,architectural_fragment,weak,Elevator grille ornament (Sullivan) - ornamental threshold detail.
+AOS-BAT-00002-C024,architectural_fragment,relevant,Complete doorway from the Gillet House (1821) - threshold.
+AOS-BAT-00002-C025,architectural_fragment,relevant,Late-15th-c. sandstone portal - threshold.
+AOS-BAT-00002-C026,architectural_fragment,weak,Generic marble architectural fragment.
+AOS-BAT-00002-C027,architectural_fragment,weak,Generic stone architectural fragment.
+AOS-BAT-00002-C028,historical_drawing,weak,Lithograph of architectural remains (fountain).
+AOS-BAT-00002-C029,stage_object_3d,relevant,Wayang golek theatre puppet (3D).
+AOS-BAT-00002-C030,stage_object_3d,relevant,Theatre puppet from Green Balloon cabaret (3D).
+AOS-BAT-00002-C031,irrelevant,irrelevant,Low-poly game asset Cabbage Stage (plant growth stage).
+AOS-BAT-00002-C032,irrelevant,irrelevant,Low-poly game asset Cabbage Stage 03.
+AOS-BAT-00002-C033,architectural_fragment_3d,relevant,Twin capital (3D scan).
+AOS-BAT-00002-C034,architectural_fragment_3d,weak,Generic architectural fragment scan (500k faces).
+AOS-BAT-00002-C035,architectural_fragment_3d,relevant,Clontuskert doorway (3D scan) - threshold in 3D; very large mesh.
+AOS-BAT-00002-C036,architectural_fragment_3d,relevant,"Door panel, 14th c. (3D)."
+AOS-BAT-00002-C037,architectural_fragment_3d,weak,Lion relief panel - wall decoration.
+AOS-BAT-00002-C038,irrelevant,irrelevant,Wayang Gold Bar collectible object.

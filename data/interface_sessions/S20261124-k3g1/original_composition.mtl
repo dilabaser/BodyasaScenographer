@@ -1,0 +1,17 @@
+# materials: cutout textures from SAM fragments
+newmtl FRG_001_S20261124_k3g1
+Kd 1 1 1
+map_Kd fragments/FRG-001.png
+
+newmtl FRG_002_S20261124_k3g1
+Kd 1 1 1
+map_Kd fragments/FRG-002.png
+
+newmtl FRG_003_S20261124_k3g1
+Kd 1 1 1
+map_Kd fragments/FRG-003.png
+
+newmtl FRG_004_S20261124_k3g1
+Kd 1 1 1
+map_Kd fragments/FRG-004.png
+

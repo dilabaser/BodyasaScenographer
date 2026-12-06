@@ -1,0 +1,14 @@
+{
+  "item_id": "AOS-SRC-00016",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "Cleveland share_license_status=CC0",
+  "media_url": "https://openaccess-cdn.clevelandart.org/2008.379/2008.379_web.jpg",
+  "bytes": 211481,
+  "sha256": "23beab0ad09546650f13e04a68515b0fc1d136507284804831d265109c785f22",
+  "provider_derivative": false,
+  "relevance_class": "scenography",
+  "query": "stage design"
+}

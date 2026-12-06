@@ -1,0 +1,202 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710300.ca.archive.org",
+    "dir": "/0/items/aporee_19306_22426"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710300.ca.archive.org",
+    "dir": "/0/items/aporee_19306_22426"
+   }
+  ]
+ },
+ "created": 1795468270,
+ "d1": "dn801707.us.archive.org",
+ "dir": "/0/items/aporee_19306_22426",
+ "files": [
+  {
+   "name": "BEESMaDWorkshopFieldRecordingatSumpterandRockawaynearbodega08Aug13.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "BEESMaDWorkshopFieldRecordingatSumpterandRockawaynearbodega08Aug13.wav",
+   "mtime": "1377165977",
+   "size": "60968100",
+   "md5": "f577086a3e74eb60b37963e82d84efe6",
+   "crc32": "3d52bd70",
+   "sha1": "74e9b75180cc570bedbb3254bb8d262419113816",
+   "length": "372.01",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "BEESMaDWorkshopFieldRecordingatSumpterandRockawaynearbodega08Aug13.mp3",
+   "source": "derivative",
+   "bitrate": "181",
+   "length": "06:12",
+   "format": "VBR MP3",
+   "original": "BEESMaDWorkshopFieldRecordingatSumpterandRockawaynearbodega08Aug13.wav",
+   "mtime": "1377166022",
+   "size": "8397824",
+   "md5": "7fa8334c9e56008ee43253046ab62c81",
+   "crc32": "f7a6f9a9",
+   "sha1": "8bbe3929a45905e00f422316d47d18673d53bc7f",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "BEESMaDWorkshopFieldRecordingatSumpterandRockawaynearbodega08Aug13.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "BEESMaDWorkshopFieldRecordingatSumpterandRockawaynearbodega08Aug13.wav",
+   "mtime": "1377166034",
+   "size": "4193297",
+   "md5": "bed7d0c16213895c0833343d20c8a266",
+   "crc32": "7f7daefa",
+   "sha1": "6f772fe404417e96268002e57150b5e2e0692ae2",
+   "length": "372.01",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "BEESMaDWorkshopFieldRecordingatSumpterandRockawaynearbodega08Aug13.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "BEESMaDWorkshopFieldRecordingatSumpterandRockawaynearbodega08Aug13.flac",
+   "mtime": "1414737437",
+   "size": "6912",
+   "md5": "3702db2458cf84da70423f9f40bc9f60",
+   "crc32": "192d1e62",
+   "sha1": "5ed39f612d9b112643fa2427df2942bb5bb017a4"
+  },
+  {
+   "name": "BEESMaDWorkshopFieldRecordingatSumpterandRockawaynearbodega08Aug13.wav",
+   "source": "original",
+   "format": "WAVE",
+   "length": "372.01",
+   "height": "0",
+   "width": "0",
+   "mtime": "1377165977",
+   "size": "98435974",
+   "md5": "dcc551350529a4485aacf5251e3fbff8",
+   "crc32": "0c507633",
+   "sha1": "676ee7714a670f163c9d0ade36e048c926d28596",
+   "external-identifier": "urn:acoustid:unknown"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1541648604",
+   "size": "2197",
+   "md5": "0472e2d7e086258443039050f038369c",
+   "crc32": "88f9b91d",
+   "sha1": "09f0f8d3a8f8bcfa9df7dd053968ca39c3918114",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_19306_22426.ffp",
+   "source": "derivative",
+   "format": "Flac FingerPrint",
+   "original": "BEESMaDWorkshopFieldRecordingatSumpterandRockawaynearbodega08Aug13.flac",
+   "mtime": "1414737422",
+   "size": "105",
+   "md5": "65ac1913d3c98c017064e22109c5d5e3",
+   "crc32": "e730c60f",
+   "sha1": "9c6f0fa77d26afda8ca8db14b5eb0485894c9fa7"
+  },
+  {
+   "name": "aporee_19306_22426.md5",
+   "source": "derivative",
+   "format": "Checksums",
+   "original": "BEESMaDWorkshopFieldRecordingatSumpterandRockawaynearbodega08Aug13.flac",
+   "mtime": "1414737428",
+   "size": "106",
+   "md5": "9710e67bb31b74e079a685b5621c6905",
+   "crc32": "5fa95be5",
+   "sha1": "a9de6343464839ede77dc9277a81713202e22217"
+  },
+  {
+   "name": "aporee_19306_22426_archive.torrent",
+   "source": "metadata",
+   "btih": "50dedeb4ba3c84e1a67836b5a58a8a8925bfe9ed",
+   "mtime": "1541648606",
+   "size": "9711",
+   "md5": "9b5e393c11c6ea28cde73a0ab9430fb0",
+   "crc32": "ff974a55",
+   "sha1": "57ad4570659c91a80a8ec2565082f0caa45d2520",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_19306_22426_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "1ecba587c18701c7e52de3e180c50d1e",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_19306_22426_meta.sqlite",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1377165995",
+   "size": "12288",
+   "md5": "3dd8a11dfedfcbd3fea5f215fa35590d",
+   "crc32": "a2a1e92e",
+   "sha1": "7ccca2b98c798edd9e963e0ae16861663a4571ea"
+  },
+  {
+   "name": "aporee_19306_22426_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1738026389",
+   "size": "2047",
+   "md5": "0b5db7aad46844db417091ef001e9fd7",
+   "crc32": "afdada19",
+   "sha1": "9c1b7c3aa32a3179b917608b87ff8d7f48d8810e"
+  }
+ ],
+ "files_count": 12,
+ "item_last_updated": 1738026389,
+ "item_size": 172028561,
+ "metadata": {
+  "identifier": "aporee_19306_22426",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=40.681028564684; longitude=-73.91125202179; elevation=0; name=355 Sumpter Street, Brooklyn, NY 11233, USA; date=2013-08-20 13:24:00 America/New_York;",
+  "creator": "mark.bruckner@optim...",
+  "date": "2013-08-20 13:24:00",
+  "description": "Anthrophonic soundscape outside corner bodega, near the oldest school public school building in Brooklyn, NY, which houses the new Brooklyn Environmental Exploration School. Captured during a Making a Difference workshop, facilitated by Community Works, which models tools for connecting students to communities. 24bit, 44/kHz sampling, H2 Zoom. 6 minutes, 12 sec. Metallic sound at 115 sec. in is the door of the bodega.",
+  "latitude": "40.681028564684",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "-73.91125202179",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=19306\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "America/New_York",
+  "title": "Outside Bodega, Corner of Rockaway Avenue & Sumpter Street, Ocean Hill, Brooklyn, NY, USA - B.E.E.S. - MaD Community Exploration Soundwalk 1",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-08-22 10:06:18",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-08-22 10:06:18",
+  "boxid": "OL100020603",
+  "backup_location": "ia905705_10"
+ },
+ "server": "dn801707.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801707": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5621706779"
+    },
+    "sys_last_changed": "2026-09-10 07:11:59.23665"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1636764807,
+ "workable_servers": [
+  "dn801707.us.archive.org"
+ ]
+}

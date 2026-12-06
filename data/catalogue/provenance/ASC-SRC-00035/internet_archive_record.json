@@ -1,0 +1,275 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn721902.ca.archive.org",
+    "dir": "/0/items/describe-a-thing_audiorecording"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn721902.ca.archive.org",
+    "dir": "/0/items/describe-a-thing_audiorecording"
+   }
+  ]
+ },
+ "created": 1795468504,
+ "d1": "ia601604.us.archive.org",
+ "d2": "ia801604.us.archive.org",
+ "dir": "/24/items/describe-a-thing_audiorecording",
+ "files": [
+  {
+   "name": "Mein biographisches Objekt - das Objekt meines Lebens.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "Mein biographisches Objekt - das Objekt meines Lebens.mp3",
+   "mtime": "1698537839",
+   "size": "70488",
+   "md5": "e0c2c9960bb7fb59de50f9da40002c73",
+   "crc32": "19f64cee",
+   "sha1": "264b0170ed8c8b19e9eccc434acd3e4ab7ab50a8"
+  },
+  {
+   "name": "Mein biographisches Objekt - das Objekt meines Lebens.mp3",
+   "source": "original",
+   "mtime": "1698537398",
+   "size": "20200773",
+   "md5": "acd4df1e2d9fc791e287867ce51b546a",
+   "crc32": "7e35fc10",
+   "sha1": "c4aa118218affcc83b0ba476e0d77b79d8bce21f",
+   "format": "VBR MP3",
+   "length": "504.98",
+   "title": "Mein biographisches Objekt - das Objekt meines Lebens",
+   "creator": "radio continental drift",
+   "album": "Silent University Frauen Empowerment",
+   "track": "01",
+   "artist": "radio continental drift",
+   "genre": "podcast",
+   "comment": "produced for the autobio workshows with the Women Empowerment Netwerk of the Silent University Ruhr in Germany"
+  },
+  {
+   "name": "Mein biographisches Objekt - das Objekt meines Lebens.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "Mein biographisches Objekt - das Objekt meines Lebens.mp3",
+   "mtime": "1698537607",
+   "size": "36729",
+   "md5": "359fcf7abd8f6d9692c9d5d8ef9bb137",
+   "crc32": "d1f2b558",
+   "sha1": "9d259b3a12f17a915f5109d6cf34a50a58257040"
+  },
+  {
+   "name": "Mein biographisches Objekt - das Objekt meines Lebens_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "Mein biographisches Objekt - das Objekt meines Lebens.mp3",
+   "mtime": "1698537784",
+   "size": "312549",
+   "md5": "abbac22f31f526859d0e68fa2823b794",
+   "crc32": "dca43914",
+   "sha1": "1cd5b28947c2714e83edaeddfff0404882bb165b"
+  },
+  {
+   "name": "My biographic object_cw_Arabic.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "My biographic object_cw_Arabic.mp3",
+   "mtime": "1698537863",
+   "size": "62640",
+   "md5": "66eb7b15cee8f836b2313b142e6f9cd6",
+   "crc32": "15e2c1e6",
+   "sha1": "df56645b1f4df4e101e1f702f9b7dac4113ccb2b"
+  },
+  {
+   "name": "My biographic object_cw_Arabic.mp3",
+   "source": "original",
+   "mtime": "1698537432",
+   "size": "14278307",
+   "md5": "e00f1aa3316135a0b2f0ef2f55cc9aa6",
+   "crc32": "2b3d4483",
+   "sha1": "495cc2e61d1379166abcdc4757bef945af5cd869",
+   "format": "VBR MP3",
+   "length": "356.93",
+   "title": "My biographic object_cw_Arabic",
+   "creator": "radio continental drift",
+   "track": "02",
+   "artist": "radio continental drift",
+   "genre": "radio",
+   "comment": "Maha Zeidan translation and voice"
+  },
+  {
+   "name": "My biographic object_cw_Arabic.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "My biographic object_cw_Arabic.mp3",
+   "mtime": "1698537677",
+   "size": "39654",
+   "md5": "ba7af64383a557e6641b15bc9d187f54",
+   "crc32": "41d8bba0",
+   "sha1": "f82253b7c38b240645a95c6ebfa1d7968f9c68c3"
+  },
+  {
+   "name": "My biographic object_cw_Arabic_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "My biographic object_cw_Arabic.mp3",
+   "mtime": "1698537813",
+   "size": "317863",
+   "md5": "294713a032b54c150e46b30400fec554",
+   "crc32": "4d318531",
+   "sha1": "b133077f03b56a8c4689a3c5f05c1b422fdf9620"
+  },
+  {
+   "name": "My biographic object_cw_English.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "My biographic object_cw_English.mp3",
+   "mtime": "1699144406",
+   "size": "66320",
+   "md5": "2ca2efad35a20336c31067220b574644",
+   "crc32": "ab05a0a0",
+   "sha1": "19047a86f048e7cd919f189fc4044f030304a4d1"
+  },
+  {
+   "name": "My biographic object_cw_English.mp3",
+   "source": "original",
+   "mtime": "1699143921",
+   "size": "18345732",
+   "md5": "64f6b47d73c231650f75db406454dff4",
+   "crc32": "08a74708",
+   "sha1": "4e1aa9fa1acdb15f10e4ce2220f04041a20d4e29",
+   "format": "VBR MP3",
+   "length": "458.62",
+   "title": "My biographic object_cw_English",
+   "creator": "radio continental drift",
+   "track": "03",
+   "artist": "radio continental drift",
+   "genre": "radio"
+  },
+  {
+   "name": "My biographic object_cw_English.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "My biographic object_cw_English.mp3",
+   "mtime": "1699144166",
+   "size": "36598",
+   "md5": "01200afd0242f94e29fbe383c4726af2",
+   "crc32": "9c8920a4",
+   "sha1": "a6a801c1bf5c3920c3d81342f2ee53e65cfea009"
+  },
+  {
+   "name": "My biographic object_cw_English_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "My biographic object_cw_English.mp3",
+   "mtime": "1699144311",
+   "size": "307774",
+   "md5": "fe2b707ecd03cb05be7f69f4ecfdd4fe",
+   "crc32": "4a48abc3",
+   "sha1": "746413b462052670e073d6ed9a7859c1f0b8d1fa"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1698537888",
+   "size": "3971",
+   "md5": "fd5ea7c756de1f398a10ce6a36926a81",
+   "crc32": "1e1ee4bc",
+   "sha1": "fcbe2cfe7bdacde20c69b08d1fe1c8a5f4c7e014",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "describe-a-thing_audiorecording_archive.torrent",
+   "source": "metadata",
+   "btih": "4c2384b9588f8d360335a3c20aac1b87f5b85dae",
+   "mtime": "1711634092",
+   "size": "6284",
+   "md5": "49bf44ac95a478cc10a2b58025a5e7a6",
+   "crc32": "92aa32c7",
+   "sha1": "00f000a9337ab515a9ab48b0b8be5544bfed0c07",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "describe-a-thing_audiorecording_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "04b2907bad9d055573829a39e134e193",
+   "summation": "md5"
+  },
+  {
+   "name": "describe-a-thing_audiorecording_meta.sqlite",
+   "source": "original",
+   "mtime": "1699143928",
+   "size": "32768",
+   "md5": "b756df140a3e73fde9cf072d4f7a2a57",
+   "crc32": "40a68f3f",
+   "sha1": "8ccc6ddf3d16cb817ae1f616430c87c7740bc965",
+   "format": "Metadata"
+  },
+  {
+   "name": "describe-a-thing_audiorecording_meta.xml",
+   "source": "original",
+   "mtime": "1711634091",
+   "size": "13195",
+   "md5": "ebb0f5e267c112a3a8a4d5866e04d5bf",
+   "crc32": "4a8b8d73",
+   "sha1": "abfc93f4fdeaea566de5025a8382cdf3f1004879",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 17,
+ "item_last_updated": 1711634093,
+ "item_size": 54131645,
+ "metadata": {
+  "identifier": "describe-a-thing_audiorecording",
+  "mediatype": "audio",
+  "collection": [
+   "radiocontinentaldrift",
+   "podcasts"
+  ],
+  "creator": "radio continental drift",
+  "date": "2021",
+  "description": "<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\">\n<font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\"><b>Describe\na thing that’s important to you - My Biographical Object </b> (English/ German/ Arabic)</font></font></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\"><br /></font></font></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\"><br /></font></font></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\">\n\n\n\t\n\t\n\t\n\t\n\n</p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\">\n“<font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">Describe\nan object that’s important for you” or “Present a thing that\ncan tell something about your life” are instructions often used to\ninitiate activities or exercises in group workshops. Here’s my\nresponse to the question (potentially useful for audio workshops in\nparticular).</font></font></p>\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">Thank\nyou for listening.</font></font></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\"><br /></font></font></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\">\n\n\n\t\n\t\n\t\n\t\n\n</p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\">\n<br />\n\n</p>\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">Many\nthanks for Maha Zeidan for translating and speaking the Arabic\nversion.</font></font></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\"><br /></font></font></p>\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">The\ntext and recording was first used in the workshops with the Women Empowerment Network of the Silent University Ruhr. Warm regards to\nall the women of the group.</font></font></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\"><br /></font></font></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\"><br /></font></font></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\"><br /></font></font></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">My biographical object...?</font></font></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\"><b>\"The Audio Recorder\"</b></font></font></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\"><b><br /></b></font></font></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">TRANSCRIPT (English)<br /></font></font></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\">\n\n\n\t\n\t\n\t\n\t\n\n</p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\">\n<font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">Hallo...\nhow are you doing...?! I'm happy you're making some time... ! Sit\ndown a moment... ! I’d love to share something (with you)...\nsomething important to me! You don't see anything...?! Yes, to be\nhonest, there's not much to see... I'll describe it to you in a\nmoment...! </font></font>\n</p>\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">But\nlisten...! You can't see the thing but, at this moment, when you\nlisten to the recording, it connects us, even if it's not there\nitself... I won't keep you guessing for longer: the thing that is so\nimportant to me that I am keeping you now is a recording device. At\nthis moment, I am holding it in my hand while making this voice\nrecording for you. When you or others play the recording, my voice or\nits sound, its resonance will touch your ears... almost as if I was\nstanding next to you. </font></font>\n</p>\n\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">So,\nto get to the point, there's really not much to be seen on this\nthing... but, take your headphones, wear them and plug it into the\njack, bottom left, where you see the headphone icon or \"line\nout\".  The unit's on/off switch is at the bottom, right-hand\nside. Directly above the switch, it says, \"Hold\": if you\npress the button upwards, the unit is secured for transport. Now pull\nthe button down and hold it for a moment... do you hear anything...?\nMaybe it’s just the sound of your hand holding the device...? </font></font>\n</p>\n\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">Take\nthe small tripod; screw it into the bottom of the device and also\nwrap a cloth around it... Take the device in your hand... now it\nshould be a little easier to hold it still, without moving sounds, is\nit...?! There is a wheel on the right-hand side; turn it all the way\nto the right... maybe you will hear more sounds now; and also\n\"ssssss\" and the signals of your mobile phone...?! Turn the\nwheel all the way the other direction... what’s now...? Silence.\nAnd look at the screen: the levels are hardly showing. If you go back\nto the right, the levels move up. Maybe you’ll try it with your\nvoice...?! Speaking or singing...?! Don't worry, we are not recording\nyet. The unit is in \"stand by\" and we can now adjust it the\nway that the recording we want to make will sound good.</font></font></p>\n\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">On\nthe left side is a switch with \"+\" and \"-\". Now\nhold the plus as far as it goes... \"100\" appears on the\nscreen... ominous noises...?! That’s the sound of the device\nitself, as it runs, and your breath on the mic and your hand holding\nthe device. Now hold the minus sign as far as it goes: \"0\"\nappears on the screen. Absolute silence. But look closely: the unit\nstill \"hears\" something; because the levels are moving. The\nvolume control on the left is important for the listener's comfort.\nOnly!You can set it to whatever you feel comfortable with: try it at\n\"50\", and from there a little up or down, as you please. </font></font>\n</p>\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">The\nvolume control on the right, the wheel called, \"Mic Gain\",\ndetermines the volume of the recording. My advice for word and voice\nrecordings: start with \"8\". Read or speak a few sentences.\nGood...?! The levels should go up to well above the middle. </font></font>\n</p>\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">Where\nexactly is our microphone...?! Look at the device from above. There's\na wheel with an arrow. The arrow should point forward, \"XY\"\nit says there. Then a red light shines at the top of the device, the\nside where the screen is. The \"XY\"-mic is behind the\nwire-net in the upper half of the unit.</font></font></p>\n\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">Now\nread or speak into the mic; try it, close to it, try further away;\nloud; or softer, whispering.... You can also try speak while using\nthe \"wind screen\" (the \"fur cap\"). The setting of\nthe mic should allow you to speak with your natural voice and volume,\nwithout effort! Keep trying until you find a comfortable setting for\nyour voice. Then press the red button. Recording in progress...!\nTime’s running. OK?! When you are done, press the red button again.\nThe unit saves the file, stores your recording.</font></font></p>\n\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">Can\nyou imagine why this thing, this electronic device is so important to\nme...?! This object in my hand enables repeated actual listening in\nspace and time, at any time and in any space, and a potentially\ninfinite number of times. This thing records the vibrations of my\nvoice in a digital code; and this recording, we can play and listen\nto; as often as we want. </font></font>\n</p>\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\">I\nvalue this object, this device so much because it allows me to make\nconnections, even remotely. Like this one now, for example. That is,\nthis thing can be a key to communication in many ways, and at many\nlevels, a key to narrations, and to sounds, and to listening itself,\nand to my story, and yours...! By means of this little device, I was\nfortunate to listen to the life-stories, the experiences, the\nknowledge of so many impressive women I have met…</font></font></p>\n\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"></p><p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"><font face=\"Arial, sans-serif\"><font style=\"font-size:11pt;\" size=\"2\"><br /></font></font></p>\n\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"></p>\n\n<p style=\"line-height:150%;margin-bottom:0in;\" xml:lang=\"en-us\" lang=\"en-us\"></p>",
+  "language": "eng",
+  "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "scanner": "Internet Archive HTML5 Uploader 1.7.0",
+  "subject": [
+   "audio",
+   "recorder",
+   "audio recording",
+   "listening",
+   "field recording",
+   "voice",
+   "storytelling",
+   "digital audio",
+   "sound",
+   "resonance",
+   "biography",
+   "audio biography",
+   "women",
+   "women stories",
+   "women storytellers",
+   "audio archive",
+   "radio continental drift",
+   "audio workshop",
+   "media participation",
+   "media diversity",
+   "Silent University Ruhr",
+   "Women Empowerment Network",
+   "interkultur",
+   "Medienvielfalt"
+  ],
+  "title": "My favourite things... (English/ German/ Arabic)",
+  "uploader": "long_walk_abridged@yahoo.co.uk",
+  "publicdate": "2023-10-28 23:57:02",
+  "addeddate": "2023-10-28 23:57:02",
+  "year": "2021"
+ },
+ "server": "ia601604.us.archive.org",
+ "uniq": 717732308,
+ "workable_servers": [
+  "ia601604.us.archive.org",
+  "ia801604.us.archive.org"
+ ]
+}

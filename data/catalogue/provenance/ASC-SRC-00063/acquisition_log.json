@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00063",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/glassrodsjigglinginboxd.d.teolijr./Glass%20rods%20jiggling%20in%20box%20D.D.Teoli%20Jr..ogg",
+  "bytes": 418064,
+  "sha256": "4733fb41f42adadc27dbf7ecc3f2bfa3a916ee28afe0ca426d5695d4da60bb3a",
+  "provider_derivative": true,
+  "relevance_class": "material_impact",
+  "query": "material_impact"
+}

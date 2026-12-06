@@ -1,0 +1,65 @@
+{
+ "item_id": "ASC-SRC-00002",
+ "title": "Walking On Leaves / Flag Pole With Wind Sound D. D. Teoli Jr.",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00002/Walking on leaves with wind sound D.D.Teoli Jr..mp3",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 51,
+  "seconds": 0.2
+ },
+ "labels_top": [
+  {
+   "label": "Rustling leaves",
+   "mean_score": 0.3428
+  },
+  {
+   "label": "Wind",
+   "mean_score": 0.2915
+  },
+  {
+   "label": "Outside, rural or natural",
+   "mean_score": 0.147
+  },
+  {
+   "label": "Water",
+   "mean_score": 0.0876
+  },
+  {
+   "label": "Wind noise (microphone)",
+   "mean_score": 0.0859
+  },
+  {
+   "label": "Ocean",
+   "mean_score": 0.0784
+  },
+  {
+   "label": "Rustle",
+   "mean_score": 0.0748
+  },
+  {
+   "label": "Walk, footsteps",
+   "mean_score": 0.063
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.03703,
+  "rms_p95": 0.10604,
+  "onsets_per_s": 2.512,
+  "analysed_s": 49.4,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "footsteps",
+ "tag_check": {
+  "expected_labels": [
+   "Walk, footsteps",
+   "Run",
+   "Shuffle"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

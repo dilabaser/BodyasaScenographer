@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00050",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl https://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_55969_63972/PhiladelphiaSpringGardenStreet.mp3",
+  "bytes": 11407562,
+  "sha256": "13929b74ed9757b7a465cf86feb948494f4252a7dcada35da930714dddf30ba3",
+  "provider_derivative": true,
+  "relevance_class": "surface_friction",
+  "query": "surface_friction"
+}

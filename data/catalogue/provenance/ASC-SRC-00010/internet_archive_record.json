@@ -1,0 +1,170 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710201.ca.archive.org",
+    "dir": "/0/items/aporee_74106_86698"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710201.ca.archive.org",
+    "dir": "/0/items/aporee_74106_86698"
+   }
+  ]
+ },
+ "created": 1795468257,
+ "d1": "ia600802.us.archive.org",
+ "d2": "ia800802.us.archive.org",
+ "dir": "/28/items/aporee_74106_86698",
+ "files": [
+  {
+   "name": "2016122016hlondrescandemmarketClaireSauvagetbin.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "2016122016hlondrescandemmarketClaireSauvagetbin.wav",
+   "mtime": "1793750338",
+   "size": "32240",
+   "md5": "bf3656be3b47a8d4b4043ae7cd31dda2",
+   "crc32": "b1b54d1c",
+   "sha1": "1415c1c845e1c19ea1a15293522c8209a0c789bb"
+  },
+  {
+   "name": "2016122016hlondrescandemmarketClaireSauvagetbin.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "2016122016hlondrescandemmarketClaireSauvagetbin.wav",
+   "mtime": "1793748373",
+   "size": "20001203",
+   "md5": "7404b5c7eee273950da1bc0fe44e1132",
+   "crc32": "54d11574",
+   "sha1": "0a91939a8ff12fa6b35519c6c076d2f32abc2be6",
+   "length": "140.96"
+  },
+  {
+   "name": "2016122016hlondrescandemmarketClaireSauvagetbin.mp3",
+   "source": "derivative",
+   "bitrate": "186",
+   "length": "02:21",
+   "format": "VBR MP3",
+   "original": "2016122016hlondrescandemmarketClaireSauvagetbin.wav",
+   "mtime": "1793748231",
+   "size": "3284474",
+   "md5": "ce482b7a8d1c96a7e7ddcdf1e6b82b55",
+   "crc32": "641c7b90",
+   "sha1": "a46a6e896a2b2dbaaef970d090d28f10d2b9460f"
+  },
+  {
+   "name": "2016122016hlondrescandemmarketClaireSauvagetbin.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "2016122016hlondrescandemmarketClaireSauvagetbin.wav",
+   "mtime": "1793748535",
+   "size": "22751",
+   "md5": "210083de73faaa267d9c96ddb13c547f",
+   "crc32": "6971a6a8",
+   "sha1": "4f81f03efaf6fd72303bd8d97eeba03a150c5426"
+  },
+  {
+   "name": "2016122016hlondrescandemmarketClaireSauvagetbin.wav",
+   "source": "original",
+   "mtime": "1793100788",
+   "size": "54129378",
+   "md5": "216150e74a42b791357605755ed76cf9",
+   "crc32": "038d28fd",
+   "sha1": "181cec4bc1fc1d352954975483b43f32abf7c369",
+   "format": "WAVE",
+   "length": "140.96",
+   "track": "01"
+  },
+  {
+   "name": "2016122016hlondrescandemmarketClaireSauvagetbin_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "2016122016hlondrescandemmarketClaireSauvagetbin.wav",
+   "mtime": "1793749691",
+   "size": "271723",
+   "md5": "5f3d0b3bfe4ec08f9dcfee3eed2aebf4",
+   "crc32": "2c03b929",
+   "sha1": "84bf812f0df9e6cb9a2e3cb615eb7cb294b40269"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1793750470",
+   "size": "1779",
+   "md5": "8601c50576ec88af9087daf87f396a0a",
+   "crc32": "adf0cd9a",
+   "sha1": "a8550274c20259c4400a9d744db16d5ff8843949",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_74106_86698_archive.torrent",
+   "source": "metadata",
+   "btih": "81ead7fe4c2ffe37e8bb3504f192806118afb3bb",
+   "mtime": "1793750854",
+   "size": "5916",
+   "md5": "14d4b8f6214a29b1c80d51c1c6edd183",
+   "crc32": "870b5747",
+   "sha1": "2ea39ca3ad15bbbdbc0a30d96ab11a6f6690a449",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_74106_86698_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "6fc3a9c11fda2be9538e4f923ec52e29",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_74106_86698_meta.sqlite",
+   "source": "original",
+   "mtime": "1793100876",
+   "size": "20480",
+   "md5": "c87ca3575e0bd28e0e3d01d3f075903c",
+   "crc32": "32f29c01",
+   "sha1": "2c6bc7f0c403691272c060a9818a1b26b31ac3d4",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_74106_86698_meta.xml",
+   "source": "original",
+   "mtime": "1793750853",
+   "size": "1710",
+   "md5": "fc24918f24968f536c9fa3b9d5fa6b5f",
+   "crc32": "f7ebdb92",
+   "sha1": "d29ead0542b2ffe7d4adedb25e44931365097f87",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 11,
+ "item_last_updated": 1793750854,
+ "item_size": 77771654,
+ "metadata": {
+  "identifier": "aporee_74106_86698",
+  "altitude": "31",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=51.541360751535; longitude=-0.14522552490234; elevation=31; name=Camden Lock Bridge, Regents Canal towpath, Primrose Hill, Chalk Farm, London Borough of Camden, Greater London, England, NW1 8JZ, United Kingdom; date=2016-12-21 16:00:00 Europe/London;",
+  "creator": "Claire Sauvaget",
+  "date": "2016-12-21 16:00:00",
+  "description": "Candem Market under the bridge<br />Recorded by zoom h4n + binaural microphones",
+  "latitude": "51.541360751535",
+  "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "-0.14522552490234",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"https://aporee.org/maps/?loc=74106&snd=86698\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"https://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/London",
+  "title": "Borough londonien de Camden, Angleterre, Royaume-Uni - Candem Market under the bridge",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2026-10-27 11:33:59",
+  "addeddate": "2026-10-27 11:33:59"
+ },
+ "server": "ia600802.us.archive.org",
+ "uniq": 1526782632,
+ "workable_servers": [
+  "ia600802.us.archive.org",
+  "ia800802.us.archive.org"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "item_id": "ASC-SRC-00047",
+ "title": "Gorz\u00f3w Wlkp Zamo\u015bcie ul.Wawrzyniaka 59, 66-400 Gorz\u00f3w Wielkopolski, Polska - Railway station and scrap metal purchase.",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00047/Gorzwzamociezom130819.flac",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Pink noise",
+   "mean_score": 0.137
+  },
+  {
+   "label": "Noise",
+   "mean_score": 0.0865
+  },
+  {
+   "label": "Wind",
+   "mean_score": 0.0825
+  },
+  {
+   "label": "Rustle",
+   "mean_score": 0.0776
+  },
+  {
+   "label": "Rustling leaves",
+   "mean_score": 0.0768
+  },
+  {
+   "label": "Animal",
+   "mean_score": 0.071
+  },
+  {
+   "label": "White noise",
+   "mean_score": 0.0662
+  },
+  {
+   "label": "Outside, rural or natural",
+   "mean_score": 0.0655
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.05128,
+  "rms_p95": 0.18811,
+  "onsets_per_s": 2.317,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "surface_friction",
+ "tag_check": {
+  "expected_labels": [
+   "Squeak",
+   "Creak",
+   "Scrape",
+   "Rub",
+   "Sanding"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

@@ -1,0 +1,95 @@
+{
+  "pageid": 10112044,
+  "ns": 6,
+  "title": "File:MLS.2048.65535.ogg",
+  "index": 3,
+  "imagerepository": "local",
+  "imageinfo": [
+    {
+      "size": 324827,
+      "width": 0,
+      "height": 0,
+      "duration": 10,
+      "thumburl": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+      "thumbwidth": 330,
+      "thumbheight": 330,
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/MLS.2048.65535.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:MLS.2048.65535.ogg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/10112044",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2010-04-24 00:22:24",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "MLS.2048.65535",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "PD-user|Noise (physics)|Number theory|Maximum length sequence|Impulse response measurements",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Maximum Length Sequence; 44,1 kHz; Sequenzlänge = 65535; Registerlänge = 128",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2007-07-19",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "Eigene Berechnung",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:Membeth\" class=\"extiw\" title=\"de:Benutzer:Membeth\">Membeth</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "mime": "application/ogg",
+      "mediatype": "AUDIO"
+    }
+  ]
+}

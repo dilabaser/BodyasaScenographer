@@ -1,0 +1,202 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711302.ca.archive.org",
+    "dir": "/0/items/aporee_45853_52078"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711302.ca.archive.org",
+    "dir": "/0/items/aporee_45853_52078"
+   }
+  ]
+ },
+ "created": 1795468581,
+ "d1": "dn601707.us.archive.org",
+ "dir": "/0/items/aporee_45853_52078",
+ "files": [
+  {
+   "name": "Gorzwzamociezom130819.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "Gorzwzamociezom130819.wav",
+   "mtime": "1565952399",
+   "size": "32152",
+   "md5": "608b7e24d03fe936c1a3b28e9aaafd76",
+   "crc32": "fa778d09",
+   "sha1": "d6d5c99ac3b97f7d98d396943d23d33d5ca600ba"
+  },
+  {
+   "name": "Gorzwzamociezom130819.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "Gorzwzamociezom130819.wav",
+   "mtime": "1565952266",
+   "size": "14282564",
+   "md5": "3d6b4e8f31346eb28bb8105bde4e7ef1",
+   "crc32": "7f00feb4",
+   "sha1": "151695e43aada80930e89b0e84161c88f2cd2ab2",
+   "length": "150.43",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Gorzwzamociezom130819.mp3",
+   "source": "derivative",
+   "bitrate": "174",
+   "length": "02:30",
+   "format": "VBR MP3",
+   "original": "Gorzwzamociezom130819.wav",
+   "mtime": "1565952251",
+   "size": "3284810",
+   "md5": "256237b1e93b8487595b684feabc5811",
+   "crc32": "a68144d1",
+   "sha1": "56a8347032c9024f7a4735bb4f3c2fc98368406c",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Gorzwzamociezom130819.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "Gorzwzamociezom130819.wav",
+   "mtime": "1565952260",
+   "size": "1535153",
+   "md5": "82fb3ec8e8415c7d088dc9565214626a",
+   "crc32": "ed7f0ff7",
+   "sha1": "e1db25783cbc57533f94a3f2c706d58505ea069b",
+   "length": "150.43",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Gorzwzamociezom130819.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "Gorzwzamociezom130819.wav",
+   "mtime": "1565952275",
+   "size": "20572",
+   "md5": "583cd3c87aca1b48feddde40ab63210f",
+   "crc32": "9b0373ba",
+   "sha1": "5b1960a734ab1b708504bc676491aadca899ec26"
+  },
+  {
+   "name": "Gorzwzamociezom130819.wav",
+   "source": "original",
+   "mtime": "1565950052",
+   "size": "28881708",
+   "md5": "07db7fd225aa4d069df418ade4cf6835",
+   "crc32": "3a9d7199",
+   "sha1": "dca341e49d8dd2d56760234c2d82014634a3d888",
+   "format": "WAVE",
+   "length": "150.43",
+   "height": "0",
+   "width": "0",
+   "track": "01"
+  },
+  {
+   "name": "Gorzwzamociezom130819_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "Gorzwzamociezom130819.wav",
+   "mtime": "1565952279",
+   "size": "278229",
+   "md5": "581903115c91b4436fc69a9a3367a6a6",
+   "crc32": "b8695fba",
+   "sha1": "7dd5e8f8727b90a40571a326d6d30672c5b313c9"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1565952410",
+   "size": "2489",
+   "md5": "b0f562d2401385f43444da3425e6cfda",
+   "crc32": "e4e8ff13",
+   "sha1": "bcb5d96d256d11dffd88018edd13290bfb0b5de1",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_45853_52078_archive.torrent",
+   "source": "metadata",
+   "btih": "bf1d260f0179210dd652b58870ed47adc0c0e704",
+   "mtime": "1596461896",
+   "size": "4791",
+   "md5": "8f9da66685e1ef83030661896fb404e6",
+   "crc32": "3bb039ce",
+   "sha1": "a6349e8845413af344f73bbe7af33cbcb5971400",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_45853_52078_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "3f6b80a6cedcdb7290c7def0921fd059",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_45853_52078_meta.sqlite",
+   "source": "original",
+   "mtime": "1565950075",
+   "size": "11264",
+   "format": "Metadata",
+   "md5": "b938e049281dc205acd42d10ac65be52",
+   "crc32": "4b57f35e",
+   "sha1": "6cd407be9c9d15c939e01bc2835a8c13a97aa7df"
+  },
+  {
+   "name": "aporee_45853_52078_meta.xml",
+   "source": "original",
+   "mtime": "1741252553",
+   "size": "1792",
+   "format": "Metadata",
+   "md5": "b1b6ec71c9287594a0376232f259fd1d",
+   "crc32": "fba3b14d",
+   "sha1": "3c20624390cd8cdff03c2ea0e9a7a7c939ef7c0d"
+  }
+ ],
+ "files_count": 12,
+ "item_last_updated": 1741252553,
+ "item_size": 48335524,
+ "metadata": {
+  "identifier": "aporee_45853_52078",
+  "altitude": "20",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=52.722676218253; longitude=15.23929895582; elevation=20; name=Gorzów Wielkopolski, lubuskie, RP; date=2019-08-13 13:05:00 Europe/Warsaw;",
+  "creator": "dymrec",
+  "date": "2019-08-13 13:05:00",
+  "description": "Old railway station on the south side of the Warta river. There is the scrap metal purchase next to it. The recording comes from a sound walk around the Zawarcie district. Sound captured with ZOOM H1.<br /><br />",
+  "latitude": "52.722676218253",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "15.23929895582",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=45853\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Warsaw",
+  "title": "Gorzów Wlkp Zamoście ul.Wawrzyniaka 59, 66-400 Gorzów Wielkopolski, Polska - Railway station and scrap metal purchase.",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2019-08-16 10:07:33",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2019-08-16 10:07:33",
+  "backup_location": "ia906909_10"
+ },
+ "server": "dn601707.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601707": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5620705612"
+    },
+    "sys_last_changed": "2026-09-09 22:07:18.565784"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 875561056,
+ "workable_servers": [
+  "dn601707.us.archive.org"
+ ]
+}

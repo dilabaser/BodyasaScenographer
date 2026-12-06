@@ -1,0 +1,154 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn720806.ca.archive.org",
+    "dir": "/0/items/glassrodsjigglinginboxd.d.teolijr."
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn720806.ca.archive.org",
+    "dir": "/0/items/glassrodsjigglinginboxd.d.teolijr."
+   }
+  ]
+ },
+ "created": 1795468842,
+ "d1": "ia903108.us.archive.org",
+ "d2": "ia803108.us.archive.org",
+ "dir": "/11/items/glassrodsjigglinginboxd.d.teolijr.",
+ "files": [
+  {
+   "name": "Glass rods jiggling in box D.D.Teoli Jr..afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "Glass rods jiggling in box D.D.Teoli Jr..mp3",
+   "mtime": "1570462891",
+   "size": "5672",
+   "md5": "b3625df3f0c8f9fb3080080b6a1edd34",
+   "crc32": "97267ba9",
+   "sha1": "5a8e6badd97c9acffaa34715904a9eb3d44a29f4"
+  },
+  {
+   "name": "Glass rods jiggling in box D.D.Teoli Jr..mp3",
+   "source": "original",
+   "mtime": "1570462835",
+   "size": "819117",
+   "md5": "e4a784d497bc4d0a53338c10aab24d9b",
+   "crc32": "21976b29",
+   "sha1": "210acf86ce844cd242c2e2c38b3293d306df8cc0",
+   "format": "VBR MP3",
+   "length": "33.96",
+   "height": "0",
+   "width": "0",
+   "title": "150606_2059",
+   "creator": "My Recording",
+   "track": "01",
+   "artist": "My Recording"
+  },
+  {
+   "name": "Glass rods jiggling in box D.D.Teoli Jr..ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "Glass rods jiggling in box D.D.Teoli Jr..mp3",
+   "mtime": "1570462881",
+   "size": "418064",
+   "md5": "225006dd2aaf23a030becc79a12f4fbd",
+   "crc32": "0a414521",
+   "sha1": "f7636890c631bb0c324c508c13ab2d8034253088",
+   "length": "33.96",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Glass rods jiggling in box D.D.Teoli Jr..png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "Glass rods jiggling in box D.D.Teoli Jr..mp3",
+   "mtime": "1570462885",
+   "size": "27144",
+   "md5": "69df15e31e60d12995b23f578a3aaf14",
+   "crc32": "2c2267b0",
+   "sha1": "6e7fd6ba5c34493100696f236ea0abc2ff75c3bf"
+  },
+  {
+   "name": "Glass rods jiggling in box D.D.Teoli Jr._spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "Glass rods jiggling in box D.D.Teoli Jr..mp3",
+   "mtime": "1570462887",
+   "size": "278100",
+   "md5": "cad4d31ff6e9465cca6256ad378b2e8f",
+   "crc32": "0df27fac",
+   "sha1": "d58cf64d0424c180c5cd5a9274a2253fb89b3c48"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1770242589",
+   "size": "3999",
+   "md5": "9f57070b6270e98ca301195ff576a358",
+   "crc32": "537dfd85",
+   "sha1": "b44b84a5d0ebabd61011a82faf7c242ea5934ee6",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "glassrodsjigglinginboxd.d.teolijr._files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "e4bc0b8e2d1688956ee077a25a436c20",
+   "summation": "md5"
+  },
+  {
+   "name": "glassrodsjigglinginboxd.d.teolijr._meta.sqlite",
+   "source": "original",
+   "mtime": "1570462866",
+   "size": "11264",
+   "format": "Metadata",
+   "md5": "6ed306683ec01ba3a322fb62ee88f312",
+   "crc32": "82d6806e",
+   "sha1": "2a288b20192d4bdc523f30c0e0892c459d651d35"
+  },
+  {
+   "name": "glassrodsjigglinginboxd.d.teolijr._meta.xml",
+   "source": "original",
+   "mtime": "1770242588",
+   "size": "1080",
+   "format": "Metadata",
+   "md5": "fb8f6275786240cd2b89492c786b4d2d",
+   "crc32": "c7d379f3",
+   "sha1": "22da12a4fe216a679965e8ec8861da25c7fb99b6"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1770242589,
+ "item_size": 1564440,
+ "metadata": {
+  "identifier": "glassrodsjigglinginboxd.d.teolijr.",
+  "mediatype": "audio",
+  "collection": [
+   "danieldteolijr",
+   "individual-image-collections"
+  ],
+  "creator": "D.D.Teoli Jr.",
+  "description": "Audio of Glass Rods Jiggling In Box ",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "scanner": "Internet Archive HTML5 Uploader 1.6.4",
+  "subject": "sound effects;glass;audio recording;D.D.Teoli Jr.;foley",
+  "title": "Glass Rods Jiggling In Box D.D.Teoli Jr.",
+  "publicdate": "2019-10-07 15:40:36",
+  "uploader": "shiroplum1@gmail.com",
+  "addeddate": "2019-10-07 15:40:36",
+  "curation": "[curator]jscott@archive.org[/curator][date]20200618182542[/date][state]un-dark[/state][comment]Undarked During Investigating[/comment]",
+  "noarchivetorrent": "true",
+  "backup_location": "ia907003_5",
+  "collection_added": "individual-image-collections"
+ },
+ "server": "ia903108.us.archive.org",
+ "uniq": 1008709735,
+ "workable_servers": [
+  "ia903108.us.archive.org",
+  "ia803108.us.archive.org"
+ ]
+}

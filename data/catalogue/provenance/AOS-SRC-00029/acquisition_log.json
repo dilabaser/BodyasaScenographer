@@ -1,0 +1,14 @@
+{
+  "item_id": "AOS-SRC-00029",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "Cleveland share_license_status=CC0",
+  "media_url": "https://openaccess-cdn.clevelandart.org/1946.412/1946.412_web.jpg",
+  "bytes": 364087,
+  "sha256": "3e065346ef3d2cf0f512083d2876ce0253637aa8d00d9c38fbc4335830dcbb7e",
+  "provider_derivative": false,
+  "relevance_class": "curtain_membrane",
+  "query": "theatre"
+}

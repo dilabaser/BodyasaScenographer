@@ -1,0 +1,90 @@
+{
+  "objectID": 358695,
+  "isHighlight": false,
+  "accessionNumber": "53.668.111",
+  "accessionYear": "1953",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP810004.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP810004.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/dp/original/53.668.111.jpg"
+  ],
+  "constituents": [
+    {
+      "constituentID": 69611,
+      "role": "Artist",
+      "name": "Eugène Cicéri",
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500026146",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q3059780",
+      "gender": ""
+    }
+  ],
+  "department": "Drawings and Prints",
+  "objectName": "Drawing",
+  "title": "Design for a Stage Set at the Opéra, Paris: A Tent",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Artist",
+  "artistPrefix": "",
+  "artistDisplayName": "Eugène Cicéri",
+  "artistDisplayBio": "French, Paris 1813–1890 Fontainebleau",
+  "artistSuffix": "",
+  "artistAlphaSort": "Cicéri, Eugène",
+  "artistNationality": "French",
+  "artistBeginDate": "1813",
+  "artistEndDate": "1890",
+  "artistGender": "",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q3059780",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500026146",
+  "objectDate": "1830–90",
+  "objectBeginDate": 1830,
+  "objectEndDate": 1890,
+  "medium": "Graphite, heighted with white",
+  "dimensions": "Irregular sheet: 14 3/16 x 12 3/8 in. (36.1 x 31.5 cm)",
+  "measurements": [
+    {
+      "elementName": "Sheet",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 36.1,
+        "Width": 31.5
+      }
+    }
+  ],
+  "creditLine": "Gift of Mrs. Henry T. Curtis, 1953",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Drawings",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/358695",
+  "tags": [
+    {
+      "term": "Tents",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300005694",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q170544"
+    },
+    {
+      "term": "Stage Design",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300435128",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q55619117"
+    }
+  ],
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

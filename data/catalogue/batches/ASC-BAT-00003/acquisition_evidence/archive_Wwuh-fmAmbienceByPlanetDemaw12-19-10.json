@@ -1,0 +1,130 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711306.ca.archive.org",
+    "dir": "/0/items/Wwuh-fmAmbienceByPlanetDemaw12-19-10"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711306.ca.archive.org",
+    "dir": "/0/items/Wwuh-fmAmbienceByPlanetDemaw12-19-10"
+   }
+  ]
+ },
+ "created": 1795468244,
+ "d1": "ia903205.us.archive.org",
+ "d2": "ia803205.us.archive.org",
+ "dir": "/19/items/Wwuh-fmAmbienceByPlanetDemaw12-19-10",
+ "files": [
+  {
+   "name": "AmbienceByPlanetDemaw12-19-10.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "title": "Ambience by Planet DeMaw 12-19-10",
+   "mtime": "1292887461",
+   "size": "282901232",
+   "md5": "5d87f9e86ad7bbc6cce1043feadf7792",
+   "crc32": "5ab4188b",
+   "sha1": "34de2369dce461626984703e7c2aa3c965ba6d79",
+   "length": "7072.53",
+   "height": "0",
+   "width": "0",
+   "external-identifier-match-date": "acoustid:2019-04-13T20:13:50Z",
+   "external-identifier": "urn:acoustid:3f992fd5-6eda-4d25-a0ff-4fcf15d4f9d4"
+  },
+  {
+   "name": "AmbienceByPlanetDemaw12-19-10.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "AmbienceByPlanetDemaw12-19-10.mp3",
+   "mtime": "1292888208",
+   "size": "79010995",
+   "md5": "6ce08ff47471e4f13c6ce6993ebfbdfd",
+   "crc32": "cde8b3f9",
+   "sha1": "7525f11042d295d716f4cb22fdcb48f6bc7a7ee9",
+   "length": "7072.41",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "AmbienceByPlanetDemaw12-19-10.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "AmbienceByPlanetDemaw12-19-10.mp3",
+   "mtime": "1415061582",
+   "size": "10705",
+   "md5": "1b90f6b94f7897d00a91c2a9d7699cfc",
+   "crc32": "67084a2f",
+   "sha1": "55b29ede9193f92fb8eded252a15c36b0edadccf"
+  },
+  {
+   "name": "Wwuh-fmAmbienceByPlanetDemaw12-19-10_archive.torrent",
+   "source": "metadata",
+   "btih": "1b5921b435252620f9652efa5f0f9d70f876e0ff",
+   "mtime": "1613802387",
+   "size": "15999",
+   "md5": "777a8576d1da0c7daa44182a898dd02b",
+   "crc32": "ccfdb448",
+   "sha1": "ef160325982e05b6e3e8b72e8961d38367fd94f4",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "Wwuh-fmAmbienceByPlanetDemaw12-19-10_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "afcae9f05cca5008605d5313b09df169",
+   "summation": "md5"
+  },
+  {
+   "name": "Wwuh-fmAmbienceByPlanetDemaw12-19-10_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1613802381",
+   "size": "1452",
+   "md5": "aa1c93600e3a25de5afb0cf7c320262e",
+   "crc32": "7fc91144",
+   "sha1": "eeb3e8ea5041adfe6bbc0ade10d13e3a34c144d9"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1613802381",
+   "size": "3330",
+   "md5": "8cd2907f8d1f2182b0bcd5f26e333b50",
+   "crc32": "54fe687f",
+   "sha1": "dbb4203d307e67d16112cb81f8b8b696abdad39c",
+   "format": "Item Tile",
+   "rotation": "0"
+  }
+ ],
+ "files_count": 7,
+ "item_last_updated": 1613802387,
+ "item_size": 361943713,
+ "metadata": {
+  "mediatype": "audio",
+  "collection": [
+   "opensource_audio",
+   "community"
+  ],
+  "title": "WWUH-FM: Ambience by Planet DeMaw 12-19-10",
+  "description": "This week's show is just a partial recording. Our streaming audio was down, so I was unable to provide the entire 4 hours with talk breaks and all. Instead here are 4 sets of music, each running about 30 minutes. They are edited together. You will hear 2 hours of uninterrupted music. Since there are no talk breaks, artist/album/song titles are not available. Sorry for the inconvenience.\n\nThanks!\nPlanet DeMaw\nAmbience\nWWUH-FM\nWest Hartford, CT",
+  "subject": "WWUH; 91.3 FM; Ambience; Planet DeMaw; non-commercial; public alternative; space; electronics; fusions of various genres; spoken word; ambient; new age",
+  "creator": "Posted by Planet DeMaw",
+  "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "identifier": "Wwuh-fmAmbienceByPlanetDemaw12-19-10",
+  "uploader": "demaw@comcast.net",
+  "addeddate": "2010-12-20 23:24:38",
+  "publicdate": "2010-12-20 23:37:06",
+  "curation": "[curator]malware@archive.org[/curator][date]20140329234621[/date][comment]checked for malware[/comment]",
+  "backup_location": "ia903608_0",
+  "external_metadata_update": "2019-04-13T20:13:50Z"
+ },
+ "server": "ia903205.us.archive.org",
+ "uniq": 559025930,
+ "workable_servers": [
+  "ia903205.us.archive.org",
+  "ia803205.us.archive.org"
+ ]
+}

@@ -1,0 +1,52 @@
+  A  met       'opera stage': category now 11
+  A  met       'stage design': category now 12
+  E  met       'design for a portal': category now 2
+  E  aic       'triumphal arch design': category now 3
+  E  met       'design for a gateway': category now 4
+  C  met       'design for a tent': category now 2
+  C  met       'canopy design': category now 3
+  C  met       'design for a curtain': category now 4
+  C  met       'baldachin': category now 5
+  HTTP 504; retry 4/4 in 16 s
+  openverse 'tensile membrane structure': HTTPError: HTTP Error 504: Gateway Timeout
+  C  openverse 'tensile membrane structure': category now 5
+  HTTP 504; retry 4/4 in 16 s
+  openverse 'textile installation': HTTPError: HTTP Error 504: Gateway Timeout
+  C  openverse 'textile installation': category now 5
+  HTTP 504; retry 4/4 in 16 s
+  openverse 'suspended fabric installation': HTTPError: HTTP Error 504: Gateway Timeout
+  C  openverse 'suspended fabric installation': category now 5
+  HTTP 504; retry 4/4 in 16 s
+  openverse 'fabric pavilion': HTTPError: HTTP Error 504: Gateway Timeout
+  C  openverse 'fabric pavilion': category now 5
+  C  aic       'tent': category now 6
+  HTTP 504; retry 4/4 in 16 s
+  openverse 'immersive installation': HTTPError: HTTP Error 504: Gateway Timeout
+  B  openverse 'immersive installation': category now 0
+  B  openverse 'scenography': category now 0
+  HTTP 504; retry 4/4 in 16 s
+  openverse 'stage set design theatre': HTTPError: HTTP Error 504: Gateway Timeout
+  B  openverse 'stage set design theatre': category now 0
+  HTTP 504; retry 4/4 in 16 s
+  openverse 'light installation': HTTPError: HTTP Error 504: Gateway Timeout
+  B  openverse 'light installation': category now 0
+  HTTP 504; retry 4/4 in 16 s
+  openverse 'installation art room': HTTPError: HTTP Error 500: Internal Server Error
+  B  openverse 'installation art room': category now 0
+  HTTP 504; retry 4/4 in 16 s
+  B  openverse 'theatre stage set': category now 1
+  HTTP 504; retry 4/4 in 16 s
+  openverse 'projection mapping installation': HTTPError: HTTP Error 504: Gateway Timeout
+  B  openverse 'projection mapping installation': category now 1
+  HTTP 504; retry 4/4 in 16 s
+  openverse 'mirror installation': HTTPError: HTTP Error 504: Gateway Timeout
+  B  openverse 'mirror installation': category now 1
+  D  sketchfab 'chair': category now 2
+  D  sketchfab 'folding screen': category now 3
+  D  sketchfab 'stool': category now 4
+  D  sketchfab 'room divider screen': category now 5
+  D  sketchfab 'theatre seat': category now 6
+
+29 candidates written to data/catalogue/batches/AOS-BAT-00001/discovery/discovery_manifest.csv
+
+[exited with code 0]

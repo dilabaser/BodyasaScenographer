@@ -1,0 +1,66 @@
+{
+ "item_id": "ASC-SRC-00045",
+ "title": "while windows are open, Maribor, Slovenia - snowflakes on paper",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00045/snezinkenapapirju1.flac",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Animal",
+   "mean_score": 0.0589
+  },
+  {
+   "label": "Speech",
+   "mean_score": 0.0394
+  },
+  {
+   "label": "Clip-clop",
+   "mean_score": 0.0348
+  },
+  {
+   "label": "Inside, small room",
+   "mean_score": 0.0301
+  },
+  {
+   "label": "Horse",
+   "mean_score": 0.0291
+  },
+  {
+   "label": "Outside, rural or natural",
+   "mean_score": 0.0276
+  },
+  {
+   "label": "Vehicle",
+   "mean_score": 0.0262
+  },
+  {
+   "label": "Tick-tock",
+   "mean_score": 0.0255
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.03128,
+  "rms_p95": 0.06914,
+  "onsets_per_s": 1.867,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "fabric",
+ "tag_check": {
+  "expected_labels": [
+   "Rustle",
+   "Crumpling, crinkling",
+   "Zipper (clothing)",
+   "Rub"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "item_id": "AOS-SRC-00065",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "Cleveland share_license_status=CC0",
+  "media_url": "https://openaccess-cdn.clevelandart.org/1926.504/1926.504_web.jpg",
+  "bytes": 113911,
+  "sha256": "460195f52833ecd40b3254f3174fc89ee98f5c7bd351a64c4d3ef01496c7d7b2",
+  "provider_derivative": false,
+  "relevance_class": "spatial_fragment",
+  "query": "doorway"
+}

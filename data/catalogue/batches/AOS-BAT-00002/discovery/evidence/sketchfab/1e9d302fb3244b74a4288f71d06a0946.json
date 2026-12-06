@@ -1,0 +1,150 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/1e9d302fb3244b74a4288f71d06a0946",
+  "uid": "1e9d302fb3244b74a4288f71d06a0946",
+  "name": "Lion panel from Nebuchadnezzar's throne room",
+  "staffpickedAt": null,
+  "viewCount": 1934,
+  "likeCount": 79,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/none-1e9d302fb3244b74a4288f71d06a0946",
+  "embedUrl": "https://sketchfab.com/models/1e9d302fb3244b74a4288f71d06a0946/embed",
+  "commentCount": 0,
+  "isDownloadable": true,
+  "publishedAt": "2018-11-16T13:10:26.621291",
+  "tags": [
+    {
+      "name": "british-museum",
+      "slug": "british-museum",
+      "uri": "https://api.sketchfab.com/v3/tags/british-museum"
+    },
+    {
+      "name": "photogrammetry",
+      "slug": "photogrammetry",
+      "uri": "https://api.sketchfab.com/v3/tags/photogrammetry"
+    }
+  ],
+  "categories": [
+    {
+      "name": "cultural-heritage-history"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "dfaae5d44270423095b96c1dbe9930d8",
+        "size": 8590,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/1e9d302fb3244b74a4288f71d06a0946/thumbnails/b70490f440e04474b892cbc0b02a2ecb/b56814ebfdcf488fbbc1d590eeaa5b5f.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "cec91c024c0a4730b91903dbfecca913",
+        "size": 999,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/1e9d302fb3244b74a4288f71d06a0946/thumbnails/b70490f440e04474b892cbc0b02a2ecb/5641ee998eb84efebea1799dfafe5ac7.jpeg",
+        "height": 36
+      },
+      {
+        "uid": "7c31c935f9cd4c099ed3d5e26c7c159d",
+        "size": 58696,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/1e9d302fb3244b74a4288f71d06a0946/thumbnails/b70490f440e04474b892cbc0b02a2ecb/cca69f83f57849129605a6bf65e846f0.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "c5815ab975944ede90d77eacbc74201e",
+        "size": 110981,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/1e9d302fb3244b74a4288f71d06a0946/thumbnails/b70490f440e04474b892cbc0b02a2ecb/7d8da9e70552463ea132c683b00450ce.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "5bd3ecea1086464ab7ff9d5eacf401a1",
+        "size": 409555,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/1e9d302fb3244b74a4288f71d06a0946/thumbnails/b70490f440e04474b892cbc0b02a2ecb/684d0952226d4b9b9accb7f73cc720a2.jpeg",
+        "height": 1080
+      }
+    ]
+  },
+  "user": {
+    "uid": "b6690da89d0e49bc928758b06ec4235b",
+    "username": "danielpett",
+    "displayName": "danielpett",
+    "profileUrl": "https://sketchfab.com/danielpett",
+    "account": "pro",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/bfd8412128d34d9ebccf2320db315dc9",
+      "images": [
+        {
+          "size": 2882,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/bfd8412128d34d9ebccf2320db315dc9/f97569c2515e4f1d9495cf547f107819.jpeg",
+          "height": 100
+        },
+        {
+          "size": 2432,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/bfd8412128d34d9ebccf2320db315dc9/e07f8342eee3401ebb37cf7dc78021cc.jpeg",
+          "height": 90
+        },
+        {
+          "size": 1039,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/bfd8412128d34d9ebccf2320db315dc9/429b5f42a0594df4b7ab9f4f84a57700.jpeg",
+          "height": 48
+        },
+        {
+          "size": 680,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/bfd8412128d34d9ebccf2320db315dc9/a558eaa44251440282704578a06e78c4.jpeg",
+          "height": 32
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/b6690da89d0e49bc928758b06ec4235b"
+  },
+  "description": "A 40 photograph model (Honor 10 mobile phone) of a lion panel from Nebuchadnezzar's throne room. On loan to the British Museum from the Vorderasiatisches Museum, Berlin.\n\nRead more about this installation on the [BM Blog](https://blog.britishmuseum.org/a-loan-from-berlin-a-lion-from-babylon/)",
+  "faceCount": 781159,
+  "createdAt": "2018-11-16T13:06:45.758084",
+  "vertexCount": 391732,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 1,
+      "size": 31241212,
+      "type": "glb",
+      "textureMaxResolution": 4096,
+      "faceCount": 781157,
+      "vertexCount": 495482
+    },
+    "gltf": {
+      "textureCount": 1,
+      "size": 22305592,
+      "type": "gltf",
+      "textureMaxResolution": 4096,
+      "faceCount": 781157,
+      "vertexCount": 495482
+    },
+    "source": {
+      "textureCount": null,
+      "size": 99598417,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 24218199,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": {
+    "uid": "7c23a1ba438d4306920229c12afcb5f9",
+    "label": "CC0 Public Domain"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "batch_id": "ASC-BAT-00002",
+  "run": "2026-11-23T19:48:08+00:00",
+  "plan": {
+    "max_lookups_per_query": 30,
+    "max_3d_bytes": 1,
+    "categories": {
+      "S1": {
+        "label": "Acoustic invitations (bells, chimes, calls)",
+        "target": 10,
+        "family": "threshold_invitation",
+        "must_mention": [
+          "bell",
+          "chime",
+          "gong",
+          "whistle",
+          "call",
+          "horn",
+          "signal"
+        ],
+        "filetype": "audio",
+        "rights_mode": "sound"
+      },
+      "S2": {
+        "label": "Body–element interaction (footsteps, doors, curtains, chairs)",
+        "target": 10,
+        "family": "boundary_permeability",
+        "must_mention": [
+          "footstep",
+          "steps",
+          "walking",
+          "door",
+          "curtain",
+          "chair",
+          "creak",
+          "fabric",
+          "floor"
+        ],
+        "filetype": "audio",
+        "rights_mode": "sound"
+      },
+      "S3": {
+        "label": "Spatial conditions (reverberation, rooms, ambiences)",
+        "target": 10,
+        "family": "unclassified",
+        "must_mention": [
+          "reverb",
+          "echo",
+          "ambien",
+          "room",
+          "hall",
+          "church",
+          "cathedral",
+          "tunnel",
+          "impulse",
+          "atmosphere",
+          "station",
+          "interior"
+        ],
+        "filetype": "audio",
+        "rights_mode": "sound"
+      }
+    },
+    "steps": [
+      [
+        "S1",
+        "commons",
+        "church bell",
+        3
+      ],
+      [
+        "S1",
+        "commons",
+        "bell ringing",
+        2
+      ],
+      [
+        "S1",
+        "commons",
+        "wind chime",
+        2
+      ],
+      [
+        "S1",
+        "commons",
+        "gong",
+        2
+      ],
+      [
+        "S1",
+        "commons",
+        "whistle signal",
+        1
+      ],
+      [
+        "S1",
+        "commons",
+        "ship horn",
+        1
+      ],
+      [
+        "S2",
+        "commons",
+        "footsteps",
+        3
+      ],
+      [
+        "S2",
+        "commons",
+        "door creak",
+        2
+      ],
+      [
+        "S2",
+        "commons",
+        "door closing",
+        2
+      ],
+      [
+        "S2",
+        "commons",
+        "walking on floor",
+        2
+      ],
+      [
+        "S2",
+        "commons",
+        "chair",
+        1
+      ],
+      [
+        "S2",
+        "commons",
+        "curtain",
+        1
+      ],
+      [
+        "S3",
+        "commons",
+        "reverberation",
+        2
+      ],
+      [
+        "S3",
+        "commons",
+        "cathedral ambience",
+        2
+      ],
+      [
+        "S3",
+        "commons",
+        "room tone",
+        2
+      ],
+      [
+        "S3",
+        "commons",
+        "impulse response",
+        2
+      ],
+      [
+        "S3",
+        "commons",
+        "railway station ambience",
+        1
+      ],
+      [
+        "S3",
+        "commons",
+        "tunnel echo",
+        1
+      ]
+    ]
+  },
+  "queries": [
+    {
+      "provider": "commons",
+      "category": "S1",
+      "query": "church bell",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "S1",
+      "query": "bell ringing",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "S1",
+      "query": "wind chime",
+      "hits": 9
+    },
+    {
+      "provider": "commons",
+      "category": "S1",
+      "query": "gong",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "S1",
+      "query": "whistle signal",
+      "hits": 8
+    },
+    {
+      "provider": "commons",
+      "category": "S2",
+      "query": "footsteps",
+      "hits": 24
+    },
+    {
+      "provider": "commons",
+      "category": "S2",
+      "query": "door creak",
+      "hits": 9
+    },
+    {
+      "provider": "commons",
+      "category": "S2",
+      "query": "door closing",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "S2",
+      "query": "walking on floor",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "S2",
+      "query": "chair",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "S3",
+      "query": "reverberation",
+      "hits": 0
+    },
+    {
+      "provider": "commons",
+      "category": "S3",
+      "query": "cathedral ambience",
+      "hits": 0
+    },
+    {
+      "provider": "commons",
+      "category": "S3",
+      "query": "room tone",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "S3",
+      "query": "impulse response",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "S3",
+      "query": "railway station ambience",
+      "hits": 1
+    },
+    {
+      "provider": "commons",
+      "category": "S3",
+      "query": "tunnel echo",
+      "hits": 30
+    }
+  ],
+  "rejected": [],
+  "candidates": 24,
+  "retries": 1
+}

@@ -1,0 +1,157 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710602.ca.archive.org",
+    "dir": "/0/items/aporee_21175_24601"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710602.ca.archive.org",
+    "dir": "/0/items/aporee_21175_24601"
+   }
+  ]
+ },
+ "created": 1795468286,
+ "d1": "dn601300.us.archive.org",
+ "dir": "/0/items/aporee_21175_24601",
+ "files": [
+  {
+   "name": "ClujAltesPostamt.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "123.87",
+   "height": "0",
+   "width": "0",
+   "mtime": "1389611200",
+   "size": "3963970",
+   "md5": "e3dbd4af8e33913a09ea7066a904aa6a",
+   "crc32": "74909612",
+   "sha1": "8da6f32fdc7c571c2dc7bdba84b7140154f660f4",
+   "title": "Cluj-Napoca - old post office / Old Town, Klausenburg, Rumänien",
+   "artist": "Frank Schulte",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown"
+  },
+  {
+   "name": "ClujAltesPostamt.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "ClujAltesPostamt.mp3",
+   "mtime": "1389611227",
+   "size": "1471554",
+   "md5": "eeb28e8c1d3ea0f57f45e245bfbd2335",
+   "crc32": "0427aa97",
+   "sha1": "f7bec26cd6f47d8c6f33ac12a8326901572d7b3c",
+   "length": "123.74",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "ClujAltesPostamt.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "ClujAltesPostamt.mp3",
+   "mtime": "1415611796",
+   "size": "10863",
+   "md5": "725e23e8ab496bf3ee3649881c679f1b",
+   "crc32": "e497fcbe",
+   "sha1": "12df9d9081e612010d7b3b794edb7b61a1d514ee"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1542347267",
+   "size": "2627",
+   "md5": "6501a0f79fd8dcd6aaab6c651d30fdc1",
+   "crc32": "ca00811a",
+   "sha1": "d2aab182dbab29a4c4ebf407a98d6187ce5c60f8",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_21175_24601_archive.torrent",
+   "source": "metadata",
+   "btih": "de838a394d6a4a14ec38021c846d3b3c65e81e2e",
+   "mtime": "1471348049",
+   "size": "2261",
+   "md5": "352ace5b8e98bdbc490e6b7602dd65fd",
+   "crc32": "25434a19",
+   "sha1": "ade7aeafe820f3809c89a23b6373251ee0a976c4",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_21175_24601_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "6919177a14cde37e8b02ac06b0a68bfd",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_21175_24601_meta.sqlite",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1389611212",
+   "size": "11264",
+   "md5": "4d9d6ee9ac9e59031397088ce3e44c22",
+   "crc32": "79e01dcb",
+   "sha1": "10311e1f4a88c9ae18776976e869150b1ac765d4"
+  },
+  {
+   "name": "aporee_21175_24601_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1789106746",
+   "size": "1894",
+   "md5": "f0d5b86311899268bc8c0416a76876de",
+   "crc32": "44633f88",
+   "sha1": "080de20870417ca3cd4562a200b02ec58b498ebd"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1789106746,
+ "item_size": 5464433,
+ "metadata": {
+  "identifier": "aporee_21175_24601",
+  "altitude": "346",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=46.772811530294; longitude=23.588634878397; elevation=346; name=Strada Octavian Petrovici, Cluj-Napoca 400018, Romania; date=2013-11-22 10:30:00 Europe/Bucharest;",
+  "creator": "Frank Schulte",
+  "date": "2013-11-22 10:30:00",
+  "description": "Inside the old post office. The general atmosphere of the big and high, nearly empty cental room. The sound of the wooden swing door, an electronic machine, people talking and the sound of a post office worker stamping envelopes.<br /><br />soundmap Cluj- topographic field recordings and social ambiences",
+  "latitude": "46.772811530294",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "23.588634878397",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=21175\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Bucharest",
+  "title": "Old Town, Klausenburg, Rumänien - Cluj-Napoca - old post office",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2014-01-13 11:06:40",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2014-01-13 11:06:40",
+  "boxid": "OL100020209",
+  "backup_location": "ia905802_32"
+ },
+ "server": "dn601300.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601300": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5624377198"
+    },
+    "sys_last_changed": "2026-09-11 06:05:52.094846"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 402083098,
+ "workable_servers": [
+  "dn601300.us.archive.org"
+ ]
+}

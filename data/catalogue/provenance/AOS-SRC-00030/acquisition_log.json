@@ -1,0 +1,14 @@
+{
+  "item_id": "AOS-SRC-00030",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "AIC is_public_domain=true (CC0)",
+  "media_url": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/1686,/0/default.jpg",
+  "bytes": 1459357,
+  "sha256": "96c62d6bd8e6ae0244337db2d533b3950aab71179229faddcaa34820edbb1554",
+  "provider_derivative": false,
+  "relevance_class": "spatial_fragment",
+  "query": "proscenium"
+}

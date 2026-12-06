@@ -1,0 +1,155 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711100.ca.archive.org",
+    "dir": "/0/items/aporee_7819_9566"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711100.ca.archive.org",
+    "dir": "/0/items/aporee_7819_9566"
+   }
+  ]
+ },
+ "created": 1795468523,
+ "d1": "dn601305.us.archive.org",
+ "dir": "/0/items/aporee_7819_9566",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711364178",
+   "size": "2734",
+   "md5": "42091309cdcc7def31f740c16e351a87",
+   "crc32": "41f3f54d",
+   "sha1": "41054ace6b1e3c1cc24c892273f79c049f4358d2",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_7819_9566_archive.torrent",
+   "source": "metadata",
+   "btih": "a7df64206973c39951c38ca3fa57d74b21a9577f",
+   "mtime": "1711364180",
+   "size": "2185",
+   "md5": "8fb83a3469870b0c7ad53971ec32a095",
+   "crc32": "a5964178",
+   "sha1": "1e3a07237f83144957654f0307664553c92cea1f",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_7819_9566_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "706d74e20c1dddc1946077745f215dfa",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_7819_9566_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1789053016",
+   "size": "1591",
+   "md5": "d66211f774de574f808c3be03448bcfe",
+   "crc32": "0c6571c8",
+   "sha1": "077ad5d807f1c44a27f471b4865abaf5c334cb38"
+  },
+  {
+   "name": "koelnDOMShredder110810.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "90.04",
+   "mtime": "1361450961",
+   "size": "2886469",
+   "md5": "8b8f89158d20014cfd894cb80f62ab49",
+   "crc32": "4ab22085",
+   "sha1": "c0e3d82a54ae9d2e383695689bed9a5a389a834c",
+   "title": "Köln, Bismarckstr.60",
+   "artist": "unosonic",
+   "album": "radio aporee ::: maps",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "koelnDOMShredder110810.mp3_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1361450961",
+   "size": "1481",
+   "md5": "655f6e042df8be56c47d599749ccad36",
+   "crc32": "033c21e7",
+   "sha1": "f7f971f6b64c3ac9d46a1e85e78f7d76bc8c8037"
+  },
+  {
+   "name": "koelnDOMShredder110810.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "koelnDOMShredder110810.mp3",
+   "mtime": "1361451017",
+   "size": "1000841",
+   "md5": "d09407a14c5be1bf78a79bb11ccb7a90",
+   "crc32": "0b64c0f5",
+   "sha1": "eaf8fd5f48d3c9f22645a3b84cc257e0878ce816",
+   "length": "90.02",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "koelnDOMShredder110810.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "koelnDOMShredder110810.mp3",
+   "mtime": "1415252594",
+   "size": "8959",
+   "md5": "2b27075d14d70ef756d456636d1f9e17",
+   "crc32": "f5045ec6",
+   "sha1": "0c8fffa5a7fbdb4fd84314d4c4cceed3076d07ae"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1789053016,
+ "item_size": 3904260,
+ "metadata": {
+  "identifier": "aporee_7819_9566",
+  "altitude": "56",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=50.9409550524; longitude=6.93336814642; elevation=56; name=Bismarckstraße 64, 50672 Köln, Deutschland; date=2010-08-11 14:40:00 Europe/Berlin;",
+  "creator": "udo noll",
+  "date": "2010-08-11 14:40:00",
+  "description": "shreddering of accidentally printed computer security related paper copies.",
+  "latitude": "50.9409550524",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "longitude": "6.93336814642",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=7819\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Berlin",
+  "title": "Köln, Bismarckstr.60 - office, shredder",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-02-21 12:49:21",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-02-21 12:49:21",
+  "boxid": "OL100020604",
+  "backup_location": "ia905607_13"
+ },
+ "server": "dn601305.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601305": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5622764811"
+    },
+    "sys_last_changed": "2026-09-10 15:10:23.561516"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 41260612,
+ "workable_servers": [
+  "dn601305.us.archive.org"
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710803.ca.archive.org",
+    "dir": "/0/items/aporee_27120_31260"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710803.ca.archive.org",
+    "dir": "/0/items/aporee_27120_31260"
+   }
+  ]
+ },
+ "created": 1795468496,
+ "d1": "dn601304.us.archive.org",
+ "dir": "/0/items/aporee_27120_31260",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1554790233",
+   "size": "2323",
+   "md5": "46267841603685a4793d8146b18fde6e",
+   "crc32": "07c7955d",
+   "sha1": "109a296afac06bb0b6e8b4b2a37bf2c0105821bc",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_27120_31260_archive.torrent",
+   "source": "metadata",
+   "btih": "d9e71c01e39976891dd730e3a081309e4a517451",
+   "mtime": "1554790238",
+   "size": "3144",
+   "md5": "412421c92108f782577122d8e45da507",
+   "crc32": "aad13e8c",
+   "sha1": "d0b4aa2a5f846cd979208ae6b73bcb6d98f67eec",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_27120_31260_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "a91068cdb069d5fb4b78ac4cc38a6f9d",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_27120_31260_meta.sqlite",
+   "source": "original",
+   "mtime": "1423307280",
+   "size": "9216",
+   "md5": "8e8c0f80bc0d468e2b8759b17caf1cf3",
+   "crc32": "272d26ec",
+   "sha1": "fb551b3f9e33c1c841b47af5c3b5171d243d27f6",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_27120_31260_meta.xml",
+   "source": "original",
+   "mtime": "1737588772",
+   "size": "1683",
+   "format": "Metadata",
+   "md5": "178971a31b24541e7420d4d4e60fff05",
+   "crc32": "20bf8cd9",
+   "sha1": "73ea9f4de92eeac6946e6b63627a2d7702f52b3d"
+  },
+  {
+   "name": "factoryPaper2.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "factoryPaper2.mp3",
+   "mtime": "1423307412",
+   "size": "74368",
+   "md5": "40e011a86a23aede724a48c552d47c5b",
+   "crc32": "43b7b80b",
+   "sha1": "c441d171a44ba557bea6c35430e9b5abfc722469"
+  },
+  {
+   "name": "factoryPaper2.mp3",
+   "source": "original",
+   "mtime": "1423307268",
+   "size": "4399680",
+   "md5": "862f81bda10057a645574ad1414eaec9",
+   "crc32": "a5a91e54",
+   "sha1": "e6cd199a6cbb99a368d6371540ee4b767d7d1fbf",
+   "format": "VBR MP3",
+   "length": "183.32",
+   "height": "0",
+   "width": "0",
+   "title": "paper factory2 / Paper Factory in Oulu",
+   "artist": "P",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier-match-date": "acoustid:2019-04-09T06:10:21Z",
+   "external-identifier": "urn:acoustid:5bb3ef0c-040c-4051-ba16-9090835da362"
+  },
+  {
+   "name": "factoryPaper2.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "factoryPaper2.mp3",
+   "mtime": "1423307327",
+   "size": "2070314",
+   "md5": "230b552b073a4111b9cc16f6656936d1",
+   "crc32": "2a369c62",
+   "sha1": "03ff1e7c71bffe35cd9fdec06727739b8bef972b",
+   "length": "183.14",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "factoryPaper2.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "factoryPaper2.mp3",
+   "mtime": "1423307335",
+   "size": "9974",
+   "md5": "afb260f7a20506e8db3695ee18b3b6f4",
+   "crc32": "d73becf2",
+   "sha1": "1461588a91936a156c33d2f6061243b3faa257b5"
+  },
+  {
+   "name": "factoryPaper2_esshigh.json.gz",
+   "source": "derivative",
+   "format": "Essentia High GZ",
+   "original": "factoryPaper2_esslow.json.gz",
+   "mtime": "1423307445",
+   "size": "1977",
+   "md5": "f838c7347c0ca6459ccb8ecfef665c4b",
+   "crc32": "0889f84f",
+   "sha1": "77bcef57c51b2552937e2458e01760655a6243b0"
+  },
+  {
+   "name": "factoryPaper2_esslow.json.gz",
+   "source": "derivative",
+   "format": "Essentia Low GZ",
+   "original": "factoryPaper2.mp3",
+   "mtime": "1423307389",
+   "size": "23848",
+   "md5": "53c9c1dfd7130032a15990e0421c3ed6",
+   "crc32": "2eb28497",
+   "sha1": "530854d7dd6941e47a37db8e9166650fb7e71ca6"
+  },
+  {
+   "name": "factoryPaper2_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "factoryPaper2.mp3",
+   "mtime": "1423307338",
+   "size": "162591",
+   "md5": "e19f8f59055e25823d39598be3c75111",
+   "crc32": "dd95f329",
+   "sha1": "a79a975647ff57dcf6cad15e2b09291158e1eb77"
+  }
+ ],
+ "files_count": 12,
+ "item_last_updated": 1737588772,
+ "item_size": 6759118,
+ "metadata": {
+  "identifier": "aporee_27120_31260",
+  "altitude": "10",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=65.005016698427; longitude=25.443466901779; elevation=10; name=Nuottasaarenkatu 24, 90120 Oulu, Finland; date=2015-02-06 18:00:00 Europe/Helsinki;",
+  "creator": "Pôm Bouvier B.",
+  "date": "2015-02-06 18:00:00",
+  "description": "Near the entrance of the paper factory; A big white rabbit cames to visit me..but it was in silence..",
+  "latitude": "65.005016698427",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "25.443466901779",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=27120\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Helsinki",
+  "title": "Paper Factory in Oulu - paper factory2",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2015-02-07 11:07:48",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2015-02-07 11:07:48",
+  "backup_location": "ia905300_29",
+  "external_metadata_update": "2019-04-09T06:10:21Z"
+ },
+ "server": "dn601304.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601304": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5618520701"
+    },
+    "sys_last_changed": "2026-09-09 04:15:17.348319"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 676206886,
+ "workable_servers": [
+  "dn601304.us.archive.org"
+ ]
+}

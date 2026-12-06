@@ -1,0 +1,155 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/3df021517b2b413c82ecfb71acaa9378",
+  "uid": "3df021517b2b413c82ecfb71acaa9378",
+  "name": "Architectural Fragment",
+  "staffpickedAt": null,
+  "viewCount": 103,
+  "likeCount": 0,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/none-3df021517b2b413c82ecfb71acaa9378",
+  "embedUrl": "https://sketchfab.com/models/3df021517b2b413c82ecfb71acaa9378/embed",
+  "commentCount": 0,
+  "isDownloadable": true,
+  "publishedAt": "2022-06-01T18:07:32.595994",
+  "tags": [
+    {
+      "name": "galway3d",
+      "slug": "galway3d",
+      "uri": "https://api.sketchfab.com/v3/tags/galway3d"
+    },
+    {
+      "name": "tuam",
+      "slug": "tuam",
+      "uri": "https://api.sketchfab.com/v3/tags/tuam"
+    },
+    {
+      "name": "dh_age",
+      "slug": "dh_age",
+      "uri": "https://api.sketchfab.com/v3/tags/dh_age"
+    }
+  ],
+  "categories": [
+    {
+      "name": "cultural-heritage-history"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "dc532f95ac644e5e84f739b5c4436def",
+        "size": 366268,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/3df021517b2b413c82ecfb71acaa9378/thumbnails/d5945594a4f044449623eb9219572c41/e160196389704d0f8cf2cff18cb8e153.jpeg",
+        "height": 1080
+      },
+      {
+        "uid": "29b7786090ee4c84acc47c6859fd68c1",
+        "size": 104241,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/3df021517b2b413c82ecfb71acaa9378/thumbnails/d5945594a4f044449623eb9219572c41/6a56714e18d441c4b21681312cae1913.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "0d43b118e0be4a1eadc55cb323685248",
+        "size": 53772,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/3df021517b2b413c82ecfb71acaa9378/thumbnails/d5945594a4f044449623eb9219572c41/24f963cb6b71416d9ffe6db8e4f1844e.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "18f7a6e1192e48d6a4e60165511356ad",
+        "size": 7918,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/3df021517b2b413c82ecfb71acaa9378/thumbnails/d5945594a4f044449623eb9219572c41/6262c0b704d7439396af2cf3080c0b18.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "e0480a14cf9c4a0ba0ac04cab24c9e52",
+        "size": 1303,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/3df021517b2b413c82ecfb71acaa9378/thumbnails/d5945594a4f044449623eb9219572c41/233bdc52b72e460ca181964d92e6ecb2.jpeg",
+        "height": 36
+      }
+    ]
+  },
+  "user": {
+    "uid": "da450ee3b2e4438f9078a8d3e35f2385",
+    "username": "galway3d",
+    "displayName": "Galway3D_DH_AGe",
+    "profileUrl": "https://sketchfab.com/galway3d",
+    "account": "pro",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/bb7e107c521f4c2d83864afe9ebcc47f",
+      "images": [
+        {
+          "size": 1106,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/bb7e107c521f4c2d83864afe9ebcc47f/63cc1a5fab1d405e8df7f4ee78fed0f3.jpeg",
+          "height": 32
+        },
+        {
+          "size": 1682,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/bb7e107c521f4c2d83864afe9ebcc47f/8924a636e6194443a708ed756d50395f.jpeg",
+          "height": 48
+        },
+        {
+          "size": 3602,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/bb7e107c521f4c2d83864afe9ebcc47f/7616c2754a214a97ac3704380799d4f5.jpeg",
+          "height": 90
+        },
+        {
+          "size": 4316,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/bb7e107c521f4c2d83864afe9ebcc47f/bee3c25d988641ada7d2b5d8aeb52af4.jpeg",
+          "height": 100
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/da450ee3b2e4438f9078a8d3e35f2385"
+  },
+  "description": "This fragment was identified during the survey as having come from a section of rebuilt wall above the original east window. The restoration of this section of church occured around 1865 and it is likely this is the capital or base of a column which was used in the L. medieval doorway or a side window to the chancel in the 14th C. the fragment may be 12th or 13th C in date.\nThis project is funded by The Community Monuments Fund\nAwarded by The National Monuments Service, Department of Housing, Local Government and Heritage. Supported by Old Tuam Society,  Galway County Council, TheHeritage Council and Galway Community Archaeology Project.\n<img src=\"https://i.ibb.co/nsZ8L7y/Logos.jpg\" alt=\"Logos\" border=\"0\">",
+  "faceCount": 500000,
+  "createdAt": "2022-06-01T18:05:27.436946",
+  "vertexCount": 250002,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 2,
+      "size": 36715860,
+      "type": "glb",
+      "textureMaxResolution": 8192,
+      "faceCount": 500000,
+      "vertexCount": 279220
+    },
+    "gltf": {
+      "textureCount": 2,
+      "size": 29388681,
+      "type": "gltf",
+      "textureMaxResolution": 8192,
+      "faceCount": 500000,
+      "vertexCount": 279220
+    },
+    "source": {
+      "textureCount": null,
+      "size": 52977432,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 12137099,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": {
+    "uid": "7c23a1ba438d4306920229c12afcb5f9",
+    "label": "CC0 Public Domain"
+  }
+}

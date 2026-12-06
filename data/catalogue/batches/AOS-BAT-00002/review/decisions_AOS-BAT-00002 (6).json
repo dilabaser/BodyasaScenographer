@@ -1,0 +1,311 @@
+{
+  "batch_id": "AOS-BAT-00002",
+  "reviewer": "project designer",
+  "exported": "2026-11-23T20:15:33.672Z",
+  "decisions": [
+    {
+      "cand_id": "AOS-BAT-00002-C001",
+      "dedup_key": "vam:O1115223",
+      "decision": "contextual",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C002",
+      "dedup_key": "vam:O1259259",
+      "decision": "reject",
+      "reject_reason": "proposal: irrelevant (Medieval Barn folding paper model kit - not scenography.)",
+      "note": "",
+      "time": "2026-11-23T20:13:11.620Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C003",
+      "dedup_key": "vam:O1682147",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:14:40.151Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C004",
+      "dedup_key": "vam:O59392",
+      "decision": "reject",
+      "reject_reason": "irrelevant",
+      "note": "",
+      "time": "2026-11-23T20:14:37.954Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C005",
+      "dedup_key": "vam:O59419",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:14:35.658Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C006",
+      "dedup_key": "vam:O59191",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:14:34.173Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C007",
+      "dedup_key": "vam:O131918",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:14:31.406Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C008",
+      "dedup_key": "vam:O135538",
+      "decision": "reject",
+      "reject_reason": "proposal: irrelevant (Low-relief theatre commercial model kit (1993).)",
+      "note": "",
+      "time": "2026-11-23T20:13:11.620Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C009",
+      "dedup_key": "vam:O192379",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:14:27.760Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C010",
+      "dedup_key": "vam:O192384",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:14:28.578Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C011",
+      "dedup_key": "vam:O49239",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:14:24.670Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C012",
+      "dedup_key": "vam:O179941",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:14:23.358Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C013",
+      "dedup_key": "cma:171606",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C014",
+      "dedup_key": "cma:125977",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C015",
+      "dedup_key": "cma:173164",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C016",
+      "dedup_key": "commons:View_of_the_Cittye_of_London.jpg",
+      "decision": "reject",
+      "reject_reason": "proposal: irrelevant (View of London (c.1599) - cityscape; no curtain or membrane.)",
+      "note": "",
+      "time": "2026-11-23T20:13:11.620Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C017",
+      "dedup_key": "commons:Vojtěch_Hynais,_Detail_of_the_Curtain,_National_Theatre,_Prague.jpg",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C018",
+      "dedup_key": "commons:Tent_as_decoration_at_a_Haldi_ceremony_in_South_India_02.jpg",
+      "decision": "contextual",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C019",
+      "dedup_key": "commons:Tensile_Membrane_Structures.jpg",
+      "decision": "contextual",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C020",
+      "dedup_key": "met:15552",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C021",
+      "dedup_key": "aic:60898",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C022",
+      "dedup_key": "aic:12765",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C023",
+      "dedup_key": "aic:36536",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C024",
+      "dedup_key": "cma:135830",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C025",
+      "dedup_key": "cma:96315",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C026",
+      "dedup_key": "met:463776",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C027",
+      "dedup_key": "met:463777",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C028",
+      "dedup_key": "cma:166449",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C029",
+      "dedup_key": "sketchfab:3043564cc38b49aa8b08a61ce68dd61a",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C030",
+      "dedup_key": "sketchfab:5387e68c49fa43a8bb035e29035441c2",
+      "decision": "reject",
+      "reject_reason": "irrelevant",
+      "note": "",
+      "time": "2026-11-23T20:13:39.842Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C031",
+      "dedup_key": "sketchfab:c06a90513c094819b65fd7205891fb8f",
+      "decision": "reject",
+      "reject_reason": "proposal: irrelevant (Low-poly game asset Cabbage Stage (plant growth stage).)",
+      "note": "",
+      "time": "2026-11-23T20:13:11.620Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C032",
+      "dedup_key": "sketchfab:a1c4e3d1342647e2983135a24818fa0e",
+      "decision": "reject",
+      "reject_reason": "proposal: irrelevant (Low-poly game asset Cabbage Stage 03.)",
+      "note": "",
+      "time": "2026-11-23T20:13:11.620Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C033",
+      "dedup_key": "sketchfab:9c7e7d0d3e19448c9e11a5a6a5195d02",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C034",
+      "dedup_key": "sketchfab:3df021517b2b413c82ecfb71acaa9378",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C035",
+      "dedup_key": "sketchfab:88f199d626d940659e981a44b8632e3a",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C036",
+      "dedup_key": "sketchfab:cefd48a8a50b4fc39cbe69f3f63e5a37",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:15:30.057Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C037",
+      "dedup_key": "sketchfab:1e9d302fb3244b74a4288f71d06a0946",
+      "decision": "reject",
+      "reject_reason": "irrelevant",
+      "note": "",
+      "time": "2026-11-23T20:13:23.222Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00002-C038",
+      "dedup_key": "sketchfab:a68850766ca34d65ae65c3df3d977117",
+      "decision": "reject",
+      "reject_reason": "proposal: irrelevant (Wayang Gold Bar collectible object.)",
+      "note": "",
+      "time": "2026-11-23T20:13:11.620Z"
+    }
+  ]
+}

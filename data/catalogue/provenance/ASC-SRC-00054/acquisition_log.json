@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00054",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_31447_36137/Squeakytwig.ogg",
+  "bytes": 1575982,
+  "sha256": "afd47ef2021f030842c006f51bb471fcb78ff100a71f8745329fc7920db024d9",
+  "provider_derivative": true,
+  "relevance_class": "surface_friction",
+  "query": "surface_friction"
+}

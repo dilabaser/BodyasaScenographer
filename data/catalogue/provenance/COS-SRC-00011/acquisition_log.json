@@ -1,0 +1,14 @@
+{
+  "item_id": "COS-SRC-00011",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/publicdomain/",
+  "media_url": "https://archive.org/download/Exercise1949/Exercise1949_512kb.mp4",
+  "bytes": 41908080,
+  "sha256": "f46520b296fda846fb7f36b7e4d412f9f631b958a57a7038e1f61f44c3540ffb",
+  "provider_derivative": true,
+  "relevance_class": "everyday_movement",
+  "query": "everyday_movement"
+}

@@ -1,0 +1,153 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/9c7e7d0d3e19448c9e11a5a6a5195d02",
+  "uid": "9c7e7d0d3e19448c9e11a5a6a5195d02",
+  "name": "A twin capital with decoration of plant motifs",
+  "staffpickedAt": null,
+  "viewCount": 372,
+  "likeCount": 14,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/none-9c7e7d0d3e19448c9e11a5a6a5195d02",
+  "embedUrl": "https://sketchfab.com/models/9c7e7d0d3e19448c9e11a5a6a5195d02/embed",
+  "commentCount": 0,
+  "isDownloadable": true,
+  "publishedAt": "2020-12-21T13:20:13.158174",
+  "tags": [
+    {
+      "name": "benedictine",
+      "slug": "benedictine",
+      "uri": "https://api.sketchfab.com/v3/tags/benedictine"
+    },
+    {
+      "name": "tyniec",
+      "slug": "tyniec",
+      "uri": "https://api.sketchfab.com/v3/tags/tyniec"
+    }
+  ],
+  "categories": [
+    {
+      "name": "architecture"
+    },
+    {
+      "name": "cultural-heritage-history"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "6d19e9e648964198994259b2ac9eecfb",
+        "size": 863,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/9c7e7d0d3e19448c9e11a5a6a5195d02/thumbnails/8033c8e61d294e858e1076bcc99c5074/4b2eb74182d447be80ba712734a57ac9.jpeg",
+        "height": 36
+      },
+      {
+        "uid": "331874697c5e4f8da926dbb02cc84ad1",
+        "size": 5661,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/9c7e7d0d3e19448c9e11a5a6a5195d02/thumbnails/8033c8e61d294e858e1076bcc99c5074/c6bdc7deacee475a9608d54257f2a4f2.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "06e13e5a5c3241b5afe56a2489737fd3",
+        "size": 45113,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/9c7e7d0d3e19448c9e11a5a6a5195d02/thumbnails/8033c8e61d294e858e1076bcc99c5074/bdd00bec61c14f30afd58738eae58abe.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "a4e448f83ff1494e92578d375a934765",
+        "size": 97431,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/9c7e7d0d3e19448c9e11a5a6a5195d02/thumbnails/8033c8e61d294e858e1076bcc99c5074/eb66a053a88a46198fd6f249e45c3044.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "778dc68037894431bbad636c76e5547d",
+        "size": 405347,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/9c7e7d0d3e19448c9e11a5a6a5195d02/thumbnails/8033c8e61d294e858e1076bcc99c5074/0a9360b703fc43a2849620ea3677948b.jpeg",
+        "height": 1080
+      }
+    ]
+  },
+  "user": {
+    "uid": "e9db551b564149808335556d521a9f51",
+    "username": "WirtualneMuzeaMalopolski",
+    "displayName": "Virtual Museums of Małopolska",
+    "profileUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski",
+    "account": "prem",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/6772453d4ea945d08b21b3696e88d0e0",
+      "images": [
+        {
+          "size": 651,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/6772453d4ea945d08b21b3696e88d0e0/f7f5399c862b4aff9bfbd9c13fc08703.png",
+          "height": 32
+        },
+        {
+          "size": 985,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/6772453d4ea945d08b21b3696e88d0e0/2e6dedc7cf124a16af68b4a950f43801.png",
+          "height": 48
+        },
+        {
+          "size": 2081,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/6772453d4ea945d08b21b3696e88d0e0/a48f1c84ccbb47b4941ef6fd868f1988.png",
+          "height": 90
+        },
+        {
+          "size": 2331,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/6772453d4ea945d08b21b3696e88d0e0/652370d8a90449debbdbd3248df895da.png",
+          "height": 100
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/e9db551b564149808335556d521a9f51"
+  },
+  "description": "The presented twin capital is one of four such column capitals discovered over the years 1947–1953 during archaeological research carried out while reconstructing the eastern wing of the monastery.\n\nIt is considered to be one of the best examples of Romanesque masonry in Poland. It comes from the first monastic complex in Tyniec. However, researchers do not agree whether the twin capitals were originally located in the church or in the cloisters.\n\nThe twin capital has the shape of two truncated pyramids turned upside down and connected in the upper part by a high cuboidal abacus. Due to some damage and numerous abrasions on the surface of the capital, the decorations are barely visible. Recognisable elements include a bipartite ribbon and plant motifs in the form of a trefoil and a half-palmette.\n\n4th quarter of the 11th century, Tyniec\n\nMuseum of the Benedictine Abbey in Tyniec\n\nInventory number: DA/163/2012",
+  "faceCount": 299932,
+  "createdAt": "2020-02-28T10:01:14.249601",
+  "vertexCount": 149968,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 3,
+      "size": 57566372,
+      "type": "glb",
+      "textureMaxResolution": 4096,
+      "faceCount": 299932,
+      "vertexCount": 188992
+    },
+    "gltf": {
+      "textureCount": 3,
+      "size": 53147959,
+      "type": "gltf",
+      "textureMaxResolution": 4096,
+      "faceCount": 299932,
+      "vertexCount": 188992
+    },
+    "source": {
+      "textureCount": null,
+      "size": 99875381,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 12878780,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": {
+    "uid": "7c23a1ba438d4306920229c12afcb5f9",
+    "label": "CC0 Public Domain"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00017",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_21175_24601/ClujAltesPostamt.ogg",
+  "bytes": 1471554,
+  "sha256": "c543d01d6eb41b72420b620c5eb98a1bdfebd3bf459ca47a90fa91c508bcfe1a",
+  "provider_derivative": true,
+  "relevance_class": "room_tone",
+  "query": "doors_partitions"
+}

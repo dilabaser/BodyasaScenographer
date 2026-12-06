@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 35981,
+  "title": "Leaving the Theater",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBAAFAPQAALish8G2kMW7l8e9mMm+msi/mszCnM/GotLFodLGodDEo9PGotTJrNXKrdzPrtrOstrTteXdwOzgwe3kxgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAEAAUAAAURoMM8DQIQSjIExnIIhTRFUAgAOw==",
+   "width": 2245,
+   "height": 3000,
+   "alt_text": "A work made of lithograph in black on cream wove paper."
+  },
+  "date_display": "1896",
+  "artist_display": "Henri de Toulouse-Lautrec\nFrench, 1864-1901",
+  "is_public_domain": true,
+  "image_id": "21c46837-7223-fed6-a6db-c1b97aabc877"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "fragment_id": "FRG-003",
+ "session": "S20261126-pf7w",
+ "source_item_id": "AOS-SRC-00049",
+ "source_file": "data/anatomy_of_space/raw/image/AOS-SRC-00049/aic_127724_default.jpg",
+ "source_sha256": "4fb6c867d619116ebb97a230e593975afaa7f136fee41d6bf5cef1bb68acaf70",
+ "method": "sam2.1_points_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "seconds": 0.08
+ },
+ "prompt": {
+  "points": [
+   [
+    400.5883720930233,
+    175.29992732558142
+   ],
+   [
+    416.92558139534884,
+    75.31620639534886
+   ]
+  ],
+  "labels": [
+   1,
+   1
+  ]
+ },
+ "geometry": {
+  "bbox_px": [
+   115,
+   39,
+   615,
+   352
+  ],
+  "aspect_h_over_w": 0.5724,
+  "outers": [
+   [
+    [
+     0.0065,
+     0.0028
+    ],
+    [
+     0.0016,
+     0.9858
+    ],
+    [
+     0.1951,
+     0.9574
+    ],
+    [
+     0.322,
+     0.9886
+    ],
+    [
+     0.5073,
+     0.9631
+    ],
+    [
+     0.9951,
+     0.9943
+    ],
+    [
+     0.987,
+     0.0028
+    ],
+    [
+     0.8179,
+     0.0256
+    ]
+   ]
+  ],
+  "holes": [],
+  "vertices": 8,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-003.png",
+ "mask": "fragments/FRG-003_mask.png",
+ "measured_features": {
+  "bbox": [
+   115,
+   39,
+   615,
+   352
+  ],
+  "aspect_w_h": 1.747,
+  "fill_ratio": 0.957,
+  "porosity": 0.0,
+  "solidity": 0.972,
+  "edge_density": 0.16,
+  "vertical_structure": 0.596,
+  "lower_centre_fill": 0.958,
+  "upper_band_fill": 0.941,
+  "mean_luminance": 0.614
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "obstructs",
+ "suggestion_rule": "compact solid block",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-11-26T18:34:32"
+}

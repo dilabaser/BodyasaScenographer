@@ -1,0 +1,5231 @@
+{
+ "created": "2026-12-06T07:13:39",
+ "method": "folder names + frame number in the filename -> existing MediaPipe pose index (no model run)",
+ "rules": "config/dataset_mapping.json",
+ "pose_index": "data/derived/choreography/index.json",
+ "categories": {
+  "curtain_membrane": {
+   "ide_folder": "curtain_membrane",
+   "ide_images": 67,
+   "element_category": "curtain_membrane",
+   "cho_folder": "curtain_membrane_chare",
+   "segments": {
+    "CHO-00001-S0008": 1,
+    "CHO-00003-S0003": 1,
+    "CHO-00003-S0006": 1,
+    "CHO-00003-S0016": 1,
+    "CHO-00003-S0017": 1,
+    "CHO-00003-S0020": 1,
+    "CHO-00003-S0022": 1,
+    "CHO-00003-S0024": 1,
+    "CHO-00003-S0026": 1,
+    "CHO-00004-S0002": 1,
+    "CHO-00005-S0001": 1,
+    "CHO-00005-S0002": 1,
+    "CHO-00056-S0001": 1,
+    "CHO-00056-S0002": 1,
+    "CHO-00056-S0003": 1,
+    "CHO-00007-S0002": 1,
+    "CHO-00007-S0003": 1,
+    "CHO-00007-S0004": 1,
+    "CHO-00007-S0005": 1,
+    "CHO-00007-S0007": 1,
+    "CHO-00038-S0017": 1,
+    "CHO-00040-S0001": 1,
+    "CHO-00041-S0013": 1,
+    "CHO-00041-S0033": 1,
+    "CHO-00042-S0006": 1,
+    "CHO-00043-S0014": 1,
+    "CHO-00052-S0004": 1,
+    "CHO-00052-S0005": 1,
+    "CHO-00052-S0019": 1,
+    "CHO-00052-S0021": 1,
+    "CHO-00052-S0025": 1
+   },
+   "linked_images": 31,
+   "status": "matched"
+  },
+  "furniture": {
+   "ide_folder": "furniture",
+   "ide_images": 63,
+   "element_category": "furniture",
+   "cho_folder": "furniture_chare",
+   "segments": {
+    "CHO-00056-S0001": 1,
+    "CHO-00007-S0001": 1,
+    "CHO-00007-S0004": 1,
+    "CHO-00007-S0006": 2,
+    "CHO-00038-S0001": 1,
+    "CHO-00038-S0002": 1,
+    "CHO-00038-S0006": 1,
+    "CHO-00038-S0013": 1,
+    "CHO-00039-S0003": 2,
+    "CHO-00039-S0004": 3,
+    "CHO-00039-S0005": 2,
+    "CHO-00039-S0006": 2,
+    "CHO-00039-S0007": 2,
+    "CHO-00039-S0008": 3,
+    "CHO-00039-S0009": 4,
+    "CHO-00039-S0010": 4,
+    "CHO-00052-S0011": 1,
+    "CHO-00052-S0017": 1,
+    "CHO-00053-S0003": 1
+   },
+   "linked_images": 34,
+   "status": "matched"
+  },
+  "platform_floor": {
+   "ide_folder": "platform_floor_element",
+   "ide_images": 26,
+   "element_category": "platform_floor",
+   "cho_folder": "platform_floor_element_chare",
+   "segments": {
+    "CHO-00001-S0001": 1,
+    "CHO-00004-S0014": 1,
+    "CHO-00007-S0001": 1,
+    "CHO-00007-S0004": 1,
+    "CHO-00007-S0006": 2,
+    "CHO-00038-S0002": 1,
+    "CHO-00040-S0002": 1,
+    "CHO-00041-S0008": 1,
+    "CHO-00042-S0006": 1,
+    "CHO-00053-S0003": 1
+   },
+   "linked_images": 11,
+   "status": "matched"
+  },
+  "structural_sculptural": {
+   "ide_folder": "structural_sculptural",
+   "ide_images": 54,
+   "element_category": "structural_sculptural",
+   "cho_folder": "structural_sculptural_chare",
+   "segments": {
+    "CHO-00001-S0001": 1,
+    "CHO-00001-S0008": 1,
+    "CHO-00001-S0018": 1,
+    "CHO-00001-S0024": 1,
+    "CHO-00004-S0002": 1,
+    "CHO-00004-S0003": 1,
+    "CHO-00007-S0002": 1,
+    "CHO-00007-S0003": 1,
+    "CHO-00007-S0004": 1,
+    "CHO-00007-S0005": 1,
+    "CHO-00038-S0003": 1,
+    "CHO-00038-S0008": 1,
+    "CHO-00040-S0002": 1,
+    "CHO-00041-S0003": 1,
+    "CHO-00043-S0017": 1,
+    "CHO-00043-S0021": 1,
+    "CHO-00043-S0027": 1,
+    "CHO-00043-S0029": 1,
+    "CHO-00052-S0022": 1
+   },
+   "linked_images": 19,
+   "status": "matched"
+  },
+  "surface_boundary": {
+   "ide_folder": "surface_boundary",
+   "ide_images": 56,
+   "element_category": "surface_boundary",
+   "cho_folder": "surface_boundary_chare",
+   "segments": {
+    "CHO-00001-S0008": 1,
+    "CHO-00001-S0018": 1,
+    "CHO-00001-S0024": 1,
+    "CHO-00001-S0027": 1,
+    "CHO-00004-S0003": 1,
+    "CHO-00007-S0001": 1,
+    "CHO-00007-S0004": 1,
+    "CHO-00007-S0005": 2,
+    "CHO-00038-S0003": 1,
+    "CHO-00038-S0017": 1,
+    "CHO-00041-S0001": 1,
+    "CHO-00041-S0008": 1,
+    "CHO-00041-S0014": 7,
+    "CHO-00041-S0024": 4,
+    "CHO-00041-S0026": 2,
+    "CHO-00043-S0021": 1,
+    "CHO-00043-S0027": 1,
+    "CHO-00043-S0029": 1,
+    "CHO-00052-S0004": 1,
+    "CHO-00052-S0023": 1
+   },
+   "linked_images": 31,
+   "status": "matched"
+  },
+  "suspended_element": {
+   "ide_folder": "suspended_element",
+   "ide_images": 31,
+   "element_category": "suspended_element",
+   "cho_folder": "suspended_element_chare",
+   "segments": {
+    "CHO-00001-S0001": 1,
+    "CHO-00004-S0002": 1,
+    "CHO-00005-S0001": 1,
+    "CHO-00005-S0002": 1,
+    "CHO-00056-S0002": 1,
+    "CHO-00056-S0003": 1,
+    "CHO-00007-S0001": 1,
+    "CHO-00007-S0002": 1,
+    "CHO-00007-S0003": 1,
+    "CHO-00007-S0005": 1,
+    "CHO-00038-S0005": 1,
+    "CHO-00038-S0017": 1,
+    "CHO-00040-S0001": 2,
+    "CHO-00041-S0012": 1,
+    "CHO-00041-S0013": 3,
+    "CHO-00041-S0018": 7,
+    "CHO-00041-S0019": 11
+   },
+   "linked_images": 36,
+   "status": "matched"
+  },
+  "vertical_circulation": {
+   "ide_folder": "vertical_circulation",
+   "ide_images": 10,
+   "element_category": "vertical_circulation",
+   "cho_folder": "vertical_circulation_chare",
+   "segments": {
+    "CHO-00007-S0001": 1,
+    "CHO-00007-S0004": 1,
+    "CHO-00007-S0005": 2,
+    "CHO-00007-S0008": 1,
+    "CHO-00038-S0006": 1,
+    "CHO-00038-S0016": 1,
+    "CHO-00040-S0002": 6,
+    "CHO-00041-S0003": 1,
+    "CHO-00041-S0006": 2,
+    "CHO-00041-S0007": 6,
+    "CHO-00041-S0027": 2,
+    "CHO-00041-S0028": 5
+   },
+   "linked_images": 29,
+   "status": "matched"
+  }
+ },
+ "colours": {
+  "blue": {
+   "cho_folder": "blue",
+   "images": 38,
+   "linked": 35,
+   "segments": {
+    "CHO-00001-S0001": 1,
+    "CHO-00004-S0002": 1,
+    "CHO-00005-S0001": 1,
+    "CHO-00005-S0002": 1,
+    "CHO-00007-S0001": 1,
+    "CHO-00007-S0005": 1,
+    "CHO-00038-S0006": 1,
+    "CHO-00038-S0013": 1,
+    "CHO-00040-S0001": 10,
+    "CHO-00040-S0002": 1,
+    "CHO-00041-S0003": 1,
+    "CHO-00041-S0006": 2,
+    "CHO-00041-S0007": 6,
+    "CHO-00041-S0013": 1,
+    "CHO-00041-S0014": 2,
+    "CHO-00041-S0026": 2,
+    "CHO-00041-S0033": 1,
+    "CHO-00052-S0021": 1
+   }
+  },
+  "green": {
+   "cho_folder": "green",
+   "images": 21,
+   "linked": 9,
+   "segments": {
+    "CHO-00007-S0002": 1,
+    "CHO-00007-S0004": 2,
+    "CHO-00007-S0005": 1,
+    "CHO-00038-S0003": 1,
+    "CHO-00040-S0002": 1,
+    "CHO-00041-S0008": 1,
+    "CHO-00041-S0014": 1,
+    "CHO-00052-S0023": 1
+   }
+  },
+  "grey": {
+   "cho_folder": "grey",
+   "images": 8,
+   "linked": 8,
+   "segments": {
+    "CHO-00001-S0027": 1,
+    "CHO-00004-S0003": 1,
+    "CHO-00007-S0007": 1,
+    "CHO-00038-S0017": 1,
+    "CHO-00041-S0001": 1,
+    "CHO-00041-S0024": 2,
+    "CHO-00052-S0019": 1
+   }
+  },
+  "purple": {
+   "cho_folder": "purple",
+   "images": 18,
+   "linked": 14,
+   "segments": {
+    "CHO-00001-S0018": 1,
+    "CHO-00001-S0024": 1,
+    "CHO-00056-S0001": 1,
+    "CHO-00056-S0002": 1,
+    "CHO-00056-S0003": 1,
+    "CHO-00007-S0005": 1,
+    "CHO-00041-S0027": 2,
+    "CHO-00041-S0028": 5,
+    "CHO-00052-S0011": 1
+   }
+  },
+  "red": {
+   "cho_folder": "red",
+   "images": 42,
+   "linked": 31,
+   "segments": {
+    "CHO-00001-S0008": 1,
+    "CHO-00004-S0003": 1,
+    "CHO-00056-S0002": 6,
+    "CHO-00039-S0005": 2,
+    "CHO-00039-S0006": 2,
+    "CHO-00039-S0009": 4,
+    "CHO-00040-S0007": 9,
+    "CHO-00041-S0014": 4,
+    "CHO-00043-S0017": 1,
+    "CHO-00052-S0017": 1
+   }
+  },
+  "yellow": {
+   "cho_folder": "yellow",
+   "images": 41,
+   "linked": 35,
+   "segments": {
+    "CHO-00003-S0003": 1,
+    "CHO-00003-S0006": 1,
+    "CHO-00003-S0016": 1,
+    "CHO-00003-S0017": 1,
+    "CHO-00003-S0020": 1,
+    "CHO-00003-S0022": 1,
+    "CHO-00003-S0024": 1,
+    "CHO-00003-S0026": 1,
+    "CHO-00004-S0002": 1,
+    "CHO-00005-S0001": 1,
+    "CHO-00005-S0002": 1,
+    "CHO-00007-S0003": 1,
+    "CHO-00039-S0003": 2,
+    "CHO-00039-S0004": 3,
+    "CHO-00039-S0007": 2,
+    "CHO-00039-S0008": 3,
+    "CHO-00039-S0010": 4,
+    "CHO-00040-S0001": 1,
+    "CHO-00041-S0024": 2,
+    "CHO-00042-S0006": 1,
+    "CHO-00043-S0021": 1,
+    "CHO-00043-S0027": 1,
+    "CHO-00043-S0029": 1,
+    "CHO-00052-S0004": 1,
+    "CHO-00052-S0025": 1
+   }
+  }
+ },
+ "cho_folders": {
+  "blue": {
+   "kind": "colour",
+   "key": "blue",
+   "images": 38,
+   "linked": 35,
+   "segments": {
+    "CHO-00001-S0001": 1,
+    "CHO-00004-S0002": 1,
+    "CHO-00005-S0001": 1,
+    "CHO-00005-S0002": 1,
+    "CHO-00007-S0001": 1,
+    "CHO-00007-S0005": 1,
+    "CHO-00038-S0006": 1,
+    "CHO-00038-S0013": 1,
+    "CHO-00040-S0001": 10,
+    "CHO-00040-S0002": 1,
+    "CHO-00041-S0003": 1,
+    "CHO-00041-S0006": 2,
+    "CHO-00041-S0007": 6,
+    "CHO-00041-S0013": 1,
+    "CHO-00041-S0014": 2,
+    "CHO-00041-S0026": 2,
+    "CHO-00041-S0033": 1,
+    "CHO-00052-S0021": 1
+   },
+   "unlinked": [
+    {
+     "file": "blue/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_011664.png",
+     "reason": "frame 45.5 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "blue/CHO-IMG-0005_animal-locomotion-plate-46-boston-public-library.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_001377.png",
+     "reason": "frame 5.0 s from the nearest pose segment (> 3.0 s)"
+    }
+   ]
+  },
+  "curtain_membrane_chare": {
+   "kind": "fragment",
+   "key": "curtain_membrane",
+   "images": 39,
+   "linked": 31,
+   "segments": {
+    "CHO-00001-S0008": 1,
+    "CHO-00003-S0003": 1,
+    "CHO-00003-S0006": 1,
+    "CHO-00003-S0016": 1,
+    "CHO-00003-S0017": 1,
+    "CHO-00003-S0020": 1,
+    "CHO-00003-S0022": 1,
+    "CHO-00003-S0024": 1,
+    "CHO-00003-S0026": 1,
+    "CHO-00004-S0002": 1,
+    "CHO-00005-S0001": 1,
+    "CHO-00005-S0002": 1,
+    "CHO-00056-S0001": 1,
+    "CHO-00056-S0002": 1,
+    "CHO-00056-S0003": 1,
+    "CHO-00007-S0002": 1,
+    "CHO-00007-S0003": 1,
+    "CHO-00007-S0004": 1,
+    "CHO-00007-S0005": 1,
+    "CHO-00007-S0007": 1,
+    "CHO-00038-S0017": 1,
+    "CHO-00040-S0001": 1,
+    "CHO-00041-S0013": 1,
+    "CHO-00041-S0033": 1,
+    "CHO-00042-S0006": 1,
+    "CHO-00043-S0014": 1,
+    "CHO-00052-S0004": 1,
+    "CHO-00052-S0005": 1,
+    "CHO-00052-S0019": 1,
+    "CHO-00052-S0021": 1,
+    "CHO-00052-S0025": 1
+   },
+   "unlinked": [
+    {
+     "file": "curtain_membrane_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_011254.png",
+     "reason": "frame 37.3 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "curtain_membrane_chare/CHO-IMG-0068_la-danse-contemporaine-entre-tradition-et-techno.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "curtain_membrane_chare/CHO-IMG-0109_elaine-plays-with-the-silks.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "curtain_membrane_chare/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_001162.png",
+     "reason": "frame 22.4 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "curtain_membrane_chare/dataset_example_frame_000764.png",
+     "reason": "frame 3.1 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "curtain_membrane_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001010.png",
+     "reason": "frame 4.6 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "curtain_membrane_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001682.png",
+     "reason": "frame 3.8 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "curtain_membrane_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001377.png",
+     "reason": "frame 5.0 s from the nearest pose segment (> 3.0 s)"
+    }
+   ]
+  },
+  "furniture_chare": {
+   "kind": "fragment",
+   "key": "furniture",
+   "images": 49,
+   "linked": 34,
+   "segments": {
+    "CHO-00056-S0001": 1,
+    "CHO-00007-S0001": 1,
+    "CHO-00007-S0004": 1,
+    "CHO-00007-S0006": 2,
+    "CHO-00038-S0001": 1,
+    "CHO-00038-S0002": 1,
+    "CHO-00038-S0006": 1,
+    "CHO-00038-S0013": 1,
+    "CHO-00039-S0003": 2,
+    "CHO-00039-S0004": 3,
+    "CHO-00039-S0005": 2,
+    "CHO-00039-S0006": 2,
+    "CHO-00039-S0007": 2,
+    "CHO-00039-S0008": 3,
+    "CHO-00039-S0009": 4,
+    "CHO-00039-S0010": 4,
+    "CHO-00052-S0011": 1,
+    "CHO-00052-S0017": 1,
+    "CHO-00053-S0003": 1
+   },
+   "unlinked": [
+    {
+     "file": "furniture_chare/610152941_frame_003494.png",
+     "reason": "frame 7.1 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "furniture_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_000205.png",
+     "reason": "frame 42.3 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "furniture_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_001024.png",
+     "reason": "frame 25.9 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "furniture_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_001433.png",
+     "reason": "frame 17.8 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "furniture_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_001842.png",
+     "reason": "frame 9.6 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "furniture_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_008799.png",
+     "reason": "frame 3.2 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "furniture_chare/CHO-IMG-0022_traceurs-3561613312.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "furniture_chare/CHO-IMG-0040_a-man-is-kneeling-on-a-wooden-floor-shrouded-in.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "furniture_chare/CHO-IMG-0043_richard-stallman-stockholm-20160125-ie-1.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "furniture_chare/CHO-IMG-0053_another-view-of-mrs-sarah-j-wilson-bulls-gap-ten.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "furniture_chare/CHO-IMG-0060_sterlingrenaissancefestival2018wyldewoodstagecla.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "furniture_chare/CHO-IMG-0084_merce-cunningham-april-16-1919-july-26-2009.png",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "furniture_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001682.png",
+     "reason": "frame 3.8 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_002151.png",
+     "reason": "frame 3.8 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "furniture_chare/Screenshot 2026-12-01 025808.png",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    }
+   ]
+  },
+  "green": {
+   "kind": "colour",
+   "key": "green",
+   "images": 21,
+   "linked": 9,
+   "segments": {
+    "CHO-00007-S0002": 1,
+    "CHO-00007-S0004": 2,
+    "CHO-00007-S0005": 1,
+    "CHO-00038-S0003": 1,
+    "CHO-00040-S0002": 1,
+    "CHO-00041-S0008": 1,
+    "CHO-00041-S0014": 1,
+    "CHO-00052-S0023": 1
+   },
+   "unlinked": [
+    {
+     "file": "green/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_008799.png",
+     "reason": "frame 3.2 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "green/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_011254.png",
+     "reason": "frame 37.3 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "green/CHO-IMG-0039_westfield-stairs-stratford-city-westfield-shoppi.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "green/CHO-IMG-0109_elaine-plays-with-the-silks.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "green/CHO-IMG-0113_gingerly.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "green/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_001033.png",
+     "reason": "frame 17.2 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "green/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_001045.png",
+     "reason": "frame 17.7 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "green/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_001057.png",
+     "reason": "frame 18.2 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "green/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_001684.png",
+     "reason": "frame 5.7 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "green/Screenshot 2026-12-01 025532.png",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "green/Screenshot 2026-12-01 025843.png",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "green/Screenshot 2026-12-01 025905.png",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    }
+   ]
+  },
+  "grey": {
+   "kind": "colour",
+   "key": "grey",
+   "images": 8,
+   "linked": 8,
+   "segments": {
+    "CHO-00001-S0027": 1,
+    "CHO-00004-S0003": 1,
+    "CHO-00007-S0007": 1,
+    "CHO-00038-S0017": 1,
+    "CHO-00041-S0001": 1,
+    "CHO-00041-S0024": 2,
+    "CHO-00052-S0019": 1
+   },
+   "unlinked": []
+  },
+  "platform_floor_element_chare": {
+   "kind": "fragment",
+   "key": "platform_floor_element",
+   "images": 23,
+   "linked": 11,
+   "segments": {
+    "CHO-00001-S0001": 1,
+    "CHO-00004-S0014": 1,
+    "CHO-00007-S0001": 1,
+    "CHO-00007-S0004": 1,
+    "CHO-00007-S0006": 2,
+    "CHO-00038-S0002": 1,
+    "CHO-00040-S0002": 1,
+    "CHO-00041-S0008": 1,
+    "CHO-00042-S0006": 1,
+    "CHO-00053-S0003": 1
+   },
+   "unlinked": [
+    {
+     "file": "platform_floor_element_chare/610152941_frame_003494.png",
+     "reason": "frame 7.1 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "platform_floor_element_chare/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_000294.png",
+     "reason": "frame 34.9 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "platform_floor_element_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_011254.png",
+     "reason": "frame 37.3 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "platform_floor_element_chare/CHO-IMG-0113_gingerly.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "platform_floor_element_chare/CHO-IMG-0114_modern-flamenco-carmel-natan-sheli-s-group-on-th.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "platform_floor_element_chare/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_001409.png",
+     "reason": "frame 10.3 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "platform_floor_element_chare/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000782.png",
+     "reason": "frame 7.2 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "platform_floor_element_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001010.png",
+     "reason": "frame 4.6 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "platform_floor_element_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001279.png",
+     "reason": "frame 4.6 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "platform_floor_element_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_001684.png",
+     "reason": "frame 5.7 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "platform_floor_element_chare/Screenshot 2026-12-01 025532.png",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "platform_floor_element_chare/Screenshot 2026-12-01 025630.png",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    }
+   ]
+  },
+  "purple": {
+   "kind": "colour",
+   "key": "purple",
+   "images": 18,
+   "linked": 14,
+   "segments": {
+    "CHO-00001-S0018": 1,
+    "CHO-00001-S0024": 1,
+    "CHO-00056-S0001": 1,
+    "CHO-00056-S0002": 1,
+    "CHO-00056-S0003": 1,
+    "CHO-00007-S0005": 1,
+    "CHO-00041-S0027": 2,
+    "CHO-00041-S0028": 5,
+    "CHO-00052-S0011": 1
+   },
+   "unlinked": [
+    {
+     "file": "purple/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_000205.png",
+     "reason": "frame 42.3 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "purple/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_000614.png",
+     "reason": "frame 34.1 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "purple/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_001162.png",
+     "reason": "frame 22.4 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "purple/dataset_example_frame_000764.png",
+     "reason": "frame 3.1 s from the nearest pose segment (> 3.0 s)"
+    }
+   ]
+  },
+  "red": {
+   "kind": "colour",
+   "key": "red",
+   "images": 42,
+   "linked": 31,
+   "segments": {
+    "CHO-00001-S0008": 1,
+    "CHO-00004-S0003": 1,
+    "CHO-00056-S0002": 6,
+    "CHO-00039-S0005": 2,
+    "CHO-00039-S0006": 2,
+    "CHO-00039-S0009": 4,
+    "CHO-00040-S0007": 9,
+    "CHO-00041-S0014": 4,
+    "CHO-00043-S0017": 1,
+    "CHO-00052-S0017": 1
+   },
+   "unlinked": [
+    {
+     "file": "red/CHO-IMG-0068_la-danse-contemporaine-entre-tradition-et-techno.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "red/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001682.png",
+     "reason": "frame 3.8 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_001684.png",
+     "reason": "frame 5.7 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_002966.png",
+     "reason": "frame 12.2 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003148.png",
+     "reason": "frame 6.1 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003163.png",
+     "reason": "frame 5.6 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003178.png",
+     "reason": "frame 5.1 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003193.png",
+     "reason": "frame 4.6 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003208.png",
+     "reason": "frame 4.1 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003223.png",
+     "reason": "frame 3.6 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003238.png",
+     "reason": "frame 3.1 s from the nearest pose segment (> 3.0 s)"
+    }
+   ]
+  },
+  "structural_sculptural_chare": {
+   "kind": "fragment",
+   "key": "structural_sculptural",
+   "images": 22,
+   "linked": 19,
+   "segments": {
+    "CHO-00001-S0001": 1,
+    "CHO-00001-S0008": 1,
+    "CHO-00001-S0018": 1,
+    "CHO-00001-S0024": 1,
+    "CHO-00004-S0002": 1,
+    "CHO-00004-S0003": 1,
+    "CHO-00007-S0002": 1,
+    "CHO-00007-S0003": 1,
+    "CHO-00007-S0004": 1,
+    "CHO-00007-S0005": 1,
+    "CHO-00038-S0003": 1,
+    "CHO-00038-S0008": 1,
+    "CHO-00040-S0002": 1,
+    "CHO-00041-S0003": 1,
+    "CHO-00043-S0017": 1,
+    "CHO-00043-S0021": 1,
+    "CHO-00043-S0027": 1,
+    "CHO-00043-S0029": 1,
+    "CHO-00052-S0022": 1
+   },
+   "unlinked": [
+    {
+     "file": "structural_sculptural_chare/CHO-IMG-0005_animal-locomotion-plate-46-boston-public-library.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "structural_sculptural_chare/CHO-IMG-0065_20170604-visions-of-miles-002.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "structural_sculptural_chare/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_001246.png",
+     "reason": "frame 25.8 s from the nearest pose segment (> 3.0 s)"
+    }
+   ]
+  },
+  "surface_boundary_chare": {
+   "kind": "fragment",
+   "key": "surface_boundary",
+   "images": 38,
+   "linked": 31,
+   "segments": {
+    "CHO-00001-S0008": 1,
+    "CHO-00001-S0018": 1,
+    "CHO-00001-S0024": 1,
+    "CHO-00001-S0027": 1,
+    "CHO-00004-S0003": 1,
+    "CHO-00007-S0001": 1,
+    "CHO-00007-S0004": 1,
+    "CHO-00007-S0005": 2,
+    "CHO-00038-S0003": 1,
+    "CHO-00038-S0017": 1,
+    "CHO-00041-S0001": 1,
+    "CHO-00041-S0008": 1,
+    "CHO-00041-S0014": 7,
+    "CHO-00041-S0024": 4,
+    "CHO-00041-S0026": 2,
+    "CHO-00043-S0021": 1,
+    "CHO-00043-S0027": 1,
+    "CHO-00043-S0029": 1,
+    "CHO-00052-S0004": 1,
+    "CHO-00052-S0023": 1
+   },
+   "unlinked": [
+    {
+     "file": "surface_boundary_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_000205.png",
+     "reason": "frame 42.3 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "surface_boundary_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_000614.png",
+     "reason": "frame 34.1 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "surface_boundary_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_008799.png",
+     "reason": "frame 3.2 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "surface_boundary_chare/CHO-IMG-0005_animal-locomotion-plate-46-boston-public-library.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "surface_boundary_chare/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_001409.png",
+     "reason": "frame 10.3 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "surface_boundary_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_001684.png",
+     "reason": "frame 5.7 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "surface_boundary_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_002966.png",
+     "reason": "frame 12.2 s from the nearest pose segment (> 3.0 s)"
+    }
+   ]
+  },
+  "suspended_element_chare": {
+   "kind": "fragment",
+   "key": "suspended_element",
+   "images": 37,
+   "linked": 36,
+   "segments": {
+    "CHO-00001-S0001": 1,
+    "CHO-00004-S0002": 1,
+    "CHO-00005-S0001": 1,
+    "CHO-00005-S0002": 1,
+    "CHO-00056-S0002": 1,
+    "CHO-00056-S0003": 1,
+    "CHO-00007-S0001": 1,
+    "CHO-00007-S0002": 1,
+    "CHO-00007-S0003": 1,
+    "CHO-00007-S0005": 1,
+    "CHO-00038-S0005": 1,
+    "CHO-00038-S0017": 1,
+    "CHO-00040-S0001": 2,
+    "CHO-00041-S0012": 1,
+    "CHO-00041-S0013": 3,
+    "CHO-00041-S0018": 7,
+    "CHO-00041-S0019": 11
+   },
+   "unlinked": [
+    {
+     "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001377.png",
+     "reason": "frame 5.0 s from the nearest pose segment (> 3.0 s)"
+    }
+   ]
+  },
+  "vertical_circulation_chare": {
+   "kind": "fragment",
+   "key": "vertical_circulation",
+   "images": 37,
+   "linked": 29,
+   "segments": {
+    "CHO-00007-S0001": 1,
+    "CHO-00007-S0004": 1,
+    "CHO-00007-S0005": 2,
+    "CHO-00007-S0008": 1,
+    "CHO-00038-S0006": 1,
+    "CHO-00038-S0016": 1,
+    "CHO-00040-S0002": 6,
+    "CHO-00041-S0003": 1,
+    "CHO-00041-S0006": 2,
+    "CHO-00041-S0007": 6,
+    "CHO-00041-S0027": 2,
+    "CHO-00041-S0028": 5
+   },
+   "unlinked": [
+    {
+     "file": "vertical_circulation_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_011664.png",
+     "reason": "frame 45.5 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "vertical_circulation_chare/CHO-IMG-0039_westfield-stairs-stratford-city-westfield-shoppi.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "vertical_circulation_chare/CHO-IMG-0113_gingerly.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "vertical_circulation_chare/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_001409.png",
+     "reason": "frame 10.3 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "vertical_circulation_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001817.png",
+     "reason": "frame 4.3 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "vertical_circulation_chare/Pina Bausch´s  - Seasons March dance - Llifeform (1080p, h264)_frame_006678.png",
+     "reason": "frame 22.4 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "vertical_circulation_chare/Screenshot 2026-12-01 025843.png",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "vertical_circulation_chare/Screenshot 2026-12-01 025905.png",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    }
+   ]
+  },
+  "yellow": {
+   "kind": "colour",
+   "key": "yellow",
+   "images": 41,
+   "linked": 35,
+   "segments": {
+    "CHO-00003-S0003": 1,
+    "CHO-00003-S0006": 1,
+    "CHO-00003-S0016": 1,
+    "CHO-00003-S0017": 1,
+    "CHO-00003-S0020": 1,
+    "CHO-00003-S0022": 1,
+    "CHO-00003-S0024": 1,
+    "CHO-00003-S0026": 1,
+    "CHO-00004-S0002": 1,
+    "CHO-00005-S0001": 1,
+    "CHO-00005-S0002": 1,
+    "CHO-00007-S0003": 1,
+    "CHO-00039-S0003": 2,
+    "CHO-00039-S0004": 3,
+    "CHO-00039-S0007": 2,
+    "CHO-00039-S0008": 3,
+    "CHO-00039-S0010": 4,
+    "CHO-00040-S0001": 1,
+    "CHO-00041-S0024": 2,
+    "CHO-00042-S0006": 1,
+    "CHO-00043-S0021": 1,
+    "CHO-00043-S0027": 1,
+    "CHO-00043-S0029": 1,
+    "CHO-00052-S0004": 1,
+    "CHO-00052-S0025": 1
+   },
+   "unlinked": [
+    {
+     "file": "yellow/CHO-IMG-0114_modern-flamenco-carmel-natan-sheli-s-group-on-th.jpg",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    },
+    {
+     "file": "yellow/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_001409.png",
+     "reason": "frame 10.3 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "yellow/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000937.png",
+     "reason": "frame 13.4 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "yellow/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000949.png",
+     "reason": "frame 13.9 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_002151.png",
+     "reason": "frame 3.8 s from the nearest pose segment (> 3.0 s)"
+    },
+    {
+     "file": "yellow/Screenshot 2026-12-01 025808.png",
+     "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+    }
+   ]
+  }
+ },
+ "unmatched": [],
+ "images": [
+  {
+   "file": "blue/610152941_frame_000318.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 317,
+   "segment_id": "CHO-00001-S0001",
+   "link": "nearest",
+   "gap_s": 2.72
+  },
+  {
+   "file": "blue/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_003888.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00004",
+   "frame": 3887,
+   "segment_id": "CHO-00004-S0002",
+   "link": "nearest",
+   "gap_s": 2.66
+  },
+  {
+   "file": "blue/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_011664.png",
+   "folder": "blue",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 11663,
+   "reason": "frame 45.5 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "blue/CHO-IMG-0005_animal-locomotion-plate-46-boston-public-library.jpg",
+   "folder": "blue",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "blue/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_000952.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00005",
+   "frame": 951,
+   "segment_id": "CHO-00005-S0001",
+   "link": "nearest",
+   "gap_s": 1.04
+  },
+  {
+   "file": "blue/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_001714.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00005",
+   "frame": 1713,
+   "segment_id": "CHO-00005-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/dataset_example_frame_000177.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 176,
+   "segment_id": "CHO-00007-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/dataset_example_frame_000647.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 646,
+   "segment_id": "CHO-00007-S0005",
+   "link": "nearest",
+   "gap_s": 1.24
+  },
+  {
+   "file": "blue/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_002220.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 2219,
+   "segment_id": "CHO-00038-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_003028.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 3027,
+   "segment_id": "CHO-00038-S0013",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000346.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 345,
+   "segment_id": "CHO-00040-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000361.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 360,
+   "segment_id": "CHO-00040-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000376.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 375,
+   "segment_id": "CHO-00040-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000391.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 390,
+   "segment_id": "CHO-00040-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000401.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 400,
+   "segment_id": "CHO-00040-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000406.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 405,
+   "segment_id": "CHO-00040-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000421.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 420,
+   "segment_id": "CHO-00040-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000436.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 435,
+   "segment_id": "CHO-00040-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000451.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 450,
+   "segment_id": "CHO-00040-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000466.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 465,
+   "segment_id": "CHO-00040-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000511.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 510,
+   "segment_id": "CHO-00040-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_001127.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1126,
+   "segment_id": "CHO-00041-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_001377.png",
+   "folder": "blue",
+   "linked": false,
+   "video_id": "CHO-00041",
+   "frame": 1376,
+   "reason": "frame 5.0 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_001627.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1626,
+   "segment_id": "CHO-00041-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_001656.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1655,
+   "segment_id": "CHO-00041-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_001740.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1739,
+   "segment_id": "CHO-00041-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_001752.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1751,
+   "segment_id": "CHO-00041-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_001764.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1763,
+   "segment_id": "CHO-00041-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_001776.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1775,
+   "segment_id": "CHO-00041-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_001788.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1787,
+   "segment_id": "CHO-00041-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_001800.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1799,
+   "segment_id": "CHO-00041-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_002378.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2377,
+   "segment_id": "CHO-00041-S0013",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_002423.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2422,
+   "segment_id": "CHO-00041-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_002447.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2446,
+   "segment_id": "CHO-00041-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_004557.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 4556,
+   "segment_id": "CHO-00041-S0026",
+   "link": "nearest",
+   "gap_s": 0.88
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_004569.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 4568,
+   "segment_id": "CHO-00041-S0026",
+   "link": "nearest",
+   "gap_s": 1.38
+  },
+  {
+   "file": "blue/PAINTED - Duncan McDowall (1080p, h264)_frame_005632.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 5631,
+   "segment_id": "CHO-00041-S0033",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "blue/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_002429.png",
+   "folder": "blue",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 2428,
+   "segment_id": "CHO-00052-S0021",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/610152941_frame_001588.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 1587,
+   "segment_id": "CHO-00001-S0008",
+   "link": "nearest",
+   "gap_s": 0.88
+  },
+  {
+   "file": "curtain_membrane_chare/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_001662.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 1661,
+   "segment_id": "CHO-00003-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_002053.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 2052,
+   "segment_id": "CHO-00003-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_004399.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 4398,
+   "segment_id": "CHO-00003-S0016",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_004595.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 4594,
+   "segment_id": "CHO-00003-S0017",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_004986.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 4985,
+   "segment_id": "CHO-00003-S0020",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_005377.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 5376,
+   "segment_id": "CHO-00003-S0022",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_005572.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 5571,
+   "segment_id": "CHO-00003-S0024",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_005768.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 5767,
+   "segment_id": "CHO-00003-S0026",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_003888.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00004",
+   "frame": 3887,
+   "segment_id": "CHO-00004-S0002",
+   "link": "nearest",
+   "gap_s": 2.66
+  },
+  {
+   "file": "curtain_membrane_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_011254.png",
+   "folder": "curtain_membrane_chare",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 11253,
+   "reason": "frame 37.3 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "curtain_membrane_chare/CHO-IMG-0068_la-danse-contemporaine-entre-tradition-et-techno.jpg",
+   "folder": "curtain_membrane_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "curtain_membrane_chare/CHO-IMG-0109_elaine-plays-with-the-silks.jpg",
+   "folder": "curtain_membrane_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "curtain_membrane_chare/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_000952.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00005",
+   "frame": 951,
+   "segment_id": "CHO-00005-S0001",
+   "link": "nearest",
+   "gap_s": 1.04
+  },
+  {
+   "file": "curtain_membrane_chare/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_001714.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00005",
+   "frame": 1713,
+   "segment_id": "CHO-00005-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000106.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 105,
+   "segment_id": "CHO-00056-S0001",
+   "link": "nearest",
+   "gap_s": 1.12
+  },
+  {
+   "file": "curtain_membrane_chare/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000275.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 274,
+   "segment_id": "CHO-00056-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000444.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 443,
+   "segment_id": "CHO-00056-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_001162.png",
+   "folder": "curtain_membrane_chare",
+   "linked": false,
+   "video_id": "CHO-00056",
+   "frame": 1161,
+   "reason": "frame 22.4 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "curtain_membrane_chare/dataset_example_frame_000216.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 215,
+   "segment_id": "CHO-00007-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/dataset_example_frame_000373.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 372,
+   "segment_id": "CHO-00007-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/dataset_example_frame_000490.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 489,
+   "segment_id": "CHO-00007-S0004",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/dataset_example_frame_000568.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 567,
+   "segment_id": "CHO-00007-S0005",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/dataset_example_frame_000764.png",
+   "folder": "curtain_membrane_chare",
+   "linked": false,
+   "video_id": "CHO-00007",
+   "frame": 763,
+   "reason": "frame 3.1 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "curtain_membrane_chare/dataset_example_frame_000960.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 959,
+   "segment_id": "CHO-00007-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001010.png",
+   "folder": "curtain_membrane_chare",
+   "linked": false,
+   "video_id": "CHO-00038",
+   "frame": 1009,
+   "reason": "frame 4.6 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "curtain_membrane_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001682.png",
+   "folder": "curtain_membrane_chare",
+   "linked": false,
+   "video_id": "CHO-00038",
+   "frame": 1681,
+   "reason": "frame 3.8 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "curtain_membrane_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_003566.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 3565,
+   "segment_id": "CHO-00038-S0017",
+   "link": "nearest",
+   "gap_s": 0.43
+  },
+  {
+   "file": "curtain_membrane_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000401.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 400,
+   "segment_id": "CHO-00040-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001377.png",
+   "folder": "curtain_membrane_chare",
+   "linked": false,
+   "video_id": "CHO-00041",
+   "frame": 1376,
+   "reason": "frame 5.0 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "curtain_membrane_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002378.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2377,
+   "segment_id": "CHO-00041-S0013",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_005632.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 5631,
+   "segment_id": "CHO-00041-S0033",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Pina Bausch's Tanztheater - Mackenzie Davenport (1080p, h264)_frame_000928.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00042",
+   "frame": 927,
+   "segment_id": "CHO-00042-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Pina Bausch´s  - Seasons March dance - Llifeform (1080p, h264)_frame_002523.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00043",
+   "frame": 2522,
+   "segment_id": "CHO-00043-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_000460.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 459,
+   "segment_id": "CHO-00052-S0004",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_000591.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 590,
+   "segment_id": "CHO-00052-S0005",
+   "link": "nearest",
+   "gap_s": 0.6
+  },
+  {
+   "file": "curtain_membrane_chare/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_002166.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 2165,
+   "segment_id": "CHO-00052-S0019",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_002429.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 2428,
+   "segment_id": "CHO-00052-S0021",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "curtain_membrane_chare/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_002823.png",
+   "folder": "curtain_membrane_chare",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 2822,
+   "segment_id": "CHO-00052-S0025",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/610152941_frame_003494.png",
+   "folder": "furniture_chare",
+   "linked": false,
+   "video_id": "CHO-00001",
+   "frame": 3493,
+   "reason": "frame 7.1 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "furniture_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_000205.png",
+   "folder": "furniture_chare",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 204,
+   "reason": "frame 42.3 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "furniture_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_001024.png",
+   "folder": "furniture_chare",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 1023,
+   "reason": "frame 25.9 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "furniture_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_001433.png",
+   "folder": "furniture_chare",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 1432,
+   "reason": "frame 17.8 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "furniture_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_001842.png",
+   "folder": "furniture_chare",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 1841,
+   "reason": "frame 9.6 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "furniture_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_008799.png",
+   "folder": "furniture_chare",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 8798,
+   "reason": "frame 3.2 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "furniture_chare/CHO-IMG-0022_traceurs-3561613312.jpg",
+   "folder": "furniture_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "furniture_chare/CHO-IMG-0040_a-man-is-kneeling-on-a-wooden-floor-shrouded-in.jpg",
+   "folder": "furniture_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "furniture_chare/CHO-IMG-0043_richard-stallman-stockholm-20160125-ie-1.jpg",
+   "folder": "furniture_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "furniture_chare/CHO-IMG-0053_another-view-of-mrs-sarah-j-wilson-bulls-gap-ten.jpg",
+   "folder": "furniture_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "furniture_chare/CHO-IMG-0060_sterlingrenaissancefestival2018wyldewoodstagecla.jpg",
+   "folder": "furniture_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "furniture_chare/CHO-IMG-0084_merce-cunningham-april-16-1919-july-26-2009.png",
+   "folder": "furniture_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "furniture_chare/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000106.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 105,
+   "segment_id": "CHO-00056-S0001",
+   "link": "nearest",
+   "gap_s": 1.12
+  },
+  {
+   "file": "furniture_chare/dataset_example_frame_000059.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 58,
+   "segment_id": "CHO-00007-S0001",
+   "link": "nearest",
+   "gap_s": 1.28
+  },
+  {
+   "file": "furniture_chare/dataset_example_frame_000490.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 489,
+   "segment_id": "CHO-00007-S0004",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/dataset_example_frame_000843.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 842,
+   "segment_id": "CHO-00007-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/dataset_example_frame_000882.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 881,
+   "segment_id": "CHO-00007-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_000875.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 874,
+   "segment_id": "CHO-00038-S0001",
+   "link": "nearest",
+   "gap_s": 0.13
+  },
+  {
+   "file": "furniture_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001413.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 1412,
+   "segment_id": "CHO-00038-S0002",
+   "link": "nearest",
+   "gap_s": 0.13
+  },
+  {
+   "file": "furniture_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001682.png",
+   "folder": "furniture_chare",
+   "linked": false,
+   "video_id": "CHO-00038",
+   "frame": 1681,
+   "reason": "frame 3.8 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "furniture_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_002220.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 2219,
+   "segment_id": "CHO-00038-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_003028.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 3027,
+   "segment_id": "CHO-00038-S0013",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_000351.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 350,
+   "segment_id": "CHO-00039-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_000451.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 450,
+   "segment_id": "CHO-00039-S0003",
+   "link": "nearest",
+   "gap_s": 0.2
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_000551.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 550,
+   "segment_id": "CHO-00039-S0004",
+   "link": "nearest",
+   "gap_s": 1.2
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_000651.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 650,
+   "segment_id": "CHO-00039-S0004",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_000751.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 750,
+   "segment_id": "CHO-00039-S0004",
+   "link": "nearest",
+   "gap_s": 1.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_000851.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 850,
+   "segment_id": "CHO-00039-S0005",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_000951.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 950,
+   "segment_id": "CHO-00039-S0005",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001051.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1050,
+   "segment_id": "CHO-00039-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001151.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1150,
+   "segment_id": "CHO-00039-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001251.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1250,
+   "segment_id": "CHO-00039-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001351.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1350,
+   "segment_id": "CHO-00039-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001451.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1450,
+   "segment_id": "CHO-00039-S0008",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001551.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1550,
+   "segment_id": "CHO-00039-S0008",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001651.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1650,
+   "segment_id": "CHO-00039-S0008",
+   "link": "nearest",
+   "gap_s": 1.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001751.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1750,
+   "segment_id": "CHO-00039-S0009",
+   "link": "nearest",
+   "gap_s": 1.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001851.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1850,
+   "segment_id": "CHO-00039-S0009",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001951.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1950,
+   "segment_id": "CHO-00039-S0009",
+   "link": "nearest",
+   "gap_s": 0.6
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_002051.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 2050,
+   "segment_id": "CHO-00039-S0009",
+   "link": "nearest",
+   "gap_s": 2.6
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_002151.png",
+   "folder": "furniture_chare",
+   "linked": false,
+   "video_id": "CHO-00039",
+   "frame": 2150,
+   "reason": "frame 3.8 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_002251.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 2250,
+   "segment_id": "CHO-00039-S0010",
+   "link": "nearest",
+   "gap_s": 1.8
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_002351.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 2350,
+   "segment_id": "CHO-00039-S0010",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_002451.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 2450,
+   "segment_id": "CHO-00039-S0010",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_002551.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 2550,
+   "segment_id": "CHO-00039-S0010",
+   "link": "nearest",
+   "gap_s": 2.0
+  },
+  {
+   "file": "furniture_chare/Screenshot 2026-12-01 025808.png",
+   "folder": "furniture_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "furniture_chare/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_001116.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 1115,
+   "segment_id": "CHO-00052-S0011",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_001904.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 1903,
+   "segment_id": "CHO-00052-S0017",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "furniture_chare/Video Mapping Dance Solo ｜ Interactive dance performance ｜ Aliatrix.show - Aliatrix - visual entertainment agency (1080p, h264)_frame_002008.png",
+   "folder": "furniture_chare",
+   "linked": true,
+   "video_id": "CHO-00053",
+   "frame": 2007,
+   "segment_id": "CHO-00053-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "green/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_008799.png",
+   "folder": "green",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 8798,
+   "reason": "frame 3.2 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "green/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_011254.png",
+   "folder": "green",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 11253,
+   "reason": "frame 37.3 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "green/CHO-IMG-0039_westfield-stairs-stratford-city-westfield-shoppi.jpg",
+   "folder": "green",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "green/CHO-IMG-0109_elaine-plays-with-the-silks.jpg",
+   "folder": "green",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "green/CHO-IMG-0113_gingerly.jpg",
+   "folder": "green",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "green/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_001033.png",
+   "folder": "green",
+   "linked": false,
+   "video_id": "CHO-00056",
+   "frame": 1032,
+   "reason": "frame 17.2 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "green/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_001045.png",
+   "folder": "green",
+   "linked": false,
+   "video_id": "CHO-00056",
+   "frame": 1044,
+   "reason": "frame 17.7 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "green/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_001057.png",
+   "folder": "green",
+   "linked": false,
+   "video_id": "CHO-00056",
+   "frame": 1056,
+   "reason": "frame 18.2 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "green/dataset_example_frame_000216.png",
+   "folder": "green",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 215,
+   "segment_id": "CHO-00007-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "green/dataset_example_frame_000412.png",
+   "folder": "green",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 411,
+   "segment_id": "CHO-00007-S0004",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "green/dataset_example_frame_000490.png",
+   "folder": "green",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 489,
+   "segment_id": "CHO-00007-S0004",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "green/dataset_example_frame_000568.png",
+   "folder": "green",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 567,
+   "segment_id": "CHO-00007-S0005",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "green/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001548.png",
+   "folder": "green",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 1547,
+   "segment_id": "CHO-00038-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "green/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000586.png",
+   "folder": "green",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 585,
+   "segment_id": "CHO-00040-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "green/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_001684.png",
+   "folder": "green",
+   "linked": false,
+   "video_id": "CHO-00040",
+   "frame": 1683,
+   "reason": "frame 5.7 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "green/PAINTED - Duncan McDowall (1080p, h264)_frame_001878.png",
+   "folder": "green",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1877,
+   "segment_id": "CHO-00041-S0008",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "green/PAINTED - Duncan McDowall (1080p, h264)_frame_002411.png",
+   "folder": "green",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2410,
+   "segment_id": "CHO-00041-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "green/Screenshot 2026-12-01 025532.png",
+   "folder": "green",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "green/Screenshot 2026-12-01 025843.png",
+   "folder": "green",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "green/Screenshot 2026-12-01 025905.png",
+   "folder": "green",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "green/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_002691.png",
+   "folder": "green",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 2690,
+   "segment_id": "CHO-00052-S0023",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "grey/610152941_frame_003917.png",
+   "folder": "grey",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 3916,
+   "segment_id": "CHO-00001-S0027",
+   "link": "nearest",
+   "gap_s": 0.96
+  },
+  {
+   "file": "grey/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_004297.png",
+   "folder": "grey",
+   "linked": true,
+   "video_id": "CHO-00004",
+   "frame": 4296,
+   "segment_id": "CHO-00004-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "grey/dataset_example_frame_000960.png",
+   "folder": "grey",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 959,
+   "segment_id": "CHO-00007-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "grey/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_003566.png",
+   "folder": "grey",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 3565,
+   "segment_id": "CHO-00038-S0017",
+   "link": "nearest",
+   "gap_s": 0.43
+  },
+  {
+   "file": "grey/PAINTED - Duncan McDowall (1080p, h264)_frame_000877.png",
+   "folder": "grey",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 876,
+   "segment_id": "CHO-00041-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "grey/PAINTED - Duncan McDowall (1080p, h264)_frame_004149.png",
+   "folder": "grey",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 4148,
+   "segment_id": "CHO-00041-S0024",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "grey/PAINTED - Duncan McDowall (1080p, h264)_frame_004161.png",
+   "folder": "grey",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 4160,
+   "segment_id": "CHO-00041-S0024",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "grey/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_002166.png",
+   "folder": "grey",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 2165,
+   "segment_id": "CHO-00052-S0019",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "platform_floor_element_chare/610152941_frame_000318.png",
+   "folder": "platform_floor_element_chare",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 317,
+   "segment_id": "CHO-00001-S0001",
+   "link": "nearest",
+   "gap_s": 2.72
+  },
+  {
+   "file": "platform_floor_element_chare/610152941_frame_003494.png",
+   "folder": "platform_floor_element_chare",
+   "linked": false,
+   "video_id": "CHO-00001",
+   "frame": 3493,
+   "reason": "frame 7.1 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "platform_floor_element_chare/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_000294.png",
+   "folder": "platform_floor_element_chare",
+   "linked": false,
+   "video_id": "CHO-00003",
+   "frame": 293,
+   "reason": "frame 34.9 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "platform_floor_element_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_009208.png",
+   "folder": "platform_floor_element_chare",
+   "linked": true,
+   "video_id": "CHO-00004",
+   "frame": 9207,
+   "segment_id": "CHO-00004-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "platform_floor_element_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_011254.png",
+   "folder": "platform_floor_element_chare",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 11253,
+   "reason": "frame 37.3 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "platform_floor_element_chare/CHO-IMG-0113_gingerly.jpg",
+   "folder": "platform_floor_element_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "platform_floor_element_chare/CHO-IMG-0114_modern-flamenco-carmel-natan-sheli-s-group-on-th.jpg",
+   "folder": "platform_floor_element_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "platform_floor_element_chare/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_001409.png",
+   "folder": "platform_floor_element_chare",
+   "linked": false,
+   "video_id": "CHO-00005",
+   "frame": 1408,
+   "reason": "frame 10.3 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "platform_floor_element_chare/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000782.png",
+   "folder": "platform_floor_element_chare",
+   "linked": false,
+   "video_id": "CHO-00056",
+   "frame": 781,
+   "reason": "frame 7.2 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "platform_floor_element_chare/dataset_example_frame_000020.png",
+   "folder": "platform_floor_element_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 19,
+   "segment_id": "CHO-00007-S0001",
+   "link": "nearest",
+   "gap_s": 2.84
+  },
+  {
+   "file": "platform_floor_element_chare/dataset_example_frame_000451.png",
+   "folder": "platform_floor_element_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 450,
+   "segment_id": "CHO-00007-S0004",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "platform_floor_element_chare/dataset_example_frame_000843.png",
+   "folder": "platform_floor_element_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 842,
+   "segment_id": "CHO-00007-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "platform_floor_element_chare/dataset_example_frame_000882.png",
+   "folder": "platform_floor_element_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 881,
+   "segment_id": "CHO-00007-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "platform_floor_element_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001010.png",
+   "folder": "platform_floor_element_chare",
+   "linked": false,
+   "video_id": "CHO-00038",
+   "frame": 1009,
+   "reason": "frame 4.6 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "platform_floor_element_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001279.png",
+   "folder": "platform_floor_element_chare",
+   "linked": false,
+   "video_id": "CHO-00038",
+   "frame": 1278,
+   "reason": "frame 4.6 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "platform_floor_element_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001413.png",
+   "folder": "platform_floor_element_chare",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 1412,
+   "segment_id": "CHO-00038-S0002",
+   "link": "nearest",
+   "gap_s": 0.13
+  },
+  {
+   "file": "platform_floor_element_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000511.png",
+   "folder": "platform_floor_element_chare",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 510,
+   "segment_id": "CHO-00040-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "platform_floor_element_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_001684.png",
+   "folder": "platform_floor_element_chare",
+   "linked": false,
+   "video_id": "CHO-00040",
+   "frame": 1683,
+   "reason": "frame 5.7 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "platform_floor_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001878.png",
+   "folder": "platform_floor_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1877,
+   "segment_id": "CHO-00041-S0008",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "platform_floor_element_chare/Pina Bausch's Tanztheater - Mackenzie Davenport (1080p, h264)_frame_000928.png",
+   "folder": "platform_floor_element_chare",
+   "linked": true,
+   "video_id": "CHO-00042",
+   "frame": 927,
+   "segment_id": "CHO-00042-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "platform_floor_element_chare/Screenshot 2026-12-01 025532.png",
+   "folder": "platform_floor_element_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "platform_floor_element_chare/Screenshot 2026-12-01 025630.png",
+   "folder": "platform_floor_element_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "platform_floor_element_chare/Video Mapping Dance Solo ｜ Interactive dance performance ｜ Aliatrix.show - Aliatrix - visual entertainment agency (1080p, h264)_frame_002008.png",
+   "folder": "platform_floor_element_chare",
+   "linked": true,
+   "video_id": "CHO-00053",
+   "frame": 2007,
+   "segment_id": "CHO-00053-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "purple/610152941_frame_002647.png",
+   "folder": "purple",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 2646,
+   "segment_id": "CHO-00001-S0018",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "purple/610152941_frame_003282.png",
+   "folder": "purple",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 3281,
+   "segment_id": "CHO-00001-S0024",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "purple/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_000205.png",
+   "folder": "purple",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 204,
+   "reason": "frame 42.3 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "purple/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_000614.png",
+   "folder": "purple",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 613,
+   "reason": "frame 34.1 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "purple/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000106.png",
+   "folder": "purple",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 105,
+   "segment_id": "CHO-00056-S0001",
+   "link": "nearest",
+   "gap_s": 1.12
+  },
+  {
+   "file": "purple/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000275.png",
+   "folder": "purple",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 274,
+   "segment_id": "CHO-00056-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "purple/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000444.png",
+   "folder": "purple",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 443,
+   "segment_id": "CHO-00056-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "purple/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_001162.png",
+   "folder": "purple",
+   "linked": false,
+   "video_id": "CHO-00056",
+   "frame": 1161,
+   "reason": "frame 22.4 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "purple/dataset_example_frame_000608.png",
+   "folder": "purple",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 607,
+   "segment_id": "CHO-00007-S0005",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "purple/dataset_example_frame_000764.png",
+   "folder": "purple",
+   "linked": false,
+   "video_id": "CHO-00007",
+   "frame": 763,
+   "reason": "frame 3.1 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "purple/PAINTED - Duncan McDowall (1080p, h264)_frame_004881.png",
+   "folder": "purple",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 4880,
+   "segment_id": "CHO-00041-S0027",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "purple/PAINTED - Duncan McDowall (1080p, h264)_frame_005036.png",
+   "folder": "purple",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 5035,
+   "segment_id": "CHO-00041-S0027",
+   "link": "nearest",
+   "gap_s": 2.92
+  },
+  {
+   "file": "purple/PAINTED - Duncan McDowall (1080p, h264)_frame_005048.png",
+   "folder": "purple",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 5047,
+   "segment_id": "CHO-00041-S0028",
+   "link": "nearest",
+   "gap_s": 2.63
+  },
+  {
+   "file": "purple/PAINTED - Duncan McDowall (1080p, h264)_frame_005060.png",
+   "folder": "purple",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 5059,
+   "segment_id": "CHO-00041-S0028",
+   "link": "nearest",
+   "gap_s": 2.13
+  },
+  {
+   "file": "purple/PAINTED - Duncan McDowall (1080p, h264)_frame_005072.png",
+   "folder": "purple",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 5071,
+   "segment_id": "CHO-00041-S0028",
+   "link": "nearest",
+   "gap_s": 1.63
+  },
+  {
+   "file": "purple/PAINTED - Duncan McDowall (1080p, h264)_frame_005084.png",
+   "folder": "purple",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 5083,
+   "segment_id": "CHO-00041-S0028",
+   "link": "nearest",
+   "gap_s": 1.13
+  },
+  {
+   "file": "purple/PAINTED - Duncan McDowall (1080p, h264)_frame_005096.png",
+   "folder": "purple",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 5095,
+   "segment_id": "CHO-00041-S0028",
+   "link": "nearest",
+   "gap_s": 0.63
+  },
+  {
+   "file": "purple/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_001116.png",
+   "folder": "purple",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 1115,
+   "segment_id": "CHO-00052-S0011",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/610152941_frame_001588.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 1587,
+   "segment_id": "CHO-00001-S0008",
+   "link": "nearest",
+   "gap_s": 0.88
+  },
+  {
+   "file": "red/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_004297.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00004",
+   "frame": 4296,
+   "segment_id": "CHO-00004-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/CHO-IMG-0068_la-danse-contemporaine-entre-tradition-et-techno.jpg",
+   "folder": "red",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "red/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000277.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 276,
+   "segment_id": "CHO-00056-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000289.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 288,
+   "segment_id": "CHO-00056-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000301.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 300,
+   "segment_id": "CHO-00056-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000313.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 312,
+   "segment_id": "CHO-00056-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000325.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 324,
+   "segment_id": "CHO-00056-S0002",
+   "link": "nearest",
+   "gap_s": 0.44
+  },
+  {
+   "file": "red/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000337.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 336,
+   "segment_id": "CHO-00056-S0002",
+   "link": "nearest",
+   "gap_s": 0.92
+  },
+  {
+   "file": "red/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001682.png",
+   "folder": "red",
+   "linked": false,
+   "video_id": "CHO-00038",
+   "frame": 1681,
+   "reason": "frame 3.8 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "red/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_000851.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 850,
+   "segment_id": "CHO-00039-S0005",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_000951.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 950,
+   "segment_id": "CHO-00039-S0005",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001051.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1050,
+   "segment_id": "CHO-00039-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001151.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1150,
+   "segment_id": "CHO-00039-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001751.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1750,
+   "segment_id": "CHO-00039-S0009",
+   "link": "nearest",
+   "gap_s": 1.0
+  },
+  {
+   "file": "red/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001851.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1850,
+   "segment_id": "CHO-00039-S0009",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001951.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1950,
+   "segment_id": "CHO-00039-S0009",
+   "link": "nearest",
+   "gap_s": 0.6
+  },
+  {
+   "file": "red/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_002051.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 2050,
+   "segment_id": "CHO-00039-S0009",
+   "link": "nearest",
+   "gap_s": 2.6
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_001684.png",
+   "folder": "red",
+   "linked": false,
+   "video_id": "CHO-00040",
+   "frame": 1683,
+   "reason": "frame 5.7 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_002966.png",
+   "folder": "red",
+   "linked": false,
+   "video_id": "CHO-00040",
+   "frame": 2965,
+   "reason": "frame 12.2 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003148.png",
+   "folder": "red",
+   "linked": false,
+   "video_id": "CHO-00040",
+   "frame": 3147,
+   "reason": "frame 6.1 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003163.png",
+   "folder": "red",
+   "linked": false,
+   "video_id": "CHO-00040",
+   "frame": 3162,
+   "reason": "frame 5.6 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003178.png",
+   "folder": "red",
+   "linked": false,
+   "video_id": "CHO-00040",
+   "frame": 3177,
+   "reason": "frame 5.1 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003193.png",
+   "folder": "red",
+   "linked": false,
+   "video_id": "CHO-00040",
+   "frame": 3192,
+   "reason": "frame 4.6 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003208.png",
+   "folder": "red",
+   "linked": false,
+   "video_id": "CHO-00040",
+   "frame": 3207,
+   "reason": "frame 4.1 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003223.png",
+   "folder": "red",
+   "linked": false,
+   "video_id": "CHO-00040",
+   "frame": 3222,
+   "reason": "frame 3.6 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003238.png",
+   "folder": "red",
+   "linked": false,
+   "video_id": "CHO-00040",
+   "frame": 3237,
+   "reason": "frame 3.1 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003253.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 3252,
+   "segment_id": "CHO-00040-S0007",
+   "link": "nearest",
+   "gap_s": 2.6
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003268.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 3267,
+   "segment_id": "CHO-00040-S0007",
+   "link": "nearest",
+   "gap_s": 2.1
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003328.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 3327,
+   "segment_id": "CHO-00040-S0007",
+   "link": "nearest",
+   "gap_s": 0.1
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003343.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 3342,
+   "segment_id": "CHO-00040-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003358.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 3357,
+   "segment_id": "CHO-00040-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003373.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 3372,
+   "segment_id": "CHO-00040-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003388.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 3387,
+   "segment_id": "CHO-00040-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003403.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 3402,
+   "segment_id": "CHO-00040-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_003418.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 3417,
+   "segment_id": "CHO-00040-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/PAINTED - Duncan McDowall (1080p, h264)_frame_002435.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2434,
+   "segment_id": "CHO-00041-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/PAINTED - Duncan McDowall (1080p, h264)_frame_002459.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2458,
+   "segment_id": "CHO-00041-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/PAINTED - Duncan McDowall (1080p, h264)_frame_002471.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2470,
+   "segment_id": "CHO-00041-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/PAINTED - Duncan McDowall (1080p, h264)_frame_002483.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2482,
+   "segment_id": "CHO-00041-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/Pina Bausch´s  - Seasons March dance - Llifeform (1080p, h264)_frame_003413.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00043",
+   "frame": 3412,
+   "segment_id": "CHO-00043-S0017",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "red/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_001904.png",
+   "folder": "red",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 1903,
+   "segment_id": "CHO-00052-S0017",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/610152941_frame_000530.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 529,
+   "segment_id": "CHO-00001-S0001",
+   "link": "nearest",
+   "gap_s": 1.16
+  },
+  {
+   "file": "structural_sculptural_chare/610152941_frame_001588.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 1587,
+   "segment_id": "CHO-00001-S0008",
+   "link": "nearest",
+   "gap_s": 0.88
+  },
+  {
+   "file": "structural_sculptural_chare/610152941_frame_002647.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 2646,
+   "segment_id": "CHO-00001-S0018",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/610152941_frame_003282.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 3281,
+   "segment_id": "CHO-00001-S0024",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_003888.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00004",
+   "frame": 3887,
+   "segment_id": "CHO-00004-S0002",
+   "link": "nearest",
+   "gap_s": 2.66
+  },
+  {
+   "file": "structural_sculptural_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_004297.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00004",
+   "frame": 4296,
+   "segment_id": "CHO-00004-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/CHO-IMG-0005_animal-locomotion-plate-46-boston-public-library.jpg",
+   "folder": "structural_sculptural_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "structural_sculptural_chare/CHO-IMG-0065_20170604-visions-of-miles-002.jpg",
+   "folder": "structural_sculptural_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "structural_sculptural_chare/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_001246.png",
+   "folder": "structural_sculptural_chare",
+   "linked": false,
+   "video_id": "CHO-00056",
+   "frame": 1245,
+   "reason": "frame 25.8 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "structural_sculptural_chare/dataset_example_frame_000216.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 215,
+   "segment_id": "CHO-00007-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/dataset_example_frame_000333.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 332,
+   "segment_id": "CHO-00007-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/dataset_example_frame_000412.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 411,
+   "segment_id": "CHO-00007-S0004",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/dataset_example_frame_000608.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 607,
+   "segment_id": "CHO-00007-S0005",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001548.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 1547,
+   "segment_id": "CHO-00038-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_002489.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 2488,
+   "segment_id": "CHO-00038-S0008",
+   "link": "nearest",
+   "gap_s": 1.33
+  },
+  {
+   "file": "structural_sculptural_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000586.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 585,
+   "segment_id": "CHO-00040-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001127.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1126,
+   "segment_id": "CHO-00041-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/Pina Bausch´s  - Seasons March dance - Llifeform (1080p, h264)_frame_003413.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00043",
+   "frame": 3412,
+   "segment_id": "CHO-00043-S0017",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/Pina Bausch´s  - Seasons March dance - Llifeform (1080p, h264)_frame_004304.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00043",
+   "frame": 4303,
+   "segment_id": "CHO-00043-S0021",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/Pina Bausch´s  - Seasons March dance - Llifeform (1080p, h264)_frame_005194.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00043",
+   "frame": 5193,
+   "segment_id": "CHO-00043-S0027",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/Pina Bausch´s  - Seasons March dance - Llifeform (1080p, h264)_frame_005787.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00043",
+   "frame": 5786,
+   "segment_id": "CHO-00043-S0029",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "structural_sculptural_chare/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_002560.png",
+   "folder": "structural_sculptural_chare",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 2559,
+   "segment_id": "CHO-00052-S0022",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/610152941_frame_001588.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 1587,
+   "segment_id": "CHO-00001-S0008",
+   "link": "nearest",
+   "gap_s": 0.88
+  },
+  {
+   "file": "surface_boundary_chare/610152941_frame_002647.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 2646,
+   "segment_id": "CHO-00001-S0018",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/610152941_frame_003282.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 3281,
+   "segment_id": "CHO-00001-S0024",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/610152941_frame_003917.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 3916,
+   "segment_id": "CHO-00001-S0027",
+   "link": "nearest",
+   "gap_s": 0.96
+  },
+  {
+   "file": "surface_boundary_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_000205.png",
+   "folder": "surface_boundary_chare",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 204,
+   "reason": "frame 42.3 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "surface_boundary_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_000614.png",
+   "folder": "surface_boundary_chare",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 613,
+   "reason": "frame 34.1 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "surface_boundary_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_004297.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00004",
+   "frame": 4296,
+   "segment_id": "CHO-00004-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_008799.png",
+   "folder": "surface_boundary_chare",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 8798,
+   "reason": "frame 3.2 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "surface_boundary_chare/CHO-IMG-0005_animal-locomotion-plate-46-boston-public-library.jpg",
+   "folder": "surface_boundary_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "surface_boundary_chare/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_001409.png",
+   "folder": "surface_boundary_chare",
+   "linked": false,
+   "video_id": "CHO-00005",
+   "frame": 1408,
+   "reason": "frame 10.3 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "surface_boundary_chare/dataset_example_frame_000177.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 176,
+   "segment_id": "CHO-00007-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/dataset_example_frame_000412.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 411,
+   "segment_id": "CHO-00007-S0004",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/dataset_example_frame_000608.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 607,
+   "segment_id": "CHO-00007-S0005",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/dataset_example_frame_000647.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 646,
+   "segment_id": "CHO-00007-S0005",
+   "link": "nearest",
+   "gap_s": 1.24
+  },
+  {
+   "file": "surface_boundary_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001548.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 1547,
+   "segment_id": "CHO-00038-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_003566.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 3565,
+   "segment_id": "CHO-00038-S0017",
+   "link": "nearest",
+   "gap_s": 0.43
+  },
+  {
+   "file": "surface_boundary_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_001684.png",
+   "folder": "surface_boundary_chare",
+   "linked": false,
+   "video_id": "CHO-00040",
+   "frame": 1683,
+   "reason": "frame 5.7 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "surface_boundary_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_002966.png",
+   "folder": "surface_boundary_chare",
+   "linked": false,
+   "video_id": "CHO-00040",
+   "frame": 2965,
+   "reason": "frame 12.2 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_000877.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 876,
+   "segment_id": "CHO-00041-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001878.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1877,
+   "segment_id": "CHO-00041-S0008",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002411.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2410,
+   "segment_id": "CHO-00041-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002423.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2422,
+   "segment_id": "CHO-00041-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002435.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2434,
+   "segment_id": "CHO-00041-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002447.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2446,
+   "segment_id": "CHO-00041-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002459.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2458,
+   "segment_id": "CHO-00041-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002471.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2470,
+   "segment_id": "CHO-00041-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002483.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2482,
+   "segment_id": "CHO-00041-S0014",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_004130.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 4129,
+   "segment_id": "CHO-00041-S0024",
+   "link": "nearest",
+   "gap_s": 0.04
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_004137.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 4136,
+   "segment_id": "CHO-00041-S0024",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_004149.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 4148,
+   "segment_id": "CHO-00041-S0024",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_004161.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 4160,
+   "segment_id": "CHO-00041-S0024",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_004557.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 4556,
+   "segment_id": "CHO-00041-S0026",
+   "link": "nearest",
+   "gap_s": 0.88
+  },
+  {
+   "file": "surface_boundary_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_004569.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 4568,
+   "segment_id": "CHO-00041-S0026",
+   "link": "nearest",
+   "gap_s": 1.38
+  },
+  {
+   "file": "surface_boundary_chare/Pina Bausch´s  - Seasons March dance - Llifeform (1080p, h264)_frame_004304.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00043",
+   "frame": 4303,
+   "segment_id": "CHO-00043-S0021",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/Pina Bausch´s  - Seasons March dance - Llifeform (1080p, h264)_frame_005194.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00043",
+   "frame": 5193,
+   "segment_id": "CHO-00043-S0027",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/Pina Bausch´s  - Seasons March dance - Llifeform (1080p, h264)_frame_005787.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00043",
+   "frame": 5786,
+   "segment_id": "CHO-00043-S0029",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_000460.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 459,
+   "segment_id": "CHO-00052-S0004",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "surface_boundary_chare/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_002691.png",
+   "folder": "surface_boundary_chare",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 2690,
+   "segment_id": "CHO-00052-S0023",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/610152941_frame_000318.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00001",
+   "frame": 317,
+   "segment_id": "CHO-00001-S0001",
+   "link": "nearest",
+   "gap_s": 2.72
+  },
+  {
+   "file": "suspended_element_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_003888.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00004",
+   "frame": 3887,
+   "segment_id": "CHO-00004-S0002",
+   "link": "nearest",
+   "gap_s": 2.66
+  },
+  {
+   "file": "suspended_element_chare/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_000952.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00005",
+   "frame": 951,
+   "segment_id": "CHO-00005-S0001",
+   "link": "nearest",
+   "gap_s": 1.04
+  },
+  {
+   "file": "suspended_element_chare/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_001714.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00005",
+   "frame": 1713,
+   "segment_id": "CHO-00005-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000359.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 358,
+   "segment_id": "CHO-00056-S0002",
+   "link": "nearest",
+   "gap_s": 1.8
+  },
+  {
+   "file": "suspended_element_chare/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000528.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00056",
+   "frame": 527,
+   "segment_id": "CHO-00056-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/dataset_example_frame_000138.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 137,
+   "segment_id": "CHO-00007-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/dataset_example_frame_000216.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 215,
+   "segment_id": "CHO-00007-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/dataset_example_frame_000373.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 372,
+   "segment_id": "CHO-00007-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/dataset_example_frame_000568.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 567,
+   "segment_id": "CHO-00007-S0005",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_002086.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 2085,
+   "segment_id": "CHO-00038-S0005",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_003566.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 3565,
+   "segment_id": "CHO-00038-S0017",
+   "link": "nearest",
+   "gap_s": 0.43
+  },
+  {
+   "file": "suspended_element_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000361.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 360,
+   "segment_id": "CHO-00040-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000401.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 400,
+   "segment_id": "CHO-00040-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001377.png",
+   "folder": "suspended_element_chare",
+   "linked": false,
+   "video_id": "CHO-00041",
+   "frame": 1376,
+   "reason": "frame 5.0 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002315.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2314,
+   "segment_id": "CHO-00041-S0012",
+   "link": "nearest",
+   "gap_s": 0.17
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002327.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2326,
+   "segment_id": "CHO-00041-S0013",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002339.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2338,
+   "segment_id": "CHO-00041-S0013",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002351.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2350,
+   "segment_id": "CHO-00041-S0013",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002975.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2974,
+   "segment_id": "CHO-00041-S0018",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002987.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2986,
+   "segment_id": "CHO-00041-S0018",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_002999.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 2998,
+   "segment_id": "CHO-00041-S0018",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003010.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3009,
+   "segment_id": "CHO-00041-S0018",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003022.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3021,
+   "segment_id": "CHO-00041-S0018",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003034.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3033,
+   "segment_id": "CHO-00041-S0018",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003046.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3045,
+   "segment_id": "CHO-00041-S0018",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003058.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3057,
+   "segment_id": "CHO-00041-S0019",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003070.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3069,
+   "segment_id": "CHO-00041-S0019",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003082.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3081,
+   "segment_id": "CHO-00041-S0019",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003094.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3093,
+   "segment_id": "CHO-00041-S0019",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003106.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3105,
+   "segment_id": "CHO-00041-S0019",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003118.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3117,
+   "segment_id": "CHO-00041-S0019",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003130.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3129,
+   "segment_id": "CHO-00041-S0019",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003142.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3141,
+   "segment_id": "CHO-00041-S0019",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003154.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3153,
+   "segment_id": "CHO-00041-S0019",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003166.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3165,
+   "segment_id": "CHO-00041-S0019",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "suspended_element_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_003178.png",
+   "folder": "suspended_element_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 3177,
+   "segment_id": "CHO-00041-S0019",
+   "link": "nearest",
+   "gap_s": 0.08
+  },
+  {
+   "file": "vertical_circulation_chare/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_011664.png",
+   "folder": "vertical_circulation_chare",
+   "linked": false,
+   "video_id": "CHO-00004",
+   "frame": 11663,
+   "reason": "frame 45.5 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "vertical_circulation_chare/CHO-IMG-0039_westfield-stairs-stratford-city-westfield-shoppi.jpg",
+   "folder": "vertical_circulation_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "vertical_circulation_chare/CHO-IMG-0113_gingerly.jpg",
+   "folder": "vertical_circulation_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "vertical_circulation_chare/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_001409.png",
+   "folder": "vertical_circulation_chare",
+   "linked": false,
+   "video_id": "CHO-00005",
+   "frame": 1408,
+   "reason": "frame 10.3 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "vertical_circulation_chare/dataset_example_frame_000020.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 19,
+   "segment_id": "CHO-00007-S0001",
+   "link": "nearest",
+   "gap_s": 2.84
+  },
+  {
+   "file": "vertical_circulation_chare/dataset_example_frame_000451.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 450,
+   "segment_id": "CHO-00007-S0004",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/dataset_example_frame_000608.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 607,
+   "segment_id": "CHO-00007-S0005",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/dataset_example_frame_000686.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 685,
+   "segment_id": "CHO-00007-S0005",
+   "link": "nearest",
+   "gap_s": 2.8
+  },
+  {
+   "file": "vertical_circulation_chare/dataset_example_frame_001156.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 1155,
+   "segment_id": "CHO-00007-S0008",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_001817.png",
+   "folder": "vertical_circulation_chare",
+   "linked": false,
+   "video_id": "CHO-00038",
+   "frame": 1816,
+   "reason": "frame 4.3 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "vertical_circulation_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_002220.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 2219,
+   "segment_id": "CHO-00038-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/MOIRA production - ON STAGE VOL.6 - Moira production (1080p, h264)_frame_003431.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00038",
+   "frame": 3430,
+   "segment_id": "CHO-00038-S0016",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000526.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 525,
+   "segment_id": "CHO-00040-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000541.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 540,
+   "segment_id": "CHO-00040-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000556.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 555,
+   "segment_id": "CHO-00040-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000571.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 570,
+   "segment_id": "CHO-00040-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000586.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 585,
+   "segment_id": "CHO-00040-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000616.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 615,
+   "segment_id": "CHO-00040-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001127.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1126,
+   "segment_id": "CHO-00041-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001627.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1626,
+   "segment_id": "CHO-00041-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001656.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1655,
+   "segment_id": "CHO-00041-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001740.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1739,
+   "segment_id": "CHO-00041-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001752.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1751,
+   "segment_id": "CHO-00041-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001764.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1763,
+   "segment_id": "CHO-00041-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001776.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1775,
+   "segment_id": "CHO-00041-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001788.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1787,
+   "segment_id": "CHO-00041-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_001800.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 1799,
+   "segment_id": "CHO-00041-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_004881.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 4880,
+   "segment_id": "CHO-00041-S0027",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_005036.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 5035,
+   "segment_id": "CHO-00041-S0027",
+   "link": "nearest",
+   "gap_s": 2.92
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_005048.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 5047,
+   "segment_id": "CHO-00041-S0028",
+   "link": "nearest",
+   "gap_s": 2.63
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_005060.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 5059,
+   "segment_id": "CHO-00041-S0028",
+   "link": "nearest",
+   "gap_s": 2.13
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_005072.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 5071,
+   "segment_id": "CHO-00041-S0028",
+   "link": "nearest",
+   "gap_s": 1.63
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_005084.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 5083,
+   "segment_id": "CHO-00041-S0028",
+   "link": "nearest",
+   "gap_s": 1.13
+  },
+  {
+   "file": "vertical_circulation_chare/PAINTED - Duncan McDowall (1080p, h264)_frame_005096.png",
+   "folder": "vertical_circulation_chare",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 5095,
+   "segment_id": "CHO-00041-S0028",
+   "link": "nearest",
+   "gap_s": 0.63
+  },
+  {
+   "file": "vertical_circulation_chare/Pina Bausch´s  - Seasons March dance - Llifeform (1080p, h264)_frame_006678.png",
+   "folder": "vertical_circulation_chare",
+   "linked": false,
+   "video_id": "CHO-00043",
+   "frame": 6677,
+   "reason": "frame 22.4 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "vertical_circulation_chare/Screenshot 2026-12-01 025843.png",
+   "folder": "vertical_circulation_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "vertical_circulation_chare/Screenshot 2026-12-01 025905.png",
+   "folder": "vertical_circulation_chare",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "yellow/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_001662.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 1661,
+   "segment_id": "CHO-00003-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_002053.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 2052,
+   "segment_id": "CHO-00003-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_004399.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 4398,
+   "segment_id": "CHO-00003-S0016",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_004595.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 4594,
+   "segment_id": "CHO-00003-S0017",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_004986.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 4985,
+   "segment_id": "CHO-00003-S0020",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_005377.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 5376,
+   "segment_id": "CHO-00003-S0022",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_005572.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 5571,
+   "segment_id": "CHO-00003-S0024",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/Arcan Silk Fans ｜ Elena Ukhova ｜ Neverending Story - Елена Ухова (1080p, h264)_frame_005768.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00003",
+   "frame": 5767,
+   "segment_id": "CHO-00003-S0026",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/BLUE ｜ Dynamite Studios X Joel Murphy - Dynamite Studios (1080p, h264)_frame_003888.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00004",
+   "frame": 3887,
+   "segment_id": "CHO-00004-S0002",
+   "link": "nearest",
+   "gap_s": 2.66
+  },
+  {
+   "file": "yellow/CHO-IMG-0114_modern-flamenco-carmel-natan-sheli-s-group-on-th.jpg",
+   "folder": "yellow",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "yellow/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_000952.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00005",
+   "frame": 951,
+   "segment_id": "CHO-00005-S0001",
+   "link": "nearest",
+   "gap_s": 1.04
+  },
+  {
+   "file": "yellow/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_001409.png",
+   "folder": "yellow",
+   "linked": false,
+   "video_id": "CHO-00005",
+   "frame": 1408,
+   "reason": "frame 10.3 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "yellow/Custom Interactive LED Wall Dance Show ｜ FLIPUNIT Entertainment - FLIPUNIT Entertainment (1080p, h264)_frame_001714.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00005",
+   "frame": 1713,
+   "segment_id": "CHO-00005-S0002",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000937.png",
+   "folder": "yellow",
+   "linked": false,
+   "video_id": "CHO-00056",
+   "frame": 936,
+   "reason": "frame 13.4 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "yellow/Danse_serpentine_(Lumière,_1897).webm.480p.vp9_frame_000949.png",
+   "folder": "yellow",
+   "linked": false,
+   "video_id": "CHO-00056",
+   "frame": 948,
+   "reason": "frame 13.9 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "yellow/dataset_example_frame_000373.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00007",
+   "frame": 372,
+   "segment_id": "CHO-00007-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_000351.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 350,
+   "segment_id": "CHO-00039-S0003",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_000451.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 450,
+   "segment_id": "CHO-00039-S0003",
+   "link": "nearest",
+   "gap_s": 0.2
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_000551.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 550,
+   "segment_id": "CHO-00039-S0004",
+   "link": "nearest",
+   "gap_s": 1.2
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_000651.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 650,
+   "segment_id": "CHO-00039-S0004",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_000751.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 750,
+   "segment_id": "CHO-00039-S0004",
+   "link": "nearest",
+   "gap_s": 1.0
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001251.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1250,
+   "segment_id": "CHO-00039-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001351.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1350,
+   "segment_id": "CHO-00039-S0007",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001451.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1450,
+   "segment_id": "CHO-00039-S0008",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001551.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1550,
+   "segment_id": "CHO-00039-S0008",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_001651.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 1650,
+   "segment_id": "CHO-00039-S0008",
+   "link": "nearest",
+   "gap_s": 1.0
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_002151.png",
+   "folder": "yellow",
+   "linked": false,
+   "video_id": "CHO-00039",
+   "frame": 2150,
+   "reason": "frame 3.8 s from the nearest pose segment (> 3.0 s)"
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_002251.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 2250,
+   "segment_id": "CHO-00039-S0010",
+   "link": "nearest",
+   "gap_s": 1.8
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_002351.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 2350,
+   "segment_id": "CHO-00039-S0010",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_002451.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 2450,
+   "segment_id": "CHO-00039-S0010",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/One Flat Thing, reproduced - William Forsythe (NDT 1 ｜ A Forsythe Evening) - Nederlands Dans Theater (NDT) (1080p, h264)_frame_002551.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00039",
+   "frame": 2550,
+   "segment_id": "CHO-00039-S0010",
+   "link": "nearest",
+   "gap_s": 2.0
+  },
+  {
+   "file": "yellow/Out Of The Box - interactive performance-installation (Fête des Lumières Lyon 2021) - Cristina Bodnarescu - interactive & immersive (1080p, h264)_frame_000401.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00040",
+   "frame": 400,
+   "segment_id": "CHO-00040-S0001",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/PAINTED - Duncan McDowall (1080p, h264)_frame_004130.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 4129,
+   "segment_id": "CHO-00041-S0024",
+   "link": "nearest",
+   "gap_s": 0.04
+  },
+  {
+   "file": "yellow/PAINTED - Duncan McDowall (1080p, h264)_frame_004137.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00041",
+   "frame": 4136,
+   "segment_id": "CHO-00041-S0024",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/Pina Bausch's Tanztheater - Mackenzie Davenport (1080p, h264)_frame_000928.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00042",
+   "frame": 927,
+   "segment_id": "CHO-00042-S0006",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/Pina Bausch´s  - Seasons March dance - Llifeform (1080p, h264)_frame_004304.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00043",
+   "frame": 4303,
+   "segment_id": "CHO-00043-S0021",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/Pina Bausch´s  - Seasons March dance - Llifeform (1080p, h264)_frame_005194.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00043",
+   "frame": 5193,
+   "segment_id": "CHO-00043-S0027",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/Pina Bausch´s  - Seasons March dance - Llifeform (1080p, h264)_frame_005787.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00043",
+   "frame": 5786,
+   "segment_id": "CHO-00043-S0029",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/Screenshot 2026-12-01 025808.png",
+   "folder": "yellow",
+   "linked": false,
+   "reason": "not a video frame (no _frame_<n> in the filename) — no pose data"
+  },
+  {
+   "file": "yellow/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_000460.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 459,
+   "segment_id": "CHO-00052-S0004",
+   "link": "inside",
+   "gap_s": 0.0
+  },
+  {
+   "file": "yellow/Teaser - TANZTHEATER WUPPERTAL PINA BAUSCH - Les Théâtres (480p, h264)_frame_002823.png",
+   "folder": "yellow",
+   "linked": true,
+   "video_id": "CHO-00052",
+   "frame": 2822,
+   "segment_id": "CHO-00052-S0025",
+   "link": "inside",
+   "gap_s": 0.0
+  }
+ ],
+ "ide_folder_of": {
+  "curtain_membrane/'Let Me Stay' - Julie McNamara, Sunday 31st August.jpg": "curtain_membrane",
+  "curtain_membrane/428827195794011698.jpg": "curtain_membrane",
+  "curtain_membrane/562246334739531045.jpg": "curtain_membrane",
+  "curtain_membrane/749356825510265201.jpg": "curtain_membrane",
+  "curtain_membrane/751186412892704796.jpg": "curtain_membrane",
+  "curtain_membrane/754845587591463571.jpg": "curtain_membrane",
+  "curtain_membrane/85427724177452598.jpg": "curtain_membrane",
+  "curtain_membrane/953989133579851010.jpg": "curtain_membrane",
+  "curtain_membrane/Art - Every scene begins with a vision….jpg": "curtain_membrane",
+  "curtain_membrane/d2_00a3c41b500c71c0bd.jpg": "curtain_membrane",
+  "curtain_membrane/d2_4c4a492abf33f95ca5.jpg": "curtain_membrane",
+  "curtain_membrane/d2_4ce4a77842da5b2d51.jpg": "curtain_membrane",
+  "curtain_membrane/d2_7c3029e20ddebff481.jpg": "curtain_membrane",
+  "curtain_membrane/d2_826fb615c75204a70d.jpg": "curtain_membrane",
+  "curtain_membrane/IDE-IMG-0028_2014030901-wohnhaus-hauptstrasse-1-weissig-teila.jpg": "curtain_membrane",
+  "curtain_membrane/IDE-IMG-0029_curtain-light.jpg": "curtain_membrane",
+  "curtain_membrane/IDE-IMG-0056_those-who-affected-me.jpg": "curtain_membrane",
+  "curtain_membrane/IDE-IMG-0068_2009-09-29-la-crunch-4042.jpg": "curtain_membrane",
+  "curtain_membrane/IDE-IMG-0108_witches-cradles.jpg": "curtain_membrane",
+  "curtain_membrane/IDE-IMG-0113_beili-liu-s-third-place-artprize2010-50-000-winn.jpg": "curtain_membrane",
+  "curtain_membrane/IDE-IMG-0139_entrance-to-serpentine-gallery-pavilion-2013-geo.jpg": "curtain_membrane",
+  "curtain_membrane/IDE-IMG-0142_serpentine-gallery-pavilion-2015-outside-view-ge.jpg": "curtain_membrane",
+  "curtain_membrane/IDE-IMG-0145_serpentine-pavilion-2015-vi-19117591100.jpg": "curtain_membrane",
+  "curtain_membrane/IDE-IMG-0147_ascension-by-willpower-studios-william-ismael-ca.jpg": "curtain_membrane",
+  "curtain_membrane/IDE-IMG-0149_830-brickell-kinetic-facade.jpg": "curtain_membrane",
+  "curtain_membrane/IDE-IMG-0150_brilliant-cube-in-gangnam.jpg": "curtain_membrane",
+  "curtain_membrane/IDE-IMG-0177_rafael-lozano-hemmer-pulse.jpg": "curtain_membrane",
+  "curtain_membrane/IDE-IMG-0179_colourful-flag-wall-installation.jpg": "curtain_membrane",
+  "curtain_membrane/image_1892817cebf8831a3b.jpg": "curtain_membrane",
+  "curtain_membrane/image_2ba8ed20074aec8ee5.jpg": "curtain_membrane",
+  "curtain_membrane/image_30cbef7c27664cfcf9.jpg": "curtain_membrane",
+  "curtain_membrane/image_53f701560e696f5363.jpg": "curtain_membrane",
+  "curtain_membrane/image_62efc1646dd6b93eef.jpg": "curtain_membrane",
+  "curtain_membrane/image_6e97f3f65c3258c15a.jpg": "curtain_membrane",
+  "curtain_membrane/image_7e021d302190e1610d.jpg": "curtain_membrane",
+  "curtain_membrane/image_af1536664faccc6580.jpg": "curtain_membrane",
+  "curtain_membrane/image_b611b1e37e20d8f573.jpg": "curtain_membrane",
+  "curtain_membrane/image_d0821adfcd55e45bdd.jpg": "curtain_membrane",
+  "curtain_membrane/image_ed1fa49c0558c57c22.jpg": "curtain_membrane",
+  "curtain_membrane/image_f20b6a3603622b2ae8.jpg": "curtain_membrane",
+  "curtain_membrane/Inner Awareness.jpg": "curtain_membrane",
+  "curtain_membrane/La Finta Pazza de Sacrati à Dijon_ fausse folie, mais pur théâtre ! La mythique Finta Pazza, qui passe pour être le premier opéra joué en France, connaît à Dijon une recréation retentissante et un….jpg": "curtain_membrane",
+  "curtain_membrane/MilaMironova _ BandLink.jpg": "curtain_membrane",
+  "curtain_membrane/Scenografia — simone girgenti.jpg": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-11-26 212531.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-11-26 212543.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-11-26 212556.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-11-26 212621.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-11-26 212632.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-11-26 212645.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-11-26 212659.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-11-26 212719.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-11-26 213706.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-12-01 030741.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-12-01 031214.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-12-01 031238.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-12-01 031333.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-12-01 031348.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-12-01 031411.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-12-01 031423.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-12-01 031438.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-12-01 031513.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-12-01 031527.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-12-01 031543.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-12-01 031619.png": "curtain_membrane",
+  "curtain_membrane/Screenshot 2026-12-01 031631.png": "curtain_membrane",
+  "curtain_membrane/the globe theatre.jpg": "curtain_membrane",
+  "furniture/'Let Me Stay' - Julie McNamara, Sunday 31st August.jpg": "furniture",
+  "furniture/132715520265474205.jpg": "furniture",
+  "furniture/1916.2047_print.jpg": "furniture",
+  "furniture/244601823507296135.jpg": "furniture",
+  "furniture/3 pièces de théâtre à voir au mois de décembre.jpg": "furniture",
+  "furniture/411023903516005345.jpg": "furniture",
+  "furniture/426505027214064119.jpg": "furniture",
+  "furniture/4_ Pantallas translúcidas.jpg": "furniture",
+  "furniture/589056826307942191.jpg": "furniture",
+  "furniture/663155113882751047.jpg": "furniture",
+  "furniture/754845587591463571.jpg": "furniture",
+  "furniture/786863366191634099.jpg": "furniture",
+  "furniture/85427724177452598.jpg": "furniture",
+  "furniture/953989133579851010.jpg": "furniture",
+  "furniture/Art - A stage can feel like a dream when light….jpg": "furniture",
+  "furniture/d2_0c8aaffa4f78fa04ca.jpg": "furniture",
+  "furniture/d2_2ac0cc068c5cb2cbf3.jpg": "furniture",
+  "furniture/d2_4c4a492abf33f95ca5.jpg": "furniture",
+  "furniture/d2_5be0e4107a3bce6cd1.jpg": "furniture",
+  "furniture/d2_6be6413e7fe4416a0d.jpg": "furniture",
+  "furniture/d2_72be90d61f001a1e47.jpg": "furniture",
+  "furniture/d2_73abc060d40a810159.jpg": "furniture",
+  "furniture/d2_7e7ce199af19e1328b.jpg": "furniture",
+  "furniture/FEniX Max.jpg": "furniture",
+  "furniture/IDE-IMG-0006_rex-whistler-an-ideal-husband-1.jpg": "furniture",
+  "furniture/IDE-IMG-0016_turku-book-fair-2026-main-stage-veturi-from-balc.jpg": "furniture",
+  "furniture/IDE-IMG-0017_2019.jpg": "furniture",
+  "furniture/IDE-IMG-0033_art-decoratifs-prie-dieu.jpg": "furniture",
+  "furniture/IDE-IMG-0035_varier-variable-monochrome-kneeling-chair-design.jpg": "furniture",
+  "furniture/IDE-IMG-0036_prestige-chair.jpg": "furniture",
+  "furniture/IDE-IMG-0037_ceremonial-chair-or-throne-citwamo-ca-mangu.jpg": "furniture",
+  "furniture/IDE-IMG-0038_altar-high-chair-kyo-yi.jpg": "furniture",
+  "furniture/IDE-IMG-0039_side-chair.jpg": "furniture",
+  "furniture/IDE-IMG-0040_roundback-armchair-lohan-type.jpg": "furniture",
+  "furniture/IDE-IMG-0041_chair.jpg": "furniture",
+  "furniture/IDE-IMG-0042_desk-chair-with-swivel-mechanism.jpg": "furniture",
+  "furniture/IDE-IMG-0043_side-chair.jpg": "furniture",
+  "furniture/IDE-IMG-0044_side-chair-gothic-revival-style.jpg": "furniture",
+  "furniture/IDE-IMG-0045_side-chair.jpg": "furniture",
+  "furniture/IDE-IMG-0046_bench.jpg": "furniture",
+  "furniture/IDE-IMG-0064_45-r-p-m-rounds-pre-millennialist-art-chair.jpg": "furniture",
+  "furniture/IDE-IMG-0065_droog-series.jpg": "furniture",
+  "furniture/IDE-IMG-0066_red-and-blue-designed-by-architect-gerrit-rietve.jpg": "furniture",
+  "furniture/IDE-IMG-0067_armchair-created-by-pierre-jeanneret-pj-si-01-c.jpg": "furniture",
+  "furniture/IDE-IMG-0137_cafe-tables-and-chairs-serpentine-gallery-pavili.jpg": "furniture",
+  "furniture/IDE-IMG-0148_white-readers-want-absolution-they-also-want-to.jpg": "furniture",
+  "furniture/IDE-IMG-0168_pennie-long.jpg": "furniture",
+  "furniture/image_0027d5f9126fe79944.jpg": "furniture",
+  "furniture/image_a478f44ca85cff61e1.jpg": "furniture",
+  "furniture/image_aa53e55d8d00fd8940.jpg": "furniture",
+  "furniture/image_b611b1e37e20d8f573.jpg": "furniture",
+  "furniture/image_e3dfba56cfcbba8ca3.jpg": "furniture",
+  "furniture/image_ed1fa49c0558c57c22.jpg": "furniture",
+  "furniture/Kevin.jpg": "furniture",
+  "furniture/La Finta Pazza de Sacrati à Dijon_ fausse folie, mais pur théâtre ! La mythique Finta Pazza, qui passe pour être le premier opéra joué en France, connaît à Dijon une recréation retentissante et un….jpg": "furniture",
+  "furniture/Screenshot 2026-11-26 213610.png": "furniture",
+  "furniture/Screenshot 2026-11-26 213638.png": "furniture",
+  "furniture/Screenshot 2026-12-01 030333.png": "furniture",
+  "furniture/Screenshot 2026-12-01 031020.png": "furniture",
+  "furniture/Screenshot 2026-12-01 031114.png": "furniture",
+  "furniture/Screenshot 2026-12-01 031141.png": "furniture",
+  "furniture/Screenshot 2026-12-01 031602.png": "furniture",
+  "furniture/Screenshot 2026-12-01 031631.png": "furniture",
+  "platform_floor_element/366269382216138772.jpg": "platform_floor_element",
+  "platform_floor_element/397583473366465302.jpg": "platform_floor_element",
+  "platform_floor_element/690317449164767786.jpg": "platform_floor_element",
+  "platform_floor_element/754845587591463571.jpg": "platform_floor_element",
+  "platform_floor_element/Art - A stage can feel like a dream when light….jpg": "platform_floor_element",
+  "platform_floor_element/d2_0671b4e70fdfa37208.jpg": "platform_floor_element",
+  "platform_floor_element/d2_5c7068f384308ed725.jpg": "platform_floor_element",
+  "platform_floor_element/d2_5d5735c6cce7d36e80.jpg": "platform_floor_element",
+  "platform_floor_element/d2_6be6413e7fe4416a0d.jpg": "platform_floor_element",
+  "platform_floor_element/d2_8feeb0da4787711d9e.jpg": "platform_floor_element",
+  "platform_floor_element/Escenografía con vegetación.jpg": "platform_floor_element",
+  "platform_floor_element/IDE-IMG-0138_dsc5342-flickr-dconvertini.jpg": "platform_floor_element",
+  "platform_floor_element/image_143f52259a39fdab92.jpg": "platform_floor_element",
+  "platform_floor_element/Kevin.jpg": "platform_floor_element",
+  "platform_floor_element/Screenshot 2026-11-26 212442.png": "platform_floor_element",
+  "platform_floor_element/Screenshot 2026-11-26 212457.png": "platform_floor_element",
+  "platform_floor_element/Screenshot 2026-12-01 030333.png": "platform_floor_element",
+  "platform_floor_element/Screenshot 2026-12-01 030834.png": "platform_floor_element",
+  "platform_floor_element/Screenshot 2026-12-01 030917.png": "platform_floor_element",
+  "platform_floor_element/Screenshot 2026-12-01 030933.png": "platform_floor_element",
+  "platform_floor_element/Screenshot 2026-12-01 030944.png": "platform_floor_element",
+  "platform_floor_element/Screenshot 2026-12-01 031020.png": "platform_floor_element",
+  "platform_floor_element/Screenshot 2026-12-01 031041.png": "platform_floor_element",
+  "platform_floor_element/Screenshot 2026-12-01 031058.png": "platform_floor_element",
+  "platform_floor_element/Screenshot 2026-12-01 031155.png": "platform_floor_element",
+  "platform_floor_element/We're approaching final dress rehearsals for….jpg": "platform_floor_element",
+  "structural_sculptural/1048142513302139241.jpg": "structural_sculptural",
+  "structural_sculptural/397583473366465302.jpg": "structural_sculptural",
+  "structural_sculptural/426505027214064119.jpg": "structural_sculptural",
+  "structural_sculptural/428827195794955167.jpg": "structural_sculptural",
+  "structural_sculptural/432345632998489471.jpg": "structural_sculptural",
+  "structural_sculptural/455004368621675337.jpg": "structural_sculptural",
+  "structural_sculptural/519039925827713862.jpg": "structural_sculptural",
+  "structural_sculptural/519743613269431824.jpg": "structural_sculptural",
+  "structural_sculptural/786863366191634099.jpg": "structural_sculptural",
+  "structural_sculptural/aic_114918_default.jpg": "structural_sculptural",
+  "structural_sculptural/d2_00a3c41b500c71c0bd.jpg": "structural_sculptural",
+  "structural_sculptural/d2_02d0ff69452ffa6c28.jpg": "structural_sculptural",
+  "structural_sculptural/d2_081d28ef26c1b222ae.jpg": "structural_sculptural",
+  "structural_sculptural/d2_0c8aaffa4f78fa04ca.jpg": "structural_sculptural",
+  "structural_sculptural/d2_32bc47d5bbc8d3ffe3.jpg": "structural_sculptural",
+  "structural_sculptural/d2_4c4a492abf33f95ca5.jpg": "structural_sculptural",
+  "structural_sculptural/d2_5adc8f8d75886db9d4.jpg": "structural_sculptural",
+  "structural_sculptural/DP819348.jpg": "structural_sculptural",
+  "structural_sculptural/IDE-IMG-0013_plasma-projekt-11.jpg": "structural_sculptural",
+  "structural_sculptural/IDE-IMG-0023_pavel-karous-scenograficky-objekt-z-divadelni-hr.jpg": "structural_sculptural",
+  "structural_sculptural/IDE-IMG-0097_construction-williams-school-building-216-west-w.jpg": "structural_sculptural",
+  "structural_sculptural/IDE-IMG-0137_cafe-tables-and-chairs-serpentine-gallery-pavili.jpg": "structural_sculptural",
+  "structural_sculptural/IDE-IMG-0138_dsc5342-flickr-dconvertini.jpg": "structural_sculptural",
+  "structural_sculptural/IDE-IMG-0139_entrance-to-serpentine-gallery-pavilion-2013-geo.jpg": "structural_sculptural",
+  "structural_sculptural/IDE-IMG-0145_serpentine-pavilion-2015-vi-19117591100.jpg": "structural_sculptural",
+  "structural_sculptural/IDE-IMG-0150_brilliant-cube-in-gangnam.jpg": "structural_sculptural",
+  "structural_sculptural/IDE-IMG-0164_iceberg-place-des-festivals.jpg": "structural_sculptural",
+  "structural_sculptural/image_0af1627831a5ba29b0.jpg": "structural_sculptural",
+  "structural_sculptural/image_143f52259a39fdab92.jpg": "structural_sculptural",
+  "structural_sculptural/image_18d535783b6b21e283.jpg": "structural_sculptural",
+  "structural_sculptural/image_1c8bf1213c1a878d46.jpg": "structural_sculptural",
+  "structural_sculptural/image_212e22c394724ac0c0.jpg": "structural_sculptural",
+  "structural_sculptural/image_40c3f13e020d3bb445.jpg": "structural_sculptural",
+  "structural_sculptural/image_50d053c7367dba587d.jpg": "structural_sculptural",
+  "structural_sculptural/image_68ea6d6e9c41f4134c.jpg": "structural_sculptural",
+  "structural_sculptural/image_883798495deb7ea806.jpg": "structural_sculptural",
+  "structural_sculptural/image_aa53e55d8d00fd8940.jpg": "structural_sculptural",
+  "structural_sculptural/image_d46a242566eb5e1545.jpg": "structural_sculptural",
+  "structural_sculptural/image_dc8032a2a6465a3f59.jpg": "structural_sculptural",
+  "structural_sculptural/Screenshot 2026-11-26 211919.png": "structural_sculptural",
+  "structural_sculptural/Screenshot 2026-11-26 212103.png": "structural_sculptural",
+  "structural_sculptural/Screenshot 2026-11-26 212115.png": "structural_sculptural",
+  "structural_sculptural/Screenshot 2026-11-26 212143.png": "structural_sculptural",
+  "structural_sculptural/Screenshot 2026-11-26 212203.png": "structural_sculptural",
+  "structural_sculptural/Screenshot 2026-11-26 212238.png": "structural_sculptural",
+  "structural_sculptural/Screenshot 2026-12-01 030635.png": "structural_sculptural",
+  "structural_sculptural/Screenshot 2026-12-01 030645.png": "structural_sculptural",
+  "structural_sculptural/Screenshot 2026-12-01 030656.png": "structural_sculptural",
+  "structural_sculptural/Screenshot 2026-12-01 030727.png": "structural_sculptural",
+  "structural_sculptural/Screenshot 2026-12-01 030834.png": "structural_sculptural",
+  "structural_sculptural/Screenshot 2026-12-01 030853.png": "structural_sculptural",
+  "structural_sculptural/Screenshot 2026-12-01 031058.png": "structural_sculptural",
+  "structural_sculptural/Screenshot 2026-12-01 031602.png": "structural_sculptural",
+  "structural_sculptural/stage ss.png": "structural_sculptural",
+  "surface_boundary/1048142513302139241.jpg": "surface_boundary",
+  "surface_boundary/132715520265474211.jpg": "surface_boundary",
+  "surface_boundary/1959.342_print.jpg": "surface_boundary",
+  "surface_boundary/428827195794955167.jpg": "surface_boundary",
+  "surface_boundary/428827195794955211.jpg": "surface_boundary",
+  "surface_boundary/455004368621675337.jpg": "surface_boundary",
+  "surface_boundary/4_ Pantallas translúcidas.jpg": "surface_boundary",
+  "surface_boundary/50 Photos Of Mother Earth From This Online Page That Prove Nature Is Lit.jpg": "surface_boundary",
+  "surface_boundary/519039925827713862.jpg": "surface_boundary",
+  "surface_boundary/519743613269431824.jpg": "surface_boundary",
+  "surface_boundary/690317449164767786.jpg": "surface_boundary",
+  "surface_boundary/902690319077088676.jpg": "surface_boundary",
+  "surface_boundary/aic_136060_default.jpg": "surface_boundary",
+  "surface_boundary/aic_15790_default.jpg": "surface_boundary",
+  "surface_boundary/aic_7633_default.jpg": "surface_boundary",
+  "surface_boundary/anonimous.jpg": "surface_boundary",
+  "surface_boundary/d2_081d28ef26c1b222ae.jpg": "surface_boundary",
+  "surface_boundary/DP819348.jpg": "surface_boundary",
+  "surface_boundary/IDE-IMG-0005_model-fledermaus-nurms.jpg": "surface_boundary",
+  "surface_boundary/IDE-IMG-0013_plasma-projekt-11.jpg": "surface_boundary",
+  "surface_boundary/IDE-IMG-0028_2014030901-wohnhaus-hauptstrasse-1-weissig-teila.jpg": "surface_boundary",
+  "surface_boundary/IDE-IMG-0086_ickworth-park-nt-09-09-2012.jpg": "surface_boundary",
+  "surface_boundary/IDE-IMG-0137_cafe-tables-and-chairs-serpentine-gallery-pavili.jpg": "surface_boundary",
+  "surface_boundary/IDE-IMG-0150_brilliant-cube-in-gangnam.jpg": "surface_boundary",
+  "surface_boundary/IDE-IMG-0154_teamlab-borderless.jpg": "surface_boundary",
+  "surface_boundary/IDE-IMG-0156_teamlab-borderless.jpg": "surface_boundary",
+  "surface_boundary/IDE-IMG-0161_rainroomsharjah.jpg": "surface_boundary",
+  "surface_boundary/IDE-IMG-0164_iceberg-place-des-festivals.jpg": "surface_boundary",
+  "surface_boundary/image_061c18c21dac35633e.jpg": "surface_boundary",
+  "surface_boundary/image_389cca62b7ae259bb2.jpg": "surface_boundary",
+  "surface_boundary/image_3f6656715e3fa1f8f5.jpg": "surface_boundary",
+  "surface_boundary/image_40c3f13e020d3bb445.jpg": "surface_boundary",
+  "surface_boundary/image_50d053c7367dba587d.jpg": "surface_boundary",
+  "surface_boundary/image_85002ac9098352dca5.jpg": "surface_boundary",
+  "surface_boundary/image_883798495deb7ea806.jpg": "surface_boundary",
+  "surface_boundary/image_9463abcc20b71937eb.jpg": "surface_boundary",
+  "surface_boundary/image_b8b6428c7391c5491c.jpg": "surface_boundary",
+  "surface_boundary/image_df010dd6ef14b33749.jpg": "surface_boundary",
+  "surface_boundary/Screenshot 2026-11-26 212238.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-11-26 212904.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-11-26 212946.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 030617.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 030645.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 030656.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 030712.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 030753.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 030811.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 030853.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 030944.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 031141.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 031238.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 031314.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 031348.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 031411.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 031602.png": "surface_boundary",
+  "surface_boundary/Screenshot 2026-12-01 031631.png": "surface_boundary",
+  "suspended_element/137078382403818451.jpg": "suspended_element",
+  "suspended_element/562246334739531045.jpg": "suspended_element",
+  "suspended_element/663155113882751047.jpg": "suspended_element",
+  "suspended_element/751186412892704796.jpg": "suspended_element",
+  "suspended_element/802625964832929781.jpg": "suspended_element",
+  "suspended_element/Art - A stage can feel like a dream when light….jpg": "suspended_element",
+  "suspended_element/d2_2daf728249cf444870.jpg": "suspended_element",
+  "suspended_element/d2_348fdfcbaf86f9e3b3.jpg": "suspended_element",
+  "suspended_element/d2_4ce4a77842da5b2d51.jpg": "suspended_element",
+  "suspended_element/d2_610c7bea8f00f365d3.jpg": "suspended_element",
+  "suspended_element/IDE-IMG-0068_2009-09-29-la-crunch-4042.jpg": "suspended_element",
+  "suspended_element/IDE-IMG-0100_only-breath-sculpture-science-museum-london.jpg": "suspended_element",
+  "suspended_element/IDE-IMG-0107_mirror-ball-array-shadow-room-brian-eno-speaker.jpg": "suspended_element",
+  "suspended_element/IDE-IMG-0152_mori-building-digital-art-museum-epson-teamlab-b.jpg": "suspended_element",
+  "suspended_element/IDE-IMG-0181_meadow-by-studio-drift.jpg": "suspended_element",
+  "suspended_element/image_1892817cebf8831a3b.jpg": "suspended_element",
+  "suspended_element/image_cd0b3802e433078fa5.jpg": "suspended_element",
+  "suspended_element/image_d0821adfcd55e45bdd.jpg": "suspended_element",
+  "suspended_element/Screenshot 2026-11-26 212018.png": "suspended_element",
+  "suspended_element/Screenshot 2026-11-26 212033.png": "suspended_element",
+  "suspended_element/Screenshot 2026-11-26 212621.png": "suspended_element",
+  "suspended_element/Screenshot 2026-11-26 212632.png": "suspended_element",
+  "suspended_element/Screenshot 2026-11-26 212645.png": "suspended_element",
+  "suspended_element/Screenshot 2026-11-26 212659.png": "suspended_element",
+  "suspended_element/Screenshot 2026-11-26 212719.png": "suspended_element",
+  "suspended_element/Screenshot 2026-12-01 030741.png": "suspended_element",
+  "suspended_element/Screenshot 2026-12-01 030834.png": "suspended_element",
+  "suspended_element/Screenshot 2026-12-01 031141.png": "suspended_element",
+  "suspended_element/Screenshot 2026-12-01 031423.png": "suspended_element",
+  "suspended_element/Screenshot 2026-12-01 031451.png": "suspended_element",
+  "suspended_element/Screenshot 2026-12-01 031619.png": "suspended_element",
+  "vertical_circulation/144185625574062263.jpg": "vertical_circulation",
+  "vertical_circulation/d2_2f85ebb083509cbd9a.jpg": "vertical_circulation",
+  "vertical_circulation/d2_5d5735c6cce7d36e80.jpg": "vertical_circulation",
+  "vertical_circulation/IDE-IMG-0017_2019.jpg": "vertical_circulation",
+  "vertical_circulation/IDE-IMG-0053_trapper-sauda-iii.jpg": "vertical_circulation",
+  "vertical_circulation/image_1df53a5eab01da5137.jpg": "vertical_circulation",
+  "vertical_circulation/Screenshot 2026-11-26 212347.png": "vertical_circulation",
+  "vertical_circulation/Screenshot 2026-11-26 212904.png": "vertical_circulation",
+  "vertical_circulation/Screenshot 2026-12-01 030333.png": "vertical_circulation",
+  "vertical_circulation/Screenshot 2026-12-01 031006.png": "vertical_circulation"
+ },
+ "totals": {
+  "ide_images": 307,
+  "cho_images": 413,
+  "cho_linked": 323,
+  "cho_unlinked": 90
+ }
+}

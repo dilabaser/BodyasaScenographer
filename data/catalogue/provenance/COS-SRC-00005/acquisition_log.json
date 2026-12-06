@@ -1,0 +1,14 @@
+{
+  "item_id": "COS-SRC-00005",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/publicdomain/",
+  "media_url": "https://archive.org/download/Progress1960/Progress1960_512kb.mp4",
+  "bytes": 56384370,
+  "sha256": "84747f7880005a8e7839cd3bcc976183c65a9e5153afdbef3b8a7c6d3b494feb",
+  "provider_derivative": true,
+  "relevance_class": "collective_movement",
+  "query": "collective_movement"
+}

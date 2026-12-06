@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00001",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/zero/1.0/",
+  "media_url": "https://archive.org/download/WalkingIntoTheDrum/Walk006.ogg",
+  "bytes": 6035086,
+  "sha256": "d3661e811b87ee3db4a7041f624039f487005d6d35082bf8fdfee5c67197e910",
+  "provider_derivative": true,
+  "relevance_class": "footsteps",
+  "query": "footsteps"
+}

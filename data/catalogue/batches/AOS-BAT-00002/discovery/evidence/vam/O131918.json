@@ -1,0 +1,34 @@
+{
+  "systemNumber": "O131918",
+  "accessionNumber": "B.805-2015",
+  "objectType": "Model",
+  "availableToBook": false,
+  "_currentLocation": {
+    "id": "THES343809",
+    "displayName": "In Store",
+    "type": "storage - not bookable",
+    "site": "ES",
+    "onDisplay": false,
+    "detail": {
+      "free": "",
+      "case": "",
+      "shelf": "",
+      "box": ""
+    }
+  },
+  "_primaryTitle": "Shakespeare's Globe Theatre",
+  "_primaryMaker": {
+    "name": "Heritage Models",
+    "association": "Publisher"
+  },
+  "_primaryImageId": "2015HM4284",
+  "_primaryDate": "1998",
+  "_primaryPlace": "England",
+  "_warningTypes": [],
+  "_images": {
+    "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2015HM4284/full/!100,100/0/default.jpg",
+    "_iiif_image_base_url": "https://framemark.vam.ac.uk/collections/2015HM4284/",
+    "_iiif_presentation_url": null,
+    "imageResolution": "low"
+  }
+}

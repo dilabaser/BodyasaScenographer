@@ -1,0 +1,181 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710009.ca.archive.org",
+    "dir": "/0/items/aporee_58696_67351"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710009.ca.archive.org",
+    "dir": "/0/items/aporee_58696_67351"
+   }
+  ]
+ },
+ "created": 1795460984,
+ "d1": "dn601304.us.archive.org",
+ "dir": "/0/items/aporee_58696_67351",
+ "files": [
+  {
+   "name": "20221028AeroportAddisAbebaPorteA16.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "20221028AeroportAddisAbebaPorteA16.wav",
+   "mtime": "1667992579",
+   "size": "37408",
+   "md5": "a5b7cff61ed8b4da324f67b400526cf3",
+   "crc32": "0d64ab72",
+   "sha1": "3590387874ab95898a8e6870a9698d1698fd68c7"
+  },
+  {
+   "name": "20221028AeroportAddisAbebaPorteA16.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "20221028AeroportAddisAbebaPorteA16.wav",
+   "mtime": "1667992515",
+   "size": "35494922",
+   "md5": "0280c5d154906fd61e5eb0fc68ac765d",
+   "crc32": "d8ffca18",
+   "sha1": "3fe2356af37f9b6bfbaf69109a5388eff265d05f",
+   "length": "194"
+  },
+  {
+   "name": "20221028AeroportAddisAbebaPorteA16.mp3",
+   "source": "derivative",
+   "bitrate": "184",
+   "format": "VBR MP3",
+   "original": "20221028AeroportAddisAbebaPorteA16.wav",
+   "mtime": "1667992487",
+   "size": "4457851",
+   "md5": "92f91b6e65269e4cabb98b8fa996bc60",
+   "crc32": "d41ce088",
+   "sha1": "a31372191f4affd2af0001bfabf44b521a3702ab",
+   "length": "194.04"
+  },
+  {
+   "name": "20221028AeroportAddisAbebaPorteA16.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "20221028AeroportAddisAbebaPorteA16.wav",
+   "mtime": "1667992539",
+   "size": "18134",
+   "md5": "8a83b4aa35e6df9fdf36e6cf08dd17db",
+   "crc32": "2a052cae",
+   "sha1": "d0025e38ccd56406437e685657a0804ecc08ba42"
+  },
+  {
+   "name": "20221028AeroportAddisAbebaPorteA16.wav",
+   "source": "original",
+   "mtime": "1667992406",
+   "size": "55872992",
+   "md5": "d4e808084dd78e5f85b30f0b1a7799a9",
+   "crc32": "e8022018",
+   "sha1": "5d88bb9d680941d299d3f7e42cfd59ff2b975413",
+   "format": "WAVE",
+   "length": "194",
+   "track": "01"
+  },
+  {
+   "name": "20221028AeroportAddisAbebaPorteA16_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "20221028AeroportAddisAbebaPorteA16.wav",
+   "mtime": "1667992557",
+   "size": "289396",
+   "md5": "e73bae24a78a0ab117c55a2021decb4f",
+   "crc32": "7f717c71",
+   "sha1": "c482a535db705850d9f07b1331b812e0a98f582b"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1667992597",
+   "size": "2491",
+   "md5": "d261c3d29696523e86572d4fc0b52f09",
+   "crc32": "b9c5175c",
+   "sha1": "1826791e1d749b3c125d63e39cbfcf1e133bc438",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_58696_67351_archive.torrent",
+   "source": "metadata",
+   "btih": "4970b7f2eb47d2b54ba8d11b6fb38c15d238f06d",
+   "mtime": "1667992611",
+   "size": "6505",
+   "md5": "3ca202a2eccaa374c3df9af91cdb87fe",
+   "crc32": "dccd2343",
+   "sha1": "d9afde2e1a900e9b9ff28288a3b5dfc704580c6b",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_58696_67351_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "1be8b5dc7f003e524d0857165601fcec",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_58696_67351_meta.sqlite",
+   "source": "original",
+   "mtime": "1667992422",
+   "size": "20480",
+   "md5": "89747f440e9d74a0b45d9c5d8b9602c0",
+   "crc32": "5aaef26b",
+   "sha1": "f5a04cea8473e810ba4d5937ac449c0bd7db5b0a",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_58696_67351_meta.xml",
+   "source": "original",
+   "mtime": "1788939686",
+   "size": "1585",
+   "md5": "1549501b8d7848d0bb91ea53b2dab4c9",
+   "crc32": "a0b1c9b3",
+   "sha1": "55509a33fae1a50ceee7d4c76ac2fa28770c2f0d",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 11,
+ "item_last_updated": 1788939686,
+ "item_size": 96201764,
+ "metadata": {
+  "identifier": "aporee_58696_67351",
+  "altitude": "2320",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=8.9838338221306; longitude=38.799311989079; elevation=2320; name=Bole, አዲስ አበባ / Addis Ababa, አዲስ አበባ, ኢትዮጵያ; date=2022-10-28 10:00:00 Africa/Addis_Ababa;",
+  "creator": "Flavien Gillié",
+  "date": "2022-10-28 10:00:00",
+  "description": "Planes announcement, conversations.<br />",
+  "latitude": "8.9838338221306",
+  "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "38.799311989079",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"https://aporee.org/maps/?loc=58696&snd=67351\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"https://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Africa/Addis_Ababa",
+  "title": "Airport, Addis-Abeba, Éthiopie - Airport gate ambience",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2022-11-09 11:13:38",
+  "addeddate": "2022-11-09 11:13:38"
+ },
+ "server": "dn601304.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601304": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5619010721"
+    },
+    "sys_last_changed": "2026-09-09 07:41:30.081286"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1339449944,
+ "workable_servers": [
+  "dn601304.us.archive.org"
+ ]
+}

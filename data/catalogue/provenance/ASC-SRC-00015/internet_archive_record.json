@@ -1,0 +1,155 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710701.ca.archive.org",
+    "dir": "/0/items/aporee_20938_26119"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710701.ca.archive.org",
+    "dir": "/0/items/aporee_20938_26119"
+   }
+  ]
+ },
+ "created": 1795468279,
+ "d1": "dn801707.us.archive.org",
+ "dir": "/0/items/aporee_20938_26119",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711825429",
+   "size": "2139",
+   "md5": "0f6f3d4203bd06db912bdceadf9ac950",
+   "crc32": "1680d04b",
+   "sha1": "27fc72b38db85d9a3ccde861906778a3a21c7786",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_20938_26119_archive.torrent",
+   "source": "metadata",
+   "btih": "350b3602591503b28bb56ce5c826136f5e577e20",
+   "mtime": "1711825430",
+   "size": "2693",
+   "md5": "d41f57fee441cb0b7025cfb6336436c4",
+   "crc32": "c5d62ad5",
+   "sha1": "b03b3603320a0ff600551cb0597f7d1ac84566e9",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_20938_26119_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "bb5e24dd2b0e4bc4a09c991be4e2a003",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_20938_26119_meta.sqlite",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1397383712",
+   "size": "9216",
+   "md5": "3bab16a3b60cdf7d66a5ed1b2164b9ce",
+   "crc32": "6ee7be2b",
+   "sha1": "7e94bcf7b6377f613ea239927226509b6e2764fa"
+  },
+  {
+   "name": "aporee_20938_26119_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1789003827",
+   "size": "1507",
+   "md5": "6c64946c14fce149cbafa80bb95f233e",
+   "crc32": "36d8ecc0",
+   "sha1": "a812bbd703a5e2552ba7a116f47f4a3265855445"
+  },
+  {
+   "name": "nov1120131248TokyoStation.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "228.14",
+   "height": "0",
+   "width": "0",
+   "mtime": "1397383698",
+   "size": "9130944",
+   "md5": "110e42d478a1fba651198a5c93e307d1",
+   "crc32": "32fc2237",
+   "sha1": "a9c25fa4d521de9950e577d7e2012ce92539c8a3",
+   "title": "central gate, approaching exit / tokyo station, tokyo",
+   "artist": "OR poiesis",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown"
+  },
+  {
+   "name": "nov1120131248TokyoStation.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "nov1120131248TokyoStation.mp3",
+   "mtime": "1397383731",
+   "size": "2671334",
+   "md5": "774d8d02dcb51a115179ccf67e7b9a36",
+   "crc32": "6e87a384",
+   "sha1": "831de5e6c0063612f937150c86a87bee5281c15e",
+   "length": "228.12",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "nov1120131248TokyoStation.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "nov1120131248TokyoStation.mp3",
+   "mtime": "1415387192",
+   "size": "6869",
+   "md5": "4bc18dce90a8773f53bef4f818e35a87",
+   "crc32": "ac5b1876",
+   "sha1": "0aec72b1e070e74c58cfff98b734d2f4c39ae38c"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1789003827,
+ "item_size": 11824702,
+ "metadata": {
+  "identifier": "aporee_20938_26119",
+  "altitude": "13",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=35.681587875893; longitude=139.76670384407; elevation=13; name=1 Chome-9-1 Marunouchi, Chiyoda, Tokyo, Japan; date=2013-11-11 12:48:00 Asia/Tokyo;",
+  "creator": "OR poiesis",
+  "date": "2013-11-11 12:48:00",
+  "latitude": "35.681587875893",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "longitude": "139.76670384407",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=20938\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Asia/Tokyo",
+  "title": "tokyo station, tokyo - central gate, approaching exit",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2014-04-13 10:08:18",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2014-04-13 10:08:18",
+  "boxid": "OL100020403",
+  "backup_location": "ia905806_23"
+ },
+ "server": "dn801707.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801707": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5621006921"
+    },
+    "sys_last_changed": "2026-09-10 01:30:30.311572"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1645840721,
+ "workable_servers": [
+  "dn801707.us.archive.org"
+ ]
+}

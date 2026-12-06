@@ -1,0 +1,173 @@
+{
+ "created": 1795468409,
+ "d1": "dn801705.us.archive.org",
+ "dir": "/0/items/aporee_49336_56230",
+ "files": [
+  {
+   "name": "WalkThroughBroadwayMarkettoRegentsCanal.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "WalkThroughBroadwayMarkettoRegentsCanal.wav",
+   "mtime": "1590229785",
+   "size": "129120",
+   "md5": "346843ef01cb5a8b94ed759e14a676f1",
+   "crc32": "54a03015",
+   "sha1": "4e7e40958d1383b3c82c1c502ded7859be5e4e7d"
+  },
+  {
+   "name": "WalkThroughBroadwayMarkettoRegentsCanal.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "WalkThroughBroadwayMarkettoRegentsCanal.wav",
+   "mtime": "1590229763",
+   "size": "65789945",
+   "md5": "beaee2147428b518591215ddfb7b89c5",
+   "crc32": "264c7209",
+   "sha1": "526fdef317cc0b19e9a15b3cbce310b2ff0c74b8",
+   "length": "621.44",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "WalkThroughBroadwayMarkettoRegentsCanal.mp3",
+   "source": "derivative",
+   "bitrate": "183",
+   "length": "10:21",
+   "format": "VBR MP3",
+   "original": "WalkThroughBroadwayMarkettoRegentsCanal.wav",
+   "mtime": "1590229721",
+   "size": "14209314",
+   "md5": "2e9baca43001b8272aa320a743bbc497",
+   "crc32": "272247f6",
+   "sha1": "8e2e55fb28c44b37d0cc1a5a45272eb33ca7ea3b",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "WalkThroughBroadwayMarkettoRegentsCanal.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "WalkThroughBroadwayMarkettoRegentsCanal.wav",
+   "mtime": "1590229769",
+   "size": "16352",
+   "md5": "8a2cabbba18e5c9a72c722a3def3ac72",
+   "crc32": "70d472e3",
+   "sha1": "a1a36c0be0474d72a6d1e3ee1748d0dcc01be61d"
+  },
+  {
+   "name": "WalkThroughBroadwayMarkettoRegentsCanal.wav",
+   "source": "original",
+   "mtime": "1590229237",
+   "size": "164660210",
+   "md5": "b29e4324fa5a17118e937fe05af74bc8",
+   "crc32": "8d9ce56b",
+   "sha1": "69333db8d56eb0f289c339cfc4c2fd162d82a886",
+   "format": "WAVE",
+   "length": "621.44",
+   "height": "0",
+   "width": "0",
+   "track": "01"
+  },
+  {
+   "name": "WalkThroughBroadwayMarkettoRegentsCanal_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "WalkThroughBroadwayMarkettoRegentsCanal.wav",
+   "mtime": "1590229773",
+   "size": "306673",
+   "md5": "aa77770a6bc3f932d7a0c8aaf90c8da0",
+   "crc32": "48d23f9b",
+   "sha1": "8396672e2ad9ac86df0936ca7be56d9ba1c1e758"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1590229796",
+   "size": "2061",
+   "md5": "2b761ee3cac83d118a4b2f47bc5e6345",
+   "crc32": "e0efa182",
+   "sha1": "04b1737776d0b9eb0f5dcca8b513947f00b6cdce",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_49336_56230_archive.torrent",
+   "source": "metadata",
+   "btih": "7ace19ef151847b7c290385d853f0e989490ada2",
+   "mtime": "1590229813",
+   "size": "12221",
+   "md5": "15be8942c358ded1345caea27423535e",
+   "crc32": "acf762f8",
+   "sha1": "7cb4dd367d14491c92ceac7fec4822cc00308ba4",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_49336_56230_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "e1a1f255a602cbca2378343d7ec3ddd2",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_49336_56230_meta.sqlite",
+   "source": "original",
+   "mtime": "1590229351",
+   "size": "11264",
+   "md5": "37b07a277f0a369d77ca7780e81ef5e5",
+   "crc32": "a608baea",
+   "sha1": "737925f31551f0be954c240d91f3386b83799ad7",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_49336_56230_meta.xml",
+   "source": "original",
+   "mtime": "1789063217",
+   "size": "1761",
+   "md5": "f81aa6547f6f09d4275566ec6283ba3f",
+   "crc32": "6974266e",
+   "sha1": "7d633fc094b4f609b69c8be0803c56cd64241ff1",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 11,
+ "item_last_updated": 1789063218,
+ "item_size": 245138921,
+ "metadata": {
+  "identifier": "aporee_49336_56230",
+  "altitude": "18",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=51.537083494524; longitude=-0.061509125702737; elevation=18; name=London Borough of Hackney, London, Greater London, England, United Kingdom; date=2010-10-17 11:26:00 Europe/London;",
+  "creator": "jamiemccarthy72",
+  "date": "2010-10-17 11:26:00",
+  "description": "A walk through Broadway Market in Hackney, East London up to Acton's Lock on Regents Canal and back down into the market. Recorded on a Roland hand-held digital recorder (R-05?) with in-built stereo mics.",
+  "latitude": "51.537083494524",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "-0.061509125702737",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=49336\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/London",
+  "title": "Broadway Market, Hackney, London E8 4PH, UK - Walk Through Broadway Market to Regents Canal (17.10.10)",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2020-05-23 10:21:40",
+  "addeddate": "2020-05-23 10:21:40"
+ },
+ "server": "dn801705.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801705": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5623140608"
+    },
+    "sys_last_changed": "2026-09-10 18:00:23.299139"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 303517098,
+ "workable_servers": [
+  "dn801705.us.archive.org"
+ ]
+}

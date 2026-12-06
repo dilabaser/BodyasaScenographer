@@ -1,0 +1,66 @@
+{
+ "item_id": "ASC-SRC-00036",
+ "title": "Paper Dome,\u6843\u7c73\u91cc Puli Township - Press conference",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00036/soundmap201609162.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Speech",
+   "mean_score": 0.7422
+  },
+  {
+   "label": "Animal",
+   "mean_score": 0.0241
+  },
+  {
+   "label": "Insect",
+   "mean_score": 0.0208
+  },
+  {
+   "label": "Bee, wasp, etc.",
+   "mean_score": 0.0174
+  },
+  {
+   "label": "Fly, housefly",
+   "mean_score": 0.0132
+  },
+  {
+   "label": "Inside, large room or hall",
+   "mean_score": 0.0119
+  },
+  {
+   "label": "Livestock, farm animals, working animals",
+   "mean_score": 0.0117
+  },
+  {
+   "label": "Wild animals",
+   "mean_score": 0.0086
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.01761,
+  "rms_p95": 0.03359,
+  "onsets_per_s": 1.433,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "fabric",
+ "tag_check": {
+  "expected_labels": [
+   "Rustle",
+   "Crumpling, crinkling",
+   "Zipper (clothing)",
+   "Rub"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

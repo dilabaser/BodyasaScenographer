@@ -1,0 +1,5 @@
+# materials: cutout textures from SAM fragments
+newmtl arch_mass
+Kd 0.949 0.941 0.922
+d 1.00
+

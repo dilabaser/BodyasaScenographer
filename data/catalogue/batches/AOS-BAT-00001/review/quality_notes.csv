@@ -1,0 +1,30 @@
+cand_id,research_type,quality_flag,note
+AOS-BAT-00001-C001,historical_scenography_drawing,relevant,Stage-set design drawing (Barberi).
+AOS-BAT-00001-C002,historical_scenography_drawing,relevant,Stage-set design (Cicéri); different Met object from C004.
+AOS-BAT-00001-C003,historical_scenography_drawing,relevant,Stage-set design (graphite).
+AOS-BAT-00001-C004,historical_scenography_drawing,relevant,Second Cicéri stage set (separate Met object; not a duplicate).
+AOS-BAT-00001-C005,historical_scenography_drawing,relevant,Stage design attributed to Desprez.
+AOS-BAT-00001-C006,historical_scenography_drawing,relevant,Stage scenery design (Thornhill).
+AOS-BAT-00001-C007,performance_depiction,weak,Painting of a performance (Degas) - shows bodies on stage but is not a spatial design; possibly contextual.
+AOS-BAT-00001-C008,historical_scenography_drawing,relevant,Theatre design drawing.
+AOS-BAT-00001-C009,historical_architectural_drawing,relevant,Design for a theatre building - architecture of performance rather than a stage set.
+AOS-BAT-00001-C010,architectural_fragment,weak,Ornamental frieze from a theatre building (Adler & Sullivan) - architectural fragment; scenographic relevance unclear.
+AOS-BAT-00001-C011,irrelevant,irrelevant,Roman intaglio gem with a theatre mask - jewellery; matched only the word 'theater'.
+AOS-BAT-00001-C012,historical_scenography_drawing,relevant,Interior possibly a stage design (catalogue itself marks '?').
+AOS-BAT-00001-C013,historical_architectural_drawing,relevant,Entrance portal design - threshold/frame.
+AOS-BAT-00001-C014,historical_architectural_drawing,relevant,Entrance portal with single door - threshold/frame.
+AOS-BAT-00001-C015,historical_architectural_drawing,relevant,Triumphal arch drawing - processional threshold; low resolution (818 px wide).
+AOS-BAT-00001-C016,historical_architectural_drawing,weak,Gateway elevation of an abbey - conventional architectural documentation; threshold relevance only.
+AOS-BAT-00001-C017,historical_scenography_drawing,relevant,Opera stage set showing a tent - fabric as scenography.
+AOS-BAT-00001-C018,material_fragment_textile,relevant,Tent panel (cut velvet) - actual fabric boundary material.
+AOS-BAT-00001-C019,historical_design_drawing,relevant,Canopy bed design - fabric enclosure around a body.
+AOS-BAT-00001-C020,historical_scenography_drawing,relevant,Design for a stage curtain - the theatre's primary soft boundary.
+AOS-BAT-00001-C021,material_fragment_textile,relevant,Painted silk baldachin - suspended fabric canopy.
+AOS-BAT-00001-C022,material_fragment_textile,relevant,Tent hanging/coverlet (Algeria) - nomadic fabric architecture; record cultural context carefully.
+AOS-BAT-00001-C023,contemporary_photograph,weak,Flickr photo of stage spotlights - contemporary but generic; reference_only under the rights rule.
+AOS-BAT-00001-C024,object_3d,relevant,Smithsonian Side Chair (continues pilot candidate AOS-CND-00002).
+AOS-BAT-00001-C025,object_3d,relevant,Smithsonian chair (England 1750-60).
+AOS-BAT-00001-C026,object_3d,relevant,Japanese folding screen - partition/obstacle (CC BY; attribution needed).
+AOS-BAT-00001-C027,object_3d,sensitive,Chieftain's stool (Cameroon) - cultural-heritage object; using it as a generic obstacle needs an ethical decision.
+AOS-BAT-00001-C028,object_3d,weak,Game-ready Japanese screen divider - modern generic asset; usable as a partition but low documentary value.
+AOS-BAT-00001-C029,irrelevant,irrelevant,TV remote control - matched the 'theatre seat' query; not spatial.

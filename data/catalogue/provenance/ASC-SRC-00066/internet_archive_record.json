@@ -1,0 +1,161 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn721601.ca.archive.org",
+    "dir": "/0/items/aporee_65004_75087"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn721601.ca.archive.org",
+    "dir": "/0/items/aporee_65004_75087"
+   }
+  ]
+ },
+ "created": 1795468859,
+ "d1": "dn801702.us.archive.org",
+ "dir": "/0/items/aporee_65004_75087",
+ "files": [
+  {
+   "name": "2401030413frammAporee.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "2401030413frammAporee.mp3",
+   "mtime": "1723825406",
+   "size": "44984",
+   "md5": "751b3a36db85647b11483773373ad4a3",
+   "crc32": "57341d8a",
+   "sha1": "b1b916f0e10932e1db14bdc9affd17bbe5408aeb"
+  },
+  {
+   "name": "2401030413frammAporee.mp3",
+   "source": "original",
+   "mtime": "1723803770",
+   "size": "4842624",
+   "md5": "21e7b8903c0a2fd44ddede3bd3d487b9",
+   "crc32": "3c4b9d91",
+   "sha1": "79564b98534d1cf8c5c6a9539b3ba7e0ac9e91bd",
+   "format": "VBR MP3",
+   "length": "120.94",
+   "title": "Geophon mic on a metal water pipe, Nybyen, Longyearbyen, Svalbard islands / Vei 100.2, Longyearbyen, Longyearbyen 9170, Svalbard e Jan Mayen",
+   "creator": "giuseppe gavazza",
+   "album": "radio aporee",
+   "track": "1/1",
+   "artist": "giuseppe gavazza",
+   "genre": "ambient phonography",
+   "comment": "datum=WGS84; latitude=78.203064196036; longitude=15.590250224421; elevation=176; name=Svalbard, 9170, Norge; date=2024-01-03 19:26:00 Arctic/Longyearbyen"
+  },
+  {
+   "name": "2401030413frammAporee.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "2401030413frammAporee.mp3",
+   "mtime": "1723824304",
+   "size": "54300",
+   "md5": "d6f465a8c9f817b1735f5c68eda3c63a",
+   "crc32": "64b719d6",
+   "sha1": "932410357ab36a87fbe964450d72b0f5cc161f63"
+  },
+  {
+   "name": "2401030413frammAporee_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "2401030413frammAporee.mp3",
+   "mtime": "1723824814",
+   "size": "233174",
+   "md5": "64b7c1aab3626a6e8236507b4690f930",
+   "crc32": "ed43122f",
+   "sha1": "7c2a898a1a84ce0db2ed946caf5b2e95ee272745"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1723825488",
+   "size": "3736",
+   "md5": "9cd3d0dbfe61f63f5ef13e7b8013b4be",
+   "crc32": "a4625dee",
+   "sha1": "ca41275c86fcef30f7b1f82b773e4026be9193ad",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_65004_75087_archive.torrent",
+   "source": "metadata",
+   "btih": "206048e834834afa1b7dda6525a6069b3ec7b19c",
+   "mtime": "1723825569",
+   "size": "2614",
+   "md5": "52224db924001e6801b090697228644a",
+   "crc32": "dae4a265",
+   "sha1": "b9d72bc4e008abebcffa3fe5972e49a54821a344",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_65004_75087_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "77747af7fdf32dc3c8d40f6ae48e7ef2",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_65004_75087_meta.sqlite",
+   "source": "original",
+   "mtime": "1723803804",
+   "size": "20480",
+   "md5": "2b2c8ac856e0157e25d9dca02fbe665f",
+   "crc32": "f13bf8c9",
+   "sha1": "48f083ab3d17249f8ec62b07a6e93c0577636927",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_65004_75087_meta.xml",
+   "source": "original",
+   "mtime": "1789023108",
+   "size": "1772",
+   "md5": "41fed26949fa6e7eb8a3cec4079a16a6",
+   "crc32": "eec28892",
+   "sha1": "5bb39a25ed08aacf412507a3be08080940458fc8",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1789023108,
+ "item_size": 5203684,
+ "metadata": {
+  "identifier": "aporee_65004_75087",
+  "altitude": "176",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=78.203064196036; longitude=15.590250224421; elevation=176; name=Svalbard, 9170, Norge; date=2024-01-03 19:26:00 Arctic/Longyearbyen;",
+  "creator": "giuseppe gavazza",
+  "date": "2024-01-03 19:26:00",
+  "description": "Magnetic geophon on a metal water pipe close to Spitsbergenkunstnersenter, Nybyen, Longyearbyen, Svalbard islands. Tascam DR-1000 MKIII, Lom Geofon, mono rec wav, 48 kHz, 24 bit converted in mp3 320 kbps.",
+  "latitude": "78.203064196036",
+  "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "15.590250224421",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"https://aporee.org/maps/?loc=65004&snd=75087\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"https://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Arctic/Longyearbyen",
+  "title": "Vei 100.2, Longyearbyen, Longyearbyen 9170, Svalbard e Jan Mayen - Geophon mic on a metal water pipe, Nybyen, Longyearbyen, Svalbard islands",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2024-08-16 10:23:07",
+  "addeddate": "2024-08-16 10:23:07"
+ },
+ "server": "dn801702.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801702": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5621661733"
+    },
+    "sys_last_changed": "2026-09-10 06:51:52.84523"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 2132298694,
+ "workable_servers": [
+  "dn801702.us.archive.org"
+ ]
+}

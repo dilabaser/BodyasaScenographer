@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00058",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by-sa/3.0/",
+  "media_url": "https://archive.org/download/aporee_18396_21362/21062013CreakytreeHaren.flac",
+  "bytes": 39703498,
+  "sha256": "def2f26c74f88990fcac5b4362db57339e41a518e6084bb14f5621ae3b24c738",
+  "provider_derivative": true,
+  "relevance_class": "surface_friction",
+  "query": "surface_friction"
+}

@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00044",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_14126_16455/1recyclingpaperandplastics.ogg",
+  "bytes": 3408699,
+  "sha256": "5c022b13b6da6e677b22cd99d558adc283e190f3cf4b46b590ff2c5242298b60",
+  "provider_derivative": true,
+  "relevance_class": "fabric",
+  "query": "fabric"
+}

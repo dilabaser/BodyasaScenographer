@@ -1,0 +1,303 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/a68850766ca34d65ae65c3df3d977117",
+  "uid": "a68850766ca34d65ae65c3df3d977117",
+  "name": "Wayang Gold Bar",
+  "staffpickedAt": null,
+  "viewCount": 301,
+  "likeCount": 3,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/none-a68850766ca34d65ae65c3df3d977117",
+  "embedUrl": "https://sketchfab.com/models/a68850766ca34d65ae65c3df3d977117/embed",
+  "commentCount": 0,
+  "isDownloadable": true,
+  "publishedAt": "2024-05-15T10:45:48.691082",
+  "tags": [
+    {
+      "name": "arts",
+      "slug": "arts",
+      "uri": "https://api.sketchfab.com/v3/tags/arts"
+    },
+    {
+      "name": "symbol",
+      "slug": "symbol",
+      "uri": "https://api.sketchfab.com/v3/tags/symbol"
+    },
+    {
+      "name": "shadow",
+      "slug": "shadow",
+      "uri": "https://api.sketchfab.com/v3/tags/shadow"
+    },
+    {
+      "name": "silhouette",
+      "slug": "silhouette",
+      "uri": "https://api.sketchfab.com/v3/tags/silhouette"
+    },
+    {
+      "name": "vintage",
+      "slug": "vintage",
+      "uri": "https://api.sketchfab.com/v3/tags/vintage"
+    },
+    {
+      "name": "puppet",
+      "slug": "puppet",
+      "uri": "https://api.sketchfab.com/v3/tags/puppet"
+    },
+    {
+      "name": "asia",
+      "slug": "asia",
+      "uri": "https://api.sketchfab.com/v3/tags/asia"
+    },
+    {
+      "name": "heritage",
+      "slug": "heritage",
+      "uri": "https://api.sketchfab.com/v3/tags/heritage"
+    },
+    {
+      "name": "culture",
+      "slug": "culture",
+      "uri": "https://api.sketchfab.com/v3/tags/culture"
+    },
+    {
+      "name": "antique",
+      "slug": "antique",
+      "uri": "https://api.sketchfab.com/v3/tags/antique"
+    },
+    {
+      "name": "craft",
+      "slug": "craft",
+      "uri": "https://api.sketchfab.com/v3/tags/craft"
+    },
+    {
+      "name": "asian",
+      "slug": "asian",
+      "uri": "https://api.sketchfab.com/v3/tags/asian"
+    },
+    {
+      "name": "travel",
+      "slug": "travel",
+      "uri": "https://api.sketchfab.com/v3/tags/travel"
+    },
+    {
+      "name": "graphic",
+      "slug": "graphic",
+      "uri": "https://api.sketchfab.com/v3/tags/graphic"
+    },
+    {
+      "name": "vector",
+      "slug": "vector",
+      "uri": "https://api.sketchfab.com/v3/tags/vector"
+    },
+    {
+      "name": "religion",
+      "slug": "religion",
+      "uri": "https://api.sketchfab.com/v3/tags/religion"
+    },
+    {
+      "name": "indonesia",
+      "slug": "indonesia",
+      "uri": "https://api.sketchfab.com/v3/tags/indonesia"
+    },
+    {
+      "name": "traditional",
+      "slug": "traditional",
+      "uri": "https://api.sketchfab.com/v3/tags/traditional"
+    },
+    {
+      "name": "indonesian",
+      "slug": "indonesian",
+      "uri": "https://api.sketchfab.com/v3/tags/indonesian"
+    },
+    {
+      "name": "show",
+      "slug": "show",
+      "uri": "https://api.sketchfab.com/v3/tags/show"
+    },
+    {
+      "name": "background",
+      "slug": "background",
+      "uri": "https://api.sketchfab.com/v3/tags/background"
+    },
+    {
+      "name": "javanese",
+      "slug": "javanese",
+      "uri": "https://api.sketchfab.com/v3/tags/javanese"
+    },
+    {
+      "name": "golden",
+      "slug": "golden",
+      "uri": "https://api.sketchfab.com/v3/tags/golden"
+    },
+    {
+      "name": "illustration",
+      "slug": "illustration",
+      "uri": "https://api.sketchfab.com/v3/tags/illustration"
+    },
+    {
+      "name": "wayang",
+      "slug": "wayang",
+      "uri": "https://api.sketchfab.com/v3/tags/wayang"
+    },
+    {
+      "name": "art",
+      "slug": "art",
+      "uri": "https://api.sketchfab.com/v3/tags/art"
+    },
+    {
+      "name": "design",
+      "slug": "design",
+      "uri": "https://api.sketchfab.com/v3/tags/design"
+    },
+    {
+      "name": "decoration",
+      "slug": "decoration",
+      "uri": "https://api.sketchfab.com/v3/tags/decoration"
+    },
+    {
+      "name": "abstract",
+      "slug": "abstract",
+      "uri": "https://api.sketchfab.com/v3/tags/abstract"
+    },
+    {
+      "name": "black",
+      "slug": "black",
+      "uri": "https://api.sketchfab.com/v3/tags/black"
+    },
+    {
+      "name": "gold",
+      "slug": "gold",
+      "uri": "https://api.sketchfab.com/v3/tags/gold"
+    },
+    {
+      "name": "kulit",
+      "slug": "kulit",
+      "uri": "https://api.sketchfab.com/v3/tags/kulit"
+    }
+  ],
+  "categories": [
+    {
+      "name": "art-abstract"
+    },
+    {
+      "name": "characters-creatures"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "24d6428620a94931aadcef7088a9bc27",
+        "size": 100893,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/a68850766ca34d65ae65c3df3d977117/thumbnails/6b32f824262443c99ca1a88319674691/af6800ee629544d2baf6ccf4b23bcbff.jpeg",
+        "height": 1080
+      },
+      {
+        "uid": "7a4716568dce4af4b78dd4193ca64b85",
+        "size": 27531,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/a68850766ca34d65ae65c3df3d977117/thumbnails/6b32f824262443c99ca1a88319674691/5ecdaf9f541a40b38c9d60c7ec1517de.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "01d6f78787d64533a3d8c51a4830565d",
+        "size": 15013,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/a68850766ca34d65ae65c3df3d977117/thumbnails/6b32f824262443c99ca1a88319674691/3adaea676c6d49818afa17006c1601e9.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "83c3e572bf284ea7a36c05e539841673",
+        "size": 3032,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/a68850766ca34d65ae65c3df3d977117/thumbnails/6b32f824262443c99ca1a88319674691/216841e764774ed49ebef6a2a1e64ec6.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "eb79d2fe939b4589a2559968cf765832",
+        "size": 963,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/a68850766ca34d65ae65c3df3d977117/thumbnails/6b32f824262443c99ca1a88319674691/f58c3dd7a79442f6bcfe62ea7ee51d39.jpeg",
+        "height": 36
+      }
+    ]
+  },
+  "user": {
+    "uid": "4d9846d0107b4017823c97c8cf0ba5a6",
+    "username": "ridhobahri",
+    "displayName": "ridhobahri",
+    "profileUrl": "https://sketchfab.com/ridhobahri",
+    "account": "basic",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/97596adefdcf4b2c84e6c03b778733f2",
+      "images": [
+        {
+          "size": 1177,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/97596adefdcf4b2c84e6c03b778733f2/f5b902c393ae415a8f0da3135f30e815.jpeg",
+          "height": 32
+        },
+        {
+          "size": 1656,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/97596adefdcf4b2c84e6c03b778733f2/e00f7eb990564214ae0d743e2fd44b4c.jpeg",
+          "height": 48
+        },
+        {
+          "size": 3889,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/97596adefdcf4b2c84e6c03b778733f2/0f59579bda96416abe9f321e72b106d7.jpeg",
+          "height": 90
+        },
+        {
+          "size": 4478,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/97596adefdcf4b2c84e6c03b778733f2/40ad135187c848dd9f30299c13cfeb08.jpeg",
+          "height": 100
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/4d9846d0107b4017823c97c8cf0ba5a6"
+  },
+  "description": "Wayang, also known as wajang, is a traditional form of puppet theatre play originating from the Indonesian island of Java. Wayang refers to the entire dramatic show. Sometimes the leather puppet itself is referred to as wayang",
+  "faceCount": 613864,
+  "createdAt": "2024-05-15T10:35:24.931646",
+  "vertexCount": 308059,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 2,
+      "size": 29076972,
+      "type": "glb",
+      "textureMaxResolution": 2048,
+      "faceCount": 613817,
+      "vertexCount": 344513
+    },
+    "gltf": {
+      "textureCount": 2,
+      "size": 15006940,
+      "type": "gltf",
+      "textureMaxResolution": 2048,
+      "faceCount": 613817,
+      "vertexCount": 344513
+    },
+    "source": {
+      "textureCount": null,
+      "size": 31303280,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 10062420,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": {
+    "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution"
+  }
+}

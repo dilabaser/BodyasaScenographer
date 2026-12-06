@@ -1,0 +1,57 @@
+{
+ "collection": "TBAS_S20261124-ejou",
+ "variants": {
+  "original_composition": {
+   "objects": 3,
+   "faces": 651,
+   "rules": [
+    "composition"
+   ]
+  },
+  "generated_navigator": {
+   "objects": 101,
+   "faces": 5395,
+   "rules": [
+    "R10",
+    "R12",
+    "R2",
+    "R5",
+    "R6"
+   ]
+  },
+  "generated_explorer": {
+   "objects": 124,
+   "faces": 6195,
+   "rules": [
+    "R10",
+    "R12",
+    "R2",
+    "R5",
+    "R6"
+   ]
+  },
+  "generated_explorer_curious": {
+   "objects": 122,
+   "faces": 6207,
+   "rules": [
+    "R10",
+    "R12",
+    "R2",
+    "R5",
+    "R6"
+   ]
+  }
+ },
+ "blend": "blender_scene.blend",
+ "render": "blender_render.png",
+ "mcp": {
+  "server": "blender-mcp (stdio)",
+  "tools_called": [
+   "get_scene_info",
+   "execute_blender_code"
+  ],
+  "tools_available": 10,
+  "scene_info_excerpt": "Scene 'Scene' | 2 camera, 4 font, 1 light, 1093 mesh | active explorer_curious_GV-06_0_rule_R10_from_E2_FRG-002_AOS-SRC-00065 | selected explorer_curious_GV-01_0_rule_R2_from_E1_FRG-001_AOS-SRC-00012, explorer_curious_GV-02_0_rule_R5_from_E2_FRG-002_AOS-SRC-00065, explorer_curious_GV-02_1_rule_R5_fr"
+ },
+ "blender": "already running"
+}

@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00023",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_49336_56230/WalkThroughBroadwayMarkettoRegentsCanal.mp3",
+  "bytes": 14209314,
+  "sha256": "6f40373be18ddc4572c93b409efba1a309980aa1ecc0cebd4ef23b1160399aca",
+  "provider_derivative": true,
+  "relevance_class": "environment",
+  "query": "doors_partitions"
+}

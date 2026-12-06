@@ -1,0 +1,14 @@
+{
+  "item_id": "AOS-SRC-00043",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "AIC is_public_domain=true (CC0)",
+  "media_url": "https://www.artic.edu/iiif/2/d6adf4d7-8490-2e09-6393-e4d2d101c975/full/1686,/0/default.jpg",
+  "bytes": 713620,
+  "sha256": "fe223e154b62f11d780ebfadf41767e1304c719c875235ca547de4e39869105c",
+  "provider_derivative": false,
+  "relevance_class": "partition_screen",
+  "query": "folding screen"
+}

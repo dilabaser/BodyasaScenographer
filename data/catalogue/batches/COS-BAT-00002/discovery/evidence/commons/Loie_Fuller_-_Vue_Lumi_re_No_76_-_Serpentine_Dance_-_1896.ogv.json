@@ -1,0 +1,95 @@
+{
+  "pageid": 9412321,
+  "ns": 6,
+  "title": "File:Loie Fuller - Vue Lumière No 76 - Serpentine Dance - 1896.ogv",
+  "index": 3,
+  "imagerepository": "local",
+  "imageinfo": [
+    {
+      "size": 3082725,
+      "width": 400,
+      "height": 300,
+      "duration": 49.24,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Loie_Fuller_-_Vue_Lumi%C3%A8re_No_76_-_Serpentine_Dance_-_1896.ogv/330px--Loie_Fuller_-_Vue_Lumi%C3%A8re_No_76_-_Serpentine_Dance_-_1896.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "thumbwidth": 330,
+      "thumbheight": 248,
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Loie_Fuller_-_Vue_Lumi%C3%A8re_No_76_-_Serpentine_Dance_-_1896.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Loie_Fuller_-_Vue_Lumi%C3%A8re_No_76_-_Serpentine_Dance_-_1896.ogv",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9412321",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2010-02-06 18:22:44",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Loie Fuller - Vue Lumière No 76 - Serpentine Dance - 1896",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "PD-old-70-expired|Media of the day|CC-PD-Mark|Videos of dance|Silent films videos|Videos of 1899 from France|PD-old missing SDC copyright status|Danse serpentine II|Hand-coloured videos",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Vue Lumière No 765,1 - Danse serpentine [II]",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "1899",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://catalogue-lumiere.com/danse-serpentine-ii/\">Vue Lumière No 765,1</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "Lumière company, no director credited",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "mime": "application/ogg",
+      "mediatype": "VIDEO"
+    }
+  ]
+}

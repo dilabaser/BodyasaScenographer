@@ -1,0 +1,162 @@
+{
+  "id": 166449,
+  "accession_number": "2008.204",
+  "share_license_status": "CC0",
+  "tombstone": "Architectural Remains and Fragments: Rouen - Fontaine de la Crosse, 1827. Richard Parkes Bonington (British, 1802–1828), after François Alexandre Pernot (French, 1793–1865). Lithograph on chine collé tipped into mount; sheet: 52.1 x 33.6 cm (20 1/2 x 13 1/4 in.); platemark: 23.2 x 16.3 cm (9 1/8 x 6 7/16 in.); with black border: 28 x 20 cm (11 x 7 7/8 in.). The Cleveland Museum of Art, Gift of John Bonebrake, 2008.204",
+  "current_location": null,
+  "title": "Architectural Remains and Fragments: Rouen - Fontaine de la Crosse",
+  "creation_date": "1827",
+  "creation_date_earliest": 1827,
+  "creation_date_latest": 1827,
+  "artists_tags": [
+    "male"
+  ],
+  "culture": [
+    "England, 19th century"
+  ],
+  "technique": "lithograph on chine collé tipped into mount",
+  "support_materials": [],
+  "department": "Prints",
+  "collection": "PR - Lithograph",
+  "type": "Print",
+  "measurements": "Sheet: 52.1 x 33.6 cm (20 1/2 x 13 1/4 in.); Platemark: 23.2 x 16.3 cm (9 1/8 x 6 7/16 in.); With black border: 28 x 20 cm (11 x 7 7/8 in.)",
+  "dimensions": {
+    "sheet": {
+      "height": 0.521,
+      "height_inch": 20,
+      "height_inch_fraction": 0.5,
+      "width": 0.336,
+      "width_inch": 13,
+      "width_inch_fraction": 0.25
+    },
+    "platemark": {
+      "height": 0.232,
+      "height_inch": 9,
+      "height_inch_fraction": 0.125,
+      "width": 0.163,
+      "width_inch": 6,
+      "width_inch_fraction": 0.4375
+    },
+    "with black border": {
+      "height": 0.28,
+      "height_inch": 11,
+      "height_inch_fraction": 0.0,
+      "width": 0.2,
+      "width_inch": 7,
+      "width_inch_fraction": 0.875
+    }
+  },
+  "state_of_the_work": null,
+  "edition_of_the_work": null,
+  "copyright": null,
+  "inscriptions": [],
+  "exhibitions": {
+    "current": [],
+    "legacy": []
+  },
+  "provenance": [
+    {
+      "description": "[William Weston Gallery]",
+      "citations": [],
+      "footnotes": null,
+      "date": null,
+      "sortorder": null
+    }
+  ],
+  "find_spot": null,
+  "related_works": [],
+  "former_accession_numbers": [],
+  "did_you_know": null,
+  "early_education_description": null,
+  "artlens_description": null,
+  "description": null,
+  "external_resources": {
+    "wikidata": [
+      "https://www.wikidata.org/wiki/Q79996707"
+    ],
+    "internet_archive": [
+      "https://archive.org/details/clevelandart-2008.204-architectural-remain"
+    ]
+  },
+  "citations": [],
+  "url": "https://clevelandart.org/art/2008.204",
+  "images": {
+    "annotation": null,
+    "web": {
+      "url": "https://openaccess-cdn.clevelandart.org/2008.204/2008.204_web.jpg",
+      "width": "639",
+      "height": "893",
+      "filesize": "452408",
+      "filename": "2008.204_web.jpg"
+    },
+    "print": {
+      "url": "https://openaccess-cdn.clevelandart.org/2008.204/2008.204_print.jpg",
+      "width": "2432",
+      "height": "3400",
+      "filesize": "7495556",
+      "filename": "2008.204_print.jpg"
+    },
+    "full": {
+      "url": "https://openaccess-cdn.clevelandart.org/2008.204/2008.204_full.tif",
+      "width": "4631",
+      "height": "6473",
+      "filesize": "89962920",
+      "filename": "2008.204_full.tif"
+    }
+  },
+  "alternate_images": [],
+  "creditline": "Gift of John Bonebrake",
+  "image_credit": null,
+  "sketchfab_id": null,
+  "sketchfab_url": null,
+  "models": null,
+  "gallery_donor_text": null,
+  "athena_id": 166449,
+  "creators": [
+    {
+      "id": 2475,
+      "description": "Richard Parkes Bonington (British, 1802–1828)",
+      "extent": null,
+      "qualifier": null,
+      "role": "artist",
+      "biography": "Richard Parkes Bonington was born in Arnold near Nottingham, the son of a portrait painter of indifferent talent and quixotic temperament. In autumn 1817 the family established a lace manufactur-ing business in Calais, where Bonington studied watercolor painting briefly with the Anglo-French artist Louis Francia (1772-1839). Two years later he enrolled in the atelier of Gros (q.v.) but was an irregular student. His disillusionment with Gros lead to a stormy departure in 1822. In the same year he exhibited at the Paris Salon topographical watercolors from the first of his several tours of Normandy. These established his repu-tation as a landscape painter and drafts-man of medieval architecture. However, the group of five marine paintings submitted to the 1824 Salon, for which he was awarded a gold medal, confirmed his preeminence in the French romantic school. Bonington made the first of sev-eral trips to London in 1825, after which he shared a studio with Eugène Delacroix (q.v.) in Paris until his departure for a brief tour of Northern Italy in April 1826. It was Delacroix who persuaded Bonington to expand his interests beyond landscape to include figural subjects. In the final two hectic years of his life, Bonington produced mostly Venetian views and historical and literary illustra-tions, which he exhibited at both the 1827-28 Paris Salon and the 1828 Royal Academy exhibitions. He died in London from tuberculosis in September 1828. Despite the brevity of his career, Bonington's protean originality and dazzling virtuoso style inspired a host of French and British imitators, while his relationships with Delacroix and the landscape painters Eugène Isabey (1803-1886) and Paul Huet (1803-1869) would be of cardinal importance to the subsequent development of French painting.",
+      "name_in_original_language": null,
+      "birth_year": "1802",
+      "death_year": "1828",
+      "use_in_caption": true,
+      "include_extent": false,
+      "weight": 1
+    },
+    {
+      "id": 47803,
+      "description": "François Alexandre Pernot (French, 1793–1865)",
+      "extent": null,
+      "qualifier": "after",
+      "role": "artist",
+      "biography": null,
+      "name_in_original_language": null,
+      "birth_year": "1793",
+      "death_year": "1865",
+      "use_in_caption": true,
+      "include_extent": false,
+      "weight": 2
+    }
+  ],
+  "legal_status": "accessioned",
+  "accession_date": "2008-12-08T00:00:00",
+  "sortable_date": 1827,
+  "date_added_to_oa": null,
+  "date_text": "1827",
+  "collapse_artists": false,
+  "on_loan": false,
+  "recently_acquired": false,
+  "record_type": "object",
+  "conservation_statement": null,
+  "has_conservation_images": false,
+  "cover_accession_number": null,
+  "is_nazi_era_provenance": false,
+  "impression": null,
+  "alternate_titles": [],
+  "is_highlight": false,
+  "updated_at": "2026-07-23 17:48:42.226000"
+}

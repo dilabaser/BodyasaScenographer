@@ -1,0 +1,34 @@
+{
+  "systemNumber": "O192384",
+  "accessionNumber": "E.2328-1948",
+  "objectType": "Theatre design",
+  "availableToBook": false,
+  "_currentLocation": {
+    "id": "THES49658",
+    "displayName": "Prints & Drawings Study Room, level D",
+    "type": "request to view",
+    "site": "VA",
+    "onDisplay": false,
+    "detail": {
+      "free": "",
+      "case": "",
+      "shelf": "",
+      "box": ""
+    }
+  },
+  "_primaryTitle": "Stage design for Act III, Scene 4 of Mussorgsky's opera <i>Khovanshchina</i>",
+  "_primaryMaker": {
+    "name": "Georgy Pogedaieff",
+    "association": "designer"
+  },
+  "_primaryImageId": "2019LM9006",
+  "_primaryDate": "ca. 1923",
+  "_primaryPlace": "Russia",
+  "_warningTypes": [],
+  "_images": {
+    "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2019LM9006/full/!100,100/0/default.jpg",
+    "_iiif_image_base_url": "https://framemark.vam.ac.uk/collections/2019LM9006/",
+    "_iiif_presentation_url": null,
+    "imageResolution": "low"
+  }
+}

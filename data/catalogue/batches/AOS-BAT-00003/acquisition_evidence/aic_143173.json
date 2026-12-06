@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 143173,
+  "title": "Chocolate-Menier Pavilion, World's Colombian Exposition, Chicago, Illinois, Section Sketch",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBgAFAPQAAIGBcYSDcomHdY+NepeRf5eTf5aUgJmUgpqVgp2ah6KeiaOgiqWhi6WgjKWhjqelj6qmkaqlkq+tl7CsmbGtmbWvmraxm7OxnLSxnbWxnbaynrizn7e1oAAAAAAAAAAAACH5BAAAAAAALAAAAAAGAAUAAAUYIEVZ1ZZxEHJE2lUEAIFJxiAk08MsSuOEADs=",
+   "width": 2303,
+   "height": 1909,
+   "alt_text": "A work made of graphite, red pencil, and ink on tracing paper."
+  },
+  "date_display": "1893",
+  "artist_display": "Peter Joseph Weber\nAmerican, 1863–1923",
+  "is_public_domain": true,
+  "image_id": "a29b76cd-c1b7-e71f-cc11-dd36b3a4d0da"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

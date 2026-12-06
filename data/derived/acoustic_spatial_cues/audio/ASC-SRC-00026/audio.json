@@ -1,0 +1,71 @@
+{
+ "item_id": "ASC-SRC-00026",
+ "title": "Jordan Rd, Buena Vista, VA 24416, USA - Wind Over Jordan Road",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00026/MatthewWordBainWindOverJordanRoad5.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Noise",
+   "mean_score": 0.662
+  },
+  {
+   "label": "Pink noise",
+   "mean_score": 0.6616
+  },
+  {
+   "label": "White noise",
+   "mean_score": 0.51
+  },
+  {
+   "label": "Water",
+   "mean_score": 0.2101
+  },
+  {
+   "label": "Waterfall",
+   "mean_score": 0.1851
+  },
+  {
+   "label": "Rain",
+   "mean_score": 0.1369
+  },
+  {
+   "label": "Rustle",
+   "mean_score": 0.0582
+  },
+  {
+   "label": "Rain on surface",
+   "mean_score": 0.0508
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.0125,
+  "rms_p95": 0.02679,
+  "onsets_per_s": 0.967,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "environment",
+ "tag_check": {
+  "expected_labels": [
+   "Outside, urban or manmade",
+   "Outside, rural or natural",
+   "Rain",
+   "Wind",
+   "Vehicle",
+   "Traffic noise, roadway noise",
+   "Water"
+  ],
+  "agreeing_top5": [
+   "Water"
+  ],
+  "verdict": "confirmed"
+ }
+}

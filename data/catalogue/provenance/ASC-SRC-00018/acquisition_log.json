@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00018",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by-sa/3.0/",
+  "media_url": "https://archive.org/download/aporee_12368_14466/LuxembourgGrundTunnelundAufzug20.ogg",
+  "bytes": 1686605,
+  "sha256": "44c2ffa42a69d1534b5d7496b687e4a537b43ac9888a67fb616b4dd9384fd07e",
+  "provider_derivative": true,
+  "relevance_class": "resonance_echo",
+  "query": "doors_partitions"
+}

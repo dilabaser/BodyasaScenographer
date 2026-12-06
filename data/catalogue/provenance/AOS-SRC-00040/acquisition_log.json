@@ -1,0 +1,14 @@
+{
+  "item_id": "AOS-SRC-00040",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "Cleveland share_license_status=CC0",
+  "media_url": "https://openaccess-cdn.clevelandart.org/2000.5/2000.5_web.jpg",
+  "bytes": 290806,
+  "sha256": "3fb31fef97c695f300d586326da8bf1239fd1d5ca91c50f673b11a2be528c923",
+  "provider_derivative": false,
+  "relevance_class": "curtain_membrane",
+  "query": "curtain"
+}

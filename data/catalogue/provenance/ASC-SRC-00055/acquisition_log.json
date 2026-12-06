@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00055",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_16672_19372/Heebner35pm.ogg",
+  "bytes": 3020860,
+  "sha256": "fed7ce8bb2086abb8fc8545d9265a3a006a7d7043abdf5624ab80875263e3a1b",
+  "provider_derivative": true,
+  "relevance_class": "surface_friction",
+  "query": "surface_friction"
+}

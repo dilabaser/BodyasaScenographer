@@ -1,0 +1,239 @@
+{
+  "batch_id": "AOS-BAT-00001",
+  "reviewer": "project designer",
+  "exported": "2026-11-23T20:16:30.306Z",
+  "decisions": [
+    {
+      "cand_id": "AOS-BAT-00001-C001",
+      "dedup_key": "met:341987",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C002",
+      "dedup_key": "met:387340",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C003",
+      "dedup_key": "met:392389",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C004",
+      "dedup_key": "met:387355",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C005",
+      "dedup_key": "aic:114918",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C006",
+      "dedup_key": "aic:83518",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C007",
+      "dedup_key": "aic:81531",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C008",
+      "dedup_key": "met:388093",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C009",
+      "dedup_key": "met:384419",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C010",
+      "dedup_key": "aic:151991",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C011",
+      "dedup_key": "aic:109614",
+      "decision": "reject",
+      "reject_reason": "proposal: irrelevant (Roman intaglio gem with a theatre mask - jewellery; matched )",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C012",
+      "dedup_key": "met:676826",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C013",
+      "dedup_key": "met:349948",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C014",
+      "dedup_key": "met:418333",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C015",
+      "dedup_key": "aic:3996",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C016",
+      "dedup_key": "met:334791",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C017",
+      "dedup_key": "met:358695",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C018",
+      "dedup_key": "met:453054",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C019",
+      "dedup_key": "met:343112",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C020",
+      "dedup_key": "met:357871",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C021",
+      "dedup_key": "met:229541",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C022",
+      "dedup_key": "aic:181741",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C023",
+      "dedup_key": "flickr:2257251651",
+      "decision": "contextual",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C024",
+      "dedup_key": "sketchfab:9c7f1f712edc4b3196e8dcca39a9a537",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C025",
+      "dedup_key": "sketchfab:40688b848b6044f6af306ecdf2b8b105",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C026",
+      "dedup_key": "sketchfab:8cf2720724124c998df30a803a48b050",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C027",
+      "dedup_key": "sketchfab:bf643415e76440d88c9208e357f99691",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C028",
+      "dedup_key": "sketchfab:c864656eb0d74816b7b8b5d81b0917aa",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    },
+    {
+      "cand_id": "AOS-BAT-00001-C029",
+      "dedup_key": "sketchfab:4e0993560f6e4e7cb08b321902d279c9",
+      "decision": "reject",
+      "reject_reason": "proposal: irrelevant (TV remote control - matched the 'theatre seat' query; not sp)",
+      "note": "",
+      "time": "2026-11-23T20:16:25.476Z"
+    }
+  ]
+}

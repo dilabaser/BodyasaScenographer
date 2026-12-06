@@ -1,0 +1,119 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711509.ca.archive.org",
+    "dir": "/0/items/cachticka-strela-260928"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711509.ca.archive.org",
+    "dir": "/0/items/cachticka-strela-260928"
+   }
+  ]
+ },
+ "created": 1795463591,
+ "d1": "ia600508.us.archive.org",
+ "d2": "ia800508.us.archive.org",
+ "dir": "/14/items/cachticka-strela-260928",
+ "files": [
+  {
+   "name": "Cachticka strela 260928.m4a",
+   "source": "original",
+   "mtime": "1792322902",
+   "size": "38942475",
+   "md5": "456fbe6a70a9c59d629a62319d03821f",
+   "crc32": "14572d9b",
+   "sha1": "15e477731cca00d5740e50e7987aa5fe9870fa51",
+   "format": "MPEG-4 Audio",
+   "length": "2386.97",
+   "track": "01"
+  },
+  {
+   "name": "Cachticka strela 260928.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "Cachticka strela 260928.m4a",
+   "mtime": "1792323975",
+   "size": "37716",
+   "md5": "8eec457155c02baefb0aab8663481ad3",
+   "crc32": "fa044bcc",
+   "sha1": "28ef84c11401610f31cc3177291fc3a0e828fec7"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1792324049",
+   "size": "3843",
+   "md5": "36fcb160be427271e32bcf8ec110d16a",
+   "crc32": "ada19453",
+   "sha1": "506ce71b5a8880394b24ef9af8d2bafc8dd26beb",
+   "format": "Item Tile"
+  },
+  {
+   "name": "cachticka-strela-260928_archive.torrent",
+   "source": "metadata",
+   "btih": "f68ec502109720a7cb73827c6f000b958623f007",
+   "mtime": "1792324065",
+   "size": "3593",
+   "md5": "c0650ac0a32e6f35c56f00c967410880",
+   "crc32": "9bbe264f",
+   "sha1": "c28c9b8da5449eac7de9dea4c28598fcc83d1f5b",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "cachticka-strela-260928_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "590fa639e173c3f95cddd8d26e29f6ca",
+   "summation": "md5"
+  },
+  {
+   "name": "cachticka-strela-260928_meta.sqlite",
+   "source": "original",
+   "mtime": "1792323004",
+   "size": "28672",
+   "md5": "581c7c98ac327efaa687c181ef44fc02",
+   "crc32": "d2f90151",
+   "sha1": "7d7a1fd574bce461c93927926a02e840d7e7cd3c",
+   "format": "Metadata"
+  },
+  {
+   "name": "cachticka-strela-260928_meta.xml",
+   "source": "original",
+   "mtime": "1792323996",
+   "size": "3365",
+   "md5": "76359011de7377040b7087fb5e26d0fc",
+   "crc32": "19364cfd",
+   "sha1": "d94e92c79dc6ee0615b6cbbe7a1ba87ec961d3f8",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 7,
+ "item_last_updated": 1792324069,
+ "item_size": 39019664,
+ "metadata": {
+  "identifier": "cachticka-strela-260928",
+  "mediatype": "audio",
+  "collection": "opensource_audio",
+  "creator": "Ján Repka",
+  "date": "2026-09-28",
+  "description": "<p><b style=\"font-family:'Twemoji Country Flags', 'Google Sans Flex', 'Google Sans', 'Helvetica Neue', sans-serif;\">🇸🇰 SLOVENSKY</b></p><p><b>Čachtická strela – Zvukový záznam z jazdy </b><b>(Myjava - Nové Mesto nad Váhom)</b></p><p>Autentická terénna nahrávka (field recording) z takmer prázdnej jazdy motorového vlaku na ikonickej trati v okolí Myjavy (tzv. Čachtická strela). Nahrávka zachytáva reálny zvuk motorového vozňa, prejazd koľajnicami a kompletnú zvukovú kulisu cesty.</p><p><b>Čo na nahrávke počuť:</b></p><ul><li><p>Signalizačné pípanie dverí a zapískanie pred odchodom zo stanice</p></li><li><p>Hlásenia nasledujúcich staníc a zastávok</p></li><li><p>Zvuk motora, podvozku a škrípanie v zákrutách</p></li><li><p>Prirodzený ambientný ruch vo vozni a tiché rozhovory v pozadí</p></li></ul><p><i>Poznámka: Archívny záznam pre železničných nadšencov, dokumentárne účely a zachovanie atmosferických zvukov regionálnej dopravy.</i></p><p><b style=\"font-family:'Twemoji Country Flags', 'Google Sans Flex', 'Google Sans', 'Helvetica Neue', sans-serif;\">🇬🇧 ENGLISH</b></p><p><b>Čachtická strela – Train Ride Field Recording (Myjava - Nové Mesto nad Váhom)</b></p><p>Authentic audio field recording of a near-empty passenger train ride on the local rail line near Myjava, Slovakia (known locally as <i>Čachtická strela</i>). The recording captures the raw engine sounds, track movement, and full atmospheric environment of the journey.</p><p><b>Audio features included:</b></p><ul><li><p>Door warning beeps and conductor/station whistles before departure</p></li><li><p>Automated onboard next-station announcements</p></li><li><p>Engine sounds, track movement, and curve squeals</p></li><li><p>Natural cabin ambience and faint background conversations</p></li></ul><p><i>Note: Archival recording preserved for railfans, soundscape archiving, and regional transport history.</i></p>",
+  "language": "slo",
+  "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+  "scanner": "Internet Archive HTML5 Uploader 1.7.0",
+  "subject": "Čachtická strela; Myjava; ZSSK; Slovakia; field recording; train soundscape; ambient audio; railfanning; Slovak railways; motorovy vlak",
+  "title": "Os Čachtická strela - Ambient Train Ride Audio 2026/09/28 16:09",
+  "uploader": "jankorepka888@gmail.com",
+  "publicdate": "2026-10-18 11:29:16",
+  "addeddate": "2026-10-18 11:29:16",
+  "curation": "[curator]validator@archive.org[/curator][date]20261018113054[/date][comment]checked for malware[/comment]"
+ },
+ "server": "ia600508.us.archive.org",
+ "uniq": 1089879543,
+ "workable_servers": [
+  "ia600508.us.archive.org",
+  "ia800508.us.archive.org"
+ ]
+}

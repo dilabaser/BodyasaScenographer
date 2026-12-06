@@ -1,0 +1,255 @@
+{
+ "fragment_id": "FRG-004",
+ "session": "S20261124-k3g1",
+ "source_item_id": "AOS-SRC-00037",
+ "source_file": "data/anatomy_of_space/raw/image/AOS-SRC-00037/aic_86742_default.jpg",
+ "source_sha256": "bfbaea1cf7d92790788dfc71cc71c41cdfcdf9a053cebe75b2f5eda5b353c6fb",
+ "method": "sam2.1_points_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "seconds": 2.82
+ },
+ "prompt": {
+  "points": [
+   [
+    668.8064516129033,
+    716.6243743047831
+   ]
+  ],
+  "labels": [
+   1
+  ]
+ },
+ "geometry": {
+  "bbox_px": [
+   401,
+   362,
+   510,
+   581
+  ],
+  "aspect_h_over_w": 1.1392,
+  "outers": [
+   [
+    [
+     0.251,
+     0.0103
+    ],
+    [
+     0.2784,
+     0.0654
+    ],
+    [
+     0.2667,
+     0.0981
+    ],
+    [
+     0.2118,
+     0.0929
+    ],
+    [
+     0.2039,
+     0.1429
+    ],
+    [
+     0.1333,
+     0.1876
+    ],
+    [
+     0.1725,
+     0.2186
+    ],
+    [
+     0.1647,
+     0.2633
+    ],
+    [
+     0.1098,
+     0.3029
+    ],
+    [
+     0.0667,
+     0.2874
+    ],
+    [
+     0.0627,
+     0.3425
+    ],
+    [
+     0.0,
+     0.346
+    ],
+    [
+     0.0039,
+     0.3683
+    ],
+    [
+     0.0627,
+     0.3907
+    ],
+    [
+     0.0176,
+     0.4699
+    ],
+    [
+     0.0588,
+     0.4458
+    ],
+    [
+     0.0667,
+     0.4974
+    ],
+    [
+     0.1373,
+     0.4871
+    ],
+    [
+     0.1333,
+     0.5508
+    ],
+    [
+     0.2471,
+     0.6231
+    ],
+    [
+     0.2902,
+     0.7022
+    ],
+    [
+     0.3588,
+     0.6489
+    ],
+    [
+     0.3961,
+     0.654
+    ],
+    [
+     0.4412,
+     0.8279
+    ],
+    [
+     0.4078,
+     0.9862
+    ],
+    [
+     0.5235,
+     0.9983
+    ],
+    [
+     0.5588,
+     0.6781
+    ],
+    [
+     0.6686,
+     0.6799
+    ],
+    [
+     0.6686,
+     0.6506
+    ],
+    [
+     0.7314,
+     0.6162
+    ],
+    [
+     0.749,
+     0.5594
+    ],
+    [
+     0.8549,
+     0.4423
+    ],
+    [
+     0.9588,
+     0.4578
+    ],
+    [
+     0.9353,
+     0.42
+    ],
+    [
+     0.9961,
+     0.3976
+    ],
+    [
+     0.9608,
+     0.3563
+    ],
+    [
+     0.9922,
+     0.3219
+    ],
+    [
+     0.9294,
+     0.3115
+    ],
+    [
+     0.9275,
+     0.2392
+    ],
+    [
+     0.8843,
+     0.2461
+    ],
+    [
+     0.8039,
+     0.1756
+    ],
+    [
+     0.8569,
+     0.1291
+    ],
+    [
+     0.7882,
+     0.0981
+    ],
+    [
+     0.8078,
+     0.0413
+    ],
+    [
+     0.7373,
+     0.0155
+    ],
+    [
+     0.602,
+     0.0361
+    ],
+    [
+     0.3824,
+     0.0
+    ]
+   ]
+  ],
+  "holes": [],
+  "vertices": 47,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-004.png",
+ "mask": "fragments/FRG-004_mask.png",
+ "measured_features": {
+  "bbox": [
+   401,
+   362,
+   510,
+   581
+  ],
+  "aspect_w_h": 0.878,
+  "fill_ratio": 0.495,
+  "porosity": 0.0,
+  "solidity": 0.757,
+  "edge_density": 0.126,
+  "vertical_structure": 0.511,
+  "lower_centre_fill": 0.473,
+  "upper_band_fill": 0.616,
+  "mean_luminance": 0.681
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "invites_pausing",
+ "suggestion_rule": "medium, irregular mass (no stronger rule matched)",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-11-24T16:05:35"
+}

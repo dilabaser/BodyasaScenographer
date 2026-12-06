@@ -1,0 +1,188 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/40688b848b6044f6af306ecdf2b8b105",
+  "uid": "40688b848b6044f6af306ecdf2b8b105",
+  "name": "Chair (England) 1750-60",
+  "staffpickedAt": null,
+  "viewCount": 1904,
+  "likeCount": 78,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/none-40688b848b6044f6af306ecdf2b8b105",
+  "embedUrl": "https://sketchfab.com/models/40688b848b6044f6af306ecdf2b8b105/embed",
+  "commentCount": 0,
+  "isDownloadable": true,
+  "publishedAt": "2020-02-20T21:42:10.729968",
+  "tags": [
+    {
+      "name": "decorative",
+      "slug": "decorative",
+      "uri": "https://api.sketchfab.com/v3/tags/decorative"
+    },
+    {
+      "name": "furniture",
+      "slug": "furniture",
+      "uri": "https://api.sketchfab.com/v3/tags/furniture"
+    },
+    {
+      "name": "england",
+      "slug": "england",
+      "uri": "https://api.sketchfab.com/v3/tags/england"
+    },
+    {
+      "name": "smithsonian",
+      "slug": "smithsonian",
+      "uri": "https://api.sketchfab.com/v3/tags/smithsonian"
+    },
+    {
+      "name": "smithsonian-institution",
+      "slug": "smithsonian-institution",
+      "uri": "https://api.sketchfab.com/v3/tags/smithsonian-institution"
+    },
+    {
+      "name": "chair",
+      "slug": "chair",
+      "uri": "https://api.sketchfab.com/v3/tags/chair"
+    },
+    {
+      "name": "smithsonian-digitization-program_office",
+      "slug": "smithsonian-digitization-program_office",
+      "uri": "https://api.sketchfab.com/v3/tags/smithsonian-digitization-program_office"
+    },
+    {
+      "name": "cooper-hewitt",
+      "slug": "cooper-hewitt",
+      "uri": "https://api.sketchfab.com/v3/tags/cooper-hewitt"
+    },
+    {
+      "name": "smithsonian-design-museum",
+      "slug": "smithsonian-design-museum",
+      "uri": "https://api.sketchfab.com/v3/tags/smithsonian-design-museum"
+    }
+  ],
+  "categories": [
+    {
+      "name": "cultural-heritage-history"
+    },
+    {
+      "name": "furniture-home"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "8aafed413a324959a98295c3855bcb82",
+        "size": 734,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/40688b848b6044f6af306ecdf2b8b105/thumbnails/df3a1f5165134aa5a7988339b68191ce/239cd2f73dfe444b849bafbe6fcd0faf.jpeg",
+        "height": 36
+      },
+      {
+        "uid": "b371c619085447f380f46375cf372e6d",
+        "size": 2870,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/40688b848b6044f6af306ecdf2b8b105/thumbnails/df3a1f5165134aa5a7988339b68191ce/e8f7a74ad30d403bbc5e43b2d2a7c5e0.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "df7601414cd8406f85470d85d79dda63",
+        "size": 12731,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/40688b848b6044f6af306ecdf2b8b105/thumbnails/df3a1f5165134aa5a7988339b68191ce/2a61599b5c3241dc8ef7f265a537e50a.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "adeba9f243984901a45a81a64200fd17",
+        "size": 21841,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/40688b848b6044f6af306ecdf2b8b105/thumbnails/df3a1f5165134aa5a7988339b68191ce/ccb0bae212b743b3b3a759b869e3b71c.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "d2719797d67b459ea19243db63ba8821",
+        "size": 63882,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/40688b848b6044f6af306ecdf2b8b105/thumbnails/df3a1f5165134aa5a7988339b68191ce/768c2bdbc42448388162769470f97ea7.jpeg",
+        "height": 1080
+      }
+    ]
+  },
+  "user": {
+    "uid": "27357ad36f1b4038aa95f6290e6e39be",
+    "username": "Smithsonian",
+    "displayName": "The Smithsonian Institution",
+    "profileUrl": "https://sketchfab.com/Smithsonian",
+    "account": "prem",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/109093e6abba4781a75084e1dc91c376",
+      "images": [
+        {
+          "size": 2136,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/109093e6abba4781a75084e1dc91c376/18cb53437afe4f98a725796fda1a1e7d.png",
+          "height": 32
+        },
+        {
+          "size": 3919,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/109093e6abba4781a75084e1dc91c376/2d43972de92144f6ac8d16d20fcd0b0c.png",
+          "height": 48
+        },
+        {
+          "size": 9057,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/109093e6abba4781a75084e1dc91c376/0dcfb687b639447087c3dbbe1f3aaf6a.png",
+          "height": 90
+        },
+        {
+          "size": 10340,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/109093e6abba4781a75084e1dc91c376/c82e2b497da1474da172b359c070e517.png",
+          "height": 100
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/27357ad36f1b4038aa95f6290e6e39be"
+  },
+  "description": "Smithsonian source data can be found [here](https://ids.si.edu/ids/media_view?id=3d_package:ff607e3c-3d88-4422-a246-3976aa4839dc)\n\nThis media file is in the public domain (free of copyright restrictions). You can copy, modify, and distribute this work without contacting the Smithsonian. For more information and to review the 3D disclaimer, visit the Smithsonian’s [Terms of Use](https://www.si.edu/Termsofuse) page.\n\nSide Chair\n\nMedium: red walnut, silk damask (modern)\n\nType: furniture, Decorative Arts, chair\n\nObject Name: chair\n\nMade In: probably Birmingham, England\n\nDate: 1750–60\n\nCredit Line: Museum purchase from General Acquisitions Endowment Fund\n\nAccession Number: 2006-5-1\n\nData Source: Cooper Hewitt, Smithsonian Design Museum\n\nEDAN-URL: edanmdm:chndm_2006-5-1",
+  "faceCount": 150000,
+  "createdAt": "2020-02-20T21:38:48.446872",
+  "vertexCount": 74868,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 2,
+      "size": 21029288,
+      "type": "glb",
+      "textureMaxResolution": 4096,
+      "faceCount": 150000,
+      "vertexCount": 96263
+    },
+    "gltf": {
+      "textureCount": 2,
+      "size": 18800199,
+      "type": "gltf",
+      "textureMaxResolution": 4096,
+      "faceCount": 150000,
+      "vertexCount": 96263
+    },
+    "source": {
+      "textureCount": null,
+      "size": 22109116,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 4960456,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": {
+    "uid": "7c23a1ba438d4306920229c12afcb5f9",
+    "label": "CC0 Public Domain"
+  }
+}

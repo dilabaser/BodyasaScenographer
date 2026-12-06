@@ -1,0 +1,190 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/c06a90513c094819b65fd7205891fb8f",
+  "uid": "c06a90513c094819b65fd7205891fb8f",
+  "name": "Cabbage Stage - Low Poly Medieval, CC0",
+  "staffpickedAt": null,
+  "viewCount": 5,
+  "likeCount": 0,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/none-c06a90513c094819b65fd7205891fb8f",
+  "embedUrl": "https://sketchfab.com/models/c06a90513c094819b65fd7205891fb8f/embed",
+  "commentCount": 0,
+  "isDownloadable": true,
+  "publishedAt": "2026-10-28T18:06:12.522643",
+  "tags": [
+    {
+      "name": "medieval",
+      "slug": "medieval",
+      "uri": "https://api.sketchfab.com/v3/tags/medieval"
+    },
+    {
+      "name": "game-ready",
+      "slug": "game-ready",
+      "uri": "https://api.sketchfab.com/v3/tags/game-ready"
+    },
+    {
+      "name": "cc0",
+      "slug": "cc0",
+      "uri": "https://api.sketchfab.com/v3/tags/cc0"
+    },
+    {
+      "name": "godot",
+      "slug": "godot",
+      "uri": "https://api.sketchfab.com/v3/tags/godot"
+    },
+    {
+      "name": "unity",
+      "slug": "unity",
+      "uri": "https://api.sketchfab.com/v3/tags/unity"
+    },
+    {
+      "name": "low-poly",
+      "slug": "low-poly",
+      "uri": "https://api.sketchfab.com/v3/tags/low-poly"
+    },
+    {
+      "name": "lowpoly",
+      "slug": "lowpoly",
+      "uri": "https://api.sketchfab.com/v3/tags/lowpoly"
+    },
+    {
+      "name": "gameasset",
+      "slug": "gameasset",
+      "uri": "https://api.sketchfab.com/v3/tags/gameasset"
+    },
+    {
+      "name": "stylized",
+      "slug": "stylized",
+      "uri": "https://api.sketchfab.com/v3/tags/stylized"
+    },
+    {
+      "name": "fantasy",
+      "slug": "fantasy",
+      "uri": "https://api.sketchfab.com/v3/tags/fantasy"
+    }
+  ],
+  "categories": [
+    {
+      "name": "nature-plants"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "9720d0d010cb46ca9728d84e5fcaed16",
+        "size": 955,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/c06a90513c094819b65fd7205891fb8f/thumbnails/fa168084920d43908fd08c4410eae84e/43ae8f415d3a49e1b3374786ef7d7a9e.jpeg",
+        "height": 36
+      },
+      {
+        "uid": "c6a38db6619247419249986003ee361f",
+        "size": 2872,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/c06a90513c094819b65fd7205891fb8f/thumbnails/fa168084920d43908fd08c4410eae84e/9581ebc1b1034c13b6be877f32711489.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "60b898547cbf48fd9a53191e90d07223",
+        "size": 12012,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/c06a90513c094819b65fd7205891fb8f/thumbnails/fa168084920d43908fd08c4410eae84e/cacee9fb495347bdb01c0ad92b0b7c2e.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "7699c42fa34e4fd2a49ae67916a809c9",
+        "size": 19764,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/c06a90513c094819b65fd7205891fb8f/thumbnails/fa168084920d43908fd08c4410eae84e/2a82e233b03c45579d0f351eaad16a08.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "78600de9b12a48f6a01a5acfe453558e",
+        "size": 55930,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/c06a90513c094819b65fd7205891fb8f/thumbnails/fa168084920d43908fd08c4410eae84e/c1ec3af8579343eea62523dbd9c10f37.jpeg",
+        "height": 1080
+      }
+    ]
+  },
+  "user": {
+    "uid": "567ac39cb547451fbf29041806668237",
+    "username": "Avramania",
+    "displayName": "Avramania",
+    "profileUrl": "https://sketchfab.com/Avramania",
+    "account": "basic",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/2c07d41ab7874b339351100081cc0dbf",
+      "images": [
+        {
+          "size": 1044,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/2c07d41ab7874b339351100081cc0dbf/eb960134f4564b5c9ff59cbdf3da092b.png",
+          "height": 32
+        },
+        {
+          "size": 1814,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/2c07d41ab7874b339351100081cc0dbf/7fdfd30b8b3f411193ee5806d90ea653.png",
+          "height": 48
+        },
+        {
+          "size": 3779,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/2c07d41ab7874b339351100081cc0dbf/9009b6b581d2420e8f1699879ceb2be6.png",
+          "height": 90
+        },
+        {
+          "size": 4339,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/2c07d41ab7874b339351100081cc0dbf/6d26ed6f30dc4993a75c7e08f868500d.png",
+          "height": 100
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/567ac39cb547451fbf29041806668237"
+  },
+  "description": "Cabbage Stage, from the free edition of the Farm & Harvest pack in the Avramania Asset Library.\n\nLow poly (510 triangles), flat shaded, real-world scale (1 unit = 1 m). Every model in the library uses one material and the same 256 x 256 palette texture, so they all fit together.\n\nLicence: CC0. Use it in anything, including games you sell. No credit needed.\n\nAll 203 free models in one download: https://avramania.itch.io/free-collection\nThe whole Farm & Harvest pack: https://avramania.itch.io/farm-harvest\nEvery pack: https://avramania.com/resources",
+  "faceCount": 510,
+  "createdAt": "2026-10-28T18:05:59.184177",
+  "vertexCount": 273,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 2,
+      "size": 44548,
+      "type": "glb",
+      "textureMaxResolution": 256,
+      "faceCount": 510,
+      "vertexCount": 1050
+    },
+    "gltf": {
+      "textureCount": 2,
+      "size": 12712,
+      "type": "gltf",
+      "textureMaxResolution": 256,
+      "faceCount": 510,
+      "vertexCount": 1050
+    },
+    "source": {
+      "textureCount": null,
+      "size": 41086,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 42139,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": {
+    "uid": "7c23a1ba438d4306920229c12afcb5f9",
+    "label": "CC0 Public Domain"
+  }
+}

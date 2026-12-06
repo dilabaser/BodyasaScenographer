@@ -1,0 +1,44 @@
+{"time": "2026-11-23T20:50:24+00:00", "row": "1", "event": "status:licence_failed", "detail": "no open media file within size limit"}
+{"time": "2026-11-23T20:50:26+00:00", "row": "2", "event": "status:reviewed_accept", "detail": null}
+{"time": "2026-11-23T20:50:34+00:00", "row": "2", "event": "status:downloaded", "detail": null}
+{"time": "2026-11-23T20:50:34+00:00", "row": "2", "event": "status:registered", "detail": null}
+{"time": "2026-11-23T20:50:34+00:00", "row": "2", "event": "registered", "detail": "COS-SRC-00002"}
+{"time": "2026-11-23T20:50:34+00:00", "row": "3", "event": "status:reviewed_accept", "detail": null}
+{"time": "2026-11-23T20:53:04+00:00", "row": "3", "event": "status:downloaded", "detail": null}
+{"time": "2026-11-23T20:53:04+00:00", "row": "3", "event": "status:registered", "detail": null}
+{"time": "2026-11-23T20:53:04+00:00", "row": "3", "event": "registered", "detail": "COS-SRC-00003"}
+{"time": "2026-11-23T20:53:05+00:00", "row": "4", "event": "status:reviewed_accept", "detail": null}
+{"time": "2026-11-23T20:53:50+00:00", "row": "4", "event": "status:downloaded", "detail": null}
+{"time": "2026-11-23T20:53:51+00:00", "row": "4", "event": "status:registered", "detail": null}
+{"time": "2026-11-23T20:53:51+00:00", "row": "4", "event": "registered", "detail": "COS-SRC-00004"}
+{"time": "2026-11-23T20:53:52+00:00", "row": "5", "event": "status:reviewed_accept", "detail": null}
+{"time": "2026-11-23T20:56:46+00:00", "row": "5", "event": "status:downloaded", "detail": null}
+{"time": "2026-11-23T20:56:46+00:00", "row": "5", "event": "status:registered", "detail": null}
+{"time": "2026-11-23T20:56:46+00:00", "row": "5", "event": "registered", "detail": "COS-SRC-00005"}
+{"time": "2026-11-23T20:56:47+00:00", "row": "6", "event": "status:licence_failed", "detail": "no open media file within size limit"}
+{"time": "2026-11-23T20:56:48+00:00", "row": "7", "event": "status:reviewed_accept", "detail": null}
+{"time": "2026-11-23T20:59:24+00:00", "row": "7", "event": "status:downloaded", "detail": null}
+{"time": "2026-11-23T20:59:24+00:00", "row": "7", "event": "status:registered", "detail": null}
+{"time": "2026-11-23T20:59:24+00:00", "row": "7", "event": "registered", "detail": "COS-SRC-00006"}
+{"time": "2026-11-23T20:59:25+00:00", "row": "8", "event": "status:reviewed_accept", "detail": null}
+{"time": "2026-11-23T20:59:36+00:00", "row": "8", "event": "status:downloaded", "detail": null}
+{"time": "2026-11-23T20:59:36+00:00", "row": "8", "event": "status:registered", "detail": null}
+{"time": "2026-11-23T20:59:36+00:00", "row": "8", "event": "registered", "detail": "COS-SRC-00007"}
+{"time": "2026-11-23T20:59:37+00:00", "row": "9", "event": "status:reviewed_accept", "detail": null}
+{"time": "2026-11-23T20:59:55+00:00", "row": "9", "event": "status:downloaded", "detail": null}
+{"time": "2026-11-23T20:59:55+00:00", "row": "9", "event": "status:registered", "detail": null}
+{"time": "2026-11-23T20:59:55+00:00", "row": "9", "event": "registered", "detail": "COS-SRC-00008"}
+{"time": "2026-11-23T21:00:02+00:00", "row": "10", "event": "status:reviewed_accept", "detail": null}
+{"time": "2026-11-23T21:01:52+00:00", "row": "10", "event": "status:downloaded", "detail": null}
+{"time": "2026-11-23T21:01:52+00:00", "row": "10", "event": "status:registered", "detail": null}
+{"time": "2026-11-23T21:01:52+00:00", "row": "10", "event": "registered", "detail": "COS-SRC-00009"}
+{"time": "2026-11-23T21:01:57+00:00", "row": "11", "event": "status:reviewed_accept", "detail": null}
+{"time": "2026-11-23T21:03:59+00:00", "row": "11", "event": "status:downloaded", "detail": null}
+{"time": "2026-11-23T21:03:59+00:00", "row": "11", "event": "status:registered", "detail": null}
+{"time": "2026-11-23T21:03:59+00:00", "row": "11", "event": "registered", "detail": "COS-SRC-00010"}
+{"time": "2026-11-23T21:04:00+00:00", "row": "12", "event": "status:reviewed_accept", "detail": null}
+{"time": "2026-11-23T21:06:00+00:00", "row": "12", "event": "status:downloaded", "detail": null}
+{"time": "2026-11-23T21:06:00+00:00", "row": "12", "event": "status:registered", "detail": null}
+{"time": "2026-11-23T21:06:00+00:00", "row": "12", "event": "registered", "detail": "COS-SRC-00011"}
+{"time": "2026-11-23T21:06:01+00:00", "row": "13", "event": "status:licence_failed", "detail": "no open media file within size limit"}
+{"time": "2026-11-23T21:06:02+00:00", "row": "14", "event": "status:licence_failed", "detail": "no open media file within size limit"}

@@ -1,0 +1,156 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/8cf2720724124c998df30a803a48b050",
+  "uid": "8cf2720724124c998df30a803a48b050",
+  "name": "Japanese Folding Screen",
+  "staffpickedAt": null,
+  "viewCount": 1513,
+  "likeCount": 47,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/none-8cf2720724124c998df30a803a48b050",
+  "embedUrl": "https://sketchfab.com/models/8cf2720724124c998df30a803a48b050/embed",
+  "commentCount": 0,
+  "isDownloadable": true,
+  "publishedAt": "2017-09-02T12:58:31.342276",
+  "tags": [
+    {
+      "name": "folding",
+      "slug": "folding",
+      "uri": "https://api.sketchfab.com/v3/tags/folding"
+    },
+    {
+      "name": "foldingscreen",
+      "slug": "foldingscreen",
+      "uri": "https://api.sketchfab.com/v3/tags/foldingscreen"
+    },
+    {
+      "name": "screen",
+      "slug": "screen",
+      "uri": "https://api.sketchfab.com/v3/tags/screen"
+    },
+    {
+      "name": "japanese",
+      "slug": "japanese",
+      "uri": "https://api.sketchfab.com/v3/tags/japanese"
+    }
+  ],
+  "categories": [
+    {
+      "name": "art-abstract"
+    },
+    {
+      "name": "furniture-home"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "70bb734b1ce24446a06e1deabb6e2fa8",
+        "size": 13272,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/8cf2720724124c998df30a803a48b050/thumbnails/180af2afdef24836869e3c29dba0a9e3/720x405.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "2cb27f9881a84c56833f6456397b63b4",
+        "size": 2819,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/8cf2720724124c998df30a803a48b050/thumbnails/180af2afdef24836869e3c29dba0a9e3/256x144.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "50dd3f2ac1cd4987aeaf5b3ee5da03bf",
+        "size": 936,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/8cf2720724124c998df30a803a48b050/thumbnails/180af2afdef24836869e3c29dba0a9e3/64x36.jpeg",
+        "height": 36
+      },
+      {
+        "uid": "e545941c16a2451aaa5ff656e92f5077",
+        "size": 17529,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/8cf2720724124c998df30a803a48b050/thumbnails/180af2afdef24836869e3c29dba0a9e3/1024x576.jpeg",
+        "height": 576
+      }
+    ]
+  },
+  "user": {
+    "uid": "73b8c87b4290467e8f9c9e23798bf08a",
+    "username": "tomtom1298",
+    "displayName": "tomtom1298",
+    "profileUrl": "https://sketchfab.com/tomtom1298",
+    "account": "basic",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/d8c1b34078384cd89509a5cc23780196",
+      "images": [
+        {
+          "size": 3668,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/d8c1b34078384cd89509a5cc23780196/92c6827e45b44a2e8369617ed7fd02ee.jpeg",
+          "height": 100
+        },
+        {
+          "size": 3287,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/d8c1b34078384cd89509a5cc23780196/dd5c6ab0ffc1420a940b63619b9a1248.jpeg",
+          "height": 90
+        },
+        {
+          "size": 1285,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/d8c1b34078384cd89509a5cc23780196/71cfbfaf598a4c659f805d608c89157d.jpeg",
+          "height": 48
+        },
+        {
+          "size": 801,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/d8c1b34078384cd89509a5cc23780196/c847f66942f3444b94d3b5b9753f845b.jpeg",
+          "height": 32
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/73b8c87b4290467e8f9c9e23798bf08a"
+  },
+  "description": "An Japanese Folding screen \n\nMade in a program named Roblox Studio.",
+  "faceCount": 1264,
+  "createdAt": "2017-08-12T17:41:38.533842",
+  "vertexCount": 746,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 8,
+      "size": 2899040,
+      "type": "glb",
+      "textureMaxResolution": 2048,
+      "faceCount": 1264,
+      "vertexCount": 2098
+    },
+    "gltf": {
+      "textureCount": 8,
+      "size": 2815555,
+      "type": "gltf",
+      "textureMaxResolution": 2048,
+      "faceCount": 1264,
+      "vertexCount": 2098
+    },
+    "source": {
+      "textureCount": null,
+      "size": 3545635,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 1566191,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": {
+    "uid": "322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution"
+  }
+}

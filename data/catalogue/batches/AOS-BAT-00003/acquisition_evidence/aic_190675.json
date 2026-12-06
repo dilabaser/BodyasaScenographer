@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 190675,
+  "title": "Ravinia Music Pavilion",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBQAFAPQAAK6uoLa1pLe3q7e4q7i4q7m5q7++qri4rLm5rbm6rbi5rrm6r7u7r7y8rL69rry9sb29sb6+sMLBq8LBscDAtMHBtcPDtcXFuAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAFAAUAAAUV4AURj1Uth0IVQ4Iw0wEIkeQEjRECADs=",
+   "width": 4632,
+   "height": 4851,
+   "alt_text": "A work made of ink on linen."
+  },
+  "date_display": "1905",
+  "artist_display": "Peter J. Weber \nAmerican, born Germany, 1863-1923",
+  "is_public_domain": true,
+  "image_id": "4be193c8-8aff-429e-fa2d-5b4bfa256a97"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

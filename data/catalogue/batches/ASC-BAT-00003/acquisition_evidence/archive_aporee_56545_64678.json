@@ -1,0 +1,181 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn721808.ca.archive.org",
+    "dir": "/0/items/aporee_56545_64678"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn721808.ca.archive.org",
+    "dir": "/0/items/aporee_56545_64678"
+   }
+  ]
+ },
+ "created": 1795468400,
+ "d1": "dn801708.us.archive.org",
+ "dir": "/0/items/aporee_56545_64678",
+ "files": [
+  {
+   "name": "20211202BelfastChristmasMarketOutsidePreRestriction.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "20211202BelfastChristmasMarketOutsidePreRestriction.wav",
+   "mtime": "1651055467",
+   "size": "60168",
+   "md5": "8688808ffe8b3c79a412a8287065f1e0",
+   "crc32": "fb63fd91",
+   "sha1": "a406dd12d2d50bd7af403a6c7a83ac95fd967be7"
+  },
+  {
+   "name": "20211202BelfastChristmasMarketOutsidePreRestriction.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "20211202BelfastChristmasMarketOutsidePreRestriction.wav",
+   "mtime": "1651055397",
+   "size": "51547519",
+   "md5": "68242c958b49a70721afc22679cfd5c2",
+   "crc32": "12913846",
+   "sha1": "278d0ee47cf5d5fb88bad7d59c70c9c4c558614c",
+   "length": "240"
+  },
+  {
+   "name": "20211202BelfastChristmasMarketOutsidePreRestriction.mp3",
+   "source": "derivative",
+   "bitrate": "186",
+   "format": "VBR MP3",
+   "original": "20211202BelfastChristmasMarketOutsidePreRestriction.wav",
+   "mtime": "1651055382",
+   "size": "5576312",
+   "md5": "5c96f46ad9437208e326f5d2cc6b87a5",
+   "crc32": "37b28ea3",
+   "sha1": "22713d3e1eb5f47f16af0f496c063f2a1538fb75",
+   "length": "240.05"
+  },
+  {
+   "name": "20211202BelfastChristmasMarketOutsidePreRestriction.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "20211202BelfastChristmasMarketOutsidePreRestriction.wav",
+   "mtime": "1651055421",
+   "size": "22890",
+   "md5": "31aed215b9515dcb5c874353faec94df",
+   "crc32": "16fa552f",
+   "sha1": "a55947c679e23b807928a2958ccdb67402e4f3c0"
+  },
+  {
+   "name": "20211202BelfastChristmasMarketOutsidePreRestriction.wav",
+   "source": "original",
+   "mtime": "1651055303",
+   "size": "69120182",
+   "md5": "f70bb462b04a3f04448cf5e58808e31d",
+   "crc32": "11a278c5",
+   "sha1": "aa8d55e802e1ecd3f992259d19fa16d6d9bb3704",
+   "format": "WAVE",
+   "length": "240",
+   "track": "01"
+  },
+  {
+   "name": "20211202BelfastChristmasMarketOutsidePreRestriction_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "20211202BelfastChristmasMarketOutsidePreRestriction.wav",
+   "mtime": "1651055432",
+   "size": "269469",
+   "md5": "bcb397aa16a8efaae02127fe47aa439e",
+   "crc32": "4056764c",
+   "sha1": "ddacefbe8b56b78917b413739294180548f09289"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1651055483",
+   "size": "3156",
+   "md5": "42178c2a382c2dc626e2ab4bb5a3af72",
+   "crc32": "1fdd1c7d",
+   "sha1": "97938bfd5d1a9042c78b469ebad9a6d7380f6b73",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_56545_64678_archive.torrent",
+   "source": "metadata",
+   "btih": "5a73e9da36e10b3b543814f2e7f8653ec14325dd",
+   "mtime": "1651055493",
+   "size": "7770",
+   "md5": "bf6f044d460e64297e38282d8f681b16",
+   "crc32": "77e47e3d",
+   "sha1": "2393763b878b80bebbfe7df7ad99b1332b0e79b7",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_56545_64678_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "cd529f1f499439b59bf98276d4fdfdc7",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_56545_64678_meta.sqlite",
+   "source": "original",
+   "mtime": "1651055323",
+   "size": "20480",
+   "md5": "34a2d038c4b24ae92502f0ed7584f2ae",
+   "crc32": "96b98fb7",
+   "sha1": "17276437a48015c1328864988cb7125b20657780",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_56545_64678_meta.xml",
+   "source": "original",
+   "mtime": "1788971296",
+   "size": "2033",
+   "md5": "b985a925e47972e4cf87898a93d4cf48",
+   "crc32": "d9512149",
+   "sha1": "6fb2a7cde03fb19af2dd311c778d19b675ddbc11",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 11,
+ "item_last_updated": 1788971297,
+ "item_size": 126629979,
+ "metadata": {
+  "identifier": "aporee_56545_64678",
+  "altitude": "14",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=54.597142004944; longitude=-5.9298929076498; elevation=14; name=Belfast, County Antrim, Ulster, Northern Ireland, BT1 5GS, United Kingdom; date=2021-12-02 18:37:00 Europe/London;",
+  "creator": "Georgios Varoutsos",
+  "date": "2021-12-02 18:37:00",
+  "description": "After two years without any Christmas Markets, the city of Belfast decided to organise it again. This recording faces the queue waiting to go inside the market as the rain falls. Recording of a queue waiting, vehicle passing, raindrops falling, wet roads, wet sidewalk, pedestrians, multi-group chatter, \"Not wearing masks\", metal gate movement, vehicle horn, children talking/yelling, distant music. – Georgios Varoutsos (https://georgiosvaroutsos.com/covid-19_belfast-city-lifted-restrictions/)",
+  "latitude": "54.597142004944",
+  "licenseurl": "https://creativecommons.org/licenses/by/3.0/",
+  "longitude": "-5.9298929076498",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"https://aporee.org/maps/?loc=56545&snd=64678\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"https://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/London",
+  "title": "H3WC+V2 Belfast, UK - Belfast Christmas Market Outside- Pre-Restriction",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2022-04-27 10:28:35",
+  "addeddate": "2022-04-27 10:28:35"
+ },
+ "server": "dn801708.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801708": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5620206450"
+    },
+    "sys_last_changed": "2026-09-09 16:28:22.488806"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1177768597,
+ "workable_servers": [
+  "dn801708.us.archive.org"
+ ]
+}

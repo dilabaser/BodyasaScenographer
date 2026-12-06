@@ -1,0 +1,155 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710905.ca.archive.org",
+    "dir": "/0/items/aporee_16288_26660"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710905.ca.archive.org",
+    "dir": "/0/items/aporee_16288_26660"
+   }
+  ]
+ },
+ "created": 1795468594,
+ "d1": "dn601302.us.archive.org",
+ "dir": "/0/items/aporee_16288_26660",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711148010",
+   "size": "2994",
+   "md5": "9da28e9a86b53736945e4020073c3e09",
+   "crc32": "1c785a52",
+   "sha1": "57a67cd2e7e05de9b5fce9a76488d83b6fdaab93",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_16288_26660_archive.torrent",
+   "source": "metadata",
+   "btih": "c912ec6ae78a73e40626efb15d5dd141f60715b2",
+   "mtime": "1474223904",
+   "size": "2646",
+   "md5": "dd9c98f21155e630da11acdbb034c64b",
+   "crc32": "af9fb0bc",
+   "sha1": "bde212253b70d5e724d6ab3109d0582933c4fd0c",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_16288_26660_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "ee175a92016d3645c9f7bf736025f3ab",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_16288_26660_meta.sqlite",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1399629997",
+   "size": "9216",
+   "md5": "6e17021c7786bb0aff4efdbe2099e61c",
+   "crc32": "e2901dc0",
+   "sha1": "bfe20cbe447d84affda87663d72c0f071438c10f"
+  },
+  {
+   "name": "aporee_16288_26660_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1750723821",
+   "size": "1514",
+   "md5": "4529b371576e9987d535298204559412",
+   "crc32": "f3ce70fd",
+   "sha1": "0e0dba7972183d2e584eb4ad8d6f035f24a6d05a"
+  },
+  {
+   "name": "maj42014skripDrevesaPiramida1648.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "281.83",
+   "height": "0",
+   "width": "0",
+   "mtime": "1399629983",
+   "size": "11278464",
+   "md5": "abcbc28df5c0d6c801c4b54971b98352",
+   "crc32": "8b7e3296",
+   "sha1": "309c5a689000ff5229ca5f11e3cf20a5d2824824",
+   "title": "trees creak, may winds, walk around / two trees, piramida",
+   "artist": "OR poiesis",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown"
+  },
+  {
+   "name": "maj42014skripDrevesaPiramida1648.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "maj42014skripDrevesaPiramida1648.mp3",
+   "mtime": "1399630020",
+   "size": "3374120",
+   "md5": "d041def1a2bace4786589b9de2a879d1",
+   "crc32": "f3933482",
+   "sha1": "19c208d005924e8d8415b350cb8f44bbdbd2424b",
+   "length": "281.81",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "maj42014skripDrevesaPiramida1648.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "maj42014skripDrevesaPiramida1648.mp3",
+   "mtime": "1415151205",
+   "size": "8899",
+   "md5": "41769a0b17dd74b31a2076683a604d0a",
+   "crc32": "d63b72d5",
+   "sha1": "7b4237a7eca56807959e8d0dc6294393888f63b8"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1750723821,
+ "item_size": 14677853,
+ "metadata": {
+  "identifier": "aporee_16288_26660",
+  "altitude": "394",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=46.573952046145; longitude=15.652459859848; elevation=394; name=Piramida 2, 2000 Maribor, Slovenia; date=2014-05-04 16:48:00 Europe/Ljubljana;",
+  "creator": "OR poiesis",
+  "date": "2014-05-04 16:48:00",
+  "latitude": "46.573952046145",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "longitude": "15.652459859848",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=16288\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Ljubljana",
+  "title": "two trees, piramida - trees creak, may winds, walk around",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2014-05-09 10:06:24",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2014-05-09 10:06:24",
+  "boxid": "OL100020403",
+  "backup_location": "ia905807_19"
+ },
+ "server": "dn601302.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601302": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5619884043"
+    },
+    "sys_last_changed": "2026-09-09 13:42:36.044877"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1629550619,
+ "workable_servers": [
+  "dn601302.us.archive.org"
+ ]
+}

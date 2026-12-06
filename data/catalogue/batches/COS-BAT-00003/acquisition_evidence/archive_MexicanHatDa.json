@@ -1,0 +1,2109 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn790002.ca.archive.org",
+    "dir": "/0/items/MexicanHatDa"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn790002.ca.archive.org",
+    "dir": "/0/items/MexicanHatDa"
+   }
+  ]
+ },
+ "created": 1795467024,
+ "d1": "dn800304.us.archive.org",
+ "dir": "/0/items/MexicanHatDa",
+ "files": [
+  {
+   "name": "MexicanHatDa.asr.js",
+   "source": "original",
+   "format": "Unknown",
+   "mtime": "1472360428",
+   "size": "4081",
+   "md5": "a93b4f1da38e2d58fa6fe41279f029a6",
+   "crc32": "e0caed1f",
+   "sha1": "a59368a67f82d6156aeaa4668de7de16dbd31f70"
+  },
+  {
+   "name": "MexicanHatDa.asr.srt",
+   "source": "original",
+   "format": "SubRip",
+   "mtime": "1472360428",
+   "size": "476",
+   "md5": "65cb2f79f0698a0272ad6eee5ad731af",
+   "crc32": "9198dc62",
+   "sha1": "f389d20d9416e83d4060057892bb72efc0033da3"
+  },
+  {
+   "name": "MexicanHatDa.asr.vtt",
+   "source": "derivative",
+   "format": "Web Video Text Tracks",
+   "original": "MexicanHatDa_intermediate_asr.json",
+   "mtime": "1691344158",
+   "size": "908",
+   "md5": "b8e7cc2048b8177c0d6ed934fcb84ce8",
+   "crc32": "497e9ff0",
+   "sha1": "9d78a1cb3b89f044cc085483734f7863baa00300"
+  },
+  {
+   "name": "MexicanHatDa.gif",
+   "source": "derivative",
+   "format": "Animated GIF",
+   "original": "MexicanHatDa.mpeg",
+   "md5": "02807169575ef6b640fd9d20bf969c58",
+   "mtime": "1227788992",
+   "size": "60647",
+   "crc32": "55b96ea0",
+   "sha1": "de4cd8a76433852886cb326855c1f9ca2438819e"
+  },
+  {
+   "name": "MexicanHatDa.mp3",
+   "source": "derivative",
+   "bitrate": "64",
+   "length": "02:01",
+   "format": "MP3",
+   "original": "MexicanHatDa.mpeg",
+   "mtime": "1472156378",
+   "size": "974336",
+   "md5": "ad5e7fa209a2697d5de59d406345ad6d",
+   "crc32": "2e83727a",
+   "sha1": "fcae3c5dd41f323600b8377fa0115d2aa4bff548",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "MexicanHatDa.mp4",
+   "source": "derivative",
+   "format": "h.264",
+   "original": "MexicanHatDa.mpeg",
+   "mtime": "1472156601",
+   "size": "12725923",
+   "md5": "5b0e53f68ac655819ceda822e6dfc385",
+   "crc32": "cbadfe79",
+   "sha1": "bfa2770c6f9cd47637ca12f515d28d6fae668c4f",
+   "length": "121.62",
+   "height": "480",
+   "width": "640"
+  },
+  {
+   "name": "MexicanHatDa.mpeg",
+   "source": "original",
+   "format": "MPEG2",
+   "md5": "2d5c086fa8568992df35c784b553d313",
+   "mtime": "1048199207",
+   "size": "57546699",
+   "crc32": "6eb63bf4",
+   "sha1": "55690ba8499e55bc2a637ffc4187c5bde9a38716",
+   "length": "121.57",
+   "height": "480",
+   "width": "640"
+  },
+  {
+   "name": "MexicanHatDa.ogv",
+   "source": "derivative",
+   "format": "Ogg Video",
+   "original": "MexicanHatDa.mpeg",
+   "md5": "1dc255a320a55a9b457e87ca6c42ad8e",
+   "mtime": "1227789427",
+   "size": "8793536",
+   "crc32": "692a295c",
+   "sha1": "39a0f5beb0d398ebcfd62ad1ad2ec28a88387558",
+   "length": "121.62",
+   "height": "304",
+   "width": "400"
+  },
+  {
+   "name": "MexicanHatDa.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "MexicanHatDa.mp3",
+   "mtime": "1472156613",
+   "size": "11876",
+   "md5": "df3523efa9bae0a7a36fb8c973bf5cff",
+   "crc32": "ec72c2ef",
+   "sha1": "fdb4fff3646bbbd8440031bdac271f1cdffc247a"
+  },
+  {
+   "name": "MexicanHatDa.storj-store.log",
+   "source": "derivative",
+   "storj_toolchain": "rclone,uplink",
+   "storj_store_module_version": "1.0.0",
+   "rclone_version": "rclone v1.57.0\n- os/version: alpine 3.14.2 (64 bit)\n- os/kernel: 5.4.0-42-generic (x86_64)\n- os/type: linux\n- os/arch: amd64\n- go/version: go1.17.2\n- go/linking: static\n- go/tags: none",
+   "uplink_version": "Release build\nVersion: v1.44.1\nBuild timestamp: 29 Nov 21 15:31 UTC\nGit commit: 492d0276d6b4e5bfbcac98872cf5abfd5cab3d11",
+   "remote_path": "storj-native:archive.org/MexicanHatDa",
+   "format": "Storj Upload Log",
+   "original": "MexicanHatDa.storj-store.trigger",
+   "mtime": "1643008902",
+   "size": "0",
+   "md5": "d41d8cd98f00b204e9800998ecf8427e",
+   "crc32": "00000000",
+   "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+   "name": "MexicanHatDa.storj-store.trigger",
+   "source": "original",
+   "mtime": "1643008797",
+   "size": "0",
+   "md5": "d41d8cd98f00b204e9800998ecf8427e",
+   "crc32": "00000000",
+   "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "format": "Storj Upload Trigger"
+  },
+  {
+   "name": "MexicanHatDa.thumbs/MexicanHatDa_000001.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MexicanHatDa.mpeg",
+   "md5": "3ddff5f1cd14b51b25fb005c4b2ce20e",
+   "mtime": "1227788966",
+   "size": "1223",
+   "crc32": "97e9ff1a",
+   "sha1": "44af5b563eb0f33e1f6c63f6e3dc9e42d28740d5"
+  },
+  {
+   "name": "MexicanHatDa.thumbs/MexicanHatDa_000030.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MexicanHatDa.mpeg",
+   "md5": "604fe32e24d77574a4b7186585afa75b",
+   "mtime": "1227788968",
+   "size": "8003",
+   "crc32": "5ecb9fd6",
+   "sha1": "d131e2136804797f2e59ae5fa10153a96312d902"
+  },
+  {
+   "name": "MexicanHatDa.thumbs/MexicanHatDa_000060.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MexicanHatDa.mpeg",
+   "md5": "7f84d9bb533e4fc7becb5d1c756c0e4f",
+   "mtime": "1227788971",
+   "size": "5723",
+   "crc32": "f79078a6",
+   "sha1": "55d7bd2b25ba330810de9712e4a9e3fb76328284"
+  },
+  {
+   "name": "MexicanHatDa.thumbs/MexicanHatDa_000090.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MexicanHatDa.mpeg",
+   "md5": "a9d3ef598c83347463bad1d9618f5202",
+   "mtime": "1227788974",
+   "size": "6958",
+   "crc32": "c1cffecf",
+   "sha1": "568dbf71263ad0dc5c54220c5c0689adacfe688a"
+  },
+  {
+   "name": "MexicanHatDa.thumbs/MexicanHatDa_000120.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MexicanHatDa.mpeg",
+   "md5": "01fbc1c24957b87291e650f8a9fdff83",
+   "mtime": "1227788977",
+   "size": "7260",
+   "crc32": "7d93d67e",
+   "sha1": "3d45c897cdd5931aa01b9b016ce3ba745e3d208e"
+  },
+  {
+   "name": "MexicanHatDa_512kb.mp4",
+   "source": "derivative",
+   "format": "512Kb MPEG4",
+   "original": "MexicanHatDa.mpeg",
+   "md5": "b6c701e51e1456d7ea3cbdd7c8af5d8a",
+   "mtime": "1227789314",
+   "size": "8859739",
+   "crc32": "4c77b651",
+   "sha1": "1ce445be91ff91515b546180f59075640b76f588",
+   "length": "121.62",
+   "height": "240",
+   "width": "320"
+  },
+  {
+   "name": "MexicanHatDa_archive.torrent",
+   "source": "metadata",
+   "btih": "ae182aa5c6ffc3a49124b9a068fc2a6684e5c739",
+   "mtime": "1691344185",
+   "size": "9638",
+   "md5": "c2864b2c9db94bd636cfed58edef8c41",
+   "crc32": "37bf304d",
+   "sha1": "ebe68646a6c400571ed6542273c8d87221aa9830",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "MexicanHatDa_edit.mp4",
+   "source": "original",
+   "format": "HiRes MPEG4",
+   "md5": "65f5fe5ecb1113662c0930d980ee4c00",
+   "mtime": "1059604596",
+   "size": "51542373",
+   "crc32": "4293f0ca",
+   "sha1": "559a7b4e6a2d80198568abe6b1f4f4f6cde9d0df",
+   "length": "121.57",
+   "height": "240",
+   "width": "320"
+  },
+  {
+   "name": "MexicanHatDa_files.xml",
+   "source": "metadata",
+   "format": "Metadata",
+   "md5": "f02451f4d09a3f0cc94c1c754e0c7466",
+   "summation": "md5"
+  },
+  {
+   "name": "MexicanHatDa_intermediate_asr.json",
+   "source": "derivative",
+   "format": "Intermediate ASR JSON",
+   "original": "MexicanHatDa_whisper_asr.json",
+   "mtime": "1691344011",
+   "size": "1389",
+   "md5": "1279180d4b23737c647241041e260512",
+   "crc32": "61d20b04",
+   "sha1": "29dbb7cb432a219dc989cbafd89a5b7e0537647e"
+  },
+  {
+   "name": "MexicanHatDa_meta.sqlite",
+   "source": "original",
+   "mtime": "1643008802",
+   "size": "20480",
+   "md5": "5abf0500402ced14ca3a00c9b8bd8e98",
+   "crc32": "72fb034c",
+   "sha1": "e0d7e71ee80c180d845fc0b0b757a300fa50d00b",
+   "format": "Metadata"
+  },
+  {
+   "name": "MexicanHatDa_meta.xml",
+   "source": "metadata",
+   "format": "Metadata",
+   "mtime": "1691344175",
+   "size": "983",
+   "md5": "f85aee3da609eb74351afac32c2e8008",
+   "crc32": "7110670f",
+   "sha1": "95c692e0f14c84968551900b09e35cdc4bcdf1cb"
+  },
+  {
+   "name": "MexicanHatDa_reviews.xml",
+   "source": "metadata",
+   "format": "Metadata",
+   "mtime": "1581948383",
+   "size": "4272",
+   "md5": "6b1589db0da878acfe02125e1957de66",
+   "crc32": "f69e0c18",
+   "sha1": "44ce6bf46f429d9a46d4634e91b3c32fdb583024"
+  },
+  {
+   "name": "MexicanHatDa_whisper_asr.json",
+   "source": "derivative",
+   "whisper_asr_module_version": "20230805.01",
+   "whisper_version": "20230314",
+   "whisper_model_name": "small.en",
+   "whisper_model_hash": "sha256:f953ad0fd29cacd07d5a9eda5624af0f6bcf2258be67c92b79389873d91e0872",
+   "asr_detected_lang": "en",
+   "asr_detected_lang_conf": "0.55158251523972",
+   "asr_transcribed_lang": "en",
+   "format": "Whisper ASR JSON",
+   "original": "MexicanHatDa.mp4",
+   "mtime": "1691343957",
+   "size": "19781",
+   "md5": "52d9be89035c6a8bec86c9aa19639c24",
+   "crc32": "d29807db",
+   "sha1": "a454add0101d0cf41bb6145236f5e47f2959e9a4"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1643008834",
+   "size": "9158",
+   "md5": "2256aea10dbd53b5b2a18ffe9f9daaf4",
+   "crc32": "115677bb",
+   "sha1": "d40a576b2fc34bc630374c41d2906cf4e9d90836",
+   "format": "Item Tile",
+   "rotation": "0"
+  }
+ ],
+ "files_count": 26,
+ "intermediate_asr": {
+  "language": "en",
+  "segments": [
+   {
+    "text": " In my surname.",
+    "start": 3.72,
+    "stop": 7.82,
+    "id": 0
+   },
+   {
+    "text": " Where I that flesh like a gee-brrrr.",
+    "start": 9.64,
+    "stop": 13.42,
+    "id": 1
+   },
+   {
+    "text": " But they mean dee-yose [...]",
+    "start": 13.82,
+    "stop": 18.22,
+    "id": 2
+   },
+   {
+    "text": " Music and sweet surrender.",
+    "start": 18.84,
+    "stop": 22.06,
+    "id": 3
+   },
+   {
+    "text": " Sombradita mia.",
+    "start": 23.34,
+    "stop": 25.6,
+    "id": 4
+   },
+   {
+    "text": " [...]",
+    "start": 26.94,
+    "stop": 27.42,
+    "id": 5
+   },
+   {
+    "text": " Hah.",
+    "start": 28.98,
+    "stop": 29.2,
+    "id": 6
+   },
+   {
+    "text": " Yoo-hoo.",
+    "start": 29.3,
+    "stop": 29.98,
+    "id": 7
+   },
+   {
+    "text": " Yoo-hoo.",
+    "start": 29.98,
+    "stop": 31.68,
+    "id": 8
+   },
+   {
+    "text": " [...]",
+    "start": 33.32,
+    "stop": 34.92,
+    "id": 9
+   },
+   {
+    "text": " [...]",
+    "start": 37.9,
+    "stop": 41.52,
+    "id": 10
+   },
+   {
+    "text": " Whoo-hoo.veda-OR",
+    "start": 41.88,
+    "stop": 55.06,
+    "id": 11
+   },
+   {
+    "text": " [...]",
+    "start": 69.92,
+    "stop": 70.64,
+    "id": 12
+   },
+   {
+    "text": " [...]",
+    "start": 70.64,
+    "stop": 71.56,
+    "id": 13
+   },
+   {
+    "text": " I.",
+    "start": 72.9,
+    "stop": 72.98,
+    "id": 14
+   },
+   {
+    "text": " I.",
+    "start": 72.98,
+    "stop": 73.24,
+    "id": 15
+   },
+   {
+    "text": " I.",
+    "start": 76.8,
+    "stop": 78.2,
+    "id": 16
+   },
+   {
+    "text": " I.",
+    "start": 78.2,
+    "stop": 78.74,
+    "id": 17
+   },
+   {
+    "text": " I.",
+    "start": 78.74,
+    "stop": 79.22,
+    "id": 18
+   },
+   {
+    "text": " [...]",
+    "start": 79.22,
+    "stop": 88.08,
+    "id": 19
+   },
+   {
+    "text": " [...]",
+    "start": 109.22,
+    "stop": 116.46,
+    "id": 20
+   }
+  ]
+ },
+ "item_last_updated": 1691344185,
+ "item_size": 140615462,
+ "metadata": {
+  "mediatype": "movies",
+  "identifier": "MexicanHatDa",
+  "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
+  "color": "B&W",
+  "sound": "sound",
+  "collection": "prelinger",
+  "title": "Mexican Hat Dance",
+  "pick": "0",
+  "updatedate": "2005-01-13 09:36:44",
+  "updater": "AV Geek Skip",
+  "subject": "soundie",
+  "numeric_id": "3279",
+  "type": "MovingImage",
+  "collectionid": "MexicanHatDa",
+  "publicdate": "2007-03-01 15:14:35",
+  "backup_location": "ia903600_31",
+  "closed_captioning": "no",
+  "addeddate": "2007-03-01 15:14:35",
+  "external-identifier": "urn:storj:bucket:jvrrslrv7u4ubxymktudgzt3hnpq:MexicanHatDa",
+  "whisper_asr_module_version": "20230805.01",
+  "ccnum": "asr"
+ },
+ "reviews": [
+  {
+   "review_id": "2661",
+   "reviewbody": "In a totally surreal soundie, a mexican mariachi singer sings a lovely song to a pretty senorita. He then throws his hat on to to the ground and she then performs a pretty standard Mexican hat dance (with the patented Soundie underwear glimpses) she does a couple of high kicks... interesting move there, and then LITERALLY walks next door to... a soundstage!!! Where on earth in Mexico can you find an adobe house right next to a soundstage with a full mariachi orchestra? She then takes her tambourine and does a MEAN tune with it. I was impressed! This is a MUST seen on this site!",
+   "reviewtitle": "Interesting adobe for sure",
+   "reviewer": "Spuzz",
+   "reviewdate": "2003-06-15 13:41:43",
+   "createdate": "2003-06-15 13:41:43",
+   "stars": "5"
+  },
+  {
+   "review_id": "8578",
+   "reviewbody": "I donÃÂt know, I kinda doubt that an authentic Mexican hat dance involves a miniskirt and showing off your lacy underwear. And the serenader looks a little too blonde to be Mexican. They got the music mostly right, though.\nRatings: Camp/Humor Value: ***. Weirdness: ****. Historical Interest: ***. Overall Rating: ***.",
+   "reviewtitle": "Ai, Yi, Yi, Yi!!",
+   "reviewer": "Christine Hennig",
+   "reviewdate": "2004-01-10 18:59:07",
+   "createdate": "2004-01-10 18:59:07",
+   "stars": "3"
+  },
+  {
+   "review_id": "9798",
+   "reviewbody": "So this dorky-looking chap is hanging out with his sombrero-clad mate and he sings a rather silly tune to this wanton woman.  It turns out that it is merely to coerce her to come out of her adobe hut and stomp on  his sombrero.  Perhaps something is lost in the \"cultural\" translation, but Chappie looks quite pleased by the glimpses of knickers flickering during the dance.  But that's not all!  Wanton Woman is really looking for some hot tambourine action, and she wows the crowd by doing some fancy footwork and BANGS IT ON HER HEAD!  Quite the saucy Soundie.",
+   "reviewtitle": "hot tambourine action!!!!",
+   "reviewer": "AliceTeeple",
+   "reviewdate": "2004-02-23 14:13:33",
+   "createdate": "2004-02-23 14:13:33",
+   "stars": "5"
+  },
+  {
+   "reviewbody": "The 'Mexican Hat Dance' soundie is great...the leading lady has some fancy footwork, shows her undies, and bangs a mean tambourine...what more could anyone possibly ask for?",
+   "reviewtitle": "Ole!",
+   "stars": "5",
+   "reviewer": "Ja30fitz",
+   "createdate": "2005-07-30 14:49:47",
+   "reviewdate": "2005-07-30 14:49:47"
+  },
+  {
+   "reviewbody": "plays the tamborine and dances and sings better that  Stevie Nicks, so what's the problem.",
+   "reviewtitle": "Hey, she.....",
+   "stars": "3",
+   "reviewer": "Ray Double",
+   "createdate": "2005-11-10 12:51:23",
+   "reviewdate": "2005-11-10 12:51:23"
+  },
+  {
+   "reviewbody": "that more than a couple of those \"Mexican\" men in this film in later years played bridge at the Mizell Center in Palm Springs..\n\nand for that matter it would be more interesting if they had used Ann Miller in her high heels.  Doncha think?",
+   "reviewtitle": "I Just Bet...",
+   "reviewer": "JayKay49",
+   "reviewdate": "2012-02-16 04:56:19",
+   "createdate": "2012-02-16 04:56:19",
+   "stars": "3"
+  },
+  {
+   "reviewbody": "Creo que la escena final del baile, dura como un minuto, pero creo que puedo utilizarla por partes",
+   "reviewtitle": "Se me habia olvidado hacer review jiji",
+   "reviewer": "Georgina Michelle",
+   "reviewer_itemname": "@georgina_michelle",
+   "reviewdate": "2020-02-17 14:06:20",
+   "createdate": "2020-02-17 14:06:20",
+   "stars": "0"
+  }
+ ],
+ "server": "dn800304.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn800304": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5441712907"
+    },
+    "sys_last_changed": "2026-06-15 19:00:42.815026"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 487449777,
+ "whisper_asr": {
+  "module-version": "20230805.01",
+  "data-type": "default whisper output",
+  "whisper-version": "20230314",
+  "source-file": "MexicanHatDa.mp4",
+  "detected-languages": {
+   "model": {
+    "name": "small",
+    "hash": "sha256:9ecf779972d90ba49c06d968637d720dd632c55bbf19d441fb42bf17a411e794"
+   },
+   "data": [
+    [
+     "en",
+     0.5515825152397156
+    ],
+    [
+     "la",
+     0.2567818760871887
+    ],
+    [
+     "it",
+     0.05345190688967705
+    ],
+    [
+     "es",
+     0.018511351197957993
+    ],
+    [
+     "ru",
+     0.015229680575430393
+    ],
+    [
+     "pt",
+     0.013239892199635506
+    ],
+    [
+     "ko",
+     0.01023896038532257
+    ],
+    [
+     "cy",
+     0.009508493356406689
+    ],
+    [
+     "fr",
+     0.006660960614681244
+    ],
+    [
+     "cs",
+     0.006460428237915039
+    ],
+    [
+     "nl",
+     0.004782406613230705
+    ],
+    [
+     "hr",
+     0.003788216970860958
+    ],
+    [
+     "ja",
+     0.0030748622957617044
+    ],
+    [
+     "nn",
+     0.0028893095441162586
+    ],
+    [
+     "zh",
+     0.0028868941590189934
+    ],
+    [
+     "jw",
+     0.0027240081690251827
+    ],
+    [
+     "de",
+     0.002282684901729226
+    ],
+    [
+     "hu",
+     0.0021585228387266397
+    ],
+    [
+     "gl",
+     0.0020498475059866905
+    ],
+    [
+     "ro",
+     0.0020197832491248846
+    ],
+    [
+     "pl",
+     0.0019442244665697217
+    ],
+    [
+     "br",
+     0.0018985673086717725
+    ],
+    [
+     "ca",
+     0.001802925020456314
+    ],
+    [
+     "vi",
+     0.0017821056535467505
+    ],
+    [
+     "hi",
+     0.0016287356847897172
+    ],
+    [
+     "haw",
+     0.001604255405254662
+    ],
+    [
+     "sv",
+     0.0014621084555983543
+    ],
+    [
+     "fi",
+     0.0013116758782416582
+    ],
+    [
+     "el",
+     0.0012077734572812915
+    ],
+    [
+     "sl",
+     0.0010956787737086415
+    ],
+    [
+     "lv",
+     0.0010069962590932846
+    ],
+    [
+     "tr",
+     0.0008884363924153149
+    ],
+    [
+     "bg",
+     0.0008126652101054788
+    ],
+    [
+     "te",
+     0.0006826387252658606
+    ],
+    [
+     "km",
+     0.000678778684232384
+    ],
+    [
+     "mi",
+     0.0006762871635146439
+    ],
+    [
+     "ta",
+     0.0006097492296248674
+    ],
+    [
+     "sq",
+     0.00044870137935504317
+    ],
+    [
+     "eu",
+     0.00044348990195430815
+    ],
+    [
+     "ur",
+     0.00043629584251903
+    ],
+    [
+     "ml",
+     0.000414595240727067
+    ],
+    [
+     "no",
+     0.0004075926262885332
+    ],
+    [
+     "tl",
+     0.0004072157316841185
+    ],
+    [
+     "bs",
+     0.0004070868599228561
+    ],
+    [
+     "oc",
+     0.0003710812015924603
+    ],
+    [
+     "bn",
+     0.0003527679364196956
+    ],
+    [
+     "da",
+     0.00034240123932249844
+    ],
+    [
+     "uk",
+     0.000337430858053267
+    ],
+    [
+     "sk",
+     0.0003367657191120088
+    ],
+    [
+     "sa",
+     0.00032783643109723926
+    ],
+    [
+     "th",
+     0.00029354688012972474
+    ],
+    [
+     "ar",
+     0.0002491368795745075
+    ],
+    [
+     "fa",
+     0.00024906775797717273
+    ],
+    [
+     "yi",
+     0.00024673977168276906
+    ],
+    [
+     "he",
+     0.00022549345158040524
+    ],
+    [
+     "ms",
+     0.00022492923017125577
+    ],
+    [
+     "lt",
+     0.0002216036373283714
+    ],
+    [
+     "sn",
+     0.00021286896662786603
+    ],
+    [
+     "my",
+     0.00020738135208375752
+    ],
+    [
+     "sr",
+     0.0001709267817204818
+    ],
+    [
+     "id",
+     0.00014379210188053548
+    ],
+    [
+     "is",
+     0.00013991276500746608
+    ],
+    [
+     "bo",
+     9.104921628022566e-05
+    ],
+    [
+     "yo",
+     7.603704580105841e-05
+    ],
+    [
+     "sd",
+     6.956681318115443e-05
+    ],
+    [
+     "et",
+     6.483703327830881e-05
+    ],
+    [
+     "mn",
+     6.371821655193344e-05
+    ],
+    [
+     "af",
+     6.339242827380076e-05
+    ],
+    [
+     "ne",
+     5.735861850553192e-05
+    ],
+    [
+     "mk",
+     5.72539574932307e-05
+    ],
+    [
+     "ht",
+     5.6258322729263455e-05
+    ],
+    [
+     "ka",
+     4.7994621127145365e-05
+    ],
+    [
+     "fo",
+     4.791253377334215e-05
+    ],
+    [
+     "si",
+     4.364183405414224e-05
+    ],
+    [
+     "sw",
+     3.193751399521716e-05
+    ],
+    [
+     "be",
+     3.109413955826312e-05
+    ],
+    [
+     "hy",
+     2.9402666768874042e-05
+    ],
+    [
+     "gu",
+     2.6205923859379254e-05
+    ],
+    [
+     "mr",
+     2.2830896341474727e-05
+    ],
+    [
+     "pa",
+     1.4596953405998647e-05
+    ],
+    [
+     "az",
+     1.3111968655721284e-05
+    ],
+    [
+     "kk",
+     1.2650248208956327e-05
+    ],
+    [
+     "as",
+     1.2558351954794489e-05
+    ],
+    [
+     "kn",
+     7.961818482726812e-06
+    ],
+    [
+     "lo",
+     7.959404683788307e-06
+    ],
+    [
+     "ps",
+     6.366545676428359e-06
+    ],
+    [
+     "mt",
+     5.0298485803068615e-06
+    ],
+    [
+     "ln",
+     1.7203933566634078e-06
+    ],
+    [
+     "so",
+     1.56812495788472e-06
+    ],
+    [
+     "am",
+     8.255482839558681e-07
+    ],
+    [
+     "tg",
+     1.1418762824177975e-07
+    ],
+    [
+     "tt",
+     6.49880433911676e-08
+    ],
+    [
+     "su",
+     4.459208113871682e-08
+    ],
+    [
+     "lb",
+     2.852189950885986e-08
+    ],
+    [
+     "tk",
+     1.9944600637700205e-08
+    ],
+    [
+     "ba",
+     1.9063422840304156e-08
+    ],
+    [
+     "ha",
+     6.151421594324802e-09
+    ],
+    [
+     "mg",
+     5.323296914383491e-09
+    ],
+    [
+     "uz",
+     2.0551929047485373e-09
+    ]
+   ]
+  },
+  "model": {
+   "name": "small.en",
+   "hash": "sha256:f953ad0fd29cacd07d5a9eda5624af0f6bcf2258be67c92b79389873d91e0872"
+  },
+  "data": {
+   "text": " In my surname. Where I that flesh like a gee-brrrr. But they mean dee-yose a-hoh. Music and sweet surrender. Sombradita mia. Hah. Hah. Yoo-hoo. Yoo-hoo. My Dragon alive. Oh. Whoo-hoo.veda-OR . Why did I. I. I. I. I. I. I. I.",
+   "segments": [
+    {
+     "id": 0,
+     "seek": 0,
+     "start": 3.72,
+     "end": 7.82,
+     "text": " In my surname.",
+     "tokens": [
+      50363,
+      554,
+      616,
+      40358,
+      13,
+      50413
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": [
+      {
+       "word": " In",
+       "start": 3.72,
+       "end": 4.76,
+       "probability": 0.0926179587841034
+      },
+      {
+       "word": " my",
+       "start": 4.76,
+       "end": 5.46,
+       "probability": 0.6034507155418396
+      },
+      {
+       "word": " surname.",
+       "start": 5.46,
+       "end": 7.82,
+       "probability": 0.00026517556398175657
+      }
+     ]
+    },
+    {
+     "id": 1,
+     "seek": 0,
+     "start": 9.64,
+     "end": 13.42,
+     "text": " Where I that flesh like a gee-brrrr.",
+     "tokens": [
+      50413,
+      6350,
+      314,
+      326,
+      11222,
+      588,
+      257,
+      308,
+      1453,
+      12,
+      1671,
+      21062,
+      81,
+      13,
+      50463
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": [
+      {
+       "word": " Where",
+       "start": 9.64,
+       "end": 9.68,
+       "probability": 0.05871492996811867
+      },
+      {
+       "word": " I",
+       "start": 9.68,
+       "end": 10.18,
+       "probability": 0.8474627137184143
+      },
+      {
+       "word": " that",
+       "start": 10.18,
+       "end": 10.54,
+       "probability": 0.2171398401260376
+      },
+      {
+       "word": " flesh",
+       "start": 10.54,
+       "end": 10.84,
+       "probability": 0.0035888554994016886
+      },
+      {
+       "word": " like",
+       "start": 10.84,
+       "end": 11.46,
+       "probability": 0.5168336033821106
+      },
+      {
+       "word": " a",
+       "start": 11.46,
+       "end": 11.98,
+       "probability": 0.5666829943656921
+      },
+      {
+       "word": " gee",
+       "start": 11.98,
+       "end": 12.4,
+       "probability": 0.19674363732337952
+      },
+      {
+       "word": "-brrrr.",
+       "start": 12.4,
+       "end": 13.42,
+       "probability": 0.28957846388220787
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "seek": 0,
+     "start": 13.82,
+     "end": 18.22,
+     "text": " But they mean dee-yose a-hoh.",
+     "tokens": [
+      50463,
+      887,
+      484,
+      1612,
+      390,
+      68,
+      12,
+      88,
+      577,
+      257,
+      12,
+      71,
+      1219,
+      13,
+      50513
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": [
+      {
+       "word": " But",
+       "start": 13.82,
+       "end": 14.18,
+       "probability": 0.6904325485229492
+      },
+      {
+       "word": " they",
+       "start": 14.18,
+       "end": 14.8,
+       "probability": 0.4816715717315674
+      },
+      {
+       "word": " mean",
+       "start": 14.8,
+       "end": 15.28,
+       "probability": 0.5511370301246643
+      },
+      {
+       "word": " dee",
+       "start": 15.28,
+       "end": 16.06,
+       "probability": 0.12162692099809647
+      },
+      {
+       "word": "-yose",
+       "start": 16.06,
+       "end": 16.46,
+       "probability": 0.2790350839495659
+      },
+      {
+       "word": " a",
+       "start": 16.46,
+       "end": 16.96,
+       "probability": 0.10131920129060745
+      },
+      {
+       "word": "-hoh.",
+       "start": 16.96,
+       "end": 18.22,
+       "probability": 0.2642998496691386
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "seek": 0,
+     "start": 18.84,
+     "end": 22.06,
+     "text": " Music and sweet surrender.",
+     "tokens": [
+      50513,
+      7849,
+      290,
+      6029,
+      16908,
+      13,
+      50563
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": [
+      {
+       "word": " Music",
+       "start": 18.84,
+       "end": 19.8,
+       "probability": 0.1276548206806183
+      },
+      {
+       "word": " and",
+       "start": 19.8,
+       "end": 20.22,
+       "probability": 0.8232134580612183
+      },
+      {
+       "word": " sweet",
+       "start": 20.22,
+       "end": 20.68,
+       "probability": 0.43733540177345276
+      },
+      {
+       "word": " surrender.",
+       "start": 20.68,
+       "end": 22.06,
+       "probability": 0.05447148531675339
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "seek": 0,
+     "start": 23.34,
+     "end": 25.6,
+     "text": " Sombradita mia.",
+     "tokens": [
+      50563,
+      9995,
+      1671,
+      324,
+      5350,
+      285,
+      544,
+      13,
+      50613
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": [
+      {
+       "word": " Sombradita",
+       "start": 23.34,
+       "end": 24.46,
+       "probability": 0.3005238324403763
+      },
+      {
+       "word": " mia.",
+       "start": 24.46,
+       "end": 25.6,
+       "probability": 0.7731687128543854
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "seek": 0,
+     "start": 26.94,
+     "end": 27.42,
+     "text": " Hah.",
+     "tokens": [
+      50613,
+      367,
+      993,
+      13,
+      50663
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": [
+      {
+       "word": " Hah.",
+       "start": 26.94,
+       "end": 27.42,
+       "probability": 0.1741950325667858
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "seek": 0,
+     "start": 28.98,
+     "end": 29.2,
+     "text": " Hah.",
+     "tokens": [
+      50663,
+      367,
+      993,
+      13,
+      50713
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": [
+      {
+       "word": " Hah.",
+       "start": 28.98,
+       "end": 29.2,
+       "probability": 0.500990591943264
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "seek": 0,
+     "start": 29.3,
+     "end": 29.98,
+     "text": " Yoo-hoo.",
+     "tokens": [
+      50713,
+      575,
+      2238,
+      12,
+      71,
+      2238,
+      13,
+      50763
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": [
+      {
+       "word": " Yoo",
+       "start": 29.3,
+       "end": 29.74,
+       "probability": 0.1714569330215454
+      },
+      {
+       "word": "-hoo.",
+       "start": 29.74,
+       "end": 29.98,
+       "probability": 0.7176931401093801
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 9,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 10,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 11,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 12,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 13,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 14,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 15,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 16,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 17,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 18,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 19,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 20,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 21,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 22,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 23,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 24,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 25,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 26,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 27,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 28,
+     "seek": 0,
+     "start": 29.98,
+     "end": 29.98,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.0,
+     "avg_logprob": -0.44500417763230493,
+     "compression_ratio": 2.0,
+     "no_speech_prob": 0.46455734968185425,
+     "words": []
+    },
+    {
+     "id": 29,
+     "seek": 2998,
+     "start": 29.98,
+     "end": 31.68,
+     "text": " Yoo-hoo.",
+     "tokens": [
+      50373,
+      575,
+      2238,
+      12,
+      71,
+      2238,
+      13,
+      50423
+     ],
+     "temperature": 1.0,
+     "avg_logprob": -2.8454450719496784,
+     "compression_ratio": 0.9387755102040817,
+     "no_speech_prob": 0.26713886857032776,
+     "words": [
+      {
+       "word": " Yoo",
+       "start": 29.98,
+       "end": 30.9,
+       "probability": 0.06017809524200857
+      },
+      {
+       "word": "-hoo.",
+       "start": 30.9,
+       "end": 31.68,
+       "probability": 0.89162544409434
+      }
+     ]
+    },
+    {
+     "id": 30,
+     "seek": 2998,
+     "start": 33.32,
+     "end": 34.92,
+     "text": " My Dragon alive.",
+     "tokens": [
+      50588,
+      2011,
+      2851,
+      6776,
+      13,
+      50663
+     ],
+     "temperature": 1.0,
+     "avg_logprob": -2.8454450719496784,
+     "compression_ratio": 0.9387755102040817,
+     "no_speech_prob": 0.26713886857032776,
+     "words": [
+      {
+       "word": " My",
+       "start": 33.32,
+       "end": 33.78,
+       "probability": 0.0020608115009963512
+      },
+      {
+       "word": " Dragon",
+       "start": 33.78,
+       "end": 34.22,
+       "probability": 2.7637572202365845e-05
+      },
+      {
+       "word": " alive.",
+       "start": 34.22,
+       "end": 34.92,
+       "probability": 0.0001453730947105214
+      }
+     ]
+    },
+    {
+     "id": 31,
+     "seek": 2998,
+     "start": 37.9,
+     "end": 41.52,
+     "text": " Oh.",
+     "tokens": [
+      50913,
+      3966,
+      13,
+      50963
+     ],
+     "temperature": 1.0,
+     "avg_logprob": -2.8454450719496784,
+     "compression_ratio": 0.9387755102040817,
+     "no_speech_prob": 0.26713886857032776,
+     "words": [
+      {
+       "word": " Oh.",
+       "start": 37.9,
+       "end": 41.52,
+       "probability": 0.03015328198671341
+      }
+     ]
+    },
+    {
+     "id": 32,
+     "seek": 2998,
+     "start": 41.88,
+     "end": 43.12,
+     "text": " Whoo-hoo.",
+     "tokens": [
+      50963,
+      854,
+      2238,
+      12,
+      71,
+      2238,
+      13,
+      51013
+     ],
+     "temperature": 1.0,
+     "avg_logprob": -2.8454450719496784,
+     "compression_ratio": 0.9387755102040817,
+     "no_speech_prob": 0.26713886857032776,
+     "words": [
+      {
+       "word": " Whoo",
+       "start": 41.88,
+       "end": 41.9,
+       "probability": 0.4741572719067335
+      },
+      {
+       "word": "-hoo",
+       "start": 41.9,
+       "end": 42.22,
+       "probability": 0.9334503213564554
+      },
+      {
+       "word": ".veda",
+       "start": 42.22,
+       "end": 43.12,
+       "probability": 0.4781859927525905
+      }
+     ]
+    },
+    {
+     "id": 33,
+     "seek": 2998,
+     "start": 43.12,
+     "end": 55.06,
+     "text": "veda-OR",
+     "tokens": [
+      51013,
+      1079,
+      64,
+      12,
+      1581,
+      51466
+     ],
+     "temperature": 1.0,
+     "avg_logprob": -2.8454450719496784,
+     "compression_ratio": 0.9387755102040817,
+     "no_speech_prob": 0.26713886857032776,
+     "words": [
+      {
+       "word": "-OR",
+       "start": 43.12,
+       "end": 55.06,
+       "probability": 0.0348062577922974
+      }
+     ]
+    },
+    {
+     "id": 34,
+     "seek": 5506,
+     "start": 69.92,
+     "end": 70.64,
+     "text": " .",
+     "tokens": [
+      50363,
+      764,
+      50613
+     ],
+     "temperature": 0.2,
+     "avg_logprob": -0.5562134435621359,
+     "compression_ratio": 2.1818181818181817,
+     "no_speech_prob": 0.020408114418387413,
+     "words": [
+      {
+       "word": " .",
+       "start": 69.92,
+       "end": 70.64,
+       "probability": 0.007152562495321035
+      }
+     ]
+    },
+    {
+     "id": 35,
+     "seek": 5506,
+     "start": 70.64,
+     "end": 71.56,
+     "text": " Why did I.",
+     "tokens": [
+      51163,
+      4162,
+      750,
+      314,
+      13,
+      51263
+     ],
+     "temperature": 0.2,
+     "avg_logprob": -0.5562134435621359,
+     "compression_ratio": 2.1818181818181817,
+     "no_speech_prob": 0.020408114418387413,
+     "words": [
+      {
+       "word": " Why",
+       "start": 70.64,
+       "end": 71.2,
+       "probability": 0.1722382754087448
+      },
+      {
+       "word": " did",
+       "start": 71.2,
+       "end": 71.36,
+       "probability": 0.05729207769036293
+      },
+      {
+       "word": " I.",
+       "start": 71.36,
+       "end": 71.56,
+       "probability": 0.3346567749977112
+      }
+     ]
+    },
+    {
+     "id": 36,
+     "seek": 5506,
+     "start": 72.38,
+     "end": 72.38,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.2,
+     "avg_logprob": -0.5562134435621359,
+     "compression_ratio": 2.1818181818181817,
+     "no_speech_prob": 0.020408114418387413,
+     "words": []
+    },
+    {
+     "id": 37,
+     "seek": 5506,
+     "start": 72.74,
+     "end": 72.74,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.2,
+     "avg_logprob": -0.5562134435621359,
+     "compression_ratio": 2.1818181818181817,
+     "no_speech_prob": 0.020408114418387413,
+     "words": []
+    },
+    {
+     "id": 38,
+     "seek": 5506,
+     "start": 72.9,
+     "end": 72.98,
+     "text": " I.",
+     "tokens": [
+      51313,
+      314,
+      13,
+      51363
+     ],
+     "temperature": 0.2,
+     "avg_logprob": -0.5562134435621359,
+     "compression_ratio": 2.1818181818181817,
+     "no_speech_prob": 0.020408114418387413,
+     "words": [
+      {
+       "word": " I.",
+       "start": 72.9,
+       "end": 72.98,
+       "probability": 0.42641130089759827
+      }
+     ]
+    },
+    {
+     "id": 39,
+     "seek": 5506,
+     "start": 72.98,
+     "end": 73.24,
+     "text": " I.",
+     "tokens": [
+      51363,
+      314,
+      13,
+      51413
+     ],
+     "temperature": 0.2,
+     "avg_logprob": -0.5562134435621359,
+     "compression_ratio": 2.1818181818181817,
+     "no_speech_prob": 0.020408114418387413,
+     "words": [
+      {
+       "word": " I.",
+       "start": 72.98,
+       "end": 73.24,
+       "probability": 0.5064107775688171
+      }
+     ]
+    },
+    {
+     "id": 40,
+     "seek": 5506,
+     "start": 73.24,
+     "end": 73.24,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.2,
+     "avg_logprob": -0.5562134435621359,
+     "compression_ratio": 2.1818181818181817,
+     "no_speech_prob": 0.020408114418387413,
+     "words": []
+    },
+    {
+     "id": 41,
+     "seek": 5506,
+     "start": 73.24,
+     "end": 73.24,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.2,
+     "avg_logprob": -0.5562134435621359,
+     "compression_ratio": 2.1818181818181817,
+     "no_speech_prob": 0.020408114418387413,
+     "words": []
+    },
+    {
+     "id": 42,
+     "seek": 5506,
+     "start": 73.24,
+     "end": 73.24,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.2,
+     "avg_logprob": -0.5562134435621359,
+     "compression_ratio": 2.1818181818181817,
+     "no_speech_prob": 0.020408114418387413,
+     "words": []
+    },
+    {
+     "id": 43,
+     "seek": 5506,
+     "start": 73.3,
+     "end": 73.3,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.2,
+     "avg_logprob": -0.5562134435621359,
+     "compression_ratio": 2.1818181818181817,
+     "no_speech_prob": 0.020408114418387413,
+     "words": []
+    },
+    {
+     "id": 44,
+     "seek": 5506,
+     "start": 73.36,
+     "end": 73.36,
+     "text": "",
+     "tokens": [],
+     "temperature": 0.2,
+     "avg_logprob": -0.5562134435621359,
+     "compression_ratio": 2.1818181818181817,
+     "no_speech_prob": 0.020408114418387413,
+     "words": []
+    },
+    {
+     "id": 45,
+     "seek": 5506,
+     "start": 76.8,
+     "end": 78.2,
+     "text": " I.",
+     "tokens": [
+      51663,
+      314,
+      13,
+      51713
+     ],
+     "temperature": 0.2,
+     "avg_logprob": -0.5562134435621359,
+     "compression_ratio": 2.1818181818181817,
+     "no_speech_prob": 0.020408114418387413,
+     "words": [
+      {
+       "word": " I.",
+       "start": 76.8,
+       "end": 78.2,
+       "probability": 0.8254243731498718
+      }
+     ]
+    },
+    {
+     "id": 46,
+     "seek": 5506,
+     "start": 78.2,
+     "end": 78.74,
+     "text": " I.",
+     "tokens": [
+      51713,
+      314,
+      13,
+      51763
+     ],
+     "temperature": 0.2,
+     "avg_logprob": -0.5562134435621359,
+     "compression_ratio": 2.1818181818181817,
+     "no_speech_prob": 0.020408114418387413,
+     "words": [
+      {
+       "word": " I.",
+       "start": 78.2,
+       "end": 78.74,
+       "probability": 0.8495954275131226
+      }
+     ]
+    },
+    {
+     "id": 47,
+     "seek": 5506,
+     "start": 78.74,
+     "end": 79.22,
+     "text": " I.",
+     "tokens": [
+      51763,
+      314,
+      13,
+      51813
+     ],
+     "temperature": 0.2,
+     "avg_logprob": -0.5562134435621359,
+     "compression_ratio": 2.1818181818181817,
+     "no_speech_prob": 0.020408114418387413,
+     "words": [
+      {
+       "word": " I.",
+       "start": 78.74,
+       "end": 79.22,
+       "probability": 0.8712578415870667
+      }
+     ]
+    },
+    {
+     "id": 48,
+     "seek": 7922,
+     "start": 79.22,
+     "end": 88.08,
+     "text": " I.",
+     "tokens": [
+      50363,
+      314,
+      13,
+      50413
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.5319182872772217,
+     "compression_ratio": 0.2,
+     "no_speech_prob": 0.04272632673382759,
+     "words": [
+      {
+       "word": " I.",
+       "start": 79.22,
+       "end": 88.08,
+       "probability": 0.040903158485889435
+      }
+     ]
+    },
+    {
+     "id": 49,
+     "seek": 10922,
+     "start": 109.22,
+     "end": 116.46,
+     "text": " I.",
+     "tokens": [
+      50363,
+      314,
+      13,
+      50413
+     ],
+     "temperature": 0.0,
+     "avg_logprob": -0.6636206626892089,
+     "compression_ratio": 0.2,
+     "no_speech_prob": 0.2537094056606293,
+     "words": [
+      {
+       "word": " I.",
+       "start": 109.22,
+       "end": 116.46,
+       "probability": 0.050546880811452866
+      }
+     ]
+    }
+   ],
+   "language": "en"
+  }
+ },
+ "workable_servers": [
+  "dn800304.us.archive.org"
+ ]
+}

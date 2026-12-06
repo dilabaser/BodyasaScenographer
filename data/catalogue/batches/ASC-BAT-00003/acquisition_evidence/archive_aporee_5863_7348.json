@@ -1,0 +1,158 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710300.ca.archive.org",
+    "dir": "/0/items/aporee_5863_7348"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710300.ca.archive.org",
+    "dir": "/0/items/aporee_5863_7348"
+   }
+  ]
+ },
+ "created": 1795468195,
+ "d1": "dn801307.us.archive.org",
+ "dir": "/0/items/aporee_5863_7348",
+ "files": [
+  {
+   "name": "BeijingBookingHallOfMainStation.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "70.31",
+   "mtime": "1361428430",
+   "size": "2249772",
+   "md5": "10a62fbdf27a8efa493ebaab6651b1b9",
+   "crc32": "4341e8f9",
+   "sha1": "d883903e911f1c19d928dea375b825413fe7f59a",
+   "title": "16",
+   "artist": "Track",
+   "genre": "Blues",
+   "album": "international cityscapes",
+   "external-identifier": [
+    "urn:acoustid:a0e205a0-427b-40d7-8acc-e12713ea1413",
+    "urn:mb_recording_id:76e182be-cca9-4881-9494-6869279533d4"
+   ],
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "BeijingBookingHallOfMainStation.mp3_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1361428430",
+   "size": "1639",
+   "md5": "7000ad2ddd4b78a20bb0adbdb31a8bea",
+   "crc32": "4e627b3a",
+   "sha1": "fd106430f05f35a20acdf2bcfceb3d20663fa2bf"
+  },
+  {
+   "name": "BeijingBookingHallOfMainStation.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "BeijingBookingHallOfMainStation.mp3",
+   "mtime": "1361428497",
+   "size": "856209",
+   "md5": "f03c52079009f85cc70d3b19ef6d0e45",
+   "crc32": "c7e5572b",
+   "sha1": "b91cc69b2389e0bd72909041f1495d2d960e3667",
+   "length": "70.27",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "BeijingBookingHallOfMainStation.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "BeijingBookingHallOfMainStation.mp3",
+   "mtime": "1415612838",
+   "size": "9729",
+   "md5": "f1ce359ec292e66a06452f0fc197bf1b",
+   "crc32": "dac5467b",
+   "sha1": "08ce0b1e6ec1d24083e794fe9daa014d9cef9b9d"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1712002000",
+   "size": "2936",
+   "md5": "089905bafba3393cabd55afca095f689",
+   "crc32": "0e04c8a2",
+   "sha1": "c95c5bf6838734a627b62daed1968612386345c8",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_5863_7348_archive.torrent",
+   "source": "metadata",
+   "btih": "cd9f1abf6a2811e250057b69ec47473e3e1a9f6f",
+   "mtime": "1475043021",
+   "size": "2004",
+   "md5": "1fb5a7f76b8798b40efbefba7b4c4549",
+   "crc32": "60d4082b",
+   "sha1": "73775526ae476c1a8d31e67c672321a8e2b27be5",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_5863_7348_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "8e41947de9224d44b9c10dcdd026b5cf",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_5863_7348_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1779327923",
+   "size": "1789",
+   "md5": "10396656335fe9fec9019e1dca7fcf9f",
+   "crc32": "af24caf0",
+   "sha1": "c63ceedc9a8ea79d9faebe109dd9c0c87db041e4"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1779327924,
+ "item_size": 3124078,
+ "metadata": {
+  "identifier": "aporee_5863_7348",
+  "altitude": "50",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=39.9023086002336; longitude=116.421019434929; elevation=50; name=39°54&#8242;08&#8243;N 116°25&#8242;16&#8243;E; date=2009-12-13 13:39:00 Europe/Berlin;",
+  "creator": "Frank Schulte",
+  "date": "2009-12-13 13:39:00",
+  "description": "dense atmosphere at the main station in the morning. trolleys, steps, conversations in the reverbance of the big hall<br /><br />international cityscapes - topographic field recordings and social ambiences<br /><br />",
+  "latitude": "39.9023086002336",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "longitude": "116.421019434929",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=5863\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Berlin",
+  "title": "beijing, main station, booking hall",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-02-21 06:33:50",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-02-21 06:33:50",
+  "boxid": "OL100020209",
+  "backup_location": "ia905607_12"
+ },
+ "server": "dn801307.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801307": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5624994079"
+    },
+    "sys_last_changed": "2026-09-11 13:55:28.867018"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1200633168,
+ "workable_servers": [
+  "dn801307.us.archive.org"
+ ]
+}

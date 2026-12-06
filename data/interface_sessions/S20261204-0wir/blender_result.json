@@ -1,0 +1,48 @@
+{
+ "collection": "TBAS_S20261204-0wir",
+ "variants": {
+  "original_composition": {
+   "objects": 3,
+   "faces": 478,
+   "rules": [
+    "composition"
+   ]
+  },
+  "generated_goal_oriented_explorer": {
+   "objects": 12,
+   "faces": 2816,
+   "rules": [
+    "B1",
+    "B3",
+    "B4",
+    "B8",
+    "B9"
+   ]
+  },
+  "generated_choreographic_explorer": {
+   "objects": 65,
+   "faces": 6486,
+   "rules": [
+    "B1",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B8",
+    "B9"
+   ]
+  }
+ },
+ "blend": "blender_scene.blend",
+ "render": "blender_render.png",
+ "mcp": {
+  "server": "blender-mcp (stdio)",
+  "tools_called": [
+   "get_scene_info",
+   "execute_blender_code"
+  ],
+  "tools_available": 10,
+  "scene_info_excerpt": "Scene 'Scene' | 1 camera, 1 light, 1 mesh | active Cube | selected Cube | mode OBJECT\n\nShowing 3 of 3 (name | type | location | size | hidden | children):\nCube | mesh | at (0.0, 0.0, 0.0) | size 2.0x2.0x2.0\nLight | light | at (4.08, 1.01, 5.9)\nCamera | camera | at (7.36, -6.93, 4.96)"
+ },
+ "blender": "launched in 11 s"
+}

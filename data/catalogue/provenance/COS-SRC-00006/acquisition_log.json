@@ -1,0 +1,14 @@
+{
+  "item_id": "COS-SRC-00006",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/publicdomain/",
+  "media_url": "https://archive.org/download/HealthYo1953/HealthYo1953_512kb.mp4",
+  "bytes": 45302373,
+  "sha256": "b0b34f25861e8513df149bc9235a979ab4e75fc3b025c72b94ac68d66008c404",
+  "provider_derivative": true,
+  "relevance_class": "everyday_movement",
+  "query": "everyday_movement"
+}

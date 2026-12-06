@@ -1,0 +1,222 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711000.ca.archive.org",
+    "dir": "/0/items/aporee_25084_30613"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711000.ca.archive.org",
+    "dir": "/0/items/aporee_25084_30613"
+   }
+  ]
+ },
+ "created": 1795468530,
+ "d1": "dn601709.us.archive.org",
+ "dir": "/0/items/aporee_25084_30613",
+ "files": [
+  {
+   "name": "B12h53m50s02oct2014papermanagementbetter.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "B12h53m50s02oct2014papermanagementbetter.wav",
+   "mtime": "1418900818",
+   "size": "23728",
+   "md5": "26294b33083ab6f39065889047cc571f",
+   "crc32": "795ffdf2",
+   "sha1": "b99f11ccf47ff31d90f5941fe945350c4148753e"
+  },
+  {
+   "name": "B12h53m50s02oct2014papermanagementbetter.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "B12h53m50s02oct2014papermanagementbetter.wav",
+   "mtime": "1418900754",
+   "size": "11689000",
+   "md5": "287ca1279be2d768185964f3fdb46608",
+   "crc32": "4a477cd1",
+   "sha1": "21c73d36c3687467bf1289fd3fc1945443087539",
+   "length": "111.27",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "B12h53m50s02oct2014papermanagementbetter.mp3",
+   "source": "derivative",
+   "bitrate": "179",
+   "length": "01:51",
+   "format": "VBR MP3",
+   "original": "B12h53m50s02oct2014papermanagementbetter.wav",
+   "mtime": "1418900782",
+   "size": "2487808",
+   "md5": "c45eeb7a0284beb99f754317c2af7f90",
+   "crc32": "3846ce37",
+   "sha1": "34ba3917b00cc60dc0104404d37a1852f0693c68",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "B12h53m50s02oct2014papermanagementbetter.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "B12h53m50s02oct2014papermanagementbetter.wav",
+   "mtime": "1418900790",
+   "size": "1340693",
+   "md5": "6f06c7cbb3ba2f7d872557f0ef86971d",
+   "crc32": "e17c0e8d",
+   "sha1": "e45101c4fe317a3e4551d9c8a56319f95df495a9",
+   "length": "111.27",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "B12h53m50s02oct2014papermanagementbetter.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "B12h53m50s02oct2014papermanagementbetter.flac",
+   "mtime": "1418900827",
+   "size": "9260",
+   "md5": "60ed1e7572551bcc8453302216887811",
+   "crc32": "bf5506c9",
+   "sha1": "521f53bd9a32619886b9d9c4cb1a8e6d222bd544"
+  },
+  {
+   "name": "B12h53m50s02oct2014papermanagementbetter.wav",
+   "source": "original",
+   "mtime": "1418900754",
+   "size": "19628508",
+   "md5": "25eea970eb8b51085219854aab54da5d",
+   "crc32": "d614334c",
+   "sha1": "8fdd516c029117697cf39f8b7e7c310f5d975528",
+   "format": "WAVE",
+   "length": "111.27",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "B12h53m50s02oct2014papermanagementbetter_esshigh.json.gz",
+   "source": "derivative",
+   "format": "Essentia High GZ",
+   "original": "B12h53m50s02oct2014papermanagementbetter_esslow.json.gz",
+   "mtime": "1418900834",
+   "size": "1827",
+   "md5": "91dedc2da5f3282144f1a2e10eed4942",
+   "crc32": "66232b85",
+   "sha1": "7b2101b0719835286b8abdbfef2ee56ea56c8849"
+  },
+  {
+   "name": "B12h53m50s02oct2014papermanagementbetter_esslow.json.gz",
+   "source": "derivative",
+   "format": "Essentia Low GZ",
+   "original": "B12h53m50s02oct2014papermanagementbetter.wav",
+   "mtime": "1418900807",
+   "size": "22285",
+   "md5": "bb0ab95ac24955e682f9b365fd60f6b0",
+   "crc32": "b52a0295",
+   "sha1": "b0112d18234674ebc60e7435c456858d2ee1eae1"
+  },
+  {
+   "name": "B12h53m50s02oct2014papermanagementbetter_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "B12h53m50s02oct2014papermanagementbetter.wav",
+   "mtime": "1418900793",
+   "size": "311152",
+   "md5": "6e632841aab2abbb19b05f0a9306c3d9",
+   "crc32": "7759d1e0",
+   "sha1": "2626dbfd5d26f5e5514ac83de48b41d355b25491"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711778087",
+   "size": "2783",
+   "md5": "65e12d52a94130ea31c12b34f5870d2b",
+   "crc32": "14b2ffe3",
+   "sha1": "6941072c525eac73b9f6dca24b044ba220952ab9",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_25084_30613_archive.torrent",
+   "source": "metadata",
+   "btih": "f68862155adc11a3b851920abdb75f7c4a2d1a64",
+   "mtime": "1711778089",
+   "size": "4871",
+   "md5": "8ce9138a7ec972012dbb2e1ccab3aa73",
+   "crc32": "5d03e652",
+   "sha1": "6a2b55094a4ed9f3e3a1bf9534cf100ab51aa934",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_25084_30613_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "954fd3734d7b093877cda8dd30af9668",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_25084_30613_meta.sqlite",
+   "source": "original",
+   "mtime": "1418900767",
+   "size": "11264",
+   "md5": "a27969d0cb77afc4af9cd2fe065e1040",
+   "crc32": "1b9d514c",
+   "sha1": "120fab4747e321bd0cac0f6d5d28edab7b9a4ee1",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_25084_30613_meta.xml",
+   "source": "original",
+   "mtime": "1741462257",
+   "size": "1923",
+   "format": "Metadata",
+   "md5": "249052ca3248c8bf1509346db86b3ba6",
+   "crc32": "6c2847cd",
+   "sha1": "62b69ca61b64c0d94dd5a9bb5dcb0c0ea4a1676b"
+  }
+ ],
+ "files_count": 14,
+ "item_last_updated": 1741462257,
+ "item_size": 35535102,
+ "metadata": {
+  "identifier": "aporee_25084_30613",
+  "altitude": "30",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=51.529664342332; longitude=-0.72568103671074; elevation=30; name=26 Clivemont Road, Maidenhead, Maidenhead, Windsor and Maidenhead SL6, UK; date=2014-10-02 14:53:00 Europe/London;",
+  "creator": "Felicity Ford",
+  "date": "2014-10-02 14:53:00",
+  "description": "This is the sound of paper trimmings being dropped into a large plastic bin, ready to be swept up and baled, then sent for recycling... it is part of the process of printing at Williams Press, Berkshire, and the sounds you can hear are thousands of tiny papery ribbons trimmed from the edge of books and magazines falling into a pile",
+  "latitude": "51.529664342332",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "longitude": "-0.72568103671074",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=25084\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/London",
+  "title": "Williams Press, Maidenhead, Windsor and Maidenhead, UK - Beautiful paper ribbons for recycling",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2014-12-18 11:05:54",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2014-12-18 11:05:54",
+  "backup_location": "ia905908_10"
+ },
+ "server": "dn601709.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601709": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5622796601"
+    },
+    "sys_last_changed": "2026-09-10 15:25:01.019015"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 421677675,
+ "workable_servers": [
+  "dn601709.us.archive.org"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00061",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/zero/1.0/",
+  "media_url": "https://archive.org/download/gt488MyCrazySilverSkyvol.1/08-Nito-DropDeadsiegeCover-....Remix.mp3",
+  "bytes": 290816,
+  "sha256": "02ab0d112421f061dc324d2465f1aa80ea07fefb62446597921870e6d5af1636",
+  "provider_derivative": false,
+  "relevance_class": "material_impact",
+  "query": "material_impact"
+}

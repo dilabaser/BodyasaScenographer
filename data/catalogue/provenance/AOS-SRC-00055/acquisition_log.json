@@ -1,0 +1,14 @@
+{
+  "item_id": "AOS-SRC-00055",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "AIC is_public_domain=true (CC0)",
+  "media_url": "https://www.artic.edu/iiif/2/a50a462d-ddd2-fcb2-b84c-bb9bd74e9870/full/1686,/0/default.jpg",
+  "bytes": 1006050,
+  "sha256": "edd88bf24a0cb764355f9149f5b4758dffae61cc53dd4ad6a5feee659dd17d02",
+  "provider_derivative": false,
+  "relevance_class": "threshold_portal",
+  "query": "doorway"
+}

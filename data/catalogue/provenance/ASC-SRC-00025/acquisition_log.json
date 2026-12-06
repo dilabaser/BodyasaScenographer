@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00025",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl https://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_58696_67351/20221028AeroportAddisAbebaPorteA16.flac",
+  "bytes": 35494922,
+  "sha256": "fe47d3db4d8201372eb086d6e4a3d0d1367a36896d0359e734c4ff5086e2f8f6",
+  "provider_derivative": true,
+  "relevance_class": "doors_partitions",
+  "query": "doors_partitions"
+}

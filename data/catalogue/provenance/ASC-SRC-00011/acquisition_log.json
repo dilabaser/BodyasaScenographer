@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00011",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by-sa/4.0/",
+  "media_url": "https://archive.org/download/ZAMBEZI_WOMEN_onCjamFM/01_Zambezi_Women_Remixes_on_CjamFM_9Feb15.ogg",
+  "bytes": 14039601,
+  "sha256": "2a7fda10862f029149bcb098eb181f332e29589e663207704f81e19c467f7298",
+  "provider_derivative": true,
+  "relevance_class": "environment",
+  "query": "doors_partitions"
+}

@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00010",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl https://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_74106_86698/2016122016hlondrescandemmarketClaireSauvagetbin.flac",
+  "bytes": 20001203,
+  "sha256": "f7c5e1b8693df33ad0c48a975ab8b82c1f3c8ffba8dcada7baaf0e13c2b7288b",
+  "provider_derivative": true,
+  "relevance_class": "environment",
+  "query": "doors_partitions"
+}

@@ -1,0 +1,130 @@
+{
+ "fragment_id": "FRG-003",
+ "session": "S20261203-234q",
+ "source_item_id": "IDE-00180",
+ "source_file": "external:Immersive_Design_Elements/Screenshot 2026-12-01 031006.png",
+ "image_size": [
+  992,
+  659
+ ],
+ "source_licence": "rights-unclear - designer-collected for local academic study only; not redistributed",
+ "source_sha256": "3b23f2c8b69c408c7c6fd67d2767e8d8294a11a603e420d37f74478bc7ec38cf",
+ "method": "sam2.1_points_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "family": "SAM 2.1",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "seconds": 2.74
+ },
+ "prompt": {
+  "points": [
+   [
+    903.5658914728683,
+    382.34418604651165
+   ]
+  ],
+  "labels": [
+   1
+  ]
+ },
+ "pin": null,
+ "geometry": {
+  "bbox_px": [
+   739,
+   288,
+   253,
+   151
+  ],
+  "aspect_h_over_w": 0.5968,
+  "outers": [
+   [
+    [
+     0.004,
+     0.5563
+    ],
+    [
+     0.0,
+     0.6755
+    ],
+    [
+     0.0474,
+     0.9007
+    ],
+    [
+     0.996,
+     0.9934
+    ],
+    [
+     0.996,
+     0.0066
+    ],
+    [
+     0.5415,
+     0.0
+    ],
+    [
+     0.5178,
+     0.1258
+    ],
+    [
+     0.4071,
+     0.1325
+    ],
+    [
+     0.3834,
+     0.2649
+    ],
+    [
+     0.2727,
+     0.2715
+    ],
+    [
+     0.249,
+     0.3974
+    ],
+    [
+     0.1383,
+     0.4106
+    ],
+    [
+     0.1146,
+     0.5298
+    ],
+    [
+     0.0277,
+     0.5298
+    ]
+   ]
+  ],
+  "holes": [],
+  "vertices": 14,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-003.png",
+ "mask": "fragments/FRG-003_mask.png",
+ "measured_features": {
+  "bbox": [
+   739,
+   288,
+   253,
+   151
+  ],
+  "aspect_w_h": 1.675,
+  "fill_ratio": 0.771,
+  "porosity": 0.0,
+  "solidity": 0.97,
+  "edge_density": 0.042,
+  "vertical_structure": 0.377,
+  "lower_centre_fill": 0.9,
+  "upper_band_fill": 0.55,
+  "mean_luminance": 0.703
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "invites_pausing",
+ "suggestion_rule": "medium, irregular mass (no stronger rule matched)",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-12-03T19:46:44"
+}

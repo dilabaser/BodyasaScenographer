@@ -1,0 +1,151 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711002.ca.archive.org",
+    "dir": "/0/items/aporee_73897_86431"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711002.ca.archive.org",
+    "dir": "/0/items/aporee_73897_86431"
+   }
+  ]
+ },
+ "created": 1795468852,
+ "d1": "ia601804.us.archive.org",
+ "d2": "ia801804.us.archive.org",
+ "dir": "/18/items/aporee_73897_86431",
+ "files": [
+  {
+   "name": "202608aporee082008201724chiqueirorain.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "202608aporee082008201724chiqueirorain.mp3",
+   "mtime": "1792329520",
+   "size": "247744",
+   "md5": "d36be0cfcde8f0a7e576780b2b169d4c",
+   "crc32": "b3f9bd9c",
+   "sha1": "c2507674f9551dbaee99c5826f47b25bb2889d58"
+  },
+  {
+   "name": "202608aporee082008201724chiqueirorain.mp3",
+   "source": "original",
+   "mtime": "1792059836",
+   "size": "36843145",
+   "md5": "ff147d17183eb7873125d0932710c743",
+   "crc32": "5e426012",
+   "sha1": "42ac7c0df3743368fce7d0a93247941660403388",
+   "format": "VBR MP3",
+   "length": "920.95",
+   "title": "Soft Mountain Rain and Structural Resonances / Chiqueiro, Lousã, Portugal",
+   "creator": "Tiago CarvE",
+   "album": "radio aporee",
+   "track": "1/1",
+   "artist": "Tiago CarvE",
+   "genre": "ambient phonography",
+   "comment": "datum=WGS84; latitude=40.0862872; longitude=-8.23311069; elevation=660; name=; date=2026-08-20 17:24:00 Europe/Lisbon"
+  },
+  {
+   "name": "202608aporee082008201724chiqueirorain.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "202608aporee082008201724chiqueirorain.mp3",
+   "mtime": "1792316982",
+   "size": "17372",
+   "md5": "4fde3e35ff76128616bd1ea43701af61",
+   "crc32": "90ace4ea",
+   "sha1": "7571bc582dd86b912574605101a8e47c443497da"
+  },
+  {
+   "name": "202608aporee082008201724chiqueirorain_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "202608aporee082008201724chiqueirorain.mp3",
+   "mtime": "1792325834",
+   "size": "215474",
+   "md5": "8d00dbaa811b0df8201e97c1eeab2edc",
+   "crc32": "9ee0b79f",
+   "sha1": "88eec6a84443960b6184633ce14bbb7816b889e1"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1792333404",
+   "size": "2012",
+   "md5": "8b1b16f91c7d14df9350fec284557376",
+   "crc32": "1bc809c0",
+   "sha1": "de65e1703ba263cf4ee07c731a525114674a5e15",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_73897_86431_archive.torrent",
+   "source": "metadata",
+   "btih": "c224c669678e5841851c74854ba08912dccd5a57",
+   "mtime": "1792333528",
+   "size": "3921",
+   "md5": "be720344a568c793f2ab11a826ef952f",
+   "crc32": "1f74c122",
+   "sha1": "33247a051e6f2446a0502b729e5d5d8344db425d",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_73897_86431_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "c2d37864d31fc8a3702c4abd880b8563",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_73897_86431_meta.sqlite",
+   "source": "original",
+   "mtime": "1792060961",
+   "size": "20480",
+   "md5": "b17e8e65da44671417afeffac27fabb3",
+   "crc32": "fb5d323d",
+   "sha1": "dadd60de06f910b810342101bbe791223c492f79",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_73897_86431_meta.xml",
+   "source": "original",
+   "mtime": "1792333527",
+   "size": "2090",
+   "md5": "9b4c77cfc1613d956d49eb3f8850bfd5",
+   "crc32": "dc4d4635",
+   "sha1": "ab3a57dfd6a639e0fb29eb85e9fce1fdee3a0cc9",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1792333528,
+ "item_size": 37352238,
+ "metadata": {
+  "identifier": "aporee_73897_86431",
+  "altitude": "660",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=40.086287198997; longitude=-8.233110694584; elevation=660; name=Chiqueiro, Lousã, Coimbra, 3200-120, Portugal; date=2026-08-20 17:24:00 Europe/Lisbon;",
+  "creator": "Tiago CarvE",
+  "date": "2026-08-20 17:24:00",
+  "description": "An evening recording captured from the front of Casa do Tanque in the schist village of Chiqueiro as rain begins to fall across the Serra da Lousã. The soundscape features the continuous, soft patter of rain against the stone and slate surroundings, layered with the internal thermal creaks of the wooden house structure. The damp air absorbs high frequencies, softening distant, directionless human voices and diluting the muffled approach of a nearby car navigating the mountain road. Recorded with Micbooster stereo capsules into a Zoom H6. 23°C and Mostly Cloudy, 15.7 km/h.",
+  "latitude": "40.086287198997",
+  "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "-8.233110694584",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"https://aporee.org/maps/?loc=73897&snd=86431\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"https://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Lisbon",
+  "title": "Chiqueiro, Lousã, Portugal - Soft Mountain Rain and Structural Resonances",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2026-10-15 10:24:43",
+  "addeddate": "2026-10-15 10:24:43"
+ },
+ "server": "ia601804.us.archive.org",
+ "uniq": 829629147,
+ "workable_servers": [
+  "ia601804.us.archive.org",
+  "ia801804.us.archive.org"
+ ]
+}

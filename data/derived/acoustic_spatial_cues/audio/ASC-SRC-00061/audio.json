@@ -1,0 +1,70 @@
+{
+ "item_id": "ASC-SRC-00061",
+ "title": "[GT488] A-Zet / Beso / Timsi / CureNoise / deafness / DTMM / M.F.C. / Nihilistic Delusion / NiTo / Putler / Rotten Distortion / ShitNoise / Maryam / Toxic Resurrection / Vlad Shegal / Vziel Projet / \u0410\u043d\u0430\u043b \u041a\u0430\u043d\u0442\u0430 / \u0411\u043e\u043b\u044c\u043d\u044b\u0435 \u042d\u0439\u0447\u0438\u043d\u044b / \u0413\u043e\u0437\u043e\u043d / \u041a.\u0421.\u0418.\u0425. / \u041a\u043e\u043d\u043d\u044c\u0435\u0431\u0430\u043b \u041a\u043e\u0437\u0441 / \u041c\u0430\u0446\u0430 \u0422\u0441\u043e\u044f / \u041c\u0443\u0446\u0438\u043d / \u041e.\u041f.\u0417. / \u0421\u0420\u0410\u041a\u0410 ",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00061/08-Nito-DropDeadsiegeCover-....Remix.mp3",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 60,
+  "seconds": 0.2
+ },
+ "labels_top": [
+  {
+   "label": "Music",
+   "mean_score": 0.2243
+  },
+  {
+   "label": "Shout",
+   "mean_score": 0.0566
+  },
+  {
+   "label": "Crowd",
+   "mean_score": 0.0473
+  },
+  {
+   "label": "Cheering",
+   "mean_score": 0.0357
+  },
+  {
+   "label": "Whoop",
+   "mean_score": 0.0312
+  },
+  {
+   "label": "Bellow",
+   "mean_score": 0.0309
+  },
+  {
+   "label": "Vehicle",
+   "mean_score": 0.0306
+  },
+  {
+   "label": "Yell",
+   "mean_score": 0.0292
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.93277,
+  "rms_p95": 1.13187,
+  "onsets_per_s": 0.0,
+  "analysed_s": 57.5,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "material_impact",
+ "tag_check": {
+  "expected_labels": [
+   "Knock",
+   "Tap",
+   "Wood",
+   "Glass",
+   "Clang",
+   "Thump, thud",
+   "Clatter",
+   "Chink, clink"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

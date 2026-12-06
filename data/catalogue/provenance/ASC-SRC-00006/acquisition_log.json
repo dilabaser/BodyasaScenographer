@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00006",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl https://creativecommons.org/licenses/by-sa/3.0/",
+  "media_url": "https://archive.org/download/radio_aporee_log_2020_04_09_21_56_43/radio_aporee_log_2020_04_09_21_56_43.mp3",
+  "bytes": 26512000,
+  "sha256": "dcac273979a14602048907828c1aee79ed6391a685bc238809cad31db91a3aeb",
+  "provider_derivative": false,
+  "relevance_class": "footsteps",
+  "query": "footsteps"
+}

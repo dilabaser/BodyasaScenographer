@@ -1,0 +1,14 @@
+{
+  "item_id": "AOS-SRC-00014",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "AIC is_public_domain=true (CC0)",
+  "media_url": "https://www.artic.edu/iiif/2/832e689a-9b1f-6edf-da22-a1374b5fb6dc/full/1686,/0/default.jpg",
+  "bytes": 701452,
+  "sha256": "02a6991546f5209e58b5816539f9d37882f56d397c708a87052bede65e99de72",
+  "provider_derivative": false,
+  "relevance_class": "threshold_portal",
+  "query": "stage design"
+}

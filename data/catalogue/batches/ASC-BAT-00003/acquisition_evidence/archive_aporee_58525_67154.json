@@ -1,0 +1,162 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn721604.ca.archive.org",
+    "dir": "/0/items/aporee_58525_67154"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn721604.ca.archive.org",
+    "dir": "/0/items/aporee_58525_67154"
+   }
+  ]
+ },
+ "created": 1795468838,
+ "d1": "dn801307.us.archive.org",
+ "dir": "/0/items/aporee_58525_67154",
+ "files": [
+  {
+   "name": "0061452kleingartenatmostrainsdogpooplanefaintmusicbarksedit.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "0061452kleingartenatmostrainsdogpooplanefaintmusicbarksedit.mp3",
+   "mtime": "1665915094",
+   "size": "48968",
+   "md5": "65d2be8b4c46e56205b090bfad357b30",
+   "crc32": "1e4357d0",
+   "sha1": "429514b79d8ae948472270ecd8df6c98de1a986a"
+  },
+  {
+   "name": "0061452kleingartenatmostrainsdogpooplanefaintmusicbarksedit.mp3",
+   "source": "original",
+   "mtime": "1665914997",
+   "size": "7380864",
+   "md5": "dc09c61c0036ffc7ed9c0bf7c12b2f18",
+   "crc32": "f4abc20c",
+   "sha1": "20431e75f7c94e4a318e5b0e832e16b461a14fdd",
+   "format": "VBR MP3",
+   "length": "184.42",
+   "title": "Minimal small garden atmosphere, Björnsonstraße 5, 10439 Berlin, Germany / Minimal small garden atmosphere",
+   "creator": "Peter Cusack",
+   "album": "radio aporee",
+   "track": "1/1",
+   "artist": "Peter Cusack",
+   "genre": "ambient phonography",
+   "comment": "datum=WGS84; latitude=52.556730178928; longitude=13.399856557351; elevation=44; name=Berlin, Deutschland; date=21.09.2022 14:52 Europe/Berlin"
+  },
+  {
+   "name": "0061452kleingartenatmostrainsdogpooplanefaintmusicbarksedit.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "0061452kleingartenatmostrainsdogpooplanefaintmusicbarksedit.mp3",
+   "mtime": "1665915061",
+   "size": "26568",
+   "md5": "b3b6d9e073d7ffe13711d6b7c0c457f4",
+   "crc32": "5ee6321f",
+   "sha1": "d848a11cfb33f582346cf50074c8f8796eef1a8d"
+  },
+  {
+   "name": "0061452kleingartenatmostrainsdogpooplanefaintmusicbarksedit_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "0061452kleingartenatmostrainsdogpooplanefaintmusicbarksedit.mp3",
+   "mtime": "1665915075",
+   "size": "259232",
+   "md5": "770aebe44b8ddca250aec702afc23510",
+   "crc32": "ab2dbf2f",
+   "sha1": "da31e5ff23ab80dd72130233dc188ed1f6fbb19b"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1665915106",
+   "size": "2741",
+   "md5": "12fc33e4b3af3c1d5b3caaef23ecfe6c",
+   "crc32": "bbc14182",
+   "sha1": "5263be7690775832d2bbadb8bf45229b61874264",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_58525_67154_archive.torrent",
+   "source": "metadata",
+   "btih": "b810ce8425aa8d3e5b7c2a46943c2bfe9ebe517e",
+   "mtime": "1665915115",
+   "size": "2833",
+   "md5": "ffda050f680960682a092e00e3254b92",
+   "crc32": "afb88a18",
+   "sha1": "8bb9f0ff3f70e0c40bf31200d5e9a13a291cea1f",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_58525_67154_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "02410273f3aa5eb9a21a3788afcc1023",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_58525_67154_meta.sqlite",
+   "source": "original",
+   "mtime": "1665915011",
+   "size": "20480",
+   "md5": "845eb1566520e5982a09c2fd43c4b33d",
+   "crc32": "8909443f",
+   "sha1": "f66c24d8a4f602e869729c63b32c05e19fa74cee",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_58525_67154_meta.xml",
+   "source": "original",
+   "mtime": "1788992691",
+   "size": "1753",
+   "md5": "6efd06c552adde1f0b223cdf2cbcc18c",
+   "crc32": "f05e5ef0",
+   "sha1": "28cbbde93aa2f96a110299baf9a687a8a4d02902",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1788992692,
+ "item_size": 7743439,
+ "metadata": {
+  "identifier": "aporee_58525_67154",
+  "altitude": "44",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=52.556730178928; longitude=13.399856557351; elevation=44; name=Berlin, Deutschland; date=2022-09-21 14:52:00 Europe/Berlin;",
+  "creator": "Peter Cusack",
+  "date": "2022-09-21 14:52:00",
+  "description": "There is a information board here that explains how these small garden areas serve to keep temperatures down for the whole neighbourhood. Their shady vegetation and lack of concrete are 2 or 3 degrees cooler than the surrounding streets.",
+  "latitude": "52.556730178928",
+  "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "13.399856557351",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"https://aporee.org/maps/?loc=58525&snd=67154\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"https://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Berlin",
+  "title": "Minimal small garden atmosphere, Björnsonstraße 5, 10439 Berlin, Germany - Minimal small garden atmosphere",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2022-10-16 10:10:07",
+  "addeddate": "2022-10-16 10:10:07"
+ },
+ "server": "dn801307.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801307": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5620736623"
+    },
+    "sys_last_changed": "2026-09-09 22:24:55.463149"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1910986279,
+ "workable_servers": [
+  "dn801307.us.archive.org"
+ ]
+}

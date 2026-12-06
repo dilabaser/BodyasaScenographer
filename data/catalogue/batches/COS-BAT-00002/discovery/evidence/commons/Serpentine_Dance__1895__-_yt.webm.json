@@ -1,0 +1,95 @@
+{
+  "pageid": 28967177,
+  "ns": 6,
+  "title": "File:Serpentine Dance (1895) - yt.webm",
+  "index": 2,
+  "imagerepository": "local",
+  "imageinfo": [
+    {
+      "size": 4406872,
+      "width": 480,
+      "height": 360,
+      "duration": 44.278,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Serpentine_Dance_%281895%29_-_yt.webm/330px--Serpentine_Dance_%281895%29_-_yt.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "thumbwidth": 330,
+      "thumbheight": 248,
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Serpentine_Dance_%281895%29_-_yt.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Serpentine_Dance_(1895)_-_yt.webm",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/28967177",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2013-10-13 21:37:47",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Serpentine Dance (1895) - yt",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Cinema of the United States|Annabelle Serpentine Dance|WebM videos|PD-old-70-expired|Videos from Edison Manufacturing|CC-PD-Mark|Videos of 1895|1895 in dance|Silent films videos|Video display resolution 480 x 360|PD-old missing SDC copyright status|Silent era dance videos|Hand-coloured videos",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Dance by Annabelle Whitford. One of the first hand tinted movies.\n<p>\"Annabelle Serpentine Dance\" (1895).\n</p>\n\"Mastered at 30 frames per second from 35mm print courtesy of the Museum of Modern Art\"",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "1895",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/watch?v=kplgIO9F7Pg\">YouTube</a>\n</p><p>2005 DVD \"Edison: The Invention of the Movies (1891-1918)\"\n</p>\n<a href=\"https://www.wikidata.org/wiki/Q188740\" class=\"extiw\" title=\"d:Q188740\"><span title=\"art museum in Manhattan in New York City, New York, United States\">Museum of Modern Art</span></a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "William K.L. Dickson and William Heise",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "mime": "video/webm",
+      "mediatype": "VIDEO"
+    }
+  ]
+}

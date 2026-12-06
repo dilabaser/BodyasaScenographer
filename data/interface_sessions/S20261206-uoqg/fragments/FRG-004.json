@@ -1,0 +1,364 @@
+{
+ "fragment_id": "FRG-004",
+ "session": "S20261206-uoqg",
+ "source_item_id": "IDE-00069",
+ "source_file": "external:Immersive_Design_Elements/suspended_element/d2_2daf728249cf444870.jpg",
+ "image_size": [
+  1100,
+  733
+ ],
+ "source_licence": "rights-unclear - designer-collected for local academic study only; not redistributed",
+ "source_sha256": "2daf728249cf4448706901b331606eb323b50f586c2aa99cf6444b97f28ddaba",
+ "method": "sam2.1_points_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "family": "SAM 2.1",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "encode_s": 0.0,
+  "embedding": "cached",
+  "seconds": 0.06
+ },
+ "prompt": {
+  "points": [
+   [
+    889.3798449612403,
+    420.83381782945736
+   ]
+  ],
+  "labels": [
+   1
+  ]
+ },
+ "pin": null,
+ "geometry": {
+  "bbox_px": [
+   552,
+   268,
+   475,
+   351
+  ],
+  "aspect_h_over_w": 0.7389,
+  "outers": [
+   [
+    [
+     0.0442,
+     0.1026
+    ],
+    [
+     0.0084,
+     0.3419
+    ],
+    [
+     0.0,
+     0.7436
+    ],
+    [
+     0.0611,
+     0.849
+    ],
+    [
+     0.2674,
+     0.9544
+    ],
+    [
+     0.5874,
+     0.9972
+    ],
+    [
+     0.6316,
+     0.9601
+    ],
+    [
+     0.72,
+     0.9801
+    ],
+    [
+     0.84,
+     0.9459
+    ],
+    [
+     0.9958,
+     0.8234
+    ],
+    [
+     0.9768,
+     0.1624
+    ],
+    [
+     0.9516,
+     0.0969
+    ],
+    [
+     0.9011,
+     0.0826
+    ],
+    [
+     0.8947,
+     0.1054
+    ],
+    [
+     0.8674,
+     0.0627
+    ],
+    [
+     0.7705,
+     0.0256
+    ],
+    [
+     0.4505,
+     0.0
+    ],
+    [
+     0.4274,
+     0.0427
+    ],
+    [
+     0.3895,
+     0.0028
+    ],
+    [
+     0.1453,
+     0.037
+    ]
+   ]
+  ],
+  "holes": [
+   [
+    [
+     0.6779,
+     0.2336
+    ],
+    [
+     0.6042,
+     0.2536
+    ],
+    [
+     0.4147,
+     0.2507
+    ],
+    [
+     0.3516,
+     0.2336
+    ],
+    [
+     0.3705,
+     0.2222
+    ],
+    [
+     0.3958,
+     0.2393
+    ],
+    [
+     0.5347,
+     0.2393
+    ],
+    [
+     0.5495,
+     0.2165
+    ],
+    [
+     0.56,
+     0.2336
+    ],
+    [
+     0.5832,
+     0.2108
+    ],
+    [
+     0.5832,
+     0.1766
+    ],
+    [
+     0.5621,
+     0.1681
+    ],
+    [
+     0.5411,
+     0.1766
+    ],
+    [
+     0.5242,
+     0.1595
+    ],
+    [
+     0.5326,
+     0.1368
+    ],
+    [
+     0.5432,
+     0.1425
+    ],
+    [
+     0.5516,
+     0.1282
+    ],
+    [
+     0.5558,
+     0.1396
+    ],
+    [
+     0.5705,
+     0.1282
+    ],
+    [
+     0.5789,
+     0.1425
+    ],
+    [
+     0.5853,
+     0.1254
+    ],
+    [
+     0.5789,
+     0.1083
+    ],
+    [
+     0.52,
+     0.0969
+    ],
+    [
+     0.4632,
+     0.1026
+    ],
+    [
+     0.4611,
+     0.094
+    ],
+    [
+     0.4779,
+     0.0798
+    ],
+    [
+     0.4884,
+     0.094
+    ],
+    [
+     0.5116,
+     0.0712
+    ],
+    [
+     0.5242,
+     0.0826
+    ],
+    [
+     0.5368,
+     0.0769
+    ],
+    [
+     0.5411,
+     0.0912
+    ],
+    [
+     0.5516,
+     0.0798
+    ],
+    [
+     0.5558,
+     0.0912
+    ],
+    [
+     0.5789,
+     0.0855
+    ],
+    [
+     0.5684,
+     0.0627
+    ],
+    [
+     0.5789,
+     0.0427
+    ],
+    [
+     0.5895,
+     0.0627
+    ],
+    [
+     0.5832,
+     0.0769
+    ],
+    [
+     0.5937,
+     0.0969
+    ],
+    [
+     0.5916,
+     0.1425
+    ],
+    [
+     0.6189,
+     0.1453
+    ],
+    [
+     0.6105,
+     0.1852
+    ],
+    [
+     0.6274,
+     0.2023
+    ],
+    [
+     0.6253,
+     0.2251
+    ],
+    [
+     0.6316,
+     0.2365
+    ],
+    [
+     0.6547,
+     0.2251
+    ]
+   ]
+  ],
+  "vertices": 66,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-004.png",
+ "mask": "fragments/FRG-004_mask.png",
+ "measured_features": {
+  "bbox": [
+   552,
+   268,
+   475,
+   351
+  ],
+  "aspect_w_h": 1.353,
+  "fill_ratio": 0.875,
+  "porosity": 0.013,
+  "solidity": 0.979,
+  "edge_density": 0.14,
+  "vertical_structure": 0.761,
+  "lower_centre_fill": 0.959,
+  "upper_band_fill": 0.803,
+  "mean_luminance": 0.575
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "obstructs",
+ "suggestion_rule": "compact solid block",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-12-06T03:25:00",
+ "type_suggestion": {
+  "model": "openai/clip-vit-base-patch32",
+  "method": "CLIP zero-shot over element subtypes (model-inferred suggestion)",
+  "ranking": [
+   {
+    "category": "curtain_membrane",
+    "subtype": "hanging_fabric",
+    "p": 0.617
+   },
+   {
+    "category": "curtain_membrane",
+    "subtype": "curtain",
+    "p": 0.221
+   },
+   {
+    "category": "suspended_element",
+    "subtype": "suspended",
+    "p": 0.06
+   }
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710702.ca.archive.org",
+    "dir": "/0/items/aporee_14126_16455"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710702.ca.archive.org",
+    "dir": "/0/items/aporee_14126_16455"
+   }
+  ]
+ },
+ "created": 1795449539,
+ "d1": "dn601703.us.archive.org",
+ "dir": "/0/items/aporee_14126_16455",
+ "files": [
+  {
+   "name": "1recyclingpaperandplastics.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "298.61",
+   "mtime": "1361519950",
+   "size": "9560441",
+   "md5": "9f7f444775dfb505711d69783943ef0a",
+   "crc32": "c78a0427",
+   "sha1": "8d93180199e3439a590d2bdb984b3bce3d914d3f",
+   "title": "Recycling paper and plastics / Sollefteå, Sverige",
+   "artist": "Bj",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "1recyclingpaperandplastics.mp3_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1361519950",
+   "size": "1714",
+   "md5": "b74afd277d82346081d7041ee51907ad",
+   "crc32": "9490be36",
+   "sha1": "189146fb7443af4125d8ee1570d5aedf64fa0043"
+  },
+  {
+   "name": "1recyclingpaperandplastics.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "1recyclingpaperandplastics.mp3",
+   "mtime": "1361520011",
+   "size": "3408699",
+   "md5": "a8443ea5b647d1c597b4b01a4dea0e10",
+   "crc32": "5447cd23",
+   "sha1": "f88a89c30246cf19a988ef89f343ac02bad252a9",
+   "length": "298.58",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "1recyclingpaperandplastics.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "1recyclingpaperandplastics.mp3",
+   "mtime": "1415351236",
+   "size": "7119",
+   "md5": "b80774ab2ee234b25725d0932d31a584",
+   "crc32": "01bdb6af",
+   "sha1": "c06cdfb33f29941ad45e2ce9fe9ce3364d7436e7"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711291040",
+   "size": "2330",
+   "md5": "a607f4adfd874c9b341b727eaf6e81a5",
+   "crc32": "a25d732a",
+   "sha1": "d2507ccb416f35df7452318047a909f18844ecdf",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_14126_16455_archive.torrent",
+   "source": "metadata",
+   "btih": "0fec72fa7c72091c328492b59f9fc075547f8e17",
+   "mtime": "1711291041",
+   "size": "2551",
+   "md5": "0400f089ad29c42dbf903c46f4d54b14",
+   "crc32": "264ad011",
+   "sha1": "068e938106315c625810393e825ffe83c6e76668",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_14126_16455_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "63493664140c9412422a5e5f838d3e18",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_14126_16455_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1789041503",
+   "size": "1826",
+   "md5": "6240db5d6d3780e7e1c675233466ae80",
+   "crc32": "20dc49ad",
+   "sha1": "ea97247d9f3b6afedf88418c54809dd3019e6d96"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1789041504,
+ "item_size": 12984680,
+ "metadata": {
+  "identifier": "aporee_14126_16455",
+  "altitude": "24",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=63.164959002429; longitude=17.278742192446; elevation=24; name=Storgatan 92, 881 31 Sollefteå, Sweden; date=2012-07-18 19:35:00 Europe/Stockholm;",
+  "creator": "Björn Eriksson",
+  "date": "2012-07-18 19:35:00",
+  "description": "On the World Listening Day of 2012 - 18th july 2012. From a soundwalk in Sollefteå, Sweden. Recycling paper and plastics, a short discussion on recycling takes place around the containers. Recorded at the car parking place, recycling area of Coop Konsum shop in Sollefteå. WLD",
+  "latitude": "63.164959002429",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "17.278742192446",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=14126\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Stockholm",
+  "title": "Sollefteå, Sverige - Recycling paper and plastics",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-02-22 07:59:11",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-02-22 07:59:11",
+  "boxid": "OL100020103",
+  "backup_location": "ia905607_14"
+ },
+ "server": "dn601703.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601703": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5622338581"
+    },
+    "sys_last_changed": "2026-09-10 11:58:28.95415"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1000472735,
+ "workable_servers": [
+  "dn601703.us.archive.org"
+ ]
+}

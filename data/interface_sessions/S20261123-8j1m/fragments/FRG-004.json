@@ -1,0 +1,45 @@
+{
+  "fragment_id": "FRG-004",
+  "session": "S20261123-8j1m",
+  "source_item_id": "AOS-SRC-00003",
+  "source_file": "data/anatomy_of_space/raw/drawing/AOS-SRC-00003/DP819348.jpg",
+  "source_sha256": "fec08f6e3537325d5b760e39f26e597081be7f987ac1a9f98603f9d9007190aa",
+  "method": "sam2.1_box_prompt",
+  "model": {
+    "model": "sam2.1_b.pt",
+    "library": "ultralytics 8.4.183",
+    "device": "cpu",
+    "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+    "seconds": 3.0
+  },
+  "prompt": {
+    "box": [
+      120.01240310077519,
+      79.51472868217049,
+      3699.8945736434107,
+      2046.5472868217053
+    ]
+  },
+  "measured_features": {
+    "bbox": [
+      85,
+      58,
+      3660,
+      1995
+    ],
+    "aspect_w_h": 1.835,
+    "fill_ratio": 0.664,
+    "porosity": 0.075,
+    "solidity": 0.672,
+    "edge_density": 0.064,
+    "vertical_structure": 0.56,
+    "lower_centre_fill": 0.027,
+    "upper_band_fill": 0.959,
+    "mean_luminance": 0.651
+  },
+  "measurement_basis": "direct (mask geometry + pixel statistics)",
+  "suggested_affordance": "pass_beneath",
+  "suggestion_rule": "opening in lower centre under a filled upper band (arch/portal-like)",
+  "suggestion_status": "rule-based suggestion; designer decides",
+  "created": "2026-11-24T01:03:18"
+}

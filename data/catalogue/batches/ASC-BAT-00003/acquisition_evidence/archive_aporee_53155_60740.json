@@ -1,0 +1,164 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn720300.ca.archive.org",
+    "dir": "/0/items/aporee_53155_60740"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn720300.ca.archive.org",
+    "dir": "/0/items/aporee_53155_60740"
+   }
+  ]
+ },
+ "created": 1795468487,
+ "d1": "dn601703.us.archive.org",
+ "dir": "/0/items/aporee_53155_60740",
+ "files": [
+  {
+   "name": "210507433812.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "210507433812.mp3",
+   "mtime": "1620472559",
+   "size": "137888",
+   "md5": "ebeff9b6ccaabd1b404b0b72a1f50b72",
+   "crc32": "0839bd07",
+   "sha1": "ae2dd9a7fc6b90be9825b1e25c9b5aff1af91920"
+  },
+  {
+   "name": "210507433812.mp3",
+   "source": "original",
+   "mtime": "1620472225",
+   "size": "47404224",
+   "md5": "d1d9abe25d440f9b944f3e48a2cce9d5",
+   "crc32": "90057284",
+   "sha1": "1506d5aa5b8fbfb24e6456e4cccd3a3a0cebff82",
+   "format": "VBR MP3",
+   "length": "1184.98",
+   "height": "0",
+   "width": "0",
+   "title": "front room ambience ... / 57 Meadow Way, Didcot OX11 0AX, UK",
+   "creator": "david m",
+   "album": "radio aporee",
+   "track": "1/1",
+   "artist": "david m",
+   "genre": "ambient phonography",
+   "comment": "datum=WGS84; latitude=51.60053181; longitude=-1.25799211; elevation=74; name=South Oxfordshire, Oxfordshire, South East England, England, United Kingdom; date=2021-05-07 07:30:00 Europe/London"
+  },
+  {
+   "name": "210507433812.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "210507433812.mp3",
+   "mtime": "1620472456",
+   "size": "17715",
+   "md5": "41e6a5ee5708971800c453c9f9c50bd1",
+   "crc32": "ee290cbb",
+   "sha1": "7ec66c270d74ddfd2462807ecb6f79f671453149"
+  },
+  {
+   "name": "210507433812_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "210507433812.mp3",
+   "mtime": "1620472486",
+   "size": "160822",
+   "md5": "6df4c72777fe17c1e434c79fe7995b04",
+   "crc32": "03e4be70",
+   "sha1": "0cbf9c256fd1b828e9b90dc04f010b79c6a62af2"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1620472581",
+   "size": "2283",
+   "md5": "58f3c13a02c60c693707a45c908c518a",
+   "crc32": "cdbf9204",
+   "sha1": "dae958733fb8ee066e4dc0da85ca3d5be4e198ad",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_53155_60740_archive.torrent",
+   "source": "metadata",
+   "btih": "161519edff4519c3f184e607efe58e1ab3d29a6f",
+   "mtime": "1620472576",
+   "size": "4188",
+   "md5": "fa4bab5351d0b6f2d770ca1e99f9c143",
+   "crc32": "e3b38f9d",
+   "sha1": "2d0c57e7e3fdd3846ae21d8f7e051e46d36e4690",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_53155_60740_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "6748ed12981c913382f0c0c088fa2a36",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_53155_60740_meta.sqlite",
+   "source": "original",
+   "mtime": "1620472246",
+   "size": "20480",
+   "md5": "0e1fc91dc66f7334b22355e47a30ccfd",
+   "crc32": "f2ad4b3e",
+   "sha1": "503ebf79bee70e3bc3b14ca2eeee999463c0b296",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_53155_60740_meta.xml",
+   "source": "original",
+   "mtime": "1773670176",
+   "size": "1919",
+   "md5": "1f0feeac87a1535a84030cc6062b24d3",
+   "crc32": "234c6575",
+   "sha1": "660c650ae47ff76dd74e2a439aa980fb0d5d4726",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1773670177,
+ "item_size": 47749519,
+ "metadata": {
+  "identifier": "aporee_53155_60740",
+  "altitude": "74",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=51.600531814845; longitude=-1.2579921103647; elevation=74; name=South Oxfordshire, Oxfordshire, South East England, England, United Kingdom; date=2021-05-07 07:30:00 Europe/London;",
+  "creator": "david m",
+  "date": "2021-05-07 07:30:00",
+  "description": "front room ambience ... recorded with olympus ls 14 integral mics ... a pendulum wall clock ticks on ... the heartbeat and background to family life over many years ... dad passed away with a covid related illness in dec 2020 ... he was 96 ...  registered blind and had vascular dementia ... no sadness ... he loved and was loved in return ... heres to babs and jack ... bless you folks ... my last visit to the house ...",
+  "latitude": "51.600531814845",
+  "licenseurl": "http://creativecommons.org/licenses/by/3.0/",
+  "longitude": "-1.2579921103647",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=53155\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/London",
+  "title": "57 Meadow Way, Didcot OX11 0AX, UK - front room ambience ...",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2021-05-08 11:10:39",
+  "addeddate": "2021-05-08 11:10:39"
+ },
+ "server": "dn601703.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601703": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5622185108"
+    },
+    "sys_last_changed": "2026-09-10 10:51:02.604225"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1710136363,
+ "workable_servers": [
+  "dn601703.us.archive.org"
+ ]
+}

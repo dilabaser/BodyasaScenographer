@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00028",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_26730_30835/Ch463.ogg",
+  "bytes": 671922,
+  "sha256": "bebd9a7e7658efd1884b175a193bb663d77297e96cc074c6515d4a5a12f9363a",
+  "provider_derivative": true,
+  "relevance_class": "footsteps",
+  "query": "doors_partitions"
+}

@@ -1,0 +1,181 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn720302.ca.archive.org",
+    "dir": "/0/items/aporee_57241_65514"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn720302.ca.archive.org",
+    "dir": "/0/items/aporee_57241_65514"
+   }
+  ]
+ },
+ "created": 1795468452,
+ "d1": "dn601300.us.archive.org",
+ "dir": "/0/items/aporee_57241_65514",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1656671202",
+   "size": "3089",
+   "md5": "663a0f206282d8e6023c0a4ea0e025c7",
+   "crc32": "0f0286f7",
+   "sha1": "eb5813edc02d90ec7a12571b96781be639d1c1f7",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_57241_65514_archive.torrent",
+   "source": "metadata",
+   "btih": "89be90a5fff36282b3999f7c283277d72b06b6ab",
+   "mtime": "1657016146",
+   "size": "16757",
+   "md5": "e8940663beaf9818598e6c82899a9af1",
+   "crc32": "5ac55bed",
+   "sha1": "4995cf754ca4e5485941097fddecc8069c5e08ed",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_57241_65514_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "4a4d002689bf8114651e616aa54b02ca",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_57241_65514_meta.sqlite",
+   "source": "original",
+   "mtime": "1657016113",
+   "size": "20480",
+   "md5": "ebd53607bcba9ac9f98784d8ea15edaf",
+   "crc32": "a4bae10f",
+   "sha1": "1b4f3a5ad27a089715181c5b261e9839d7f2be8b",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_57241_65514_meta.xml",
+   "source": "original",
+   "mtime": "1788963733",
+   "size": "1584",
+   "md5": "be7478aec7bcabd67477453591a722b1",
+   "crc32": "aca1c3cc",
+   "sha1": "a3c222614ec5d5e442d6092c65c17d1ed02fbe2c",
+   "format": "Metadata"
+  },
+  {
+   "name": "june29polandrzepin.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "june29polandrzepin.wav",
+   "mtime": "1656671187",
+   "size": "123400",
+   "md5": "0edde9ea3b7916ab2435655b7c99b3b6",
+   "crc32": "3ebdddd6",
+   "sha1": "78df1119c322ee2e5d0e1ddf65b702de7ac87525"
+  },
+  {
+   "name": "june29polandrzepin.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "june29polandrzepin.wav",
+   "mtime": "1656671107",
+   "size": "106284699",
+   "md5": "b32d9417322b71f62da70094db35934a",
+   "crc32": "e05b04b2",
+   "sha1": "e102a7668e931e807f110563e1abad5d3cce48a3",
+   "length": "839.48"
+  },
+  {
+   "name": "june29polandrzepin.mp3",
+   "source": "derivative",
+   "bitrate": "177",
+   "format": "VBR MP3",
+   "original": "june29polandrzepin.wav",
+   "mtime": "1656671083",
+   "size": "18556146",
+   "md5": "44202bc15f58cd08b2d4103e15c6f46d",
+   "crc32": "48700977",
+   "sha1": "78430c7a7564730ade49abb85b136b3562cfb3b7",
+   "length": "839.52"
+  },
+  {
+   "name": "june29polandrzepin.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "june29polandrzepin.wav",
+   "mtime": "1656671132",
+   "size": "28771",
+   "md5": "abcb941c4c5f3108b6023cdeb4d62e0f",
+   "crc32": "aa257660",
+   "sha1": "381671ce154ada764e2f4917f5a3a25b83afc330"
+  },
+  {
+   "name": "june29polandrzepin.wav",
+   "source": "original",
+   "mtime": "1656670966",
+   "size": "241771262",
+   "md5": "a699c76719b23120d04d049034e45313",
+   "crc32": "38a56602",
+   "sha1": "a8416455109036252773a4f1e5c6a8752b7437c7",
+   "format": "WAVE",
+   "length": "839.48",
+   "track": "01"
+  },
+  {
+   "name": "june29polandrzepin_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "june29polandrzepin.wav",
+   "mtime": "1656671149",
+   "size": "329764",
+   "md5": "c172e75b97c16ccbe29f0430f4f51f86",
+   "crc32": "2f42130b",
+   "sha1": "4755ca4b901e5b98868f1045e79fa34955485fd4"
+  }
+ ],
+ "files_count": 11,
+ "item_last_updated": 1788963733,
+ "item_size": 367135952,
+ "metadata": {
+  "identifier": "aporee_57241_65514",
+  "altitude": "71",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=52.349690399156; longitude=16.879287612857; elevation=71; name=Luboń, powiat poznański, województwo wielkopolskie, Polska; date=2022-06-29 21:22:00 Europe/Warsaw;",
+  "creator": "颜峻 yan jun",
+  "date": "2022-06-29 21:22:00",
+  "description": "two men working on the door in the train.<br />2 x dpa 6060 mics.",
+  "latitude": "52.349690399156",
+  "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "16.879287612857",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"https://aporee.org/maps/?loc=57241&snd=65514\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"https://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Warsaw",
+  "title": "Żabikowska 62C, 62-030 Luboń, poland - working on the doors",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2022-07-05 10:15:43",
+  "addeddate": "2022-07-05 10:15:43"
+ },
+ "server": "dn601300.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601300": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5619964279"
+    },
+    "sys_last_changed": "2026-09-09 14:22:19.959618"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 672369467,
+ "workable_servers": [
+  "dn601300.us.archive.org"
+ ]
+}

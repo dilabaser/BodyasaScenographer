@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00051",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_27347_31504/rubbery.ogg",
+  "bytes": 2147357,
+  "sha256": "903a7cfaba0027e90080c6be2b3401f4329933174dab2bd2662c2a8c272c2453",
+  "provider_derivative": true,
+  "relevance_class": "surface_friction",
+  "query": "surface_friction"
+}

@@ -1,0 +1,79 @@
+{
+  "pageid": 131537,
+  "ns": 6,
+  "title": "File:Sioux buffalo dance, 1894.ogv",
+  "index": 3,
+  "imagerepository": "local",
+  "imageinfo": [
+    {
+      "size": 3394778,
+      "width": 320,
+      "height": 240,
+      "duration": 17.684333333333335,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Sioux_buffalo_dance%2C_1894.ogv/250px--Sioux_buffalo_dance%2C_1894.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "thumbwidth": 320,
+      "thumbheight": 240,
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Sioux_buffalo_dance%2C_1894.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sioux_buffalo_dance,_1894.ogv",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/131537",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2005-05-06 04:50:02",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Sioux buffalo dance, 1894",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Buffalo Dance (film)|Sioux|Buffalo dance|Files with no machine-readable author|Files with no machine-readable source|Videos from Edison Manufacturing|Media missing infobox template|Media of the day|PD US expired|Ogv videos|Videos of 1894|Silent films videos|Video display resolution 320 x 240|19th-century photographs of Native American dance|PD-US missing SDC copyright status|Buffalo Bill's Wild West people|Silent era dance videos",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "mime": "application/ogg",
+      "mediatype": "VIDEO"
+    }
+  ]
+}

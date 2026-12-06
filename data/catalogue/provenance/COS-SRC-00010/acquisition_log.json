@@ -1,0 +1,14 @@
+{
+  "item_id": "COS-SRC-00010",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/publicdomain/",
+  "media_url": "https://archive.org/download/SpeechPl1949/SpeechPl1949_512kb.mp4",
+  "bytes": 37441056,
+  "sha256": "34c1c4ae39f6bb15e17f5408c666e74c8fff9b94168b8b40a7a8b6a30eb2d591",
+  "provider_derivative": true,
+  "relevance_class": "everyday_movement",
+  "query": "everyday_movement"
+}

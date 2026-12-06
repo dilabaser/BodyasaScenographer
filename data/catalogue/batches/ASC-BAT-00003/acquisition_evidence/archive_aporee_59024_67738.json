@@ -1,0 +1,181 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710006.ca.archive.org",
+    "dir": "/0/items/aporee_59024_67738"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710006.ca.archive.org",
+    "dir": "/0/items/aporee_59024_67738"
+   }
+  ]
+ },
+ "created": 1795468190,
+ "d1": "dn601300.us.archive.org",
+ "dir": "/0/items/aporee_59024_67738",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1673527605",
+   "size": "2488",
+   "md5": "8962fabeaa7ba088e03361273a903071",
+   "crc32": "b98d2085",
+   "sha1": "514627dc62afe4dd3f247947a1454954989da1d6",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_59024_67738_archive.torrent",
+   "source": "metadata",
+   "btih": "2f22926b8dc0cc815fe6540d741554a56c31c37e",
+   "mtime": "1673530805",
+   "size": "5399",
+   "md5": "15f86b95615b779e2f01e1749db4c4dc",
+   "crc32": "3ae35510",
+   "sha1": "0548e6ed65794efae54b5c5b60562530998324b6",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_59024_67738_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "ad370807cf98e2b9fba9f22fdb51baf0",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_59024_67738_meta.sqlite",
+   "source": "original",
+   "mtime": "1673523923",
+   "size": "20480",
+   "md5": "d5332c9b3b8adfca69dc9544ce079d97",
+   "crc32": "7a611576",
+   "sha1": "6c98edb115e2727fdbd3fc4e9069c3b58ee09083",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_59024_67738_meta.xml",
+   "source": "original",
+   "mtime": "1788954875",
+   "size": "1557",
+   "md5": "a8f7d34c5b320c81019e306ff574dd2a",
+   "crc32": "9b1e3b42",
+   "sha1": "49264790504406225afb91c7c6b345d966f0aa2a",
+   "format": "Metadata"
+  },
+  {
+   "name": "stairswithelevatorblaak.WAV",
+   "source": "original",
+   "mtime": "1673521772",
+   "size": "40529408",
+   "md5": "993be7be48a4a173c2fe862529ad2b39",
+   "crc32": "9938bd3c",
+   "sha1": "57bb1fc040b7b1811eb1f168cc61bb27a56a17fa",
+   "format": "WAVE",
+   "length": "140.61",
+   "track": "01"
+  },
+  {
+   "name": "stairswithelevatorblaak.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "stairswithelevatorblaak.WAV",
+   "mtime": "1673527283",
+   "size": "27952",
+   "md5": "1a2d93e9dc8e5940512022bf1901badd",
+   "crc32": "77c2a348",
+   "sha1": "9c5c1469b5fd85b45c3c9422a7f30e7fa05bdf49"
+  },
+  {
+   "name": "stairswithelevatorblaak.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "stairswithelevatorblaak.WAV",
+   "mtime": "1673525326",
+   "size": "25122388",
+   "md5": "9f720aecf5dbc090b74bd9b22a78bcc4",
+   "crc32": "6219c798",
+   "sha1": "823f236571a0bd81a00bd45de7cee0812b4d3cd7",
+   "length": "140.61"
+  },
+  {
+   "name": "stairswithelevatorblaak.mp3",
+   "source": "derivative",
+   "bitrate": "179",
+   "length": "02:21",
+   "format": "VBR MP3",
+   "original": "stairswithelevatorblaak.WAV",
+   "mtime": "1673524310",
+   "size": "3143212",
+   "md5": "c30254b3173de4b911d5cf5a1671f40e",
+   "crc32": "80e00acf",
+   "sha1": "6eb0043ecf2437a81130180773d7545d03ce3b67"
+  },
+  {
+   "name": "stairswithelevatorblaak.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "stairswithelevatorblaak.WAV",
+   "mtime": "1673526209",
+   "size": "17308",
+   "md5": "36e2b65ca2bc4671b704a016579ccdbe",
+   "crc32": "950d9ef3",
+   "sha1": "5265fd207dad0a0fdac592d9d177fc0bd0f2a908"
+  },
+  {
+   "name": "stairswithelevatorblaak_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "stairswithelevatorblaak.WAV",
+   "mtime": "1673526397",
+   "size": "266849",
+   "md5": "bbba1f4c8196f2fa2cb949a1c76e70b8",
+   "crc32": "9eae3814",
+   "sha1": "e1156ec9dee56bedc14b9cb981bbe00ac37e1a8d"
+  }
+ ],
+ "files_count": 11,
+ "item_last_updated": 1788954876,
+ "item_size": 69137041,
+ "metadata": {
+  "identifier": "aporee_59024_67738",
+  "altitude": "8",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=51.918768315281; longitude=4.4883505717583; elevation=8; name=Rotterdam, Zuid-Holland, Nederland; date=2022-12-19 16:51:00 Europe/Amsterdam;",
+  "creator": "Juliette Douet",
+  "date": "2022-12-19 16:51:00",
+  "description": "Recording of the stairway with an elevator in the Blaak building of WdKA.",
+  "latitude": "51.918768315281",
+  "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "4.4883505717583",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"https://aporee.org/maps/?loc=59024&snd=67738\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"https://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Amsterdam",
+  "title": "Blaak 10, 3011 TA Rotterdam, Netherlands - Stairs Blaak",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2023-01-12 11:42:53",
+  "addeddate": "2023-01-12 11:42:53"
+ },
+ "server": "dn601300.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601300": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5619624544"
+    },
+    "sys_last_changed": "2026-09-09 11:54:41.869451"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1466388309,
+ "workable_servers": [
+  "dn601300.us.archive.org"
+ ]
+}

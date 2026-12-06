@@ -1,0 +1,19 @@
+{
+ "derived_data": "data/derived/immersive_design_elements/clip_index",
+ "inputs": "data/external_register/IDE.csv (images read in place; rights-unclear, local study only)",
+ "model": {
+  "id": "openai/clip-vit-base-patch32",
+  "library": "transformers 5.20.2",
+  "weights": "model.safetensors",
+  "weights_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ },
+ "parameters": {
+  "thumbnail_px": 448,
+  "normalised": true,
+  "zero_shot_template": "a photo of {} in a performance or installation space",
+  "category_min_p": 0.25
+ },
+ "images": 205,
+ "deterministic": true,
+ "created": "2026-12-04T18:01:02"
+}

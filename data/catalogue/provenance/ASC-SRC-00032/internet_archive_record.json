@@ -1,0 +1,202 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710700.ca.archive.org",
+    "dir": "/0/items/aporee_46891_53254"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710700.ca.archive.org",
+    "dir": "/0/items/aporee_46891_53254"
+   }
+  ]
+ },
+ "created": 1795468492,
+ "d1": "dn601701.us.archive.org",
+ "dir": "/0/items/aporee_46891_53254",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1604852946",
+   "size": "3816",
+   "md5": "f0e63564a0454705e2a0a26d2511dc98",
+   "crc32": "405e6011",
+   "sha1": "8826741116fecab699ecd6442a4a6322b3a549af",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "akihabareptchinkodoorsaporee.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "akihabareptchinkodoorsaporee.wav",
+   "mtime": "1574090055",
+   "size": "20592",
+   "md5": "5973309944b1800a9047346f517c6a2a",
+   "crc32": "c3418959",
+   "sha1": "05970bf2ebdf0774e8a3f1935708cf3fe7be15bd"
+  },
+  {
+   "name": "akihabareptchinkodoorsaporee.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "akihabareptchinkodoorsaporee.wav",
+   "mtime": "1574090027",
+   "size": "8698001",
+   "md5": "2b14f8dcd7187e8c635fe96c128b832d",
+   "crc32": "648f7a47",
+   "sha1": "1f1e63eaff02b790b8375cf50e185788e878e351",
+   "length": "85.43",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "akihabareptchinkodoorsaporee.mp3",
+   "source": "derivative",
+   "bitrate": "156",
+   "length": "01:25",
+   "format": "VBR MP3",
+   "original": "akihabareptchinkodoorsaporee.wav",
+   "mtime": "1574090017",
+   "size": "1664905",
+   "md5": "a32646518af701eb7ddeef7cb74dd83a",
+   "crc32": "bae55113",
+   "sha1": "ec64c385f6380386f2a381fca55472796bd3a54f",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "akihabareptchinkodoorsaporee.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "akihabareptchinkodoorsaporee.wav",
+   "mtime": "1574090025",
+   "size": "849323",
+   "md5": "5e12aada50d699986f9536953b64821c",
+   "crc32": "eb92a652",
+   "sha1": "9089edcf5d5468fa9890304aa3b9bb8814c989a2",
+   "length": "85.43",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "akihabareptchinkodoorsaporee.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "akihabareptchinkodoorsaporee.wav",
+   "mtime": "1574090037",
+   "size": "26226",
+   "md5": "4313ce7bbce36eae37aabba888ef4f0b",
+   "crc32": "de21ba04",
+   "sha1": "d6b3535458982780771283a4140420f88ef204be"
+  },
+  {
+   "name": "akihabareptchinkodoorsaporee.wav",
+   "source": "original",
+   "mtime": "1574075243",
+   "size": "15070092",
+   "md5": "baf8c598963a6904833033fedbf9ca85",
+   "crc32": "72537ef2",
+   "sha1": "a8d9033d4265e7dc5f1e66d19e48189801401a47",
+   "format": "WAVE",
+   "length": "85.43",
+   "height": "0",
+   "width": "0",
+   "track": "01"
+  },
+  {
+   "name": "akihabareptchinkodoorsaporee_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "akihabareptchinkodoorsaporee.wav",
+   "mtime": "1574090040",
+   "size": "292490",
+   "md5": "b08af270403efdedb578b5b4cd82d2d1",
+   "crc32": "1017aa1d",
+   "sha1": "c99d2244860c0fd3a2fad9bf6094e6d2ae40913a"
+  },
+  {
+   "name": "aporee_46891_53254_archive.torrent",
+   "source": "metadata",
+   "btih": "d8fc39de79a0a11d050fa4a7a0c62a765188a3b1",
+   "mtime": "1604852947",
+   "size": "3995",
+   "md5": "7c0495daa15c14e017787e053de1ed56",
+   "crc32": "85fcddbe",
+   "sha1": "d90d19901576d00501bfe93a93681867121eedf5",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_46891_53254_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "aac894b2249fefae15dfcbc09400695d",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_46891_53254_meta.sqlite",
+   "source": "original",
+   "mtime": "1574075274",
+   "size": "11264",
+   "format": "Metadata",
+   "md5": "87e72efa79939574895e6c0ad7f59e1d",
+   "crc32": "3f0b8874",
+   "sha1": "8a21a1f67248eb6c388ddbd707ea5138588bd1dd"
+  },
+  {
+   "name": "aporee_46891_53254_meta.xml",
+   "source": "original",
+   "mtime": "1789070785",
+   "size": "1584",
+   "format": "Metadata",
+   "md5": "389ae12b83c96f4facd601913c8655b7",
+   "crc32": "b4a72802",
+   "sha1": "c28169f018f5b9e5bca6bb206cc1884b13c5637a"
+  }
+ ],
+ "files_count": 12,
+ "item_last_updated": 1789070785,
+ "item_size": 26642288,
+ "metadata": {
+  "identifier": "aporee_46891_53254",
+  "altitude": "16",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=35.699427377648; longitude=139.77081700829; elevation=16; name=千代田区, 東京都, 関東地方, 日本 (Japan); date=2019-11-03 20:54:00 Asia/Tokyo;",
+  "creator": "fm",
+  "date": "2019-11-03 20:54:00",
+  "description": "Sliding door of patchinko hall opens from time to time and let out patchinko hell.",
+  "latitude": "35.699427377648",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "139.77081700829",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=46891\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Asia/Tokyo",
+  "title": "Akihabara Tokyo - In front of Patchinko Hall",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2019-11-18 11:07:24",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2019-11-18 11:07:24",
+  "backup_location": "ia907006_24"
+ },
+ "server": "dn601701.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601701": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5623425828"
+    },
+    "sys_last_changed": "2026-09-10 20:06:29.130292"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1484928542,
+ "workable_servers": [
+  "dn601701.us.archive.org"
+ ]
+}

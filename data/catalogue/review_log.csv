@@ -1,0 +1,2 @@
+﻿review_id,target_id,action,previous_value,new_value,reason,reviewer,date
+AOS-REV-00001,AOS-SRC-00001,accept,review_status=pending,review_status=accepted,Designer-approved after Pilot 01 one-item dry run (approval given 2026-11-23).,project designer,2026-11-23T17:55:25+00:00

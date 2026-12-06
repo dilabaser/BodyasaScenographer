@@ -1,0 +1,188 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/4e0993560f6e4e7cb08b321902d279c9",
+  "uid": "4e0993560f6e4e7cb08b321902d279c9",
+  "name": "Time Warner SA Remote",
+  "staffpickedAt": null,
+  "viewCount": 2083,
+  "likeCount": 43,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/none-4e0993560f6e4e7cb08b321902d279c9",
+  "embedUrl": "https://sketchfab.com/models/4e0993560f6e4e7cb08b321902d279c9/embed",
+  "commentCount": 1,
+  "isDownloadable": true,
+  "publishedAt": "2016-04-06T15:12:32.624697",
+  "tags": [
+    {
+      "name": "time",
+      "slug": "time",
+      "uri": "https://api.sketchfab.com/v3/tags/time"
+    },
+    {
+      "name": "television",
+      "slug": "television",
+      "uri": "https://api.sketchfab.com/v3/tags/television"
+    },
+    {
+      "name": "cable",
+      "slug": "cable",
+      "uri": "https://api.sketchfab.com/v3/tags/cable"
+    },
+    {
+      "name": "warner",
+      "slug": "warner",
+      "uri": "https://api.sketchfab.com/v3/tags/warner"
+    }
+  ],
+  "categories": [
+    {
+      "name": "electronics-gadgets"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "9f8b751957b743de95b854ecb6125926",
+        "size": 1199,
+        "width": 50,
+        "url": "https://media.sketchfab.com/models/4e0993560f6e4e7cb08b321902d279c9/thumbnails/82d471d2f9aa4e4896d6cdd6a87d8ad2/50x50.jpeg",
+        "height": 50
+      },
+      {
+        "uid": "f500a8517c1f43e5bcaf5fdb9adeccde",
+        "size": 2606,
+        "width": 100,
+        "url": "https://media.sketchfab.com/models/4e0993560f6e4e7cb08b321902d279c9/thumbnails/82d471d2f9aa4e4896d6cdd6a87d8ad2/100x100.jpeg",
+        "height": 100
+      },
+      {
+        "uid": "fe3cd0e0cf624c17be3d16f107b59b70",
+        "size": 6400,
+        "width": 200,
+        "url": "https://media.sketchfab.com/models/4e0993560f6e4e7cb08b321902d279c9/thumbnails/82d471d2f9aa4e4896d6cdd6a87d8ad2/200x200.jpeg",
+        "height": 200
+      },
+      {
+        "uid": "a90e07bd6d8b4e98af6a3e34354c4c47",
+        "size": 11330,
+        "width": 448,
+        "url": "https://media.sketchfab.com/models/4e0993560f6e4e7cb08b321902d279c9/thumbnails/82d471d2f9aa4e4896d6cdd6a87d8ad2/448x252.jpeg",
+        "height": 252
+      },
+      {
+        "uid": "be9c7e99a3ac49cea0cf727ea23c5320",
+        "size": 18991,
+        "width": 640,
+        "url": "https://media.sketchfab.com/models/4e0993560f6e4e7cb08b321902d279c9/thumbnails/82d471d2f9aa4e4896d6cdd6a87d8ad2/640x360.jpeg",
+        "height": 360
+      },
+      {
+        "uid": "2c3683fa57b34316ba450fa57fac2899",
+        "size": 29132,
+        "width": 864,
+        "url": "https://media.sketchfab.com/models/4e0993560f6e4e7cb08b321902d279c9/thumbnails/82d471d2f9aa4e4896d6cdd6a87d8ad2/864x486.jpeg",
+        "height": 486
+      },
+      {
+        "uid": "aa49d7406bbf41fd9460c156c883a57a",
+        "size": 36793,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/4e0993560f6e4e7cb08b321902d279c9/thumbnails/82d471d2f9aa4e4896d6cdd6a87d8ad2/1024x576.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "26c8905d18194a8b96c23eac194fc504",
+        "size": 59931,
+        "width": 1440,
+        "url": "https://media.sketchfab.com/models/4e0993560f6e4e7cb08b321902d279c9/thumbnails/82d471d2f9aa4e4896d6cdd6a87d8ad2/1440x810.jpeg",
+        "height": 810
+      },
+      {
+        "uid": "60edff7509d64c83a2e8c4a431da9ddc",
+        "size": 91864,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/4e0993560f6e4e7cb08b321902d279c9/thumbnails/82d471d2f9aa4e4896d6cdd6a87d8ad2/1920x1080.jpeg",
+        "height": 1080
+      }
+    ]
+  },
+  "user": {
+    "uid": "fdf150fccd17422db281ec4ca543c891",
+    "username": "thecablecenter",
+    "displayName": "The Cable Center",
+    "profileUrl": "https://sketchfab.com/thecablecenter",
+    "account": "pro",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/4a9cc61562f947249b34180df95b2031",
+      "images": [
+        {
+          "size": 4481,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/4a9cc61562f947249b34180df95b2031/a573caee3e284e96a59e98b24e1647e1.jpeg",
+          "height": 100
+        },
+        {
+          "size": 3818,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/4a9cc61562f947249b34180df95b2031/a603e914606441e9a17135259c4e0ba1.jpeg",
+          "height": 90
+        },
+        {
+          "size": 1468,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/4a9cc61562f947249b34180df95b2031/cfb6d37bcbf94dea989fd5431cc184c3.jpeg",
+          "height": 48
+        },
+        {
+          "size": 876,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/4a9cc61562f947249b34180df95b2031/fc937f8ff22d45079ff2c5e31d83332b.jpeg",
+          "height": 32
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/fdf150fccd17422db281ec4ca543c891"
+  },
+  "description": "This Time Warner Cable Remote was designed to offer complete control for all digital, HD and DVR set-top boxes. The remote was factory programmed to operate Scientific Atlanta/Cisco and Samsung set-top boxes. In addition to the set-top box this remote could also control TV’s, VCR’s, DVD players and Auxiliary equipment such as audio receivers and home theater systems. The Time Warner Cable remote featured a fully backlit keypad and upgradeability.",
+  "faceCount": 268940,
+  "createdAt": "2016-04-06T15:09:23.739531",
+  "vertexCount": 134472,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 1,
+      "size": 8596448,
+      "type": "glb",
+      "textureMaxResolution": 1024,
+      "faceCount": 268940,
+      "vertexCount": 145417
+    },
+    "gltf": {
+      "textureCount": 1,
+      "size": 4898117,
+      "type": "gltf",
+      "textureMaxResolution": 1024,
+      "faceCount": 268940,
+      "vertexCount": 145417
+    },
+    "source": {
+      "textureCount": null,
+      "size": 12884081,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 5545285,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": {
+    "uid": "7c23a1ba438d4306920229c12afcb5f9",
+    "label": "CC0 Public Domain"
+  }
+}

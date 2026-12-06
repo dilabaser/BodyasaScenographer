@@ -1,0 +1,155 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711306.ca.archive.org",
+    "dir": "/0/items/WalkingIntoTheDrum"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711306.ca.archive.org",
+    "dir": "/0/items/WalkingIntoTheDrum"
+   }
+  ]
+ },
+ "created": 1795466267,
+ "d1": "dn801708.us.archive.org",
+ "dir": "/0/items/WalkingIntoTheDrum",
+ "files": [
+  {
+   "name": "Walk006.3ga",
+   "source": "original",
+   "format": "192Kbps MP3",
+   "length": "605.8",
+   "title": "walk 006",
+   "mtime": "1333697196",
+   "size": "5010341",
+   "md5": "35927822174c0a59562f24054d0f7235",
+   "crc32": "c9857f36",
+   "sha1": "90f31d3958da137cc149b43474fedbe8c98e78d0",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Walk006.mp3",
+   "source": "derivative",
+   "title": "walk 006",
+   "bitrate": "116",
+   "length": "10:05",
+   "format": "VBR MP3",
+   "original": "Walk006.3ga",
+   "mtime": "1333697454",
+   "size": "8822936",
+   "md5": "a6c4cec803400134feaca5190231bfaf",
+   "crc32": "e2eb41cc",
+   "sha1": "c7a0c98fae0dfa48665dc6887769b9c75c346d53",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Walk006.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "Walk006.3ga",
+   "mtime": "1333697477",
+   "size": "6035086",
+   "md5": "994e0d291e51b0f2346d6a2ad3710067",
+   "crc32": "64500ef8",
+   "sha1": "924c208af31b98d0a4fcc0994d951fe25830c855",
+   "length": "600.5",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Walk006.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "Walk006.mp3",
+   "mtime": "1414967138",
+   "size": "7323",
+   "md5": "7af9b4885fea509cb93915040c16c97f",
+   "crc32": "0b8686f0",
+   "sha1": "614f2860078063d2133b23f2da1181e36b0b7f29"
+  },
+  {
+   "name": "WalkingIntoTheDrum_archive.torrent",
+   "source": "metadata",
+   "btih": "847694d41e67b9fa816b5194f6a4c7cdfc7ac913",
+   "mtime": "1613788945",
+   "size": "2892",
+   "md5": "06f0ab0edda5ff3eb458fc32c096f673",
+   "crc32": "4a3b3a3e",
+   "sha1": "8eece2df3a4743f9da0f6db7e555ab103885c878",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "WalkingIntoTheDrum_files.xml",
+   "source": "metadata",
+   "format": "Metadata",
+   "md5": "58c895b6ab51707edf5928d02987b68f",
+   "summation": "md5"
+  },
+  {
+   "name": "WalkingIntoTheDrum_meta.xml",
+   "source": "metadata",
+   "format": "Metadata",
+   "mtime": "1613788944",
+   "size": "937",
+   "md5": "95436caf6f8d477fcdc496366e622027",
+   "crc32": "0c67d34b",
+   "sha1": "183a2fe68fec661708e73a0541968065f6346dff"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1613788944",
+   "size": "2307",
+   "md5": "09346c00527e47b0408c3d0c451c3cd0",
+   "crc32": "013f1a19",
+   "sha1": "339ab4b290366e5ab98ff087726b430063c00a43",
+   "format": "Item Tile",
+   "rotation": "0"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1613788946,
+ "item_size": 19881822,
+ "metadata": {
+  "title": "walking into the drum",
+  "description": "arriving... I noticed fiorda plaing drums... i sat down by an open drum and joined the the drum play...",
+  "subject": "field recording;drum;drum circle;full;moon;ocean;waves;solphax",
+  "creator": "solphax",
+  "licenseurl": "http://creativecommons.org/publicdomain/zero/1.0/",
+  "identifier": "WalkingIntoTheDrum",
+  "uploader": "solphax@gmail.com",
+  "addeddate": "2012-04-06 07:30:07",
+  "mediatype": "audio",
+  "collection": [
+   "opensource_audio",
+   "community"
+  ],
+  "date": "2012-04-06",
+  "year": "2012",
+  "publicdate": "2012-04-06 07:32:57",
+  "curation": "[curator]malware@archive.org[/curator][date]20140321212701[/date][comment]checked for malware[/comment]",
+  "backup_location": "ia903801_13"
+ },
+ "server": "dn801708.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801708": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5596919174"
+    },
+    "sys_last_changed": "2026-08-31 19:53:31.772707"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1041747032,
+ "workable_servers": [
+  "dn801708.us.archive.org"
+ ]
+}

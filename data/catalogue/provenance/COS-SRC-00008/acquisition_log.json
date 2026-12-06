@@ -1,0 +1,14 @@
+{
+  "item_id": "COS-SRC-00008",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/AForestPlayground1936/48.34%20A%20Forest%20Playground%201936.mp4",
+  "bytes": 53536671,
+  "sha256": "6f8183dd39076d5cf73e4b9248e5ca6ae931f6b4dd81bce4bfa3ab7197ab354c",
+  "provider_derivative": true,
+  "relevance_class": "everyday_movement",
+  "query": "everyday_movement"
+}

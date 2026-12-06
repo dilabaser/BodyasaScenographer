@@ -1,0 +1,163 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/5387e68c49fa43a8bb035e29035441c2",
+  "uid": "5387e68c49fa43a8bb035e29035441c2",
+  "name": "Puppet of Jacek Malczewski from “Green Balloon”",
+  "staffpickedAt": null,
+  "viewCount": 1208,
+  "likeCount": 23,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/none-5387e68c49fa43a8bb035e29035441c2",
+  "embedUrl": "https://sketchfab.com/models/5387e68c49fa43a8bb035e29035441c2/embed",
+  "commentCount": 0,
+  "isDownloadable": true,
+  "publishedAt": "2017-10-23T09:22:18.381410",
+  "tags": [
+    {
+      "name": "theater",
+      "slug": "theater",
+      "uri": "https://api.sketchfab.com/v3/tags/theater"
+    },
+    {
+      "name": "cracow",
+      "slug": "cracow",
+      "uri": "https://api.sketchfab.com/v3/tags/cracow"
+    },
+    {
+      "name": "puppets",
+      "slug": "puppets",
+      "uri": "https://api.sketchfab.com/v3/tags/puppets"
+    },
+    {
+      "name": "cabaret",
+      "slug": "cabaret",
+      "uri": "https://api.sketchfab.com/v3/tags/cabaret"
+    }
+  ],
+  "categories": [
+    {
+      "name": "art-abstract"
+    },
+    {
+      "name": "cultural-heritage-history"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "a78273aeffb84ac8b8bc8142938c9b1a",
+        "size": 1117,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/5387e68c49fa43a8bb035e29035441c2/thumbnails/1e65a13b96054992b8efabb436e3bb33/64x36.jpeg",
+        "height": 36
+      },
+      {
+        "uid": "e8201f0f3efb4664b32a7a8bdf5e8a6a",
+        "size": 4265,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/5387e68c49fa43a8bb035e29035441c2/thumbnails/1e65a13b96054992b8efabb436e3bb33/256x144.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "57c288a06939421894158a4c92cfcb97",
+        "size": 29512,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/5387e68c49fa43a8bb035e29035441c2/thumbnails/1e65a13b96054992b8efabb436e3bb33/720x405.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "296865432d104d26a3c370b9765baef8",
+        "size": 67990,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/5387e68c49fa43a8bb035e29035441c2/thumbnails/1e65a13b96054992b8efabb436e3bb33/1024x576.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "67a28122edf547ec9fb34f1ad68ad518",
+        "size": 419054,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/5387e68c49fa43a8bb035e29035441c2/thumbnails/1e65a13b96054992b8efabb436e3bb33/1920x1080.jpeg",
+        "height": 1080
+      }
+    ]
+  },
+  "user": {
+    "uid": "e9db551b564149808335556d521a9f51",
+    "username": "WirtualneMuzeaMalopolski",
+    "displayName": "Virtual Museums of Małopolska",
+    "profileUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski",
+    "account": "prem",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/6772453d4ea945d08b21b3696e88d0e0",
+      "images": [
+        {
+          "size": 651,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/6772453d4ea945d08b21b3696e88d0e0/f7f5399c862b4aff9bfbd9c13fc08703.png",
+          "height": 32
+        },
+        {
+          "size": 985,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/6772453d4ea945d08b21b3696e88d0e0/2e6dedc7cf124a16af68b4a950f43801.png",
+          "height": 48
+        },
+        {
+          "size": 2081,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/6772453d4ea945d08b21b3696e88d0e0/a48f1c84ccbb47b4941ef6fd868f1988.png",
+          "height": 90
+        },
+        {
+          "size": 2331,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/6772453d4ea945d08b21b3696e88d0e0/652370d8a90449debbdbd3248df895da.png",
+          "height": 100
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/e9db551b564149808335556d521a9f51"
+  },
+  "description": "Puppets from the “Zielony Balonik” (“Green Balloon”) nativity play — Jacek Malczewski\n\nID no.: MHK-989/VI\n\nMuseum: Historical Museum of the City of Kraków\n\nhttps://muzea.malopolska.pl/en/objects-list/561\n\nObject copyright: Historical Museum of the City of Kraków\n\nDigitalisation: RDW MIC, Małopolska’s Virtual Museums project",
+  "faceCount": 32210,
+  "createdAt": "2017-10-19T10:31:24.182903",
+  "vertexCount": 16105,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 1,
+      "size": 5723200,
+      "type": "glb",
+      "textureMaxResolution": 4096,
+      "faceCount": 32210,
+      "vertexCount": 17219
+    },
+    "gltf": {
+      "textureCount": 1,
+      "size": 5232304,
+      "type": "gltf",
+      "textureMaxResolution": 4096,
+      "faceCount": 32210,
+      "vertexCount": 17219
+    },
+    "source": {
+      "textureCount": null,
+      "size": 23056087,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 5298096,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": {
+    "uid": "7c23a1ba438d4306920229c12afcb5f9",
+    "label": "CC0 Public Domain"
+  }
+}

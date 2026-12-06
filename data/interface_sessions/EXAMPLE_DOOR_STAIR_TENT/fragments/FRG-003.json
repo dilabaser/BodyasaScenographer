@@ -1,0 +1,146 @@
+{
+ "fragment_id": "FRG-003",
+ "session": "EXAMPLE_DOOR_STAIR_TENT",
+ "source_item_id": "AOS-SRC-00008",
+ "source_file": "data/anatomy_of_space/raw/image/AOS-SRC-00008/2014.388_print.jpg",
+ "source_sha256": "ee7ae3439e9a726d6d32361fca26b195d41f0afdbec644a44afca6dc8a4859ef",
+ "method": "sam2.1_points+box_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "seconds": 3.29
+ },
+ "prompt": {
+  "points": [
+   [
+    1700,
+    1300
+   ],
+   [
+    1700,
+    700
+   ]
+  ],
+  "labels": [
+   1,
+   1
+  ],
+  "box": [
+   500,
+   400,
+   2900,
+   2300
+  ]
+ },
+ "geometry": {
+  "bbox_px": [
+   600,
+   434,
+   2245,
+   1705
+  ],
+  "aspect_h_over_w": 0.7595,
+  "outers": [
+   [
+    [
+     0.0018,
+     0.4258
+    ],
+    [
+     0.0018,
+     0.9806
+    ],
+    [
+     0.078,
+     0.9548
+    ],
+    [
+     0.4708,
+     0.9466
+    ],
+    [
+     0.8557,
+     0.9619
+    ],
+    [
+     0.9982,
+     0.9959
+    ],
+    [
+     0.9826,
+     0.5361
+    ],
+    [
+     0.9964,
+     0.4504
+    ],
+    [
+     0.8855,
+     0.3982
+    ],
+    [
+     0.8419,
+     0.3413
+    ],
+    [
+     0.7791,
+     0.3437
+    ],
+    [
+     0.6356,
+     0.1865
+    ],
+    [
+     0.5105,
+     0.0029
+    ],
+    [
+     0.4494,
+     0.0135
+    ],
+    [
+     0.3461,
+     0.1695
+    ],
+    [
+     0.2076,
+     0.3144
+    ],
+    [
+     0.102,
+     0.3906
+    ]
+   ]
+  ],
+  "holes": [],
+  "vertices": 17,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-003.png",
+ "mask": "fragments/FRG-003_mask.png",
+ "measured_features": {
+  "bbox": [
+   600,
+   434,
+   2245,
+   1705
+  ],
+  "aspect_w_h": 1.317,
+  "fill_ratio": 0.692,
+  "porosity": 0.0,
+  "solidity": 0.887,
+  "edge_density": 0.261,
+  "vertical_structure": 0.525,
+  "lower_centre_fill": 0.89,
+  "upper_band_fill": 0.261,
+  "mean_luminance": 0.332
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "invites_pausing",
+ "suggestion_rule": "medium, irregular mass (no stronger rule matched)",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-11-24T14:18:26"
+}

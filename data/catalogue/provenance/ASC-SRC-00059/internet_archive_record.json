@@ -1,0 +1,164 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710705.ca.archive.org",
+    "dir": "/0/items/CloseCoppiceWoodsOnTheMoselle"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710705.ca.archive.org",
+    "dir": "/0/items/CloseCoppiceWoodsOnTheMoselle"
+   }
+  ]
+ },
+ "created": 1795468826,
+ "d1": "dn801302.us.archive.org",
+ "dir": "/0/items/CloseCoppiceWoodsOnTheMoselle",
+ "files": [
+  {
+   "name": "CloseCoppiceWoodsOnTheMoselle_archive.torrent",
+   "source": "metadata",
+   "btih": "afe3166ac74db263100ad8d005ba854b6c47ca64",
+   "mtime": "1613273575",
+   "size": "2943",
+   "md5": "ece255b12ea9bf3a0d7a9d2c51ebbf65",
+   "crc32": "a2980238",
+   "sha1": "3adb188ed27be46266944006c4d60e7db8c7282d",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "CloseCoppiceWoodsOnTheMoselle_files.xml",
+   "source": "metadata",
+   "format": "Metadata",
+   "md5": "6b1bf6efe04b2c08a911487a495fc23b",
+   "summation": "md5"
+  },
+  {
+   "name": "CloseCoppiceWoodsOnTheMoselle_meta.sqlite",
+   "source": "original",
+   "mtime": "1483300410",
+   "size": "21504",
+   "md5": "8edf89459be945ceff95a5cf5f5e3d49",
+   "crc32": "34dd301b",
+   "sha1": "215801b307d6acaccab293c3bdec388738bd05b0",
+   "format": "Metadata"
+  },
+  {
+   "name": "CloseCoppiceWoodsOnTheMoselle_meta.xml",
+   "source": "metadata",
+   "mtime": "1613273574",
+   "size": "1624",
+   "format": "Metadata",
+   "md5": "6b0972a01f625913f19f2a031a0a8149",
+   "crc32": "7c612f13",
+   "sha1": "f27336cb86c9285f800b6f5c5bd3b96ebef593e4"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1613273574",
+   "size": "2512",
+   "md5": "a65d1b62fc9b0bcad24036b54a348209",
+   "crc32": "397b8721",
+   "sha1": "90015d00f0ce344888375d1c49d65d9b0c3e7591",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "close coppice woods on the Moselle.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "close coppice woods on the Moselle.mp3",
+   "mtime": "1483300487",
+   "size": "57376",
+   "md5": "9d39bb83e15ede92c32b8b18eda57090",
+   "crc32": "231cd6da",
+   "sha1": "4b832b45034dc7798cca7a07f1ac0f8affb3001a"
+  },
+  {
+   "name": "close coppice woods on the Moselle.mp3",
+   "source": "original",
+   "mtime": "1483300392",
+   "size": "7437554",
+   "md5": "c060b634a9e33746a582ea39cce5c91d",
+   "crc32": "e06f4f77",
+   "sha1": "1d5e16b653574e95acbfc69fa680b643501f5028",
+   "format": "VBR MP3",
+   "length": "309.86",
+   "track": "01",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "close coppice woods on the Moselle.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "close coppice woods on the Moselle.mp3",
+   "mtime": "1483300444",
+   "size": "3047124",
+   "md5": "b3c663cc610729782847e103e1102031",
+   "crc32": "fabb6d04",
+   "sha1": "4f366d2d17f3e29b4b4b2d0a0953daf51a1eb0f3",
+   "length": "309.86",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "close coppice woods on the Moselle.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "close coppice woods on the Moselle.mp3",
+   "mtime": "1483300461",
+   "size": "8118",
+   "md5": "32ce13882630c944014256ac43b5b72a",
+   "crc32": "a6680a5a",
+   "sha1": "62f2de6ea3d40da3de4f03bb8a6831f4650e250f"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1785438490,
+ "item_size": 10578755,
+ "metadata": {
+  "identifier": "CloseCoppiceWoodsOnTheMoselle",
+  "mediatype": "audio",
+  "collection": [
+   "opensource_audio",
+   "community"
+  ],
+  "creator": "Holger Kiess",
+  "date": "2016",
+  "description": "<p class=\"MsoNormal\">The close coppice woods above of the Moselle valley consist\nmainly of oaks, beeches, wild cherries, hazelnut or boxwood and protect the\nvineyards against cold and erosion.</p>\n\n<p class=\"MsoNormal\">The blasts of spring wind move the outer trees into\nvibration and bring them to the crack, creak and rushing. If You enter the\ninside of the wood, You will envelop of a resonating cavity which brings the\nbird's voices to the sound.</p><p class=\"MsoNormal\">A contribution for the online-sampler Forests of the World by Woodcraft Productions, https://soundcloud.com/woodcraft-productions/sets/forests-of-the-world-2</p>",
+  "language": "eng",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "scanner": "Internet Archive HTML5 Uploader 1.6.3",
+  "subject": "field recording",
+  "title": "Close Coppice Woods On The Moselle",
+  "publicdate": "2017-01-01 19:53:13",
+  "uploader": "pietschen@gmail.com",
+  "addeddate": "2017-01-01 19:53:13",
+  "curation": "[curator]validator@archive.org[/curator][date]20170101195340[/date][comment]checked for malware[/comment]",
+  "year": "2016",
+  "taper": "Piet Schen",
+  "runtime": "05:09",
+  "backup_location": "ia906303_16"
+ },
+ "server": "dn801302.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801302": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5534550937"
+    },
+    "sys_last_changed": "2026-07-30 19:08:13.771263"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1572493623,
+ "workable_servers": [
+  "dn801302.us.archive.org"
+ ]
+}

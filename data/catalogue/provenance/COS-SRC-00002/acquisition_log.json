@@ -1,0 +1,14 @@
+{
+  "item_id": "COS-SRC-00002",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/publicdomain/",
+  "media_url": "https://archive.org/download/MexicanHatDa/MexicanHatDa_512kb.mp4",
+  "bytes": 8859739,
+  "sha256": "51dad49e4f27a3a035cdf2d05a00467f36627fcd1efd36655bd9ec6660a7a1ae",
+  "provider_derivative": true,
+  "relevance_class": "dance",
+  "query": "dance"
+}

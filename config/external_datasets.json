@@ -1,0 +1,14 @@
+{
+  "_note": "Designer-collected datasets read IN PLACE (never copied, never modified). Edit the roots per machine. Rights are unclear for most items: local academic study only, not redistributed, pending review, never counted toward the 500-source target. Registered by src/datasets/external_register.py into data/external_register/.",
+  "datasets": {
+    "IDE": {"name": "Immersive Design Elements", "role": "Dataset A - immersive environments and scenographic elements (SELECT / EXTRACT)",
+            "root": "C:/Users/Dila/OneDrive/Resimler/Masaüstü/Immersive_Design_Elements", "kinds": ["image"]},
+    "CHO": {"name": "Choreography", "role": "Dataset B - human movement and choreography videos (+ stills)",
+            "root": "C:/Users/Dila/OneDrive/Resimler/Masaüstü/Choregrophy", "kinds": ["video", "image"]},
+    "SND": {"name": "Sound categories", "role": "One recording per sound category for the four permanent sound sources",
+            "root": "C:/Users/Dila/OneDrive/Resimler/Masaüstü/sound", "kinds": ["audio"],
+            "category_files": {"high_pitched": "high-pitched.mp3", "rhythmic": "rythmic.mp3", "bass": "Bass.mp3", "meditative": "meditative.mp3"}}
+  },
+  "licence": "rights-unclear - designer-collected for local academic study only; not redistributed",
+  "licence_class": "reference_only"
+}

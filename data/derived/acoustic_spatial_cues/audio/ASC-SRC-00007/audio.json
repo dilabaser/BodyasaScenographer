@@ -1,0 +1,69 @@
+{
+ "item_id": "ASC-SRC-00007",
+ "title": "Leu Gardens",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00007/leugardens.flac",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Speech",
+   "mean_score": 0.4798
+  },
+  {
+   "label": "Animal",
+   "mean_score": 0.0874
+  },
+  {
+   "label": "Outside, rural or natural",
+   "mean_score": 0.0688
+  },
+  {
+   "label": "Bird",
+   "mean_score": 0.053
+  },
+  {
+   "label": "Wild animals",
+   "mean_score": 0.0501
+  },
+  {
+   "label": "Horse",
+   "mean_score": 0.0405
+  },
+  {
+   "label": "Clip-clop",
+   "mean_score": 0.0404
+  },
+  {
+   "label": "Bird vocalization, bird call, bird song",
+   "mean_score": 0.0306
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.03132,
+  "rms_p95": 0.07214,
+  "onsets_per_s": 1.733,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "doors_partitions",
+ "tag_check": {
+  "expected_labels": [
+   "Door",
+   "Sliding door",
+   "Knock",
+   "Squeak",
+   "Cupboard open or close",
+   "Doorbell",
+   "Slam"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

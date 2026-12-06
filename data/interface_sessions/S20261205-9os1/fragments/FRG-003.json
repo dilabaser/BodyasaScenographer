@@ -1,0 +1,157 @@
+{
+ "fragment_id": "FRG-003",
+ "session": "S20261205-9os1",
+ "source_item_id": "IDE-00078",
+ "source_file": "external:Immersive_Design_Elements/platform_floor_element/d2_5d5735c6cce7d36e80.jpg",
+ "image_size": [
+  821,
+  1100
+ ],
+ "source_licence": "rights-unclear - designer-collected for local academic study only; not redistributed",
+ "source_sha256": "5d5735c6cce7d36e8075e8fa00d3efca7769e76aaafb012e2da183afc5a86af7",
+ "method": "sam2.1_points_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "family": "SAM 2.1",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "encode_s": 0.0,
+  "embedding": "cached",
+  "seconds": 0.99
+ },
+ "prompt": {
+  "points": [
+   [
+    294.2597330367075,
+    111.61359844271414
+   ]
+  ],
+  "labels": [
+   1
+  ]
+ },
+ "pin": null,
+ "geometry": {
+  "bbox_px": [
+   179,
+   0,
+   305,
+   579
+  ],
+  "aspect_h_over_w": 1.8984,
+  "outers": [
+   [
+    [
+     0.9738,
+     0.0
+    ],
+    [
+     0.0,
+     0.0
+    ],
+    [
+     0.0295,
+     0.9965
+    ],
+    [
+     0.1934,
+     0.9948
+    ],
+    [
+     0.4361,
+     0.886
+    ],
+    [
+     0.9344,
+     0.7945
+    ],
+    [
+     0.9377,
+     0.4801
+    ],
+    [
+     0.9803,
+     0.4646
+    ],
+    [
+     0.9377,
+     0.4491
+    ],
+    [
+     0.9607,
+     0.3817
+    ],
+    [
+     0.9377,
+     0.2832
+    ],
+    [
+     0.9672,
+     0.2453
+    ],
+    [
+     0.9443,
+     0.1658
+    ],
+    [
+     0.9967,
+     0.1451
+    ],
+    [
+     0.9475,
+     0.1071
+    ]
+   ]
+  ],
+  "holes": [],
+  "vertices": 15,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-003.png",
+ "mask": "fragments/FRG-003_mask.png",
+ "measured_features": {
+  "bbox": [
+   179,
+   0,
+   305,
+   579
+  ],
+  "aspect_w_h": 0.527,
+  "fill_ratio": 0.841,
+  "porosity": 0.0,
+  "solidity": 0.956,
+  "edge_density": 0.014,
+  "vertical_structure": 0.455,
+  "lower_centre_fill": 0.733,
+  "upper_band_fill": 0.96,
+  "mean_luminance": 0.319
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "invites_circling",
+ "suggestion_rule": "tall, narrow, free-standing silhouette (column-like)",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-12-06T02:54:07",
+ "type_suggestion": {
+  "model": "openai/clip-vit-base-patch32",
+  "method": "CLIP zero-shot over element subtypes (model-inferred suggestion)",
+  "ranking": [
+   {
+    "category": "surface_boundary",
+    "subtype": "partition",
+    "p": 0.329
+   },
+   {
+    "category": "surface_boundary",
+    "subtype": "wall",
+    "p": 0.136
+   },
+   {
+    "category": "structural_sculptural",
+    "subtype": "column",
+    "p": 0.131
+   }
+  ]
+ }
+}

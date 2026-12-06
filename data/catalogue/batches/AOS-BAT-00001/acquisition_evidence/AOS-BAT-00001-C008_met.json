@@ -1,0 +1,88 @@
+{
+  "objectID": 388093,
+  "isHighlight": false,
+  "accessionNumber": "53.529.4",
+  "accessionYear": "1953",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP812505.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP812505.jpg",
+  "additionalImages": [],
+  "constituents": [
+    {
+      "constituentID": 73905,
+      "role": "Artist",
+      "name": "Attributed to Anonymous, French, 18th century",
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500397994",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q4233718",
+      "gender": ""
+    }
+  ],
+  "department": "Drawings and Prints",
+  "objectName": "Drawing",
+  "title": "Theater Design",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Artist",
+  "artistPrefix": "Attributed to",
+  "artistDisplayName": "Anonymous, French, 18th century",
+  "artistDisplayBio": "",
+  "artistSuffix": "",
+  "artistAlphaSort": "Anonymous, French, 18th century",
+  "artistNationality": "French",
+  "artistBeginDate": "1700",
+  "artistEndDate": "1800",
+  "artistGender": "",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q4233718",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500397994",
+  "objectDate": "18th century",
+  "objectBeginDate": 1700,
+  "objectEndDate": 1799,
+  "medium": "Pen and brown ink heightened with green wash and black ink",
+  "dimensions": "sheet: 6 5/8 x 9 3/4 in. (16.8 x 24.8 cm)",
+  "measurements": [
+    {
+      "elementName": "Sheet",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 16.8,
+        "Width": 24.8
+      }
+    }
+  ],
+  "creditLine": "The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1953",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Drawings",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/388093",
+  "tags": [
+    {
+      "term": "Theatre",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300417582",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q11635"
+    },
+    {
+      "term": "Interiors",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300391239",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q2998430"
+    }
+  ],
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

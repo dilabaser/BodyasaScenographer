@@ -1,0 +1,156 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710709.ca.archive.org",
+    "dir": "/0/items/aporee_13292_15527"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710709.ca.archive.org",
+    "dir": "/0/items/aporee_13292_15527"
+   }
+  ]
+ },
+ "created": 1795468293,
+ "d1": "dn601703.us.archive.org",
+ "dir": "/0/items/aporee_13292_15527",
+ "files": [
+  {
+   "name": "16onplatform.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "122.38",
+   "mtime": "1361510088",
+   "size": "2937044",
+   "md5": "d53a03c2d0a5d707bd9d0657173b46b1",
+   "crc32": "ad878f45",
+   "sha1": "f0e9f24ad2d70c9a92dfed19d86ce879ee530c48",
+   "title": "Windgenerator, sound at the door into the tower / near Allrath, Germany",
+   "artist": "Peter Cusack",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "16onplatform.mp3_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1361510088",
+   "size": "1719",
+   "md5": "66b6ebbb742c9ba58a62aa4b4c7fe4af",
+   "crc32": "fed333b1",
+   "sha1": "d9d17e8411bfab051764dcac40dad0929b2c43cd"
+  },
+  {
+   "name": "16onplatform.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "16onplatform.mp3",
+   "mtime": "1361510147",
+   "size": "1282712",
+   "md5": "4ed370aae4d53ff90c43b648302ee247",
+   "crc32": "3f0c781a",
+   "sha1": "ec20f2bf3257677ce4c8c311210407fe2596e262",
+   "length": "122.2",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "16onplatform.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "16onplatform.mp3",
+   "mtime": "1415354914",
+   "size": "10382",
+   "md5": "cbe8f7ef74d34b8b624008a1922a6fe0",
+   "crc32": "dffa404a",
+   "sha1": "1e1da22626ee5516c4844189c83177bb62f9fbc7"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711146945",
+   "size": "3026",
+   "md5": "a33ba360831779f0a6390dcc7a2fea3c",
+   "crc32": "c8724410",
+   "sha1": "69e5e4850bedc39f8f5f8ed5c54273243806f74d",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_13292_15527_archive.torrent",
+   "source": "metadata",
+   "btih": "9be4946ebdfc791ac752278df45d76e3708b60dd",
+   "mtime": "1473446325",
+   "size": "2025",
+   "md5": "d6b7673442f8eb43136019a19eaf9625",
+   "crc32": "820eda9e",
+   "sha1": "a8eef3817737d6e96ea791569d2757cc8f93d0cd",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_13292_15527_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "69d4798c7932eb3b47c4c3355bf7d953",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_13292_15527_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1766644452",
+   "size": "1831",
+   "md5": "9fa290c6499ca78300b55486faecc2c5",
+   "crc32": "793b08ee",
+   "sha1": "1cfd2d90a551c8ec4addeaffca731761637993ec"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1766644452,
+ "item_size": 4238739,
+ "metadata": {
+  "identifier": "aporee_13292_15527",
+  "altitude": "153",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=51.059762577225; longitude=6.6093814373016; elevation=153; name=K31, 41515 Grevenbroich, Germany; date=2012-04-04 13:44:00 Europe/Berlin;",
+  "creator": "Peter Cusack",
+  "date": "2012-04-04 13:44:00",
+  "description": "Wind generators are a green face of energy production in this area otherwise dominated by huge opencast brown coal mines and associated power stations. All are owned by the company RWE AG, one of the big five European energy companies. Each wind generator has different sound.",
+  "latitude": "51.059762577225",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "6.6093814373016",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=13292\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Berlin",
+  "title": "near Allrath, Germany - Windgenerator, sound at the door into the tower",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-02-22 05:14:49",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-02-22 05:14:49",
+  "boxid": "OL100020407",
+  "backup_location": "ia905607_14"
+ },
+ "server": "dn601703.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601703": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5620659427"
+    },
+    "sys_last_changed": "2026-09-09 21:41:59.781403"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 359693208,
+ "workable_servers": [
+  "dn601703.us.archive.org"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "item_id": "ASC-SRC-00062",
+ "title": "Minimal small garden atmosphere, Bj\u00f6rnsonstra\u00dfe 5, 10439 Berlin, Germany - Minimal small garden atmosphere",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00062/0061452kleingartenatmostrainsdogpooplanefaintmusicbarksedit.mp3",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Speech",
+   "mean_score": 0.1111
+  },
+  {
+   "label": "Animal",
+   "mean_score": 0.0809
+  },
+  {
+   "label": "Wild animals",
+   "mean_score": 0.0367
+  },
+  {
+   "label": "Inside, small room",
+   "mean_score": 0.0355
+  },
+  {
+   "label": "Vehicle",
+   "mean_score": 0.034
+  },
+  {
+   "label": "Outside, rural or natural",
+   "mean_score": 0.0299
+  },
+  {
+   "label": "Bird",
+   "mean_score": 0.0265
+  },
+  {
+   "label": "White noise",
+   "mean_score": 0.0219
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.01617,
+  "rms_p95": 0.04087,
+  "onsets_per_s": 1.133,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "room_tone",
+ "tag_check": {
+  "expected_labels": [
+   "Inside, small room",
+   "Inside, large room or hall",
+   "Silence",
+   "Hum",
+   "Mechanical fan",
+   "Air conditioning"
+  ],
+  "agreeing_top5": [
+   "Inside, small room"
+  ],
+  "verdict": "confirmed"
+ }
+}

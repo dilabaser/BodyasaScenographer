@@ -1,0 +1,69 @@
+{
+ "item_id": "ASC-SRC-00029",
+ "title": "Morasko, campus of UAM univeristy - power station",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00029/buzz.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Music",
+   "mean_score": 0.1496
+  },
+  {
+   "label": "Foghorn",
+   "mean_score": 0.0521
+  },
+  {
+   "label": "Keyboard (musical)",
+   "mean_score": 0.0373
+  },
+  {
+   "label": "White noise",
+   "mean_score": 0.0257
+  },
+  {
+   "label": "Musical instrument",
+   "mean_score": 0.0232
+  },
+  {
+   "label": "Theremin",
+   "mean_score": 0.0229
+  },
+  {
+   "label": "Inside, small room",
+   "mean_score": 0.018
+  },
+  {
+   "label": "Noise",
+   "mean_score": 0.0176
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.16732,
+  "rms_p95": 0.18011,
+  "onsets_per_s": 0.0,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "environment",
+ "tag_check": {
+  "expected_labels": [
+   "Outside, urban or manmade",
+   "Outside, rural or natural",
+   "Rain",
+   "Wind",
+   "Vehicle",
+   "Traffic noise, roadway noise",
+   "Water"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

@@ -1,0 +1,358 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710909.ca.archive.org",
+    "dir": "/0/items/DanceSketches-KansasCityCivicBallet"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710909.ca.archive.org",
+    "dir": "/0/items/DanceSketches-KansasCityCivicBallet"
+   }
+  ]
+ },
+ "created": 1795440084,
+ "d1": "dn800301.us.archive.org",
+ "dir": "/0/items/DanceSketches-KansasCityCivicBallet",
+ "files": [
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.gif",
+   "source": "derivative",
+   "format": "Animated GIF",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360696965",
+   "size": "254436",
+   "md5": "aaed64af9d43e22aa2a7a41067c8be72",
+   "crc32": "dfdf36d3",
+   "sha1": "ba90a108c499185d5efa44aae0b413264b0a8a5f"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.m4v",
+   "source": "original",
+   "format": "MPEG4",
+   "length": "1023.79",
+   "height": "480",
+   "width": "640",
+   "mtime": "1360132067",
+   "size": "406545297",
+   "md5": "b3fb109be3aa12eec192d8cf7cf5737f",
+   "crc32": "f7e2d2a3",
+   "sha1": "02951f4c60a422d9ec7cda8e3153bb6722ccff4f"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.mp4",
+   "source": "derivative",
+   "format": "h.264",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360697991",
+   "size": "105971651",
+   "md5": "f80e51eeecf91779f1604bc32b7658da",
+   "crc32": "9a00d911",
+   "sha1": "444e5bbfd42765b148a2b4f750f437a8aa6ba8a4",
+   "length": "1023.79",
+   "height": "480",
+   "width": "640"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.ogv",
+   "source": "derivative",
+   "format": "Ogg Video",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360699123",
+   "size": "76143968",
+   "md5": "d042eef234eeca5cfa82c4c4414cdedb",
+   "crc32": "96b4e035",
+   "sha1": "cdccdd30a63b3c86518bb99cba17681338c75b6b",
+   "length": "1023.79",
+   "height": "300",
+   "width": "400"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000001.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360696970",
+   "size": "984",
+   "md5": "d9d07895ef39f742f388125232b56c48",
+   "crc32": "0993e68c",
+   "sha1": "edc189cd53e71e63a92def60b30a2f0250a1a6db"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000090.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360696979",
+   "size": "4042",
+   "md5": "1610cd08d1e00c1dab5720df7983f9f3",
+   "crc32": "c48f9702",
+   "sha1": "eda51917704845e05fae7ad7db7b2dfb29290d3f"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000150.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360696988",
+   "size": "4205",
+   "md5": "b8e972c2e924e6c7be9bed8fc58899db",
+   "crc32": "87c50745",
+   "sha1": "469e4954cd560fea992a0f0a4558332816010be4"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000210.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360696997",
+   "size": "4911",
+   "md5": "aceb98e0ce4679fc758201110ff2713e",
+   "crc32": "0a6b2e56",
+   "sha1": "e0b0fabdab3869eedeac54b4622f4f28bd28d78c"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000270.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360697006",
+   "size": "4544",
+   "md5": "3fff7057f31dd885d7fd4587e55cbe47",
+   "crc32": "0d66bd4d",
+   "sha1": "0de38e271538f5292d103e18b600af055d09726f"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000330.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360697014",
+   "size": "4812",
+   "md5": "5a438b89e2628b7741e05a657705a3e0",
+   "crc32": "0f3e1aec",
+   "sha1": "162120577ee62450dc3ae015efad4a4463edcfbe"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000390.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360697023",
+   "size": "5692",
+   "md5": "1f269d8dcfdb743c3aad5e9f24772e70",
+   "crc32": "ecaa2bf0",
+   "sha1": "33b132ea75dd61064019f0170fc3ac996e21aea2"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000450.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360697031",
+   "size": "4558",
+   "md5": "070912dd39ad69115391abf4a61f552a",
+   "crc32": "5537d7c8",
+   "sha1": "951b0f6557a76ee22dc4d33e9c066ab1ab38a436"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000510.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360697040",
+   "size": "7008",
+   "md5": "dbe81523feea87dd68093a9e5f1100d0",
+   "crc32": "4ac109c5",
+   "sha1": "7c0f7f0b78594f1c8cb7f5aff3b4f13a8f69c73b"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000570.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360697049",
+   "size": "6497",
+   "md5": "ba55b7db535bca03325f60447e3cdb90",
+   "crc32": "604ca812",
+   "sha1": "df85a2417c5e34b0b1e5981d11d79735f97bd196"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000630.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360697057",
+   "size": "9150",
+   "md5": "c744b96141ad408b956c5d517bb38f22",
+   "crc32": "9906f259",
+   "sha1": "426807e09a5003e7b9848f3cb0643a5655efb1df"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000690.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360697066",
+   "size": "7272",
+   "md5": "d7ef9c8e071bee7a3d0a133544325572",
+   "crc32": "154b809b",
+   "sha1": "2e126c494b7353a3399bcf03de2407c97063fa0b"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000750.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360697075",
+   "size": "7994",
+   "md5": "ebfb4067416b90970a802564b8d96b79",
+   "crc32": "dd0eb0cf",
+   "sha1": "ff82d2596a42844cfc9a071bbfe2eecf48bb113a"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000810.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360697083",
+   "size": "6723",
+   "md5": "9f4bd27b4ba1195dcce0d08d720e9e5d",
+   "crc32": "60f13fcd",
+   "sha1": "e1de000042e3ac0ed82bdd78e714735815aba680"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000870.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360697093",
+   "size": "4078",
+   "md5": "16e9adb374502a424f97f5ac3f10ae77",
+   "crc32": "1379bdbd",
+   "sha1": "d43d72480f4ea26dea85a50323673b7bd8cf3da2"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000930.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360697103",
+   "size": "6556",
+   "md5": "b34515c76184762bc917c072b8df2435",
+   "crc32": "3877a831",
+   "sha1": "840c00052ce3e06f589be4db989ec64162c8e72c"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet.thumbs/DanceSketches-KansasCityCivicBallet_000990.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DanceSketches-KansasCityCivicBallet.m4v",
+   "mtime": "1360697113",
+   "size": "5514",
+   "md5": "28c812ef00943726ad7bdbf79d5b1df5",
+   "crc32": "441ff329",
+   "sha1": "6df12ccdf23542ea06ba4b3563b654e664b848f5"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet_archive.torrent",
+   "source": "metadata",
+   "btih": "ac33bf67488455f1109773ff2e9a57fbb07294b0",
+   "mtime": "1711838354",
+   "size": "24900",
+   "md5": "8f0e7dbd1fcfdd55229ee786ebae7d0d",
+   "crc32": "4e4eb3fd",
+   "sha1": "d14554cc4076ff935d05f5f02fd8a6eb0b1f23de",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "b27a1ad737e1d65dea6bd7c07fed2ba3",
+   "summation": "md5"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1473425365",
+   "size": "1080",
+   "md5": "836e75a43a6e531a66e3152f35bf5379",
+   "crc32": "423378dd",
+   "sha1": "7981c98c09b2eb400bad399f0500e72e952b7887"
+  },
+  {
+   "name": "DanceSketches-KansasCityCivicBallet_reviews.xml",
+   "source": "original",
+   "mtime": "1451516627",
+   "size": "823",
+   "md5": "967bb10ae9f67d5028c417f9ad442ce4",
+   "crc32": "189fabad",
+   "sha1": "222a8135dfcc72d3e728c2005367d411fd10d702",
+   "format": "Metadata"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711838350",
+   "size": "6447",
+   "md5": "fecba300652e9b82b4ca34d561c42513",
+   "crc32": "840ee157",
+   "sha1": "9f021ceabb447b608ec5ed9efd1d190d2533ad95",
+   "format": "Item Tile"
+  }
+ ],
+ "files_count": 26,
+ "item_last_updated": 1711838354,
+ "item_size": 589043142,
+ "metadata": {
+  "identifier": "DanceSketches-KansasCityCivicBallet",
+  "uploader": "skip@avgeeks.com",
+  "addeddate": "2013-02-12 19:17:37",
+  "title": "Dance Sketches",
+  "creator": "Calvin/RMI",
+  "mediatype": "movies",
+  "collection": [
+   "avgeeks",
+   "ephemera"
+  ],
+  "description": "Presents a series of dance sketches performed by the Kansas City, Missouri, Civic Ballet. Includes the scarf dance of the 1870's, the doll dance, basic folk dance--Alsace Loraine 1848 style, and Zygosis, a modern ballet. Features Tom Steinhoff.\n\nThis film can be purchased on DVD and higher quality versions of the film can be purchased for stock footage purposes. Contact footage@avgeeks.com for more information.",
+  "date": "1970",
+  "year": "1970",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "sound": "sound",
+  "color": "color",
+  "publicdate": "2013-02-12 19:58:50",
+  "backup_location": "ia905606_23"
+ },
+ "reviews": [
+  {
+   "reviewbody": "Well, you never know what you'll find in Skip's calvacade of wacky films! Here we are presented with the Kansas City Ballet performing a group of sketches to tease us for the 1970 season! 4 of them are pretty standard, but the last one, they get modern.. 1970.. read.. psychedelic! You gotta keep up with the times kids! Wonder if that dance spiked ticket sales... Mmmmmmmmmaybe not.",
+   "reviewtitle": "Kooky!",
+   "reviewer": "Spuzz",
+   "reviewdate": "2015-12-30 23:03:47",
+   "createdate": "2015-12-30 23:03:47",
+   "stars": "4"
+  }
+ ],
+ "server": "dn800301.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn800301": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5460991545"
+    },
+    "sys_last_changed": "2026-06-23 10:26:25.068543"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 183154969,
+ "workable_servers": [
+  "dn800301.us.archive.org"
+ ]
+}

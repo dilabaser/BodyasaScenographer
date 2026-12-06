@@ -1,0 +1,65 @@
+{
+ "item_id": "ASC-SRC-00001",
+ "title": "walking into the drum",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00001/Walk006.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Music",
+   "mean_score": 0.7106
+  },
+  {
+   "label": "Rattle (instrument)",
+   "mean_score": 0.1057
+  },
+  {
+   "label": "Percussion",
+   "mean_score": 0.0927
+  },
+  {
+   "label": "Maraca",
+   "mean_score": 0.0845
+  },
+  {
+   "label": "Wood block",
+   "mean_score": 0.0505
+  },
+  {
+   "label": "Salsa music",
+   "mean_score": 0.0479
+  },
+  {
+   "label": "Musical instrument",
+   "mean_score": 0.044
+  },
+  {
+   "label": "Music of Latin America",
+   "mean_score": 0.0296
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.06673,
+  "rms_p95": 0.2441,
+  "onsets_per_s": 2.5,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "footsteps",
+ "tag_check": {
+  "expected_labels": [
+   "Walk, footsteps",
+   "Run",
+   "Shuffle"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

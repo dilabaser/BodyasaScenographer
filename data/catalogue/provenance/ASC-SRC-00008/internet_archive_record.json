@@ -1,0 +1,187 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn721905.ca.archive.org",
+    "dir": "/0/items/aporee_52247_59643"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn721905.ca.archive.org",
+    "dir": "/0/items/aporee_52247_59643"
+   }
+  ]
+ },
+ "created": 1795468247,
+ "d1": "dn801704.us.archive.org",
+ "dir": "/0/items/aporee_52247_59643",
+ "files": [
+  {
+   "name": "Day7210111mxp1061and3q1z2d12.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "Day7210111mxp1061and3q1z2d12.wav",
+   "mtime": "1613689077",
+   "size": "220464",
+   "md5": "dbe6c0ddf35d6a7422ff06707d8d4b1e",
+   "crc32": "4b67565c",
+   "sha1": "e4bd4226adcff58eb397f26d9b786e31ff96bbcb"
+  },
+  {
+   "name": "Day7210111mxp1061and3q1z2d12.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "Day7210111mxp1061and3q1z2d12.wav",
+   "mtime": "1613688776",
+   "size": "124631593",
+   "md5": "25a16a8cef8f530c77db41baa32d8453",
+   "crc32": "52e2138c",
+   "sha1": "8007c7992df037beb6c53a4ce9a83e581e2fc238",
+   "length": "724",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Day7210111mxp1061and3q1z2d12.mp3",
+   "source": "derivative",
+   "bitrate": "174",
+   "format": "VBR MP3",
+   "original": "Day7210111mxp1061and3q1z2d12.wav",
+   "mtime": "1613688573",
+   "size": "15758138",
+   "md5": "d8f8d582d469d048a8f1fd5d22b5a006",
+   "crc32": "b9a78c45",
+   "sha1": "7862511eae73ce1ed23dc1b11eba96695ae18dfa",
+   "length": "724.03",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Day7210111mxp1061and3q1z2d12.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "Day7210111mxp1061and3q1z2d12.wav",
+   "mtime": "1613688914",
+   "size": "16892",
+   "md5": "f5c266d182afd70cb40ee37eb99a98d3",
+   "crc32": "cfb11eaf",
+   "sha1": "249b770b11013115488ebd94302f2c84f8f8152b"
+  },
+  {
+   "name": "Day7210111mxp1061and3q1z2d12.wav",
+   "source": "original",
+   "mtime": "1613649318",
+   "size": "208512690",
+   "md5": "6e475f45c8fd091fc82a6eec86119eb7",
+   "crc32": "edd51502",
+   "sha1": "2eb17367c9bd458358be1bc1786cb8a8fb2a53e6",
+   "format": "WAVE",
+   "length": "724",
+   "height": "0",
+   "width": "0",
+   "track": "01"
+  },
+  {
+   "name": "Day7210111mxp1061and3q1z2d12_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "Day7210111mxp1061and3q1z2d12.wav",
+   "mtime": "1613688967",
+   "size": "175793",
+   "md5": "ebfbf7192eaacf1c0faa3fb1187f7523",
+   "crc32": "a80862b8",
+   "sha1": "bc569987d79229282be8ee45852d4c4c24f2cceb"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1613689143",
+   "size": "2456",
+   "md5": "3e69ba019c9ed03ff0a9a1f8db89b4cc",
+   "crc32": "9028f175",
+   "sha1": "331f5332e6215f693d809c49664acd7bb91d39b8",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_52247_59643_archive.torrent",
+   "source": "metadata",
+   "btih": "3d9910cdeee2875bce4752f4a034452f1f8bc7d0",
+   "mtime": "1613995400",
+   "size": "16137",
+   "md5": "d0f9f67f1c849ce46dae15064253a7aa",
+   "crc32": "057eb3e5",
+   "sha1": "12885265d6ccb3adcba4958f6c68b71518f25041",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_52247_59643_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "ba4bd22c7f9824335ae28bb2bc920125",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_52247_59643_meta.sqlite",
+   "source": "original",
+   "mtime": "1613995356",
+   "size": "12288",
+   "md5": "70cb595c2605d54c9de3ee701df47ea3",
+   "crc32": "f25c9f8c",
+   "sha1": "1c17fbb8166c6ba7c765755c452eab6fa9d250dc",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_52247_59643_meta.xml",
+   "source": "original",
+   "mtime": "1788943776",
+   "size": "2152",
+   "md5": "d77be455b41759908c9dca40a34b9b8e",
+   "crc32": "ed4a56be",
+   "sha1": "973344a29afc3ec3efc63140bb5cf8f70f90c318",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 11,
+ "item_last_updated": 1788943776,
+ "item_size": 349348603,
+ "metadata": {
+  "identifier": "aporee_52247_59643",
+  "altitude": "61",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=55.008370252611; longitude=-1.6181339600876; elevation=61; name=Newcastle upon Tyne, Tyne and Wear, North East England, England, United Kingdom; date=2021-01-11 09:49:00 Europe/London;",
+  "creator": "martin p eccles",
+  "date": "2021-01-11 09:49:00",
+  "description": "The Poplars Roseworth Avenue The Grove Moor Park North Alwinton Terrace<br /><br />Across the alley <br />behind a black garage door <br />the churn and tump of a tumble drier<br /><br />Stories written in the brickwork of back walls \t<br />lintels and sills from coal holes \t\t<br />lost doors<br /><br />A woman opens her garage door \t<br />takes boxes and bags out of the boot of her BMW \t<br />she regards me \t<br />I greet her<br /><br />Rooflines \t<br />sway-backed between loft extensions.",
+  "latitude": "55.008370252611",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "longitude": "-1.6181339600876",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=52247\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/London",
+  "title": "Contención Island Day 7 outer north - Walking to the sounds of Contención Island Day 7 Monday January 11th",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2021-02-22 12:03:07",
+  "addeddate": "2021-02-22 12:03:07"
+ },
+ "server": "dn801704.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801704": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5619174154"
+    },
+    "sys_last_changed": "2026-09-09 08:49:45.505025"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 639036118,
+ "workable_servers": [
+  "dn801704.us.archive.org"
+ ]
+}

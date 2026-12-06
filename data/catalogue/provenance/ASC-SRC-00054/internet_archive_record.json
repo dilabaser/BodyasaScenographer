@@ -1,0 +1,202 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710609.ca.archive.org",
+    "dir": "/0/items/aporee_31447_36137"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710609.ca.archive.org",
+    "dir": "/0/items/aporee_31447_36137"
+   }
+  ]
+ },
+ "created": 1795468701,
+ "d1": "dn801707.us.archive.org",
+ "dir": "/0/items/aporee_31447_36137",
+ "files": [
+  {
+   "name": "Squeakytwig.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "Squeakytwig.mp3",
+   "mtime": "1458299631",
+   "size": "33808",
+   "md5": "0306390710d2248394a47693e6369d7c",
+   "crc32": "e332f14a",
+   "sha1": "d6c97c74163a9c5b4425a80ab9b83b7c3d6bcc39"
+  },
+  {
+   "name": "Squeakytwig.mp3",
+   "source": "original",
+   "mtime": "1458299567",
+   "size": "5150784",
+   "md5": "f3037c7f9f1ec7d7b48209c54ebe53b7",
+   "crc32": "65297511",
+   "sha1": "428b2ee01770b624164ba192d6c9acd668c0f55c",
+   "format": "VBR MP3",
+   "length": "128.64",
+   "height": "0",
+   "width": "0",
+   "title": "Squeaky ash twig and gale-force wind / South West coast path, Dorset, UK",
+   "artist": "Mike Taylor",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:13bf9b46-567b-4fef-9c87-68575403d32a",
+   "external-identifier-match-date": "acoustid:2019-04-10T03:45:16Z"
+  },
+  {
+   "name": "Squeakytwig.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "Squeakytwig.mp3",
+   "mtime": "1458299593",
+   "size": "1575982",
+   "md5": "ce431311afa19d2dd7dad221239aa3e7",
+   "crc32": "ac66a08d",
+   "sha1": "9fa50b5586b3040ea526cd01d9fd660006d973bc",
+   "length": "128.59",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Squeakytwig.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "Squeakytwig.mp3",
+   "mtime": "1458299598",
+   "size": "8939",
+   "md5": "863105be8b893dc75818c0980b1a2a1e",
+   "crc32": "c12efd16",
+   "sha1": "7b5d11009e9250ee462fd58a8f34386f6c5a9294"
+  },
+  {
+   "name": "Squeakytwig_esshigh.json.gz",
+   "source": "derivative",
+   "format": "Essentia High GZ",
+   "original": "Squeakytwig_esslow.json.gz",
+   "mtime": "1458299642",
+   "size": "2014",
+   "md5": "6f20defff7e79a34ee85865c77b998e7",
+   "crc32": "e0876ab4",
+   "sha1": "8628667e8ac3473887bcee35429da5891f169b6e"
+  },
+  {
+   "name": "Squeakytwig_esslow.json.gz",
+   "source": "derivative",
+   "format": "Essentia Low GZ",
+   "original": "Squeakytwig.mp3",
+   "mtime": "1458299624",
+   "size": "22769",
+   "md5": "b53405d6f4a5e3501a7562dbfdc9a7c9",
+   "crc32": "ed45f0d6",
+   "sha1": "6ba88c15a88747deb1cdd07acc1aea5e91fc68c7"
+  },
+  {
+   "name": "Squeakytwig_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "Squeakytwig.mp3",
+   "mtime": "1458299600",
+   "size": "261964",
+   "md5": "74f3136116c899eccb8f77c942ad5d55",
+   "crc32": "486c7bf2",
+   "sha1": "cb949259070e184df4052b1a50bbfe06cd2063ee"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1554867920",
+   "size": "2783",
+   "md5": "a0a178441ece73892b9d0e047fbd043d",
+   "crc32": "948d7e92",
+   "sha1": "2df2b461a1217fb9645461b6f38963b4f3ee6c39",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_31447_36137_archive.torrent",
+   "source": "metadata",
+   "btih": "370a65986bcdeab6a011151d78d7b37cfbf5b3c5",
+   "mtime": "1554867923",
+   "size": "3154",
+   "md5": "2308df0357f1b56f270a25823f1bec60",
+   "crc32": "42941610",
+   "sha1": "eb6fa383dc7743e5d2a92792d7fb60b5ba666ab6",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_31447_36137_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "93908bc44f4aca1b0692f73e4ee732ff",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_31447_36137_meta.sqlite",
+   "source": "original",
+   "mtime": "1458299579",
+   "size": "11264",
+   "md5": "4cda5ccb54f48d95e83f7d95552d6348",
+   "crc32": "7e13af6e",
+   "sha1": "183e552d6451d87af2a8c7167342179057b979e5",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_31447_36137_meta.xml",
+   "source": "original",
+   "mtime": "1781768829",
+   "size": "1793",
+   "format": "Metadata",
+   "md5": "435837200604eaf8888be2ec7c93889f",
+   "crc32": "dcd411ea",
+   "sha1": "f49b981cbb0aff6ede2ca1af67c9ce7a451e29ab"
+  }
+ ],
+ "files_count": 12,
+ "item_last_updated": 1781768829,
+ "item_size": 7075254,
+ "metadata": {
+  "identifier": "aporee_31447_36137",
+  "altitude": "62",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=50.597271359594; longitude=-2.0667895674706; elevation=62; name=S W Coast Path, Wareham, Dorset BH20, UK; date=2015-12-28 14:34:00 Europe/London;",
+  "creator": "Mike Taylor",
+  "date": "2015-12-28 14:34:00",
+  "description": "A post Christmas lunch walk with the mother-in-law and came across this lovely squeak and rattling branches in the howling wind. Sony M10, built-in mics and homemade furry windshield.",
+  "latitude": "50.597271359594",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "-2.0667895674706",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=31447\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/London",
+  "title": "South West coast path, Dorset, UK - Squeaky ash twig and gale-force wind",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2016-03-18 11:12:47",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2016-03-18 11:12:47",
+  "backup_location": "ia906102_10",
+  "external_metadata_update": "2019-04-10T03:45:16Z"
+ },
+ "server": "dn801707.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801707": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5621708632"
+    },
+    "sys_last_changed": "2026-09-10 07:12:50.150153"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1598410815,
+ "workable_servers": [
+  "dn801707.us.archive.org"
+ ]
+}

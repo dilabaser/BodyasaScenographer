@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00014",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by/3.0/",
+  "media_url": "https://archive.org/download/aporee_19898_23161/triesteMiramareMolo0Veterinario110913e.ogg",
+  "bytes": 2022854,
+  "sha256": "61a6b753d83ddaf67a1432e9a4ea3d253e4992bd4ea6095cef0247d08ed0c011",
+  "provider_derivative": true,
+  "relevance_class": "doors_partitions",
+  "query": "doors_partitions"
+}

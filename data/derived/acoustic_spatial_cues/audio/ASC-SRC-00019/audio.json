@@ -1,0 +1,69 @@
+{
+ "item_id": "ASC-SRC-00019",
+ "title": "near Allrath, Germany - Windgenerator, sound at the door into the tower",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00019/16onplatform.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Vehicle",
+   "mean_score": 0.342
+  },
+  {
+   "label": "Motor vehicle (road)",
+   "mean_score": 0.0628
+  },
+  {
+   "label": "Aircraft",
+   "mean_score": 0.0624
+  },
+  {
+   "label": "Ship",
+   "mean_score": 0.0478
+  },
+  {
+   "label": "Microwave oven",
+   "mean_score": 0.0404
+  },
+  {
+   "label": "Outside, urban or manmade",
+   "mean_score": 0.0401
+  },
+  {
+   "label": "Car",
+   "mean_score": 0.0395
+  },
+  {
+   "label": "Boat, Water vehicle",
+   "mean_score": 0.0387
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.05347,
+  "rms_p95": 0.08261,
+  "onsets_per_s": 0.45,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "doors_partitions",
+ "tag_check": {
+  "expected_labels": [
+   "Door",
+   "Sliding door",
+   "Knock",
+   "Squeak",
+   "Cupboard open or close",
+   "Doorbell",
+   "Slam"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

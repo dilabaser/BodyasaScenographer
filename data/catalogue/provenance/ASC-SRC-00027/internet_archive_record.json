@@ -1,0 +1,180 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710809.ca.archive.org",
+    "dir": "/0/items/aporee_41624_47457"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710809.ca.archive.org",
+    "dir": "/0/items/aporee_41624_47457"
+   }
+  ]
+ },
+ "created": 1795468473,
+ "d1": "dn601709.us.archive.org",
+ "dir": "/0/items/aporee_41624_47457",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1540289825",
+   "size": "2627",
+   "md5": "a2640dd8476b08a74184bc751a096729",
+   "crc32": "892a57e2",
+   "sha1": "10db5132d31c5e18f06cf4a70301cd28c05576d8",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_41624_47457_archive.torrent",
+   "source": "metadata",
+   "btih": "f33672def320e9a0ed4ffb692c35be55d4a773b8",
+   "mtime": "1595862875",
+   "size": "3440",
+   "md5": "b7f3874e14e717ca2c7268878ab2c955",
+   "crc32": "e9d8af8f",
+   "sha1": "e6218828c4d877bfc3dc346593573fb163ab67f5",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_41624_47457_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "ae4f119856d19adbf9c9f2317f715e90",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_41624_47457_meta.sqlite",
+   "source": "original",
+   "mtime": "1540289745",
+   "size": "11264",
+   "md5": "25f697acfedfad2b0566161048715849",
+   "crc32": "cf76ba0b",
+   "sha1": "f4efd3663168afafa9e9eff0810d3cbce28fc3d6",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_41624_47457_meta.xml",
+   "source": "original",
+   "mtime": "1789147846",
+   "size": "1758",
+   "format": "Metadata",
+   "md5": "871ebd0c9c8aa36be9d3bb32e03bc763",
+   "crc32": "2d5b0c4d",
+   "sha1": "4873fa7d1bd0b4f606c0eae8cf825bc317fdd37b"
+  },
+  {
+   "name": "maastrichttrain201014h00.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "maastrichttrain201014h00.mp3",
+   "mtime": "1540289822",
+   "size": "72696",
+   "md5": "97c67f13f35785fd430ec1bd0216427e",
+   "crc32": "d01527e2",
+   "sha1": "c879363774aa1a4c0e44ddedd2d216c92ee70a37"
+  },
+  {
+   "name": "maastrichttrain201014h00.mp3",
+   "source": "original",
+   "mtime": "1540289719",
+   "size": "16807228",
+   "md5": "8a06655755d53639ea8c2674eef5c728",
+   "crc32": "64920536",
+   "sha1": "2c9212f84b9a7a425a2f8ab7259ba0d6e3b7a8f6",
+   "format": "VBR MP3",
+   "length": "420.08",
+   "height": "0",
+   "width": "0",
+   "title": "Maastricht train / 6221 Maastricht, Pays-Bas",
+   "artist": "Vincent Duseigne",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "ambient phonography",
+   "external-identifier-match-date": "acoustid:2019-03-26T15:22:00Z",
+   "external-identifier": "urn:acoustid:5dd124a6-504b-46cf-9a04-680022eaed2e"
+  },
+  {
+   "name": "maastrichttrain201014h00.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "maastrichttrain201014h00.mp3",
+   "mtime": "1540289793",
+   "size": "5159065",
+   "md5": "d18722a2f87ab3da7b89bc2a5d619c0e",
+   "crc32": "55235d66",
+   "sha1": "f74b35beb98e09d98c8d38c1f871e021c283bb90",
+   "length": "420.08",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "maastrichttrain201014h00.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "maastrichttrain201014h00.mp3",
+   "mtime": "1540289808",
+   "size": "9658",
+   "md5": "0f0822b4ce29a9afe90f28702428895f",
+   "crc32": "cfdcb1a3",
+   "sha1": "bfa2220e06a37e12a0f45a2fd3d923d63dd4f135"
+  },
+  {
+   "name": "maastrichttrain201014h00_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "maastrichttrain201014h00.mp3",
+   "mtime": "1540289812",
+   "size": "276022",
+   "md5": "a326500a93b42c4e363cf9dbaf4a1163",
+   "crc32": "3fd3fe30",
+   "sha1": "eb11eb505dd845a9e95e5860dd9602f01dbec1a3"
+  }
+ ],
+ "files_count": 10,
+ "item_last_updated": 1789147846,
+ "item_size": 22343758,
+ "metadata": {
+  "identifier": "aporee_41624_47457",
+  "altitude": "50",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=50.850945364146; longitude=5.7051643105092; elevation=50; name=Maastricht, Stationsplein 29, 6221 BT Maastricht, Netherlands; date=2018-10-20 14:00:00 Europe/Amsterdam;",
+  "creator": "Vincent Duseigne",
+  "date": "2018-10-20 14:00:00",
+  "description": "Into the Maastricht station, a train is going to Heerlen. It's a small local train. People are waiting, embarking, the door closes and the train leaves.",
+  "latitude": "50.850945364146",
+  "licenseurl": "http://creativecommons.org/licenses/by/3.0/",
+  "longitude": "5.7051643105092",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=41624\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Amsterdam",
+  "title": "6221 Maastricht, Pays-Bas - Maastricht train",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2018-10-23 10:15:20",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2018-10-23 10:15:20",
+  "external_metadata_update": "2019-03-26T15:22:00Z",
+  "backup_location": "ia906803_13"
+ },
+ "server": "dn601709.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601709": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5625284926"
+    },
+    "sys_last_changed": "2026-09-11 17:30:55.798024"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1221167854,
+ "workable_servers": [
+  "dn601709.us.archive.org"
+ ]
+}

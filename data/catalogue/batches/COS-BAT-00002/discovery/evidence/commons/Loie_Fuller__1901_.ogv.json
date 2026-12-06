@@ -1,0 +1,95 @@
+{
+  "pageid": 43302312,
+  "ns": 6,
+  "title": "File:Loie Fuller (1901).ogv",
+  "index": 3,
+  "imagerepository": "local",
+  "imageinfo": [
+    {
+      "size": 5119267,
+      "width": 450,
+      "height": 300,
+      "duration": 82,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Loie_Fuller_%281901%29.ogv/330px--Loie_Fuller_%281901%29.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "thumbwidth": 330,
+      "thumbheight": 220,
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Loie_Fuller_%281901%29.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Loie_Fuller_(1901).ogv",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/43302312",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2015-09-16 13:39:47",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Loie Fuller (1901)",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Serpentine Dance|PD-old-70-expired|Featured pictures on Wikipedia, English|Media of the day|Ogv videos|Template Unknown (author)|CC-PD-Mark|1901 in dance|Black and white videos|Silent films videos|Video display resolution 450 x 300|Videos of films from 1901|1901 films of France|Files with Assessments template missing SDC Commons no value quality assessment|Silent era dance videos|Films of Loie Fuller|Videos of films by Segundo de Chomón",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "<a href=\"https://en.wikipedia.org/wiki/Loie_Fuller_(1902_film)\" class=\"extiw\" title=\"en:Loie Fuller (1902 film)\">Loie Fuller</a> in a 1901 film.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "1901",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/LoieFuller\">Internet Archive</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "Unknown author<span style=\"display: none;\">Unknown author</span>. Some copies have been stencil-coloured in Segundo de Chomon's Barcelona workshop in 1902.",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "mime": "application/ogg",
+      "mediatype": "VIDEO"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+ "item_id": "ASC-SRC-00064",
+ "title": "AON- All The Stones Of Our Lives [treetrunk084]",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00064/AllTheStonesOfOurLives-PartIi.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Music",
+   "mean_score": 0.8665
+  },
+  {
+   "label": "Ambient music",
+   "mean_score": 0.1847
+  },
+  {
+   "label": "Silence",
+   "mean_score": 0.071
+  },
+  {
+   "label": "Electronic music",
+   "mean_score": 0.048
+  },
+  {
+   "label": "New-age music",
+   "mean_score": 0.0348
+  },
+  {
+   "label": "Soundtrack music",
+   "mean_score": 0.0162
+  },
+  {
+   "label": "Scary music",
+   "mean_score": 0.0103
+  },
+  {
+   "label": "Keyboard (musical)",
+   "mean_score": 0.0088
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.03848,
+  "rms_p95": 0.08798,
+  "onsets_per_s": 1.45,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "material_impact",
+ "tag_check": {
+  "expected_labels": [
+   "Knock",
+   "Tap",
+   "Wood",
+   "Glass",
+   "Clang",
+   "Thump, thud",
+   "Clatter",
+   "Chink, clink"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

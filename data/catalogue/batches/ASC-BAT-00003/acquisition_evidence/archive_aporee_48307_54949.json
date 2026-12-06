@@ -1,0 +1,163 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710004.ca.archive.org",
+    "dir": "/0/items/aporee_48307_54949"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710004.ca.archive.org",
+    "dir": "/0/items/aporee_48307_54949"
+   }
+  ]
+ },
+ "created": 1795468515,
+ "d1": "dn801706.us.archive.org",
+ "dir": "/0/items/aporee_48307_54949",
+ "files": [
+  {
+   "name": "41Shortwalkandpapermail.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "41Shortwalkandpapermail.mp3",
+   "mtime": "1586686477",
+   "size": "136360",
+   "md5": "d548e1a96140a22044e09e66a8e164cb",
+   "crc32": "bd31110c",
+   "sha1": "f1c3c4b2545ae054c0732dae3c7199d672dfe604"
+  },
+  {
+   "name": "41Shortwalkandpapermail.mp3",
+   "source": "original",
+   "mtime": "1586686264",
+   "size": "33947904",
+   "md5": "161ce0c84990e0b077ba290d7651e724",
+   "crc32": "e2325985",
+   "sha1": "e2137cc15757fb474fcc822e8fedd02fcff2990b",
+   "format": "VBR MP3",
+   "length": "848.57",
+   "height": "0",
+   "width": "0",
+   "title": "Ascolto il tuo cuore, città. I listen to your heart, city, Chapter XLI / Short walk and paper mail in the time of COVID19 Soundwalk",
+   "creator": "giuseppe gavazza",
+   "album": "radio aporee",
+   "track": "1/1",
+   "artist": "giuseppe gavazza",
+   "genre": "ambient phonography"
+  },
+  {
+   "name": "41Shortwalkandpapermail.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "41Shortwalkandpapermail.mp3",
+   "mtime": "1586686450",
+   "size": "15602",
+   "md5": "02526deab0a78348761b978e79dc83ab",
+   "crc32": "ee76efca",
+   "sha1": "8485137a0b66d4cffcae01f883c2123e00ff58f8"
+  },
+  {
+   "name": "41Shortwalkandpapermail_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "41Shortwalkandpapermail.mp3",
+   "mtime": "1586686458",
+   "size": "279848",
+   "md5": "713c8af42a7a70990374b8e9a1393e06",
+   "crc32": "967781bf",
+   "sha1": "ebebfb805d95ec099f39431d120f2f8e4e155ace"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1586686481",
+   "size": "2513",
+   "md5": "4cc2b881e91c8ad5ea9cf40905273793",
+   "crc32": "d766ec6d",
+   "sha1": "f35123a950293afdc5170edb0fe052050887dfae",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_48307_54949_archive.torrent",
+   "source": "metadata",
+   "btih": "4df02e862b928c43eee6f13e49ef807ebe001047",
+   "mtime": "1590834212",
+   "size": "3715",
+   "md5": "6c425a72e13353f075913c56abc636c1",
+   "crc32": "0bf9b987",
+   "sha1": "1e40e244480c5b8a827578c441a22711326b22fc",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_48307_54949_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "177c5df79e931f94f7b1f25e6238a44e",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_48307_54949_meta.sqlite",
+   "source": "original",
+   "mtime": "1590834209",
+   "size": "14336",
+   "format": "Metadata",
+   "md5": "282d4448b4f5ca40733528d0e068410e",
+   "crc32": "135990ff",
+   "sha1": "56d2014ac96add2e9be0e6a1c5637fe3ea7a2b2e"
+  },
+  {
+   "name": "aporee_48307_54949_meta.xml",
+   "source": "original",
+   "mtime": "1789071171",
+   "size": "2546",
+   "format": "Metadata",
+   "md5": "9b5f2f89d7684921daf44492e3641eec",
+   "crc32": "925f5969",
+   "sha1": "dac3258d2fd8fb2837e316f61274741588683452"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1789071171,
+ "item_size": 34402824,
+ "metadata": {
+  "identifier": "aporee_48307_54949",
+  "altitude": "243",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=45.058353264913; longitude=7.6849754779764; elevation=243; name=Isolone Bertolla, Torino, Piemonte, 10099, Italia; date=2020-04-11 17:46:00 Europe/Rome;",
+  "creator": "giuseppe gavazza",
+  "date": "2020-04-11 17:46:00",
+  "description": "Chapter XLI of Ascolto il tuo cuore, città. I listen to your heart, city <br />Saturday April 11th 2020. Short walk to Tabaccheria to buy stamp and send a paper mail to France, San Salvario district Turin, thirty two days after emergency disposition due to the epidemic of COVID19.<br />Start at 5:46 p.m. end at 6:00 p.m. duration of recording 14’08” <br />Binaural recording made with ZoomH2n and Soundman OKMII, 24 bit, 48 KHz, stereo wav converted in MP3 320 kbit/s. <br />As binaural recording is suggested headphones listening.<br />The entire path is associated with a synchronized GPS track recorded in the (kmz, kml, gpx) files downloadable here:<br /><br />http://users.libero.it/gigav/GPSTracks200310/11_Apr_2020_17_45_19.kmz <br />http://users.libero.it/gigav/GPSTracks200310/11_Apr_2020_17_45_19.kml <br />http://users.libero.it/gigav/GPSTracks200310/11_Apr_2020_17_45_19.gpx.zip",
+  "latitude": "45.058353264913",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "7.6849754779764",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=48307\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Rome",
+  "title": "Ascolto il tuo cuore, città. I listen to your heart, city. Several chapters **SCROLL DOWN FOR ALL RECORDINGS** - Short walk and paper mail in the time of COVID19 Soundwalk",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2020-05-30 10:23:31",
+  "addeddate": "2020-05-30 10:23:31"
+ },
+ "server": "dn801706.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801706": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5623440737"
+    },
+    "sys_last_changed": "2026-09-10 20:12:57.867916"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 547145481,
+ "workable_servers": [
+  "dn801706.us.archive.org"
+ ]
+}

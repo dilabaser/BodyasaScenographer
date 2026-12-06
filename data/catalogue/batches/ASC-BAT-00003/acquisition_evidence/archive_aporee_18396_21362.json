@@ -1,0 +1,213 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710705.ca.archive.org",
+    "dir": "/0/items/aporee_18396_21362"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710705.ca.archive.org",
+    "dir": "/0/items/aporee_18396_21362"
+   }
+  ]
+ },
+ "created": 1795468719,
+ "d1": "dn801309.us.archive.org",
+ "dir": "/0/items/aporee_18396_21362",
+ "files": [
+  {
+   "name": "21062013CreakytreeHaren.WAV",
+   "source": "original",
+   "format": "WAVE",
+   "length": "414.47",
+   "height": "0",
+   "width": "0",
+   "mtime": "1372068473",
+   "size": "73112016",
+   "md5": "9a5ff10bee0256e1f53ef6717206c03c",
+   "crc32": "d96c4644",
+   "sha1": "7774bee8062a01c77cf74acc73f5c9bbc50057a2",
+   "external-identifier": "urn:acoustid:unknown"
+  },
+  {
+   "name": "21062013CreakytreeHaren.WAV_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1372068474",
+   "size": "2332",
+   "md5": "5229242a46b7555bf8a75808f3e8ac63",
+   "crc32": "c98d2dac",
+   "sha1": "1acbae5f3df61d7883b254e99f3372cac9485cb0"
+  },
+  {
+   "name": "21062013CreakytreeHaren.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "21062013CreakytreeHaren.WAV",
+   "mtime": "1372068473",
+   "size": "39703498",
+   "md5": "f65deb396be812228b46b6459b8e53fa",
+   "crc32": "bfa3e345",
+   "sha1": "c0b1dfd1da5a23033cad4ff20b41c23a11c9fcd0",
+   "length": "414.47",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "21062013CreakytreeHaren.mp3",
+   "source": "derivative",
+   "bitrate": "185",
+   "length": "06:54",
+   "format": "VBR MP3",
+   "original": "21062013CreakytreeHaren.WAV",
+   "mtime": "1372068546",
+   "size": "9563136",
+   "md5": "a183fdd0bd6578827be43b70e8c57b32",
+   "crc32": "8701cde5",
+   "sha1": "1ea8b234e282d385f76234a3cf9c3d7890002ca8",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "21062013CreakytreeHaren.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "21062013CreakytreeHaren.WAV",
+   "mtime": "1372068563",
+   "size": "4887167",
+   "md5": "c4d44479fa640e030ac6e496a76fb4d1",
+   "crc32": "a07984b1",
+   "sha1": "38316303bef159b686b08bb98986f86167d953dc",
+   "length": "414.47",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "21062013CreakytreeHaren.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "21062013CreakytreeHaren.flac",
+   "mtime": "1414760737",
+   "size": "5921",
+   "md5": "dd45aa9cb08dbaca07b4df3a839da2d8",
+   "crc32": "db3f319b",
+   "sha1": "82e4b779bfe70bd2ebebe214875991d8bc5b2fda"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1541643630",
+   "size": "2082",
+   "md5": "d59ef5294a12d277b2b20b875b689650",
+   "crc32": "0dccba5b",
+   "sha1": "15665955a7f76f1d084648a2aeadd57585eb4d8e",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_18396_21362.ffp",
+   "source": "derivative",
+   "format": "Flac FingerPrint",
+   "original": "21062013CreakytreeHaren.flac",
+   "mtime": "1414760724",
+   "size": "62",
+   "md5": "992033e66b618eeae0804915f8606cca",
+   "crc32": "a99df2cb",
+   "sha1": "990a7690ae224ee9f3cecf6ff9c248d32210f787"
+  },
+  {
+   "name": "aporee_18396_21362.md5",
+   "source": "derivative",
+   "format": "Checksums",
+   "original": "21062013CreakytreeHaren.flac",
+   "mtime": "1414760725",
+   "size": "63",
+   "md5": "c5f2cbdd3db22a99053dc42080251ffe",
+   "crc32": "8bd2ef85",
+   "sha1": "154b310cc8c360a7ac3f0a6e64e5f0b5d1350d92"
+  },
+  {
+   "name": "aporee_18396_21362_archive.torrent",
+   "source": "metadata",
+   "btih": "5ab98cf87126a9346231362a3194d667f6448453",
+   "mtime": "1541643631",
+   "size": "7773",
+   "md5": "f2b2a2fd4e2b9fbfdc4cea0b5ed642e5",
+   "crc32": "70d331ca",
+   "sha1": "3c908e37d0b29198d609e833f3a9e3f0d4ccb9bf",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_18396_21362_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "cc36cee5a042934279fc6590b86f4912",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_18396_21362_meta.sqlite",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1374586806",
+   "size": "3072",
+   "md5": "cc9ff86ebab597be7d529acb9880ea06",
+   "crc32": "55b97b04",
+   "sha1": "34b54b7e19493d6ac464ac41c5aca51a72852e6b"
+  },
+  {
+   "name": "aporee_18396_21362_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1788957988",
+   "size": "2528",
+   "md5": "5e9f56339d5af1e73b913037638af10f",
+   "crc32": "43ea8732",
+   "sha1": "22abc928a8e4a18785541a10e3b24890156dc7b0"
+  }
+ ],
+ "files_count": 13,
+ "item_last_updated": 1788957989,
+ "item_size": 127289650,
+ "metadata": {
+  "identifier": "aporee_18396_21362",
+  "altitude": "21",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=50.897895479962; longitude=4.4267204403877; elevation=21; name=Machelen, Halle-Vilvoorde, Vlaams-Brabant, Vlaams Gewest, België - Belgique - Belgien; date=2013-06-21 15:09:00 Europe/Brussels;",
+  "creator": "Felicity Ford",
+  "date": "2013-06-21 15:09:00",
+  "description": "Outside an abandoned factory, walking on the street, I heard a creaking sound. The sound was being produced in a place where a steel fence and a young tree have become tangled together. When the wind passes through, the tree and the fence rub against each other and the friction produces a particular sound. Close by, there is a railway track; a train enters the recording at some point and you can hear its horn. Also, the derelict factory which is near to the creaky tree is visited very regularly by folks who want to dump old stuff; you can hear their cars passing close by, and quite fast too. Finally, the abandoned factory is itself very creaky and sonorous, and so the sounds of it rattling in the wind are also present here. To make this recording, I strapped the EDIROL R-09 very close to the place where the creaking sound was happening, using cable ties. I then left it there for a while to document the sonic situation.",
+  "latitude": "50.897895479962",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "longitude": "4.4267204403877",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=18396\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Brussels",
+  "title": "Diegem, 1831 Machelen, Belgium - Creaky fence and tree duet",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-07-23 13:40:04",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-07-23 13:40:04",
+  "boxid": "OL100020208",
+  "backup_location": "ia905704_0"
+ },
+ "server": "dn801309.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801309": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5619732837"
+    },
+    "sys_last_changed": "2026-09-09 12:46:40.830773"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 205902493,
+ "workable_servers": [
+  "dn801309.us.archive.org"
+ ]
+}

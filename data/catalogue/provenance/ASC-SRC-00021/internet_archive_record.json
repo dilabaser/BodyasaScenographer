@@ -1,0 +1,137 @@
+{
+ "created": 1795468319,
+ "d1": "ia601605.us.archive.org",
+ "d2": "ia801605.us.archive.org",
+ "dir": "/19/items/aporee_70652_82390",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1767697793",
+   "size": "3076",
+   "md5": "ec254fc315838a8f8ecb897d74b1513b",
+   "crc32": "d95f5699",
+   "sha1": "d021add29b8de3ce3880be302ce96ba7af826807",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aereoportdallas2026010570328AM.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "aereoportdallas2026010570328AM.mp3",
+   "mtime": "1767697765",
+   "size": "154984",
+   "md5": "64972bfb8fe031df525466cc8ccec174",
+   "crc32": "e3ed9f72",
+   "sha1": "c54d3a21256980380c3b7b9c97b94a2444a459cd"
+  },
+  {
+   "name": "aereoportdallas2026010570328AM.mp3",
+   "source": "original",
+   "mtime": "1767697630",
+   "size": "34138944",
+   "md5": "5bd90dcb61948bd693423b525d5dfc5a",
+   "crc32": "6c99ac89",
+   "sha1": "1084d73206a35e073296a9ea34a3a02b7c5696f3",
+   "format": "VBR MP3",
+   "length": "853.34",
+   "title": "waiting at the airport, peeing at the airport / gate A11 Dallas Fort Worth International Airport, Texas, United States",
+   "creator": "3gatti@gmail.com",
+   "album": "radio aporee",
+   "track": "1/1",
+   "artist": "3gatti@gmail.com",
+   "genre": "ambient phonography",
+   "comment": "datum=WGS84; latitude=32.906946399666; longitude=-97.037411034107; elevation=186; name=A11, Terminal A, Grapevine, Tarrant County, Texas, 76261, United States; date=2026-01-05 07:03:00 America/Chicago"
+  },
+  {
+   "name": "aereoportdallas2026010570328AM.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "aereoportdallas2026010570328AM.mp3",
+   "mtime": "1767697720",
+   "size": "21426",
+   "md5": "e88c972c56ae76fd52f112689f16001e",
+   "crc32": "1934fce8",
+   "sha1": "bd48ee2d7996d33e92563fdd85038779e551d1e2"
+  },
+  {
+   "name": "aereoportdallas2026010570328AM_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "aereoportdallas2026010570328AM.mp3",
+   "mtime": "1767697739",
+   "size": "264071",
+   "md5": "0cc81c01aac750c4ad68ba43bea1fc7d",
+   "crc32": "5f3750c0",
+   "sha1": "c47ca6986129dd81fb8303d8d55be6c6ee913166"
+  },
+  {
+   "name": "aporee_70652_82390_archive.torrent",
+   "source": "metadata",
+   "btih": "269e80876f1714f9d057d1c8597f18d8af544e62",
+   "mtime": "1767697812",
+   "size": "3793",
+   "md5": "7d2ac0533af939f90cf9fef31684fb1e",
+   "crc32": "b3dca6b4",
+   "sha1": "77349ccb9084e80bb643c2a2fe46859c1677ef2e",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_70652_82390_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "bdf82122d377ee362f79c826db1fbfcc",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_70652_82390_meta.sqlite",
+   "source": "original",
+   "mtime": "1767697659",
+   "size": "20480",
+   "md5": "2cf279bb27c5739f88206db5142325f7",
+   "crc32": "96664451",
+   "sha1": "28217ee313c8ea019bbc5c1fb0304d10d65366aa",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_70652_82390_meta.xml",
+   "source": "original",
+   "mtime": "1767697811",
+   "size": "1775",
+   "md5": "c66171694b620ef5f7198f10f7208d23",
+   "crc32": "084a6ee0",
+   "sha1": "902cfac2ca67866b33aad3a5f1c41f745f5be00b",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1767697813,
+ "item_size": 34608549,
+ "metadata": {
+  "identifier": "aporee_70652_82390",
+  "altitude": "186",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=32.906946399666; longitude=-97.037411034107; elevation=186; name=A11, Terminal A, Grapevine, Tarrant County, Texas, 76261, United States; date=2026-01-05 07:03:00 America/Chicago;",
+  "creator": "3gatti",
+  "date": "2026-01-05 07:03:00",
+  "description": "I was coming from Seattle and was waiting for my flight to Mexico City, my first time in south america.<br />this is my second recording with my sonic presence sp15c<br />ciancaleone",
+  "latitude": "32.906946399666",
+  "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "-97.037411034107",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"https://aporee.org/maps/?loc=70652&snd=82390\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"https://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "America/Chicago",
+  "title": "gate A11 Dallas Fort Worth International Airport, Texas, United States - waiting at the airport, peeing at the airport",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2026-01-06 11:07:21",
+  "addeddate": "2026-01-06 11:07:21"
+ },
+ "server": "ia601605.us.archive.org",
+ "uniq": 1038263296,
+ "workable_servers": [
+  "ia601605.us.archive.org",
+  "ia801605.us.archive.org"
+ ]
+}

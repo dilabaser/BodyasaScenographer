@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00053",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl https://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_55967_63970/BostonPleasantStreet.mp3",
+  "bytes": 10396731,
+  "sha256": "f9c49200cec650eef0337bb259d67b8681ef3c05324486550b62374d1b75d635",
+  "provider_derivative": true,
+  "relevance_class": "surface_friction",
+  "query": "surface_friction"
+}

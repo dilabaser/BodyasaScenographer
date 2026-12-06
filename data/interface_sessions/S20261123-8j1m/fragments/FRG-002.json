@@ -1,0 +1,48 @@
+{
+  "fragment_id": "FRG-002",
+  "session": "S20261123-8j1m",
+  "source_item_id": "AOS-SRC-00008",
+  "source_file": "data/anatomy_of_space/raw/image/AOS-SRC-00008/2014.388_print.jpg",
+  "source_sha256": "ee7ae3439e9a726d6d32361fca26b195d41f0afdbec644a44afca6dc8a4859ef",
+  "method": "sam2.1_point_prompt",
+  "model": {
+    "model": "sam2.1_b.pt",
+    "library": "ultralytics 8.4.183",
+    "device": "cpu",
+    "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+    "seconds": 3.15
+  },
+  "prompt": {
+    "points": [
+      [
+        2380.395995550612,
+        1306.1822163515017
+      ]
+    ],
+    "labels": [
+      1
+    ]
+  },
+  "measured_features": {
+    "bbox": [
+      601,
+      520,
+      2243,
+      1615
+    ],
+    "aspect_w_h": 1.389,
+    "fill_ratio": 0.566,
+    "porosity": 0.028,
+    "solidity": 0.722,
+    "edge_density": 0.304,
+    "vertical_structure": 0.53,
+    "lower_centre_fill": 0.888,
+    "upper_band_fill": 0.0,
+    "mean_luminance": 0.331
+  },
+  "measurement_basis": "direct (mask geometry + pixel statistics)",
+  "suggested_affordance": "invites_pausing",
+  "suggestion_rule": "medium, irregular mass (no stronger rule matched)",
+  "suggestion_status": "rule-based suggestion; designer decides",
+  "created": "2026-11-24T00:56:10"
+}

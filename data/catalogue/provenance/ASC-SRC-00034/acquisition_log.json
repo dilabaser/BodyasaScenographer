@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00034",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by-sa/3.0/",
+  "media_url": "https://archive.org/download/aporee_15153_17677/berlinTempelhofFlugsicherungZaun281012b.ogg",
+  "bytes": 2621964,
+  "sha256": "f390c249c53393fc1bd88f4d92b0caac1cc6fd41b3ff60ea00bac4efafb76b08",
+  "provider_derivative": true,
+  "relevance_class": "fabric",
+  "query": "fabric"
+}

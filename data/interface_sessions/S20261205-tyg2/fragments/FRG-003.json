@@ -1,0 +1,149 @@
+{
+ "fragment_id": "FRG-003",
+ "session": "S20261205-tyg2",
+ "source_item_id": "IDE-00145",
+ "source_file": "external:Immersive_Design_Elements/structural_sculptural/Screenshot 2026-11-26 212238.png",
+ "image_size": [
+  795,
+  439
+ ],
+ "source_licence": "rights-unclear - designer-collected for local academic study only; not redistributed",
+ "source_sha256": "791fbfa630e8203736221dcd8811593c298d862232dc511006ccee27a477f5b5",
+ "method": "sam2.1_points_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "family": "SAM 2.1",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "encode_s": 0.0,
+  "embedding": "cached",
+  "seconds": 0.39
+ },
+ "prompt": {
+  "points": [
+   [
+    252.67441860465115,
+    184.1987645348837
+   ]
+  ],
+  "labels": [
+   1
+  ]
+ },
+ "pin": null,
+ "geometry": {
+  "bbox_px": [
+   238,
+   154,
+   27,
+   106
+  ],
+  "aspect_h_over_w": 3.9259,
+  "outers": [
+   [
+    [
+     0.0741,
+     0.0
+    ],
+    [
+     0.0,
+     0.0189
+    ],
+    [
+     0.0,
+     0.9434
+    ],
+    [
+     0.0741,
+     0.9906
+    ],
+    [
+     0.8889,
+     0.9906
+    ],
+    [
+     0.963,
+     0.9623
+    ],
+    [
+     0.963,
+     0.3302
+    ],
+    [
+     0.9259,
+     0.3208
+    ],
+    [
+     0.963,
+     0.3019
+    ],
+    [
+     0.9259,
+     0.2642
+    ],
+    [
+     0.963,
+     0.0943
+    ],
+    [
+     0.9259,
+     0.0189
+    ],
+    [
+     0.8519,
+     0.0
+    ]
+   ]
+  ],
+  "holes": [],
+  "vertices": 13,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-003.png",
+ "mask": "fragments/FRG-003_mask.png",
+ "measured_features": {
+  "bbox": [
+   238,
+   154,
+   27,
+   106
+  ],
+  "aspect_w_h": 0.255,
+  "fill_ratio": 0.988,
+  "porosity": 0.0,
+  "solidity": 1.0,
+  "edge_density": 0.087,
+  "vertical_structure": 0.866,
+  "lower_centre_fill": 1.0,
+  "upper_band_fill": 0.973,
+  "mean_luminance": 0.43
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "invites_circling",
+ "suggestion_rule": "tall, narrow, free-standing silhouette (column-like)",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-12-06T01:55:05",
+ "type_suggestion": {
+  "model": "openai/clip-vit-base-patch32",
+  "method": "CLIP zero-shot over element subtypes (model-inferred suggestion)",
+  "ranking": [
+   {
+    "category": "structural_sculptural",
+    "subtype": "column",
+    "p": 0.949
+   },
+   {
+    "category": "curtain_membrane",
+    "subtype": "flexible_membrane",
+    "p": 0.022
+   },
+   {
+    "category": "furniture",
+    "subtype": "stool",
+    "p": 0.005
+   }
+  ]
+ }
+}

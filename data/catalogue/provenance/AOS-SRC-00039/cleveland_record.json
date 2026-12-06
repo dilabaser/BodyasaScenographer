@@ -1,0 +1,293 @@
+{
+ "id": 95652,
+ "accession_number": "1916.1361.a",
+ "share_license_status": "CC0",
+ "tombstone": "Curtain (one of a pair), 1600s–1700s. Africa, North Africa, Tunisia, Djerba, Tunisian weaver(s) and embroiderer(s). Silk, linen, metal, and dye; overall: 281 x 157.7 cm (110 5/8 x 62 1/16 in.). The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade, 1916.1361.a",
+ "current_location": null,
+ "title": "Curtain (one of a pair)",
+ "creation_date": "1600s–1700s",
+ "creation_date_earliest": 1600,
+ "creation_date_latest": 1799,
+ "artists_tags": [],
+ "culture": [
+  "Africa, North Africa, Tunisia, Djerba, Tunisian weaver(s) and embroiderer(s)"
+ ],
+ "technique": "Silk, linen, metal, and dye",
+ "support_materials": [],
+ "department": "Textiles",
+ "collection": "T - Islamic",
+ "type": "Embroidery",
+ "measurements": "Overall: 281 x 157.7 cm (110 5/8 x 62 1/16 in.)",
+ "dimensions": {
+  "overall": {
+   "height": 2.81,
+   "height_inch": 110,
+   "height_inch_fraction": 0.625,
+   "width": 1.577,
+   "width_inch": 62,
+   "width_inch_fraction": 0.0625
+  }
+ },
+ "state_of_the_work": null,
+ "edition_of_the_work": null,
+ "copyright": null,
+ "inscriptions": [],
+ "exhibitions": {
+  "current": [
+   {
+    "id": 381119,
+    "title": "Islamic art rotation",
+    "description": "<i>Islamic art rotation</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (December 16, 2015-December 19, 2016).",
+    "opening_date": "2015-12-16T05:00:00"
+   },
+   {
+    "id": 669620,
+    "title": "Arts of the Maghreb: North African Textiles and Jewelry",
+    "description": "<i>Arts of the Maghreb: North African Textiles and Jewelry</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (November 3, 2024-October 12, 2025).",
+    "opening_date": "2024-11-03T04:00:00"
+   }
+  ],
+  "legacy": []
+ },
+ "provenance": [
+  {
+   "description": "Jeptha Homer Wade II [1857-1926] and Ellen Garretson Wade [1859-1917], Cleveland, OH, gifted to the Cleveland Museum of Art",
+   "citations": [],
+   "footnotes": [],
+   "date": "1916",
+   "sortorder": 1
+  },
+  {
+   "description": "The Cleveland Museum of Art, Cleveland, OH",
+   "citations": [],
+   "footnotes": [],
+   "date": "1916-",
+   "sortorder": 2
+  }
+ ],
+ "find_spot": null,
+ "related_works": [],
+ "former_accession_numbers": [],
+ "did_you_know": "When first acquired over a century ago, this curtain had fringe at its lower end.",
+ "early_education_description": null,
+ "artlens_description": null,
+ "description": "One of a pair, this curtain displays colorful silk bands with woven geometric motifs, and cream bands with gold-embroidered plants, birds, six-pointed stars, and the <em>khamsah</em> (خمسة), an open five-fingered hand. Birds and the tree of life were popular good luck or fertility symbols linked to marriage. This curtain’s cosmopolitan motifs would have resonated with Jews, Muslims, and Christians alike, reflecting its creation on multiethnic and multireligious Djerba, an island off the Tunisian coast. There, both goldsmithing and gold thread embroidery were done by Jewish artisans (male and female, respectively). The fine materials suggest this curtain once hung in a wealthy home or for special occasions; interior wall hangings were typically made from rough wool.",
+ "external_resources": {
+  "wikidata": [
+   "https://www.wikidata.org/wiki/Q79477579"
+  ],
+  "internet_archive": [
+   "https://archive.org/details/clevelandart-1916.1361.a-curtain",
+   "https://archive.org/details/clevelandart-1916.1361.a-curtain-one-of-a-pai"
+  ]
+ },
+ "citations": [],
+ "url": "https://clevelandart.org/art/1916.1361.a",
+ "images": {
+  "annotation": null,
+  "web": {
+   "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_web.jpg",
+   "width": "539",
+   "height": "900",
+   "filesize": "304465",
+   "filename": "1916.1361.a_web.jpg"
+  },
+  "print": {
+   "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_print.jpg",
+   "width": "2035",
+   "height": "3400",
+   "filesize": "3032265",
+   "filename": "1916.1361.a_print.jpg"
+  },
+  "full": {
+   "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_full.tif",
+   "width": "8064",
+   "height": "13472",
+   "filesize": "325945060",
+   "filename": "1916.1361.a_full.tif"
+  }
+ },
+ "alternate_images": [
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt0_web.jpg",
+    "width": "538",
+    "height": "900",
+    "filesize": "303963"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt0_print.jpg",
+    "width": "2031",
+    "height": "3400",
+    "filesize": "3230370"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt0_full.tif",
+    "width": "7963",
+    "height": "13329",
+    "filesize": "318446716"
+   },
+   "date_created": "2024-02-02T16:46:42",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt1_web.jpg",
+    "width": "679",
+    "height": "900",
+    "filesize": "415549"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt1_print.jpg",
+    "width": "2564",
+    "height": "3400",
+    "filesize": "6055817"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt1_full.tif",
+    "width": "10289",
+    "height": "13645",
+    "filesize": "421210728"
+   },
+   "date_created": "2024-02-02T18:25:11",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt2_web.jpg",
+    "width": "676",
+    "height": "900",
+    "filesize": "408669"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt2_print.jpg",
+    "width": "2554",
+    "height": "3400",
+    "filesize": "5551649"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt2_full.tif",
+    "width": "10244",
+    "height": "13638",
+    "filesize": "419153692"
+   },
+   "date_created": "2024-02-02T18:27:41",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt3_web.jpg",
+    "width": "535",
+    "height": "900",
+    "filesize": "179981"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt3_print.jpg",
+    "width": "2021",
+    "height": "3400",
+    "filesize": "1911103"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt3_full.tif",
+    "width": "4528",
+    "height": "7618",
+    "filesize": "103516788"
+   },
+   "date_created": "2015-10-08T14:55:01",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt4_web.jpg",
+    "width": "675",
+    "height": "900",
+    "filesize": "267467"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt4_print.jpg",
+    "width": "2550",
+    "height": "3400",
+    "filesize": "3883638"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt4_full.tif",
+    "width": "6000",
+    "height": "8000",
+    "filesize": "144034108"
+   },
+   "date_created": "2015-10-08T14:45:51",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt5_web.jpg",
+    "width": "675",
+    "height": "900",
+    "filesize": "287065"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt5_print.jpg",
+    "width": "2550",
+    "height": "3400",
+    "filesize": "4056057"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt5_full.tif",
+    "width": "6000",
+    "height": "8000",
+    "filesize": "144032320"
+   },
+   "date_created": "2015-10-08T14:40:42",
+   "annotation": ""
+  },
+  {
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt6_web.jpg",
+    "width": "675",
+    "height": "900",
+    "filesize": "300826"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt6_print.jpg",
+    "width": "2550",
+    "height": "3400",
+    "filesize": "3800497"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1916.1361.a/1916.1361.a_alt6_full.tif",
+    "width": "6000",
+    "height": "8000",
+    "filesize": "144032400"
+   },
+   "date_created": "2015-10-08T14:38:03",
+   "annotation": ""
+  }
+ ],
+ "creditline": "Gift of Mr. and Mrs. J. H. Wade",
+ "image_credit": null,
+ "sketchfab_id": null,
+ "sketchfab_url": null,
+ "models": null,
+ "gallery_donor_text": null,
+ "athena_id": 95652,
+ "creators": [],
+ "legal_status": "accessioned",
+ "accession_date": "1916-05-26T00:00:00",
+ "sortable_date": 1600,
+ "date_added_to_oa": null,
+ "date_text": "1600s–1700s",
+ "collapse_artists": false,
+ "on_loan": false,
+ "recently_acquired": false,
+ "record_type": "part",
+ "conservation_statement": null,
+ "has_conservation_images": false,
+ "cover_accession_number": "1916.1361",
+ "is_nazi_era_provenance": false,
+ "impression": null,
+ "alternate_titles": [
+  "Embroidered Curtain"
+ ],
+ "is_highlight": false,
+ "updated_at": "2026-09-11 15:25:31.004000"
+}

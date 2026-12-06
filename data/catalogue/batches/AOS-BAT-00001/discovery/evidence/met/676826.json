@@ -1,0 +1,95 @@
+{
+  "objectID": 676826,
+  "isHighlight": false,
+  "accessionNumber": "2014.468",
+  "accessionYear": "2014",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP838617.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP838617.jpg",
+  "additionalImages": [
+    "https://images.metmuseum.org/CRDImages/dp/original/DP838618.jpg"
+  ],
+  "constituents": [
+    {
+      "constituentID": 173737,
+      "role": "Artist",
+      "name": "Tranquillo Orsi",
+      "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500021843",
+      "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q18341398",
+      "gender": ""
+    }
+  ],
+  "department": "Drawings and Prints",
+  "objectName": "Drawing Ornament & Architecture",
+  "title": "Interior of an Octagonal Room (Stage Design?)",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Artist",
+  "artistPrefix": "",
+  "artistDisplayName": "Tranquillo Orsi",
+  "artistDisplayBio": "Italian, Venice 1771–1845 Venice",
+  "artistSuffix": "",
+  "artistAlphaSort": "Orsi, Tranquillo",
+  "artistNationality": "Italian",
+  "artistBeginDate": "1771",
+  "artistEndDate": "1845",
+  "artistGender": "",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q18341398",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500021843",
+  "objectDate": "ca. 1790–1830",
+  "objectBeginDate": 1785,
+  "objectEndDate": 1795,
+  "medium": "Point of brush and brown wash over black chalk within black chalk framing lines",
+  "dimensions": "Sheet: 9 5/16 × 11 13/16 in. (23.7 × 30 cm)",
+  "measurements": [
+    {
+      "elementName": "Sheet",
+      "elementDescription": null,
+      "elementMeasurements": {
+        "Height": 23.7,
+        "Width": 30
+      }
+    }
+  ],
+  "creditLine": "Edward Pearce Casey Fund, 2014",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Drawings",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-03-06T04:54:30Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/676826",
+  "tags": [
+    {
+      "term": "Sculpture",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300047090",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q860861"
+    },
+    {
+      "term": "Architecture",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300263552",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q12271"
+    },
+    {
+      "term": "Interiors",
+      "AAT_URL": "http://vocab.getty.edu/page/aat/300391239",
+      "Wikidata_URL": "https://www.wikidata.org/wiki/Q2998430"
+    }
+  ],
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+}

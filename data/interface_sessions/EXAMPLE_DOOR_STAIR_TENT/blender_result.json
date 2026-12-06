@@ -1,0 +1,59 @@
+{
+ "collection": "TBAS_EXAMPLE_DOOR_STAIR_TENT",
+ "variants": {
+  "original_composition": {
+   "objects": 3,
+   "faces": 461,
+   "rules": [
+    "composition"
+   ]
+  },
+  "generated_navigator": {
+   "objects": 4,
+   "faces": 1352,
+   "rules": [
+    "B1",
+    "B3",
+    "B4",
+    "B5"
+   ]
+  },
+  "generated_explorer": {
+   "objects": 9,
+   "faces": 1634,
+   "rules": [
+    "B1",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B8"
+   ]
+  },
+  "generated_explorer_curious": {
+   "objects": 13,
+   "faces": 2004,
+   "rules": [
+    "B1",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B8",
+    "B9"
+   ]
+  }
+ },
+ "blend": "blender_scene.blend",
+ "render": "blender_render.png",
+ "mcp": {
+  "server": "blender-mcp (stdio)",
+  "tools_called": [
+   "get_scene_info",
+   "execute_blender_code"
+  ],
+  "tools_available": 10,
+  "scene_info_excerpt": "Scene 'Scene' | 2 camera, 8 font, 1 light, 380 mesh | active explorer_curious_BV-13_0_rule_B9_bypass_alternative_route__FRG-001_AOS-SRC-00012 | selected explorer_curious_BV-01_0_rule_B1_circulation_deck, explorer_curious_BV-02_0_rule_B3_rib_sequence_FRG-002_AOS-SRC-00065, explorer_curious_BV-03_0_ru"
+ },
+ "blender": "already running"
+}

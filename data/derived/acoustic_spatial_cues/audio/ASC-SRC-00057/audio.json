@@ -1,0 +1,65 @@
+{
+ "item_id": "ASC-SRC-00057",
+ "title": "London Borough of Camden, Greater London, Vereinigtes K\u00f6nigreich - St Pancras International - EuroStar arrival, main hall ambience",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00057/20130214London0104StPancrasInternationalAnkunftEuroStarDo1159Uhr.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Vehicle",
+   "mean_score": 0.3056
+  },
+  {
+   "label": "Motor vehicle (road)",
+   "mean_score": 0.0667
+  },
+  {
+   "label": "Rail transport",
+   "mean_score": 0.0616
+  },
+  {
+   "label": "Car",
+   "mean_score": 0.0542
+  },
+  {
+   "label": "Train",
+   "mean_score": 0.0522
+  },
+  {
+   "label": "Mechanical fan",
+   "mean_score": 0.0456
+  },
+  {
+   "label": "Bee, wasp, etc.",
+   "mean_score": 0.0421
+  },
+  {
+   "label": "Wind",
+   "mean_score": 0.0396
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.04992,
+  "rms_p95": 0.13204,
+  "onsets_per_s": 1.117,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "resonance_echo",
+ "tag_check": {
+  "expected_labels": [
+   "Echo",
+   "Reverberation",
+   "Inside, large room or hall"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00024",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl https://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_57241_65514/june29polandrzepin.mp3",
+  "bytes": 18556146,
+  "sha256": "d0eeddb71e5825a971e7df42e0ee0be7be144f62b5f50091b48d90fe4eef0622",
+  "provider_derivative": true,
+  "relevance_class": "doors_partitions",
+  "query": "doors_partitions"
+}

@@ -1,0 +1,70 @@
+{
+ "item_id": "ASC-SRC-00048",
+ "title": "Lithuania, Utena, metallic cable at TV tower",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00048/bokstas20.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Silence",
+   "mean_score": 0.1275
+  },
+  {
+   "label": "Snoring",
+   "mean_score": 0.1007
+  },
+  {
+   "label": "Breathing",
+   "mean_score": 0.0974
+  },
+  {
+   "label": "Animal",
+   "mean_score": 0.0694
+  },
+  {
+   "label": "Inside, small room",
+   "mean_score": 0.0631
+  },
+  {
+   "label": "Domestic animals, pets",
+   "mean_score": 0.0401
+  },
+  {
+   "label": "Speech",
+   "mean_score": 0.0358
+  },
+  {
+   "label": "Dog",
+   "mean_score": 0.0225
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.03519,
+  "rms_p95": 0.06899,
+  "onsets_per_s": 1.2,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "material_impact",
+ "tag_check": {
+  "expected_labels": [
+   "Knock",
+   "Tap",
+   "Wood",
+   "Glass",
+   "Clang",
+   "Thump, thud",
+   "Clatter",
+   "Chink, clink"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

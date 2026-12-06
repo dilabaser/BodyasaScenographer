@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00030",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by-sa/3.0/",
+  "media_url": "https://archive.org/download/aporee_10030_11972/Tamworthtrainstation2.ogg",
+  "bytes": 342486,
+  "sha256": "95d8ec389ac5b000944151a288396a4be7c3306cde1fe387d1f6d30e8ecd8a4f",
+  "provider_derivative": true,
+  "relevance_class": "environment",
+  "query": "doors_partitions"
+}

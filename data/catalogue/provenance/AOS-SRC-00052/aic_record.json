@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 53746,
+  "title": "Otsu-e paintings",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhGAAFAPYAAGNTRmhYTG5eUW5fVHJiVXFiV3NlWnRlWHRlWXRlWndnWnlpW3lpXXhqX3pqXnpqX35tXnxwX3hsYHtsYX1uYn1uY35vYn5wY35wZIt0W4BwYoFyZYByZoFyZ4Z1ZYR0Z4x8ZYFyaIR2aoV2aoV3a4Z3aoZ4bYh4a4p9box8bIx8bpF+aI5/co9/c4t9dIx9dI5/dY+Aao6BbZKBa5OEbJWEbJyJb46AcpaGd5mJcJqJcZ+IcJ6Nc5uMdpeJfJ+PeJ2Qep+Re6COdaKPdqKReaGRe6aVeaOUfqWVfaWWfqmXf6iYf6qZf7Sceribe8KkfqKTgaaYg62bgK2bga2dgKiahKiahaubhKiZh66dhK6dha+fhqydia6fjLGegbWfgLGfhbmdgLajg7KghrWjhrmigrqjhbemirGhjrOkjbiki8Ksi8SvjMWvj8mtiMOxksyzkMO1ndC5ldG8l9C/n9HBpdnLrwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAYAAUAAAd5gDA3Jh0jFgkMDBMXDBiGCQIAAQQEBhMhXXZxUXVaM2tSR3RJRHBJQ2YgRm89MhEoaGFqaVpWQ05SSmJWO09ZNhkrOjFEY2xQVmxnVmVgOm5eS2JAUnI/PE01NUxEZHNcMD4tIyodDCofIzgjHRoJCRADCx8WJy0ugQA7",
+   "width": 16846,
+   "height": 3475,
+   "alt_text": "A work made of eight-fold screen; ink and color on paper."
+  },
+  "date_display": "c.1850",
+  "artist_display": "Japanese",
+  "is_public_domain": true,
+  "image_id": "c831723a-a2fd-d2b7-7f62-dcea673ade53"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn721908.ca.archive.org",
+    "dir": "/0/items/aporee_65317_75436"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn721908.ca.archive.org",
+    "dir": "/0/items/aporee_65317_75436"
+   }
+  ]
+ },
+ "created": 1795468296,
+ "d1": "ia600900.us.archive.org",
+ "d2": "ia800900.us.archive.org",
+ "dir": "/15/items/aporee_65317_75436",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1727000955",
+   "size": "2102",
+   "md5": "4a86c4eb14e069717cf09250b04f9d01",
+   "crc32": "adfb63cf",
+   "sha1": "f7595b9f1d2cda9645550efb482eb118d3d74d15",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_65317_75436_archive.torrent",
+   "source": "metadata",
+   "btih": "26d195ebc3305c838d62c10ba2f3fc0131c78925",
+   "mtime": "1727001109",
+   "size": "2795",
+   "md5": "8171a2f3528ceef108868f5d84523dfc",
+   "crc32": "a2badfb8",
+   "sha1": "b44b57d55e2856500150eea6137b222b3ea90f95",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_65317_75436_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "cb9a75edc4148b7ee73b5b0f38596e3a",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_65317_75436_meta.sqlite",
+   "source": "original",
+   "mtime": "1727000461",
+   "size": "20480",
+   "md5": "6be6b7421580206e846f2d9c7ec1891e",
+   "crc32": "4587e65e",
+   "sha1": "08abc9ac768b542c663f28f125a5199d99ccb002",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_65317_75436_meta.xml",
+   "source": "original",
+   "mtime": "1752893733",
+   "size": "1953",
+   "md5": "21cfbd201464997ee58e245d7c5a3e3f",
+   "crc32": "a16dd90c",
+   "sha1": "bc2511335421f13d72e8e47828ff58b772a34f1c",
+   "format": "Metadata"
+  },
+  {
+   "name": "birdsincage.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "birdsincage.mp3",
+   "mtime": "1727000871",
+   "size": "43880",
+   "md5": "002b0781d59ce056dbab9aa9cf633384",
+   "crc32": "15a79dd2",
+   "sha1": "1c9cd76dd183e7dd03c2a00e748a0dda577c9e46"
+  },
+  {
+   "name": "birdsincage.mp3",
+   "source": "original",
+   "mtime": "1726999791",
+   "size": "10242624",
+   "md5": "c7ce2067fad18567346c1e24f66c51db",
+   "crc32": "dc4122e4",
+   "sha1": "7084da745872e3ef66f15ba0893c9240429c378b",
+   "format": "VBR MP3",
+   "length": "255.94",
+   "title": "birds at the corner / Priest Jerzy Popieluszko Street 22, 63-100 Srem, Poland",
+   "creator": "maciej janasik",
+   "album": "radio aporee",
+   "track": "1/1",
+   "artist": "maciej janasik",
+   "genre": "ambient phonography",
+   "comment": "datum=WGS84; latitude=52.095412413514; longitude=17.016612914961; elevation=64; name=Śrem, gmina Śrem, powiat śremski, województwo wielkopolskie, 63-100, Polska; date=2024-09-22 08:42:00 Europe/Warsaw"
+  },
+  {
+   "name": "birdsincage.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "birdsincage.mp3",
+   "mtime": "1727000723",
+   "size": "14186",
+   "md5": "8ed8a0b8b866f57afb7ba998bc6bbded",
+   "crc32": "041ac51b",
+   "sha1": "ed0c03821d6a9f5334dbf893119277b08dcf900e"
+  },
+  {
+   "name": "birdsincage_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "birdsincage.mp3",
+   "mtime": "1727000812",
+   "size": "272799",
+   "md5": "7c4b634d74697ae6207ece7bf5beeebd",
+   "crc32": "98cb1677",
+   "sha1": "50bcdc3f8ce17a9ff583c9348f1e61671f0654bd"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1752893733,
+ "item_size": 10600819,
+ "metadata": {
+  "identifier": "aporee_65317_75436",
+  "altitude": "64",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=52.095412413514; longitude=17.016612914961; elevation=64; name=Śrem, gmina Śrem, powiat śremski, województwo wielkopolskie, 63-100, Polska; date=2024-09-22 08:42:00 Europe/Warsaw;",
+  "creator": "maciej janasik",
+  "date": "2024-09-22 08:42:00",
+  "description": "A corner house on this street has several cages of exotic birds on a patio next to it. Their chirping can be heard all along the street. A man leaves the property slamming a metal gate. He walks over to his car, parked next to me. He packs up some things, then greets someone and fires up the old car. On the street, the silence of a Sunday morning and the singing of caged birds falls again. (roland r-07)",
+  "latitude": "52.095412413514",
+  "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "17.016612914961",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"https://aporee.org/maps/?loc=65317&snd=75436\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"https://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Warsaw",
+  "title": "Priest Jerzy Popieluszko Street 22, 63-100 Srem, Poland - birds at the corner",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2024-09-22 10:10:51",
+  "addeddate": "2024-09-22 10:10:51"
+ },
+ "server": "ia800900.us.archive.org",
+ "uniq": 1231914672,
+ "workable_servers": [
+  "ia800900.us.archive.org",
+  "ia600900.us.archive.org"
+ ]
+}

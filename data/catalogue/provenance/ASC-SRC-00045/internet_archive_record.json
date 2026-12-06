@@ -1,0 +1,217 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710800.ca.archive.org",
+    "dir": "/0/items/aporee_14993_19077"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710800.ca.archive.org",
+    "dir": "/0/items/aporee_14993_19077"
+   }
+  ]
+ },
+ "created": 1795468569,
+ "d1": "dn601306.us.archive.org",
+ "dir": "/0/items/aporee_14993_19077",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1541618182",
+   "size": "2263",
+   "md5": "807a4031358f06911c088129cd6eaf27",
+   "crc32": "73007404",
+   "sha1": "d366de11faf8b75bf626ba6c6f1f5b407467be8a",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_14993_19077.ffp",
+   "source": "derivative",
+   "format": "Flac FingerPrint",
+   "original": "snezinkenapapirju1.flac",
+   "mtime": "1415610758",
+   "size": "57",
+   "md5": "ef8f9ce4f386febbd746d7174877ff78",
+   "crc32": "53f01e98",
+   "sha1": "418a00d2b40ac99e326b0276e7c1c4129fab733b"
+  },
+  {
+   "name": "aporee_14993_19077.md5",
+   "source": "derivative",
+   "format": "Checksums",
+   "original": "snezinkenapapirju1.flac",
+   "mtime": "1415610759",
+   "size": "58",
+   "md5": "20f00dba4470fec93d0590c5fda64606",
+   "crc32": "f3689dba",
+   "sha1": "b280435c890e35bc3065dcb58267ba34175ccf04"
+  },
+  {
+   "name": "aporee_14993_19077_archive.torrent",
+   "source": "metadata",
+   "btih": "ae3f37ac46e0db0f27994abb0011183473d65737",
+   "mtime": "1541618182",
+   "size": "5108",
+   "md5": "60a2e568e03f4a3549b9a5a0a75c440d",
+   "crc32": "bb33cb6a",
+   "sha1": "4b360e74ca9de13ec2d4d86f0beae72d571a71b0",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_14993_19077_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "a9cafa834cfb1d8f54378530431cfdf0",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_14993_19077_meta.sqlite",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1400494743",
+   "size": "3072",
+   "md5": "cc9ff86ebab597be7d529acb9880ea06",
+   "crc32": "55b97b04",
+   "sha1": "34b54b7e19493d6ac464ac41c5aca51a72852e6b"
+  },
+  {
+   "name": "aporee_14993_19077_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1789343943",
+   "size": "1613",
+   "md5": "1cb2ba34bf0ddb99cee406c344ee13fd",
+   "crc32": "7816ea60",
+   "sha1": "3baf02a6e8c25edbe449cc87cb766dbb3e5078ba"
+  },
+  {
+   "name": "snezinkenapapirju1.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "snezinkenapapirju1.wav",
+   "mtime": "1361548989",
+   "size": "14942404",
+   "md5": "64fb01c2a8af2c2010d89ad2200bb24d",
+   "crc32": "2f4514f8",
+   "sha1": "0a6bfdebb2d25359d1b27c0e9f61af320a898087",
+   "length": "200.08",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "snezinkenapapirju1.mp3",
+   "source": "derivative",
+   "creator": "My Recording",
+   "title": "130116_03",
+   "bitrate": "201",
+   "length": "03:20",
+   "format": "VBR MP3",
+   "original": "snezinkenapapirju1.wav",
+   "mtime": "1361549052",
+   "size": "5026304",
+   "md5": "68489639a314a79b02847048ee9f7b60",
+   "crc32": "5acac37a",
+   "sha1": "a7f51a83c9031fb0e9c0f880997c54084a767e32",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "snezinkenapapirju1.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "snezinkenapapirju1.wav",
+   "mtime": "1361549060",
+   "size": "2448339",
+   "md5": "14134f4dc174a4bcf64d6c505de823eb",
+   "crc32": "30509422",
+   "sha1": "05b6293e8858943aa3fc6c2de2a8c5e72ec307b9",
+   "length": "200.09",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "snezinkenapapirju1.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "snezinkenapapirju1.flac",
+   "mtime": "1415610763",
+   "size": "7973",
+   "md5": "980f84ec5f543804ce4e4e9f7e022058",
+   "crc32": "36efbfdf",
+   "sha1": "9d4e28eae171711edf52a4e9c4f891a1c80e1096"
+  },
+  {
+   "name": "snezinkenapapirju1.wav",
+   "source": "original",
+   "format": "WAVE",
+   "length": "200.08",
+   "mtime": "1361548989",
+   "size": "35295088",
+   "md5": "6f7cbb5627379de09973936e466c71cd",
+   "crc32": "88a114c7",
+   "sha1": "7572a29d238ab331f9f96969469f181c8a2f3683",
+   "title": "130116_03",
+   "artist": "My Recording",
+   "external-identifier": "urn:acoustid:unknown",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "snezinkenapapirju1.wav_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1361548989",
+   "size": "1507",
+   "md5": "3676977a6454c4ac9a7af8db8ddb9867",
+   "crc32": "e40688a3",
+   "sha1": "d773b4c4146e18552cbc8499309fc5722c1972a2"
+  }
+ ],
+ "files_count": 13,
+ "item_last_updated": 1789343944,
+ "item_size": 57733786,
+ "metadata": {
+  "identifier": "aporee_14993_19077",
+  "altitude": "285",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=46.563398963; longitude=15.648130774498; elevation=285; name=Maribor, Slovenia; date=2013-01-16 20:44:00 Europe/Ljubljana;",
+  "creator": "OR poiesis",
+  "date": "2013-01-16 20:44:00",
+  "description": "snowflakes, paper, cars sliding on nearby street, snowplough, passers by, steps ...",
+  "latitude": "46.563398963",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "15.648130774498",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=14993\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Ljubljana",
+  "title": "while windows are open, Maribor, Slovenia - snowflakes on paper",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2014-05-19 10:18:58",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2014-05-19 10:18:58",
+  "boxid": "OL100020403",
+  "backup_location": "ia905807_32"
+ },
+ "server": "dn601306.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601306": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5629695049"
+    },
+    "sys_last_changed": "2026-09-13 23:59:11.447417"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 681761205,
+ "workable_servers": [
+  "dn601306.us.archive.org"
+ ]
+}

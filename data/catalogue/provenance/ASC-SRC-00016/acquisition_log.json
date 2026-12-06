@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00016",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by/3.0/",
+  "media_url": "https://archive.org/download/aporee_21033_24435/berlinTempelhofAlmendeTuer131227.ogg",
+  "bytes": 1965048,
+  "sha256": "b0f9cf99d68a318dc54b7836f9e189cb7d4fed49a9465699f3c0f84384e8f597",
+  "provider_derivative": true,
+  "relevance_class": "doors_partitions",
+  "query": "doors_partitions"
+}

@@ -1,0 +1,176 @@
+{
+ "fragment_id": "FRG-001",
+ "session": "S20261204-0wir",
+ "source_item_id": "IDE-00165",
+ "source_file": "external:Immersive_Design_Elements/Screenshot 2026-12-01 030517.png",
+ "image_size": [
+  992,
+  661
+ ],
+ "source_licence": "rights-unclear - designer-collected for local academic study only; not redistributed",
+ "source_sha256": "debce93dbd9fd228eab57d3c48691ce679b223a9d618b559f0619c23c199ca8d",
+ "method": "sam2.1_points_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "family": "SAM 2.1",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "seconds": 0.07
+ },
+ "prompt": {
+  "points": [
+   [
+    542.908527131783,
+    518.6868217054264
+   ],
+   [
+    348.35348837209307,
+    501
+   ]
+  ],
+  "labels": [
+   1,
+   1
+  ]
+ },
+ "pin": null,
+ "geometry": {
+  "bbox_px": [
+   161,
+   381,
+   668,
+   174
+  ],
+  "aspect_h_over_w": 0.2605,
+  "outers": [
+   [
+    [
+     0.0,
+     0.4655
+    ],
+    [
+     0.0045,
+     0.5805
+    ],
+    [
+     0.0614,
+     0.9828
+    ],
+    [
+     0.9311,
+     0.9655
+    ],
+    [
+     0.9461,
+     0.9368
+    ],
+    [
+     0.9985,
+     0.5
+    ],
+    [
+     0.979,
+     0.3621
+    ],
+    [
+     0.9311,
+     0.3908
+    ],
+    [
+     0.8683,
+     0.2414
+    ],
+    [
+     0.8458,
+     0.2816
+    ],
+    [
+     0.7874,
+     0.1437
+    ],
+    [
+     0.7186,
+     0.1322
+    ],
+    [
+     0.6901,
+     0.0287
+    ],
+    [
+     0.5509,
+     0.0
+    ],
+    [
+     0.3039,
+     0.0402
+    ],
+    [
+     0.2784,
+     0.1264
+    ],
+    [
+     0.2066,
+     0.1552
+    ],
+    [
+     0.0853,
+     0.3448
+    ],
+    [
+     0.0165,
+     0.3793
+    ]
+   ]
+  ],
+  "holes": [],
+  "vertices": 19,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-001.png",
+ "mask": "fragments/FRG-001_mask.png",
+ "measured_features": {
+  "bbox": [
+   161,
+   381,
+   668,
+   174
+  ],
+  "aspect_w_h": 3.839,
+  "fill_ratio": 0.807,
+  "porosity": 0.0,
+  "solidity": 0.979,
+  "edge_density": 0.044,
+  "vertical_structure": 0.164,
+  "lower_centre_fill": 0.987,
+  "upper_band_fill": 0.521,
+  "mean_luminance": 0.292
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "obstructs",
+ "suggestion_rule": "wide and solid",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-12-04T18:48:21",
+ "type_suggestion": {
+  "model": "openai/clip-vit-base-patch32",
+  "method": "CLIP zero-shot over element subtypes (model-inferred suggestion)",
+  "ranking": [
+   {
+    "category": "vertical_circulation",
+    "subtype": "stepped_platform",
+    "p": 0.412
+   },
+   {
+    "category": "vertical_circulation",
+    "subtype": "stair",
+    "p": 0.187
+   },
+   {
+    "category": "platform_floor",
+    "subtype": "platform",
+    "p": 0.101
+   }
+  ]
+ }
+}

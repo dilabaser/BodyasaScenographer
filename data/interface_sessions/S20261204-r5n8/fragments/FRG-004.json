@@ -1,0 +1,123 @@
+{
+ "fragment_id": "FRG-004",
+ "session": "S20261204-r5n8",
+ "source_item_id": "IDE-00195",
+ "source_file": "external:Immersive_Design_Elements/Screenshot 2026-12-01 031451.png",
+ "image_size": [
+  1244,
+  871
+ ],
+ "source_licence": "rights-unclear - designer-collected for local academic study only; not redistributed",
+ "source_sha256": "fe961ba4a5996b3b2870488e294967f9b400550b4ff7a444b79bc0e024690c6b",
+ "method": "sam2.1_points_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "family": "SAM 2.1",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "seconds": 2.78
+ },
+ "prompt": {
+  "points": [
+   [
+    508.6440489432703,
+    209.48446190211345
+   ]
+  ],
+  "labels": [
+   1
+  ]
+ },
+ "pin": null,
+ "geometry": {
+  "bbox_px": [
+   415,
+   16,
+   231,
+   854
+  ],
+  "aspect_h_over_w": 3.697,
+  "outers": [
+   [
+    [
+     0.6017,
+     0.0035
+    ],
+    [
+     0.2121,
+     0.0059
+    ],
+    [
+     0.0173,
+     0.0492
+    ],
+    [
+     0.0216,
+     0.9988
+    ],
+    [
+     0.987,
+     0.103
+    ],
+    [
+     0.987,
+     0.0621
+    ],
+    [
+     0.9221,
+     0.041
+    ]
+   ]
+  ],
+  "holes": [],
+  "vertices": 7,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-004.png",
+ "mask": "fragments/FRG-004_mask.png",
+ "measured_features": {
+  "bbox": [
+   415,
+   16,
+   231,
+   854
+  ],
+  "aspect_w_h": 0.27,
+  "fill_ratio": 0.536,
+  "porosity": 0.0,
+  "solidity": 0.984,
+  "edge_density": 0.012,
+  "vertical_structure": 0.605,
+  "lower_centre_fill": 0.108,
+  "upper_band_fill": 0.864,
+  "mean_luminance": 0.305
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "pass_beneath",
+ "suggestion_rule": "opening in lower centre under a filled upper band (arch/portal-like)",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-12-04T23:19:28",
+ "type_suggestion": {
+  "model": "openai/clip-vit-base-patch32",
+  "method": "CLIP zero-shot over element subtypes (model-inferred suggestion)",
+  "ranking": [
+   {
+    "category": "curtain_membrane",
+    "subtype": "flexible_membrane",
+    "p": 0.384
+   },
+   {
+    "category": "structural_sculptural",
+    "subtype": "column",
+    "p": 0.305
+   },
+   {
+    "category": "curtain_membrane",
+    "subtype": "soft_boundary",
+    "p": 0.066
+   }
+  ]
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "fragment_id": "FRG-004",
+ "session": "S20261124-oxm3",
+ "source_item_id": "AOS-SRC-00014",
+ "source_file": "data/anatomy_of_space/raw/image/AOS-SRC-00014/aic_45401_default.jpg",
+ "source_sha256": "02a6991546f5209e58b5816539f9d37882f56d397c708a87052bede65e99de72",
+ "method": "sam2.1_points_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "seconds": 0.41
+ },
+ "prompt": {
+  "points": [
+   [
+    303.6829810901001,
+    1326.9709746941044
+   ],
+   [
+    316.3515016685206,
+    1240.1011192992212
+   ],
+   [
+    169.75862068965517,
+    1343.2590725806451
+   ],
+   [
+    276.5361512791991,
+    1249.1500625695217
+   ]
+  ],
+  "labels": [
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "geometry": {
+  "bbox_px": [
+   160,
+   1219,
+   275,
+   288
+  ],
+  "aspect_h_over_w": 1.0473,
+  "outers": [
+   [
+    [
+     0.0073,
+     0.1076
+    ],
+    [
+     0.0255,
+     0.566
+    ],
+    [
+     0.0764,
+     0.9826
+    ],
+    [
+     0.1745,
+     0.9757
+    ],
+    [
+     0.1855,
+     0.8993
+    ],
+    [
+     0.1564,
+     0.8299
+    ],
+    [
+     0.1818,
+     0.7639
+    ],
+    [
+     0.2982,
+     0.7257
+    ],
+    [
+     0.3309,
+     0.75
+    ],
+    [
+     0.3382,
+     0.809
+    ],
+    [
+     0.3818,
+     0.809
+    ],
+    [
+     0.4255,
+     0.7396
+    ],
+    [
+     0.7091,
+     0.7535
+    ],
+    [
+     0.72,
+     0.9792
+    ],
+    [
+     0.7818,
+     0.9931
+    ],
+    [
+     0.8073,
+     0.7118
+    ],
+    [
+     0.8436,
+     0.6632
+    ],
+    [
+     0.8945,
+     0.6667
+    ],
+    [
+     0.9091,
+     0.816
+    ],
+    [
+     0.9636,
+     0.809
+    ],
+    [
+     0.9964,
+     0.0521
+    ],
+    [
+     0.9127,
+     0.0174
+    ],
+    [
+     0.4727,
+     0.0312
+    ],
+    [
+     0.4327,
+     0.1111
+    ],
+    [
+     0.4109,
+     0.0278
+    ],
+    [
+     0.3527,
+     0.0
+    ]
+   ]
+  ],
+  "holes": [],
+  "vertices": 26,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-004.png",
+ "mask": "fragments/FRG-004_mask.png",
+ "measured_features": {
+  "bbox": [
+   160,
+   1219,
+   275,
+   288
+  ],
+  "aspect_w_h": 0.955,
+  "fill_ratio": 0.734,
+  "porosity": 0.0,
+  "solidity": 0.808,
+  "edge_density": 0.065,
+  "vertical_structure": 0.536,
+  "lower_centre_fill": 0.461,
+  "upper_band_fill": 0.868,
+  "mean_luminance": 0.146
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "invites_pausing",
+ "suggestion_rule": "medium, irregular mass (no stronger rule matched)",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-11-24T12:49:03"
+}

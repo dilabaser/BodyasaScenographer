@@ -1,0 +1,247 @@
+{
+  "batch_id": "COS-BAT-00002",
+  "reviewer": "project designer",
+  "exported": "2026-11-23T20:28:27.725Z",
+  "decisions": [
+    {
+      "cand_id": "COS-BAT-00002-C001",
+      "dedup_key": "commons:Loie_Fuller_(1901).ogv",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.477Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C002",
+      "dedup_key": "commons:Loie-fuller-_serpentine_dans_1905-colored_version.webm",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C003",
+      "dedup_key": "commons:Loie_Fuller_-_Vue_Lumière_No_76_-_Serpentine_Dance_-_1896.ogv",
+      "decision": "reject",
+      "reject_reason": "proposal: same work as another candidate/source: Lumiere Danse serpentine (Vue 765) - possibly the SAME film as registered COS-SR",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C004",
+      "dedup_key": "commons:Serpentine_dance.ogv",
+      "decision": "reject",
+      "reject_reason": "proposal: same work as another candidate/source: Extract made from Annabelle Serpentine (C006) - not independent.",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C005",
+      "dedup_key": "commons:Serpentine_Dance_(1895)_-_yt.webm",
+      "decision": "reject",
+      "reject_reason": "proposal: same work as another candidate/source: Annabelle serpentine dance 1895 (YouTube-sourced copy) - possibly the same film ",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C006",
+      "dedup_key": "commons:Annabelle_Serpentine.ogv",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C007",
+      "dedup_key": "commons:Annabelle_butterfly_dance_1894.ogv",
+      "decision": "reject",
+      "reject_reason": "proposal: same work as another candidate/source: Excerpt from the Annabelle butterfly film (C008) - not independent.",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C008",
+      "dedup_key": "commons:The_Butterfly_Dance.mpg",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C009",
+      "dedup_key": "commons:Sioux_buffalo_dance,_1894.ogv",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C010",
+      "dedup_key": "commons:Auguste_&_Louis_Lumière-_Danse_Indienne_(1898).webm",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C011",
+      "dedup_key": "commons:Auguste_&_Louis_Lumière-_Danse_japonaise_-_III._Geishas_en_jinrikisha_(1898).webm",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C012",
+      "dedup_key": "commons:Indian_dance_(Elena_Tarasova)_fragments.ogv",
+      "decision": "contextual",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C013",
+      "dedup_key": "commons:Kolattam_Dance_Traditional_Dance_of_the_Korku_Tribe.webm",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C014",
+      "dedup_key": "commons:Ijaw_dance_and_music.webm",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C015",
+      "dedup_key": "commons:Santali_Traditional_Dance_in_Rajshahi.webm",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C016",
+      "dedup_key": "commons:Recorrido_de_la_procesión_de_Nuestra_Señora_de_Guadalupe_en_Mazatlán,_12_de_diciembre_de_2025.webm",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C017",
+      "dedup_key": "commons:Green_Holiday_procession,_Bielany_district,_Warsaw.webm",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C018",
+      "dedup_key": "commons:Inmate_walking_in_shackles.webm",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C019",
+      "dedup_key": "commons:Deb_Haaland_and_Isleta_Pueblo_Chief_Judge_Verna_Teller_walking_at_the_Capitol.ogv",
+      "decision": "maybe",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C020",
+      "dedup_key": "commons:Martin_Luther_King_Jr._Day_Parade_in_Albuquerque_in_2019.ogv",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C021",
+      "dedup_key": "commons:Korowód_Świętomarciński_2026.webm",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C022",
+      "dedup_key": "commons:Folk_Dance_Natti.webm",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C023",
+      "dedup_key": "commons:Kecskemet_folk_dance.webm",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C024",
+      "dedup_key": "commons:Parkour_-_climb_stairs.ogv",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C025",
+      "dedup_key": "commons:Bogejari_Dance_of_Rabhas.webm",
+      "decision": "select",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C026",
+      "dedup_key": "commons:WikiNgigel_–_Tari_Muli_Siger_(Full_Performance)_–_Bandar_Lampung_(2026).webm",
+      "decision": "contextual",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C027",
+      "dedup_key": "commons:WikiNgigel_–_Tari_Sembah_Batin_(Full_Performance)_–_Lampung_Barat_(2026).webm",
+      "decision": "contextual",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C028",
+      "dedup_key": "commons:Supreme_Beings_Butoh_performances.webm",
+      "decision": "contextual",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C029",
+      "dedup_key": "commons:Demostración_de_danza_Butoh_-_MNCM.webm",
+      "decision": "contextual",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    },
+    {
+      "cand_id": "COS-BAT-00002-C030",
+      "dedup_key": "commons:Kafila_theatre_group_street_performance_2.webm",
+      "decision": "contextual",
+      "reject_reason": "",
+      "note": "",
+      "time": "2026-11-23T20:28:24.478Z"
+    }
+  ]
+}

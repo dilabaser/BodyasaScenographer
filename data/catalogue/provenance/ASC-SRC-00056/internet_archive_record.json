@@ -1,0 +1,187 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn720303.ca.archive.org",
+    "dir": "/0/items/aporee_53006_60574"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn720303.ca.archive.org",
+    "dir": "/0/items/aporee_53006_60574"
+   }
+  ]
+ },
+ "created": 1795468708,
+ "d1": "dn601305.us.archive.org",
+ "dir": "/0/items/aporee_53006_60574",
+ "files": [
+  {
+   "name": "ZOOM0018TrLR.WAV",
+   "source": "original",
+   "mtime": "1619263356",
+   "size": "87714190",
+   "md5": "e6499b1c6c9d81b0c50dcf0326758ca2",
+   "crc32": "7e55b697",
+   "sha1": "24b5a7ca04d381d2ac7f6ab19cc972cdfeee1d10",
+   "format": "WAVE",
+   "length": "304.56",
+   "height": "0",
+   "width": "0",
+   "track": "01"
+  },
+  {
+   "name": "ZOOM0018TrLR.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "ZOOM0018TrLR.WAV",
+   "mtime": "1619277796",
+   "size": "58392",
+   "md5": "d78fdb05ddc0ab35c4b6475809017f87",
+   "crc32": "dc04643f",
+   "sha1": "81ab25c6c6c4815a65b08808d992b7ca3cf8c309"
+  },
+  {
+   "name": "ZOOM0018TrLR.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "ZOOM0018TrLR.WAV",
+   "mtime": "1619277509",
+   "size": "56694100",
+   "md5": "d62388549d4a621793c3dc8a372b4204",
+   "crc32": "155388d7",
+   "sha1": "4e392131b99faa006bac071f78cb448e9375654a",
+   "length": "304.56",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "ZOOM0018TrLR.mp3",
+   "source": "derivative",
+   "bitrate": "181",
+   "format": "VBR MP3",
+   "original": "ZOOM0018TrLR.WAV",
+   "mtime": "1619277486",
+   "size": "6912360",
+   "md5": "73a7549d360a5cdd2e9a8738b206c136",
+   "crc32": "8993594e",
+   "sha1": "9df6298cb88ef5f1019cb3040d9d6286e76d05ba",
+   "length": "304.58",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "ZOOM0018TrLR.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "ZOOM0018TrLR.WAV",
+   "mtime": "1619277548",
+   "size": "20625",
+   "md5": "567fc0070c747e6a4e68875d00b5b241",
+   "crc32": "9e0da404",
+   "sha1": "f495bef7105067b07c7af24d07811fef97f6ee18"
+  },
+  {
+   "name": "ZOOM0018TrLR_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "ZOOM0018TrLR.WAV",
+   "mtime": "1619277573",
+   "size": "301785",
+   "md5": "33bdc0612d6bc43c8168d8e1404c6186",
+   "crc32": "c4a2cb64",
+   "sha1": "f5dae4c93c411a29b359d166741323d1476174b8"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1619278067",
+   "size": "2783",
+   "md5": "0ee2eba498b072cf86406515d7a2e893",
+   "crc32": "d6768403",
+   "sha1": "1890a5d0d24ebae557113ad12af228ce9adc102f",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_53006_60574_archive.torrent",
+   "source": "metadata",
+   "btih": "fa6548674e2340fffd3cb9816eb9ed347a1e6e1e",
+   "mtime": "1619277871",
+   "size": "8496",
+   "md5": "cc9f4aeeef1c87229fc78b372346f196",
+   "crc32": "f0087431",
+   "sha1": "f03b6392c7abb7ea06be550ae6392f50f3b483e9",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_53006_60574_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "c3330e69cbfc96031df8054002bb9666",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_53006_60574_meta.sqlite",
+   "source": "original",
+   "mtime": "1619263387",
+   "size": "20480",
+   "md5": "771a4ad5d0d103aee53d194ea7b0db97",
+   "crc32": "eae86b6f",
+   "sha1": "4154d3c623c3e1b43b49f848ae1a2e77a8b84569",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_53006_60574_meta.xml",
+   "source": "original",
+   "mtime": "1774659017",
+   "size": "1595",
+   "md5": "c28350b71826646a4d54d9e9076cb0c9",
+   "crc32": "05dcf3ef",
+   "sha1": "b7671d1953170cf45a0e7571c8496117e3968e52",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 11,
+ "item_last_updated": 1774659018,
+ "item_size": 151734806,
+ "metadata": {
+  "identifier": "aporee_53006_60574",
+  "altitude": "31",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=54.871702004246; longitude=23.943986198778; elevation=31; name=Kaunas, Kauno miesto savivaldybė, Kauno apskritis, Lietuva; date=2021-04-22 15:50:00 Europe/Vilnius;",
+  "creator": "Marius Paulikas",
+  "date": "2021-04-22 15:50:00",
+  "description": "Scrap metal being loaded into a container heap by heap with a mechanical grabber arm. Recorder with ZOOM H5.",
+  "latitude": "54.871702004246",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "23.943986198778",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=53006\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Vilnius",
+  "title": "Drobės g. 25, Kaunas, Lithuania - Scrap metal yard",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2021-04-24 11:22:56",
+  "addeddate": "2021-04-24 11:22:56"
+ },
+ "server": "dn601305.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601305": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5622619754"
+    },
+    "sys_last_changed": "2026-09-10 14:03:38.022736"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 709841909,
+ "workable_servers": [
+  "dn601305.us.archive.org"
+ ]
+}

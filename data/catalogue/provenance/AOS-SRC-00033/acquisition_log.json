@@ -1,0 +1,14 @@
+{
+  "item_id": "AOS-SRC-00033",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "AIC is_public_domain=true (CC0)",
+  "media_url": "https://www.artic.edu/iiif/2/651b3d3e-2a54-d132-3c88-fb2f3443a44f/full/1686,/0/default.jpg",
+  "bytes": 1494987,
+  "sha256": "1317662e708aaa0be71ba79a03d5e24c8b93a5f6a30bb3c35d2f80f39a8c3c16",
+  "provider_derivative": false,
+  "relevance_class": "curtain_membrane",
+  "query": "curtain"
+}

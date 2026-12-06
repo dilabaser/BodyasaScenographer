@@ -1,0 +1,143 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/3043564cc38b49aa8b08a61ce68dd61a",
+  "uid": "3043564cc38b49aa8b08a61ce68dd61a",
+  "name": "“Arjuna” — “Wayang Golek” theatre puppet",
+  "staffpickedAt": "2017-10-27T07:09:30.521411",
+  "viewCount": 6654,
+  "likeCount": 158,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/none-3043564cc38b49aa8b08a61ce68dd61a",
+  "embedUrl": "https://sketchfab.com/models/3043564cc38b49aa8b08a61ce68dd61a/embed",
+  "commentCount": 9,
+  "isDownloadable": true,
+  "publishedAt": "2017-10-25T10:36:33.191330",
+  "tags": [
+    {
+      "name": "theater",
+      "slug": "theater",
+      "uri": "https://api.sketchfab.com/v3/tags/theater"
+    },
+    {
+      "name": "puppets",
+      "slug": "puppets",
+      "uri": "https://api.sketchfab.com/v3/tags/puppets"
+    }
+  ],
+  "categories": [
+    {
+      "name": "cultural-heritage-history"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "b17624aeed234dde93367185a8c52799",
+        "size": 34819,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/3043564cc38b49aa8b08a61ce68dd61a/thumbnails/1c9b77b9bb0d44c0beb781b11a91fd73/720x405.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "c3032b8491974f0aa5967d8968c26acf",
+        "size": 1070,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/3043564cc38b49aa8b08a61ce68dd61a/thumbnails/1c9b77b9bb0d44c0beb781b11a91fd73/64x36.jpeg",
+        "height": 36
+      },
+      {
+        "uid": "7a774ccb7cb149568ef22608d2100ab9",
+        "size": 4426,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/3043564cc38b49aa8b08a61ce68dd61a/thumbnails/1c9b77b9bb0d44c0beb781b11a91fd73/256x144.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "507609fafa964e02ae9c176ffba36e9c",
+        "size": 70975,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/3043564cc38b49aa8b08a61ce68dd61a/thumbnails/1c9b77b9bb0d44c0beb781b11a91fd73/1024x576.jpeg",
+        "height": 576
+      }
+    ]
+  },
+  "user": {
+    "uid": "e9db551b564149808335556d521a9f51",
+    "username": "WirtualneMuzeaMalopolski",
+    "displayName": "Virtual Museums of Małopolska",
+    "profileUrl": "https://sketchfab.com/WirtualneMuzeaMalopolski",
+    "account": "prem",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/6772453d4ea945d08b21b3696e88d0e0",
+      "images": [
+        {
+          "size": 651,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/6772453d4ea945d08b21b3696e88d0e0/f7f5399c862b4aff9bfbd9c13fc08703.png",
+          "height": 32
+        },
+        {
+          "size": 985,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/6772453d4ea945d08b21b3696e88d0e0/2e6dedc7cf124a16af68b4a950f43801.png",
+          "height": 48
+        },
+        {
+          "size": 2081,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/6772453d4ea945d08b21b3696e88d0e0/a48f1c84ccbb47b4941ef6fd868f1988.png",
+          "height": 90
+        },
+        {
+          "size": 2331,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/6772453d4ea945d08b21b3696e88d0e0/652370d8a90449debbdbd3248df895da.png",
+          "height": 100
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/e9db551b564149808335556d521a9f51"
+  },
+  "description": "“Arjuna” — “Wayang Golek” theatre puppet\n\nID no.: 21163/mek\n\nMuseum: The Seweryn Udziela Ethnographic Museum in Kraków\n\nhttps://muzea.malopolska.pl/en/objects-list/354\n\nObject copyright: The Seweryn Udziela Ethnographic Museum in Kraków\n\nDigitalisation: RDW MIC, Małopolska’s Virtual Museums project",
+  "faceCount": 169850,
+  "createdAt": "2017-10-25T10:25:42.436815",
+  "vertexCount": 85123,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 4,
+      "size": 29991372,
+      "type": "glb",
+      "textureMaxResolution": 4096,
+      "faceCount": 169850,
+      "vertexCount": 86828
+    },
+    "gltf": {
+      "textureCount": 4,
+      "size": 27310810,
+      "type": "gltf",
+      "textureMaxResolution": 4096,
+      "faceCount": 169850,
+      "vertexCount": 86828
+    },
+    "source": {
+      "textureCount": null,
+      "size": 42456671,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 6252535,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": {
+    "uid": "7c23a1ba438d4306920229c12afcb5f9",
+    "label": "CC0 Public Domain"
+  }
+}

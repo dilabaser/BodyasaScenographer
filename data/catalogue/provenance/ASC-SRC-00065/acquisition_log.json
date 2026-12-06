@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00065",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl https://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_73897_86431/202608aporee082008201724chiqueirorain.mp3",
+  "bytes": 36843145,
+  "sha256": "7528f353067fc1403214fb568ea91f8165a1bb6895888394e88b71367def57a7",
+  "provider_derivative": false,
+  "relevance_class": "resonance_echo",
+  "query": "material_impact"
+}

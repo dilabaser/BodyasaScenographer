@@ -1,0 +1,67 @@
+{
+ "item_id": "ASC-SRC-00055",
+ "title": "Goss - Grove, Boulder, CO, USA - Alleyway Drag",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00055/Heebner35pm.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Vehicle",
+   "mean_score": 0.0921
+  },
+  {
+   "label": "Walk, footsteps",
+   "mean_score": 0.0747
+  },
+  {
+   "label": "Outside, urban or manmade",
+   "mean_score": 0.0734
+  },
+  {
+   "label": "Outside, rural or natural",
+   "mean_score": 0.0556
+  },
+  {
+   "label": "Motor vehicle (road)",
+   "mean_score": 0.0512
+  },
+  {
+   "label": "Car",
+   "mean_score": 0.0492
+  },
+  {
+   "label": "Animal",
+   "mean_score": 0.0306
+  },
+  {
+   "label": "Whip",
+   "mean_score": 0.0281
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.0354,
+  "rms_p95": 0.08759,
+  "onsets_per_s": 2.35,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "surface_friction",
+ "tag_check": {
+  "expected_labels": [
+   "Squeak",
+   "Creak",
+   "Scrape",
+   "Rub",
+   "Sanding"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

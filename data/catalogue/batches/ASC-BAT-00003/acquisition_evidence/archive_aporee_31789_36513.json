@@ -1,0 +1,202 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711101.ca.archive.org",
+    "dir": "/0/items/aporee_31789_36513"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711101.ca.archive.org",
+    "dir": "/0/items/aporee_31789_36513"
+   }
+  ]
+ },
+ "created": 1795468576,
+ "d1": "dn801703.us.archive.org",
+ "dir": "/0/items/aporee_31789_36513",
+ "files": [
+  {
+   "name": "280316CricketWasching20160409191203.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "280316CricketWasching20160409191203.mp3",
+   "mtime": "1460282952",
+   "size": "48888",
+   "md5": "afe9ad748ea02b4332145c4048d3c14e",
+   "crc32": "7f9f5bc9",
+   "sha1": "86262f457382968dbf374a4155cf76c51c69e2f0"
+  },
+  {
+   "name": "280316CricketWasching20160409191203.mp3",
+   "source": "original",
+   "mtime": "1460282864",
+   "size": "7678580",
+   "md5": "b90b6b4722d0b8333ea9453285f3e859",
+   "crc32": "3c369330",
+   "sha1": "37d3f4b56710babe4b6b95f533b06311491aa5be",
+   "format": "VBR MP3",
+   "length": "319.74",
+   "height": "0",
+   "width": "0",
+   "title": "Cricket being played next to an ancient indian bath / Chethalloor, Kerala 678583, Indien",
+   "artist": "pia.janssen@online.de",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier-match-date": "acoustid:2019-04-01T06:08:23Z",
+   "external-identifier": "urn:acoustid:97df7e03-8b55-4826-8fd3-bc14c31b0460"
+  },
+  {
+   "name": "280316CricketWasching20160409191203.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "280316CricketWasching20160409191203.mp3",
+   "mtime": "1460282901",
+   "size": "3691542",
+   "md5": "92dc6336514f9e5e6719baa9646bfb90",
+   "crc32": "5f87c3e4",
+   "sha1": "64b081fa9e5407ad1768439b0838ecfea50e7226",
+   "length": "319.69",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "280316CricketWasching20160409191203.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "280316CricketWasching20160409191203.mp3",
+   "mtime": "1460282908",
+   "size": "10028",
+   "md5": "8334adf8d94b06377e1e8f24af4b5e41",
+   "crc32": "92b0fb18",
+   "sha1": "7f0c1aae581aac9e3c48b1112435367fed273ce2"
+  },
+  {
+   "name": "280316CricketWasching20160409191203_esshigh.json.gz",
+   "source": "derivative",
+   "format": "Essentia High GZ",
+   "original": "280316CricketWasching20160409191203_esslow.json.gz",
+   "mtime": "1460282977",
+   "size": "2053",
+   "md5": "689f485f76a456d85de5a36c501ebe7d",
+   "crc32": "587025d3",
+   "sha1": "a0bba6ba2a940a2de601595a7f7a2199ef8a6332"
+  },
+  {
+   "name": "280316CricketWasching20160409191203_esslow.json.gz",
+   "source": "derivative",
+   "format": "Essentia Low GZ",
+   "original": "280316CricketWasching20160409191203.mp3",
+   "mtime": "1460282942",
+   "size": "25538",
+   "md5": "fca99e31f2531333b4e75b08315ff4a5",
+   "crc32": "f70cba11",
+   "sha1": "c22ccd612ef3c707489b184a471247b35c492962"
+  },
+  {
+   "name": "280316CricketWasching20160409191203_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "280316CricketWasching20160409191203.mp3",
+   "mtime": "1460282911",
+   "size": "257403",
+   "md5": "740674eb7ed9b0a8f905e79719d6a37f",
+   "crc32": "44d33402",
+   "sha1": "497fb861a6201531b7e8d5574ff6aab88bc3a201"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1554098910",
+   "size": "2680",
+   "md5": "876de03109b7a7fb301500ca56ee44b9",
+   "crc32": "beb6cad4",
+   "sha1": "98025e14dc9f1126138a2d736c461efd653eba12",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_31789_36513_archive.torrent",
+   "source": "metadata",
+   "btih": "06e7978c8c15eb711cd1f82c84d5b0915611c4e1",
+   "mtime": "1554098913",
+   "size": "3503",
+   "md5": "747b0b44e720c60fb3d8b78cd3a6d5a3",
+   "crc32": "23e2cbd9",
+   "sha1": "6126cfd21b7db5fc71f577b8e8d142c652f3f200",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_31789_36513_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "c43049e92ce906b1a956ecc3920300bb",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_31789_36513_meta.sqlite",
+   "source": "original",
+   "mtime": "1460282881",
+   "size": "12288",
+   "md5": "8e25a4f91bff4fe87af4bdf58316d111",
+   "crc32": "9f8b8383",
+   "sha1": "31a345657aedc33eba5a812302664d68773e3cd3",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_31789_36513_meta.xml",
+   "source": "original",
+   "mtime": "1781713888",
+   "size": "2143",
+   "format": "Metadata",
+   "md5": "e22499424749ea4cdda0822f4b398c60",
+   "crc32": "3f356323",
+   "sha1": "93dd67eecd7a632f4e442519b8fe9db3018f3e87"
+  }
+ ],
+ "files_count": 12,
+ "item_last_updated": 1781713888,
+ "item_size": 11734646,
+ "metadata": {
+  "identifier": "aporee_31789_36513",
+  "altitude": "66",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=10.933143851262; longitude=76.341977119446; elevation=66; name=Chethallur-Poovathani Road, Chethalloor, Kerala 678583, India; date=2016-04-28 17:13:00 Asia/Kolkata;",
+  "creator": "pia.janssen@onl...",
+  "date": "2016-04-28 17:13:00",
+  "description": "A dry grass field, boys playing cricket, chanting songs from the nearby Shiva- and Kali Temple, a motorbike starting and driving through the playground, a man and than later a women pass by the path in which i am recording next to. When I turn around there is a huge rectangle basin with stairs leading down towards the water on one side and a washing house for women to hide themselves while bathing. Two women washing there clothes besides the washing house.<br />Recorded by: Sony D100",
+  "latitude": "10.933143851262",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "76.341977119446",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=31789\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Asia/Kolkata",
+  "title": "Chethalloor, Kerala 678583, Indien - Cricket being played next to an ancient indian bath",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2016-04-10 10:07:47",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2016-04-10 10:07:47",
+  "backup_location": "ia906105_8",
+  "external_metadata_update": "2019-04-01T06:08:23Z"
+ },
+ "server": "dn801703.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801703": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5629770331"
+    },
+    "sys_last_changed": "2026-09-14 00:43:33.082893"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1482961865,
+ "workable_servers": [
+  "dn801703.us.archive.org"
+ ]
+}

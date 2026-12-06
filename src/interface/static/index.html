@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Body as a Scenographer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><b>THE BODY AS A SCENOGRAPHER</b><span>From Archival Fragments to Choreographic Architecture</span></div>
+  <nav id="stages">
+    <button data-stage="select" class="on"><i>01</i>Select</button>
+    <button data-stage="extract"><i>02</i>Extract</button>
+    <button data-stage="compose"><i>03</i>Compose</button>
+    <button data-stage="perform"><i>04</i>Perform</button>
+    <button data-stage="project"><i>05</i>Project</button>
+    <button data-stage="generate"><i>06</i>Generate</button>
+    <button data-stage="compare"><i>07</i>Compare</button>
+  </nav>
+  <div class="agentbar"><input id="agentIn" placeholder="Ask the local agent (Qwen3 · Ollama) — e.g. find a curtain image"><button id="agentBtn">Ask</button></div>
+  <div class="session"><span id="sessionId"></span><button id="saveBtn">Save session</button></div>
+</header>
+<div id="status"></div>
+<div id="agentPanel" hidden><button id="agentClose">×</button><h3>Local agent · tool calls</h3><div id="agentOut" class="log"></div></div>
+
+<main>
+<!-- 01 SELECT -->
+<section id="select" class="stage on">
+  <aside>
+    <h2>01 Select</h2>
+    <input id="search" placeholder="search by image content — e.g. suspended fabric">
+    <div id="catChips" class="chips"></div>
+    <label class="small"><input type="checkbox" id="pinnedOnly"> pinned only</label>
+    <div id="semInfo" class="small"></div>
+    <div id="pinCount" class="big"></div>
+    <div class="small">Click = pin image · ◎ = pin elements</div>
+  </aside>
+  <div id="grid" class="grid"></div>
+</section>
+
+<!-- 02 EXTRACT -->
+<section id="extract" class="stage">
+  <aside>
+    <h2>02 Extract</h2>
+    <div id="pinnedList" class="strip"></div>
+    <div id="xpins" class="small"></div>
+    <div class="tools">
+      <label><input type="radio" name="xmode" value="sam" checked> <span id="samLabel">SAM</span> — click <b>+</b> · right-click <b>−</b> · drag box</label>
+      <label><input type="radio" name="xmode" value="manual"> Manual rectangle (no model)</label>
+      <div class="row"><button id="confirmBtn" class="primary">Confirm fragment</button><button id="clearBtn">Clear prompts</button></div>
+      <details class="small"><summary>more</summary><button id="yoloBtn">YOLO26 box proposals (Ctrl-click a box)</button></details>
+    </div>
+    <div id="maskInfo" class="small"></div>
+    <div id="modelInfo" class="small"></div>
+  </aside>
+  <div class="canvasWrap"><canvas id="xcanvas" oncontextmenu="return false"></canvas><div id="xhint" class="hint">Pin images in 01, then choose one above.</div></div>
+  <aside class="right"><div id="fragList"></div></aside>
+</section>
+<div id="undoBar" hidden><span id="undoMsg"></span><button id="undoBtn">Undo</button></div>
+
+<!-- 03 COMPOSE -->
+<section id="compose" class="stage">
+  <aside>
+    <h2>03 Compose</h2>
+    <div class="small">Drag = move · wheel = rotate · Shift+wheel = scale. Footprints are interpretive plan areas.</div>
+    <div id="elemEdit"></div>
+    <div id="srcState"></div>
+    <button id="relayout">Reset arrangement</button>
+    <div id="familyBox"></div>
+  </aside>
+  <div class="canvasWrap"><canvas id="ccanvas"></canvas></div>
+</section>
+
+<!-- 04 PERFORM -->
+<section id="perform" class="stage">
+  <aside>
+    <h2>04 Perform</h2>
+    <div class="small">Two experimental personalities · identical composition, sources, start and goal.</div>
+    <div id="personas"></div>
+    <label>Choreographic Variation <input id="seed" type="number" value="7" style="width:5em"></label>
+    <button id="runBtn" class="primary">Run both personalities</button>
+    <div id="runStats" class="small"></div>
+    <div id="choreoBox" hidden></div>
+  </aside>
+  <div class="canvasWrap"><canvas id="pcanvas"></canvas></div>
+  <aside class="right"><h3>Stimulus → Fragment → Movement</h3><canvas id="tline" class="tline"></canvas><div id="tlInfo" class="small"></div>
+    <details class="small"><summary>raw decision data</summary><div id="decLog" class="log"></div></details></aside>
+</section>
+
+<!-- 05 PROJECT -->
+<section id="project" class="stage">
+  <aside>
+    <h2>05 Project</h2>
+    <div class="row"><button id="playBtn">▶ Play</button><button id="restartBtn" class="mini" title="restart from the beginning (animation and audio)">⟲</button><input id="tSlider" type="range" min="0" max="1000" value="0"></div>
+    <div id="tLabel" class="small"></div>
+    <div id="agentVis" class="small"></div>
+    <h3>Sensory conditions</h3>
+    <div id="projSources"></div>
+    <div id="soundLog" class="log small" hidden></div>
+  </aside>
+  <div class="canvasWrap"><canvas id="jcanvas"></canvas></div>
+  <aside class="right"><h3 id="poseGh">Goal-Oriented Explorer</h3><canvas id="poseN" class="pose"></canvas><h3 id="poseCh">Choreographic Explorer</h3><canvas id="poseE" class="pose"></canvas>
+    <div class="small legend"><span class="tagS">SIMULATED</span> walking, running, pausing, reorienting · <span class="tagD">DATASET</span> MediaPipe 2D, only during a fragment interaction, from the fragment's Choregrophy sub-dataset (both personalities)</div></aside>
+</section>
+
+<!-- 06 GENERATE · Spatial Transformation Studio -->
+<section id="generate" class="stage">
+  <aside class="studio">
+    <h2>06 Generate</h2>
+    <div id="motionSrc" class="small dim" title="the motion source is chosen automatically">Motion source: Simulated Agents — Assumed Body</div>
+    <div id="motionInfo" class="small dim"></div>
+    <div id="paramGroups"></div>
+    <button id="genBtn" class="primary">Generate Both Configurations</button>
+    <div class="row"><button id="resetParams">Reset Parameters</button><label class="small"><input type="checkbox" id="livePrev" checked> Live preview</label></div>
+    <div class="row"><button id="objBtn">Save / Export Geometry</button><button id="blenderGen">Blender (MCP)</button></div>
+    <details class="adv"><summary>Advanced Settings</summary><div id="langPanel" class="small"></div><div id="ruleList" class="small"></div></details>
+  </aside>
+  <div class="studioMain">
+    <div class="vbar"><div id="layerChips" class="chips"></div><div id="genViews" class="views"></div></div>
+    <div class="split"><div><h3>Goal-Oriented Explorer → architecture</h3><canvas id="gN" class="v3d big3d"></canvas></div><div><h3>Choreographic Explorer → architecture</h3><canvas id="gE" class="v3d big3d"></canvas></div></div>
+    <div class="progRow"><div id="progStages" class="progStages"></div><input id="genProg" type="range" min="0" max="1000" value="1000"></div>
+    <canvas id="evStrip" class="evStrip"></canvas><div id="evInfo" class="small evInfo"></div>
+  </div>
+</section>
+
+<!-- 07 COMPARE -->
+<section id="compare" class="stage">
+  <div class="cmpBar"><span id="cmpViews" class="views"></span><label class="small"><input type="checkbox" id="cmpPaths" checked> trajectories over architecture</label><label class="small"><input type="checkbox" id="cmpFrag" checked> fragment references</label><span class="small dim">drag orbit · wheel zoom · click a component</span></div>
+  <div class="cmpGrid">
+    <div class="cs1"><h3>Original Composition</h3><canvas id="k0" class="v3d"></canvas></div>
+    <div class="cs2"><h3>Choreography</h3><canvas id="k1" class="v3d"></canvas></div>
+    <div class="cb1"><h3>Goal-Oriented Explorer — Architecture</h3><canvas id="k2" class="v3d"></canvas></div>
+    <div class="cb2"><h3>Choreographic Explorer — Architecture</h3><canvas id="k3" class="v3d"></canvas></div>
+  </div>
+  <div class="cmpBottom">
+    <div><h3>How the two performances differ</h3><div id="metrics"></div>
+      <h3>Blender (MCP)</h3><button id="blenderBtn" class="primary">Build in Blender via MCP</button><div id="blenderOut" class="small"></div><img id="blenderImg" style="width:100%;margin-top:6px" hidden></div>
+    <div><h3>Fragment → Movement Event → Architectural Component</h3><div id="chainTabs" class="row"></div><div id="chain" class="chainList"></div><div id="chainInfo" class="small evInfo"></div></div>
+  </div>
+  <details class="adv cmpAdv"><summary>Advanced Analysis — mesh statistics, calculations, full traceability</summary><div id="advCmp" class="small"></div><div id="trace"></div></details>
+</section>
+</main>
+<script src="/static/app.js"></script>
+<script src="/static/sensory.js"></script>
+<script src="/static/behaviour.js"></script>
+<script src="/static/generate_b.js"></script>
+<script src="/static/studio.js"></script>
+</body>
+</html>

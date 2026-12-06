@@ -1,0 +1,34 @@
+{
+  "systemNumber": "O1259259",
+  "accessionNumber": "B.3109-2022",
+  "objectType": "Model",
+  "availableToBook": false,
+  "_currentLocation": {
+    "id": "THES343434",
+    "displayName": "In Store",
+    "type": "storage - not bookable",
+    "site": "ES",
+    "onDisplay": false,
+    "detail": {
+      "free": "",
+      "case": "",
+      "shelf": "",
+      "box": ""
+    }
+  },
+  "_primaryTitle": "Medieval Barn - folding model",
+  "_primaryMaker": {
+    "name": "Roger Pattenden",
+    "association": "publishers"
+  },
+  "_primaryImageId": "2013GB3382",
+  "_primaryDate": "2002",
+  "_primaryPlace": "United Kingdom",
+  "_warningTypes": [],
+  "_images": {
+    "_primary_thumbnail": "https://framemark.vam.ac.uk/collections/2013GB3382/full/!100,100/0/default.jpg",
+    "_iiif_image_base_url": "https://framemark.vam.ac.uk/collections/2013GB3382/",
+    "_iiif_presentation_url": null,
+    "imageResolution": "low"
+  }
+}

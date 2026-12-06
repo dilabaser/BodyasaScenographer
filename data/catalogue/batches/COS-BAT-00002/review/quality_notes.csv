@@ -1,0 +1,31 @@
+﻿cand_id,research_type,quality_flag,note
+COS-BAT-00002-C001,archival_dance_film,relevant,"Loie Fuller, 1901 film - fabric as moving boundary."
+COS-BAT-00002-C002,archival_dance_film,weak,Diversity: another serpentine-dance variant (performer attribution uncertain); keep C001/C006/C008 first.
+COS-BAT-00002-C003,archival_dance_film,duplicate,Lumiere Danse serpentine (Vue 765) - possibly the SAME film as registered COS-SRC-00001 (other digitisation); check before selecting.
+COS-BAT-00002-C004,archival_dance_film,duplicate,Extract made from Annabelle Serpentine (C006) - not independent.
+COS-BAT-00002-C005,archival_dance_film,duplicate,Annabelle serpentine dance 1895 (YouTube-sourced copy) - possibly the same film as C006; keep one.
+COS-BAT-00002-C006,archival_dance_film,relevant,"Annabelle Whitford, Serpentine Dances (Edison/Dickson 1894)."
+COS-BAT-00002-C007,archival_dance_film,duplicate,Excerpt from the Annabelle butterfly film (C008) - not independent.
+COS-BAT-00002-C008,archival_dance_film,relevant,Annabelle Butterfly Dance (1894) - fabric wings; separate dance from C006.
+COS-BAT-00002-C009,archival_dance_film,sensitive,Sioux Buffalo Dance (Edison 1894) - Indigenous ceremonial dance filmed for display; handle cultural context carefully.
+COS-BAT-00002-C010,archival_dance_film,sensitive,Lumiere Danse indienne (1898) - colonial-era ethnographic framing.
+COS-BAT-00002-C011,archival_dance_film,sensitive,Lumiere Danse japonaise (geishas) - orientalist framing.
+COS-BAT-00002-C012,contemporary_performance,rights_unclear,Contemporary performer's dance fragments - reference only.
+COS-BAT-00002-C013,traditional_dance,relevant,Korku tribe Kolattam dance (391 MB - use a transcode).
+COS-BAT-00002-C014,traditional_dance,weak,Ijaw dance and music - music dominant; check visibility of movement.
+COS-BAT-00002-C015,traditional_dance,relevant,Santali Daram welcome dance.
+COS-BAT-00002-C016,procession,relevant,"Procession route, Guadalupe - collective movement through urban space."
+COS-BAT-00002-C017,procession,relevant,"Green Holiday procession, Warsaw."
+COS-BAT-00002-C018,irrelevant,sensitive,Inmate walking in shackles - ethically inappropriate as choreographic material; propose exclusion.
+COS-BAT-00002-C019,everyday_movement,weak,Politicians walking to the House floor - identifiable public figures; low spatial relevance.
+COS-BAT-00002-C020,procession,relevant,"MLK Day parade and march, Albuquerque - collective movement."
+COS-BAT-00002-C021,procession,relevant,"St Martin procession, Poznan 2026 (421 MB - use a transcode)."
+COS-BAT-00002-C022,traditional_dance,relevant,Folk dance Laaldi (261 MB - use a transcode).
+COS-BAT-00002-C023,traditional_dance,relevant,Folk dance in Kecskemet.
+COS-BAT-00002-C024,everyday_movement,relevant,Parkour climbing stairs - body negotiating architecture.
+COS-BAT-00002-C025,traditional_dance,relevant,Bogejari dance of the Rabhas (traditional).
+COS-BAT-00002-C026,contemporary_performance,rights_unclear,Described as a CONTEMPORARY dance creation - choreography may be protected; reference only.
+COS-BAT-00002-C027,contemporary_performance,rights_unclear,Described as a CONTEMPORARY dance creation - reference only.
+COS-BAT-00002-C028,contemporary_performance,rights_unclear,Butoh performances - reference only.
+COS-BAT-00002-C029,contemporary_performance,rights_unclear,Butoh demonstration - reference only.
+COS-BAT-00002-C030,contemporary_performance,rights_unclear,Street theatre group performance - a staged work; rights unclear.

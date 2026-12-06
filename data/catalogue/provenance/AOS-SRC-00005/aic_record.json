@@ -1,0 +1,22 @@
+{
+  "data": {
+    "id": 114918,
+    "title": "Stage Design",
+    "date_display": "n.d.",
+    "artist_display": "Attributed to Louis Jean Desprez\nFrench, 1743-1804",
+    "is_public_domain": true,
+    "image_id": "f9a5e0c1-d7fc-6352-e838-f7109af6a577"
+  },
+  "info": {
+    "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+    "license_links": [
+      "https://creativecommons.org/publicdomain/zero/1.0/",
+      "https://www.artic.edu/terms"
+    ],
+    "version": "1.16"
+  },
+  "config": {
+    "iiif_url": "https://www.artic.edu/iiif/2",
+    "website_url": "https://www.artic.edu"
+  }
+}

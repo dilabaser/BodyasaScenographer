@@ -1,0 +1,163 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn720304.ca.archive.org",
+    "dir": "/0/items/radio_aporee_log_2020_04_09_21_56_43"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn720304.ca.archive.org",
+    "dir": "/0/items/radio_aporee_log_2020_04_09_21_56_43"
+   }
+  ]
+ },
+ "created": 1795468198,
+ "d1": "dn801303.us.archive.org",
+ "dir": "/0/items/radio_aporee_log_2020_04_09_21_56_43",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1613620376",
+   "size": "2134",
+   "md5": "39a1b588f641e949eb23e3fa8339a1b7",
+   "crc32": "7edf9c2d",
+   "sha1": "eac02f8a5b88cc9ee186d7419ff9859a833e544a",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "radio_aporee_log_2020_04_09_21_56_43.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "radio_aporee_log_2020_04_09_21_56_43.mp3",
+   "mtime": "1586463562",
+   "size": "161432",
+   "md5": "c28b29ab65678da0037dc514a39a557b",
+   "crc32": "48c3754f",
+   "sha1": "fa09e4bbb7f557fd05be7a55bf3e4bc2784b39cf"
+  },
+  {
+   "name": "radio_aporee_log_2020_04_09_21_56_43.mp3",
+   "source": "original",
+   "mtime": "1586463134",
+   "size": "26512000",
+   "md5": "48905e9e200b9be7208fb1681ca2439a",
+   "crc32": "c7068fa1",
+   "sha1": "94280243c8614118e3a1ce912e1aadfecd1ae8f8",
+   "format": "VBR MP3",
+   "length": "911.76",
+   "height": "0",
+   "width": "0",
+   "track": "01"
+  },
+  {
+   "name": "radio_aporee_log_2020_04_09_21_56_43.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "radio_aporee_log_2020_04_09_21_56_43.mp3",
+   "mtime": "1586463530",
+   "size": "20958",
+   "md5": "53df8b5736815d24dd7e9333fc33a186",
+   "crc32": "426817f1",
+   "sha1": "3c868d96bc262f5a5243dacca9d3b8f2a86d7bb3"
+  },
+  {
+   "name": "radio_aporee_log_2020_04_09_21_56_43_archive.torrent",
+   "source": "metadata",
+   "btih": "1f886a6233e033939b796d09a0bef789d717668a",
+   "mtime": "1722567824",
+   "size": "3679",
+   "md5": "390e226e7bac716d6be255edb0fffa48",
+   "crc32": "9847d863",
+   "sha1": "43005004045a56ec79a2dc564db392e9fbd4a448",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "radio_aporee_log_2020_04_09_21_56_43_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "8ca0b284d5dabc35c1d5f74bcb73506b",
+   "summation": "md5"
+  },
+  {
+   "name": "radio_aporee_log_2020_04_09_21_56_43_meta.sqlite",
+   "source": "original",
+   "mtime": "1586463165",
+   "size": "11264",
+   "format": "Metadata",
+   "md5": "53c01afe9dee33815b329aeceb0a92bb",
+   "crc32": "35e026ee",
+   "sha1": "6091aabbb0bde20fee44ed74316cc587d8946200"
+  },
+  {
+   "name": "radio_aporee_log_2020_04_09_21_56_43_meta.xml",
+   "source": "original",
+   "mtime": "1790578269",
+   "size": "1718",
+   "format": "Metadata",
+   "md5": "58a00810ff45277fb9c5db13b00bda38",
+   "crc32": "2d388542",
+   "sha1": "e3e4868825b975545177b559ec8c7a5c4365a304"
+  },
+  {
+   "name": "radio_aporee_log_2020_04_09_21_56_43_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "radio_aporee_log_2020_04_09_21_56_43.mp3",
+   "mtime": "1586463539",
+   "size": "243363",
+   "md5": "ed4d5718ed5af39158bbf5885a698ea3",
+   "crc32": "0c728adb",
+   "sha1": "f9370628a094a218f9212e6cd33661bf88b04931"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1790578269,
+ "item_size": 26956548,
+ "metadata": {
+  "identifier": "radio_aporee_log_2020_04_09_21_56_43",
+  "contributor": "radio aporee",
+  "creator": "udo noll",
+  "date": "2020-04-09 22:12:00",
+  "description": "<a href=\"http://radio.aporee.org/\" rel=\"ugc nofollow\">radio aporee ::: field radio</a> - an ongoing experiment and exploration of affective geographies and new practices in sound art and radio.",
+  "licenseurl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t a global <a href=\"https://aporee.org/maps/\" rel=\"ugc nofollow\">sound-mapping project</a> dedicated to field recording, phonography and the art of listening. \t this is an archive recording of the live <a href=\"http://radio.aporee.org/\" rel=\"ugc nofollow\">radio aporee ::: stream</a>.",
+  "subject": "field recording;field radio;phonography;soundscape;sound art;soundmap;radio;live;streaming;ephemeral;listening;radio aporee;fmwalks",
+  "timezone": "Europe/Berlin",
+  "title": "live ::: Berlin Neukölln/ Kreuzberg walking",
+  "collection": [
+   "radioshowinbox",
+   "radioshowarchive",
+   "radioprograms"
+  ],
+  "uploader": "radio@aporee.org",
+  "publicdate": "2020-04-09 20:12:35",
+  "addeddate": "2020-04-09 20:12:35",
+  "curation": "[curator]validator@archive.org[/curator][date]20200409201832[/date][comment]checked for malware[/comment]",
+  "collection_added": [
+   "radioshowarchive",
+   "radioprograms"
+  ]
+ },
+ "server": "dn801303.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801303": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5702936461"
+    },
+    "sys_last_changed": "2026-10-13 04:10:37.951448"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 667955041,
+ "workable_servers": [
+  "dn801303.us.archive.org"
+ ]
+}

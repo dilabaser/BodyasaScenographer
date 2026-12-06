@@ -1,0 +1,14 @@
+{
+  "item_id": "COS-SRC-00009",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/publicdomain/",
+  "media_url": "https://archive.org/download/abcs_of_walking_wisely/abcs_of_walking_wisely_512kb.mp4",
+  "bytes": 43949420,
+  "sha256": "0310b17b661d376b659a56d9f77bf5708ba0c9b8355af1f883a833c088d8cced",
+  "provider_derivative": true,
+  "relevance_class": "everyday_movement",
+  "query": "everyday_movement"
+}

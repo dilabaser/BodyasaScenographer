@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00007",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/leugardens/leugardens.flac",
+  "bytes": 14127946,
+  "sha256": "5a346b51d8d40c817c2df945d5e3404d74214a0b748e039c6e4625ec745d182b",
+  "provider_derivative": true,
+  "relevance_class": "doors_partitions",
+  "query": "footsteps"
+}

@@ -1,0 +1,199 @@
+{
+ "fragment_id": "FRG-023",
+ "session": "EXAMPLE_TWO_PERSONALITIES",
+ "source_item_id": "IDE-00061",
+ "source_file": "external:Immersive_Design_Elements/Art - Every scene begins with a vision\u2026.jpg",
+ "image_size": [
+  736,
+  736
+ ],
+ "source_licence": "rights-unclear - designer-collected for local academic study only; not redistributed",
+ "source_sha256": "35ce211557326a62c3df697e0d9d67d993f2ae49f0124eaefe8372a215a47dc9",
+ "method": "sam2.1_points_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "family": "SAM 2.1",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "seconds": 2.96
+ },
+ "prompt": {
+  "points": [
+   [
+    368,
+    404.8
+   ]
+  ],
+  "labels": [
+   1
+  ]
+ },
+ "pin": 0,
+ "geometry": {
+  "bbox_px": [
+   66,
+   132,
+   602,
+   506
+  ],
+  "aspect_h_over_w": 0.8405,
+  "outers": [
+   [
+    [
+     0.0066,
+     0.0
+    ],
+    [
+     0.0116,
+     0.9723
+    ],
+    [
+     0.0897,
+     0.5375
+    ],
+    [
+     0.1213,
+     0.9229
+    ],
+    [
+     0.1545,
+     0.9407
+    ],
+    [
+     0.0648,
+     0.996
+    ],
+    [
+     0.3056,
+     0.9802
+    ],
+    [
+     0.2525,
+     0.9447
+    ],
+    [
+     0.289,
+     0.9526
+    ],
+    [
+     0.2791,
+     0.8715
+    ],
+    [
+     0.3223,
+     0.83
+    ],
+    [
+     0.6229,
+     0.8794
+    ],
+    [
+     0.6711,
+     0.83
+    ],
+    [
+     0.7027,
+     0.9368
+    ],
+    [
+     0.7658,
+     0.83
+    ],
+    [
+     0.7907,
+     0.9466
+    ],
+    [
+     0.8754,
+     0.9328
+    ],
+    [
+     0.9219,
+     0.4723
+    ],
+    [
+     0.9302,
+     0.9368
+    ],
+    [
+     0.9136,
+     0.9012
+    ],
+    [
+     0.8987,
+     0.9545
+    ],
+    [
+     0.8106,
+     0.9684
+    ],
+    [
+     0.99,
+     0.9802
+    ],
+    [
+     0.985,
+     0.0059
+    ],
+    [
+     0.5033,
+     0.0652
+    ],
+    [
+     0.103,
+     0.0494
+    ]
+   ]
+  ],
+  "holes": [],
+  "vertices": 26,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-023.png",
+ "mask": "fragments/FRG-023_mask.png",
+ "measured_features": {
+  "bbox": [
+   66,
+   132,
+   602,
+   506
+  ],
+  "aspect_w_h": 1.19,
+  "fill_ratio": 0.824,
+  "porosity": 0.0,
+  "solidity": 0.836,
+  "edge_density": 0.081,
+  "vertical_structure": 0.538,
+  "lower_centre_fill": 0.679,
+  "upper_band_fill": 0.849,
+  "mean_luminance": 0.364
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "invites_pausing",
+ "suggestion_rule": "medium, irregular mass (no stronger rule matched)",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-12-04T18:31:45",
+ "type_suggestion": {
+  "model": "openai/clip-vit-base-patch32",
+  "method": "CLIP zero-shot over element subtypes (model-inferred suggestion)",
+  "ranking": [
+   {
+    "category": "curtain_membrane",
+    "subtype": "curtain",
+    "p": 0.971
+   },
+   {
+    "category": "curtain_membrane",
+    "subtype": "flexible_membrane",
+    "p": 0.005
+   },
+   {
+    "category": "curtain_membrane",
+    "subtype": "soft_boundary",
+    "p": 0.005
+   }
+  ]
+ }
+}

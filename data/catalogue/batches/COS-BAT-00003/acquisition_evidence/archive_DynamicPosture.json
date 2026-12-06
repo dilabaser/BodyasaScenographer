@@ -1,0 +1,411 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710302.ca.archive.org",
+    "dir": "/0/items/DynamicPosture"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710302.ca.archive.org",
+    "dir": "/0/items/DynamicPosture"
+   }
+  ]
+ },
+ "created": 1795465459,
+ "d1": "dn600202.us.archive.org",
+ "dir": "/0/items/DynamicPosture",
+ "files": [
+  {
+   "name": "DynamicPosture.gif",
+   "source": "derivative",
+   "format": "Animated GIF",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693332",
+   "size": "189764",
+   "md5": "3b183755b2bc149301f8ada2902d5423",
+   "crc32": "691e5f95",
+   "sha1": "717dcd17671445186400be142c04b89564df2387"
+  },
+  {
+   "name": "DynamicPosture.m4v",
+   "source": "original",
+   "format": "MPEG4",
+   "length": "1348.72",
+   "height": "480",
+   "width": "640",
+   "mtime": "1360151112",
+   "size": "530741484",
+   "md5": "0d05494b5058d51ba7478ffea33f0815",
+   "crc32": "c84a0d1b",
+   "sha1": "32a6642991fbdecb42aa793a1d0b761ca266fa06"
+  },
+  {
+   "name": "DynamicPosture.mp4",
+   "source": "derivative",
+   "format": "h.264",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360694385",
+   "size": "138706131",
+   "md5": "160199c43d49a6f2c77df8f0edc6667f",
+   "crc32": "48c850e9",
+   "sha1": "f2c92aa4f54ba7217cd519e9857878d92c86862f",
+   "length": "1348.72",
+   "height": "480",
+   "width": "640"
+  },
+  {
+   "name": "DynamicPosture.ogv",
+   "source": "derivative",
+   "format": "Ogg Video",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360695598",
+   "size": "102860313",
+   "md5": "b8bf2cc9358cc40cb31c726136e41773",
+   "crc32": "a791a2ed",
+   "sha1": "9a29d23a566ad7a98f175258de7eed4f7af16402",
+   "length": "1348.72",
+   "height": "300",
+   "width": "400"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000001.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693335",
+   "size": "1214",
+   "md5": "f918b21a3adf213d8716ba2f616b3a62",
+   "crc32": "91c629e1",
+   "sha1": "514318277a1233cadce344b90ab5ca76dd207ebe"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000090.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693341",
+   "size": "2247",
+   "md5": "8c36bf41b46c3fd0b5b52a46fbd9681d",
+   "crc32": "531aeb97",
+   "sha1": "16a585aa521f6bff226b512de3c461a424270187"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000150.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693347",
+   "size": "2419",
+   "md5": "a640d4db15175dbe1b00a4b4725d2615",
+   "crc32": "1aebcd7f",
+   "sha1": "e891325245b4a49262d878a6b029168c97eb2fac"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000210.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693353",
+   "size": "2422",
+   "md5": "4896d9d5a6ab2b3496afaa733aa10c7a",
+   "crc32": "59960212",
+   "sha1": "c27133b5e2b8241b4d032367077306b1d63e13da"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000270.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693358",
+   "size": "2738",
+   "md5": "a32493a47282b4893127c324f54cefb3",
+   "crc32": "8c5c710f",
+   "sha1": "ce2d76774352c265c5f9528c9c4b772be19da0f1"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000330.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693364",
+   "size": "2998",
+   "md5": "75b75c7c5a5dd1494bbd7789763a86ea",
+   "crc32": "e1b5e556",
+   "sha1": "9c29e502d27b4a9ddd5d6a6e01814c9506378e01"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000390.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693370",
+   "size": "3948",
+   "md5": "a456503c9c2b44bb2635831ff503c629",
+   "crc32": "3b1ff669",
+   "sha1": "5dc2de2b72b148324c0f70f5f8d79eeb27afcfb8"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000450.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693375",
+   "size": "3004",
+   "md5": "2bdab20625bfca34e0a1a9fe213a1da6",
+   "crc32": "2ae3526f",
+   "sha1": "4b06bdd4d248a7fa07a4d11c515025179e4d9773"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000510.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693381",
+   "size": "2100",
+   "md5": "bb8cd2258d42288aa72fe7d5fd937190",
+   "crc32": "ac8984c8",
+   "sha1": "782005d683382e635f16e941f68d9a0feb089a62"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000570.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693387",
+   "size": "2766",
+   "md5": "2ed6abf578dde724ad65bc459fba0cf7",
+   "crc32": "8d8d52c1",
+   "sha1": "210aec47bb2074f3a7a8f79077d3c3e47697d8e6"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000630.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693393",
+   "size": "2848",
+   "md5": "26984f7c9d05358e924ba936421e737d",
+   "crc32": "1297125e",
+   "sha1": "6e39ba5179509b616adcac0c3b19e73458f466dc"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000690.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693398",
+   "size": "2318",
+   "md5": "d7117f620b61e03e370ef3aecdbc11d1",
+   "crc32": "46805b35",
+   "sha1": "b712a44a5f3f5b6c0ecbc4c22dc6c407a92d7a43"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000750.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693404",
+   "size": "4169",
+   "md5": "21d5ddfff1fe343168272a1d9a034e86",
+   "crc32": "6954a477",
+   "sha1": "6c6aa018e60eedb282a00611d39a224eff942850"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000810.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693410",
+   "size": "3444",
+   "md5": "b8693373abc8e66c17db1a0d7d728cf8",
+   "crc32": "4f4ee94a",
+   "sha1": "2aa7ec4aee703723207ade2b1b27fd63b4d91db6"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000870.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693416",
+   "size": "4344",
+   "md5": "c06df722e23857655bfbe87a2462e90b",
+   "crc32": "b1b5c05c",
+   "sha1": "f48ac1395edaa4dd25b51ad331ca2ea13a39fb9b"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000930.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693421",
+   "size": "2914",
+   "md5": "7c894a7f95d9a39c9460d9e4284a290b",
+   "crc32": "d4a7031b",
+   "sha1": "b115e19899b17e70cc15a892b3931e1500bf0607"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_000990.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693427",
+   "size": "2999",
+   "md5": "ebec7717b873c319dc6c26effe9f817a",
+   "crc32": "b3e2d12b",
+   "sha1": "ecb02301240f55ca6fb77c36da8c2225ff852726"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_001050.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693433",
+   "size": "2324",
+   "md5": "087bd089d2e9d92f1048125057f2ff9b",
+   "crc32": "ec4042ac",
+   "sha1": "203eae9eee0a0816a4f5e9d31dd05d16a56d956b"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_001110.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693439",
+   "size": "2252",
+   "md5": "80585e479690f37e48b9fa2da77b899d",
+   "crc32": "ed14ac3c",
+   "sha1": "e8a390aa612c0eb8fb5450dab78ad5ce3c93dc7c"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_001170.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693445",
+   "size": "2519",
+   "md5": "69c2595bb2f11b1d21a5601d39735a1e",
+   "crc32": "81c7b2ae",
+   "sha1": "024a9d676945f0164a5d65f8b906573e41a17066"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_001230.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693450",
+   "size": "2919",
+   "md5": "9f548e4434c7b74f7165bd33935dcdbf",
+   "crc32": "1d652c52",
+   "sha1": "fba5abf77576778b26a523f4f71bd25642ea1dd7"
+  },
+  {
+   "name": "DynamicPosture.thumbs/DynamicPosture_001290.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "DynamicPosture.m4v",
+   "mtime": "1360693456",
+   "size": "2832",
+   "md5": "ea27f038ba0b13e1ce72405b1b2e76b3",
+   "crc32": "f639eff3",
+   "sha1": "915e1c2b5fa80e693cd06e01a4d9902603a03b40"
+  },
+  {
+   "name": "DynamicPosture_archive.torrent",
+   "source": "metadata",
+   "btih": "91ab45322dded28e505caf1235c53d54c23455a6",
+   "mtime": "1471638762",
+   "size": "31482",
+   "md5": "e73a8c2c48041dc2c3a08031edbdd1c0",
+   "crc32": "ad6c6c0f",
+   "sha1": "8c41cc86d12f7e8bda7f12594be147ddaf4cb061",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "DynamicPosture_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "cb880926b76822bd63df70386fe8e200",
+   "summation": "md5"
+  },
+  {
+   "name": "DynamicPosture_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1471638756",
+   "size": "1024",
+   "md5": "abe76632699db04e7f39535ba8ff90c4",
+   "crc32": "3190f0c6",
+   "sha1": "742e0ccc061fe92acafa49e7ad342bfd9531c141"
+  },
+  {
+   "name": "DynamicPosture_reviews.xml",
+   "source": "original",
+   "mtime": "1449818348",
+   "size": "779",
+   "md5": "6e6d37067b17115101b904f2294607b1",
+   "crc32": "4ca3e2ba",
+   "sha1": "508db6f53b2298916b95559c7607e27d0495e252",
+   "format": "Metadata"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711319255",
+   "size": "3451",
+   "md5": "6f297a2ac77f1de01349e2296305acf3",
+   "crc32": "7011ed31",
+   "sha1": "7807fd67b62b0be58d05d111b44872a1fc9bfdee",
+   "format": "Item Tile"
+  }
+ ],
+ "files_count": 31,
+ "item_last_updated": 1711319256,
+ "item_size": 772596166,
+ "metadata": {
+  "identifier": "DynamicPosture",
+  "uploader": "skip@avgeeks.com",
+  "addeddate": "2013-02-12 18:16:21",
+  "title": "Dynamic Posture",
+  "creator": "NYU",
+  "mediatype": "movies",
+  "collection": [
+   "avgeeks",
+   "ephemera"
+  ],
+  "description": "Narration is dry, but the visuals are repetitively stunning. Presents a study of dynamic posture in action, in motion and in preparation for motion. Demonstrates, using a woman subject, correct and incorrect posture in sitting, walking, running.\n\nThis film can be purchased on DVD and higher quality versions of the film can be purchased for stock footage purposes. Contact footage@avgeeks.com for more information.",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "sound": "sound",
+  "color": "black and white",
+  "publicdate": "2013-02-12 19:00:06",
+  "backup_location": "ia905606_23"
+ },
+ "reviews": [
+  {
+   "reviewbody": "Right, the narration to this is bizarre, sounds like the guy has his mouth wired shut. The images are just of one woman (actually, there are 2 women in one shot in the latter half of the film, something to look forward to!) and she's doing nothing but hop, skipping and jumping for all the film. This could be edited to your favorite tune no doubt. ",
+   "reviewtitle": "We'll be swinging",
+   "reviewer": "Spuzz",
+   "reviewdate": "2015-12-11 07:19:07",
+   "createdate": "2015-12-11 07:19:07",
+   "stars": "3"
+  }
+ ],
+ "server": "dn600202.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn600202": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5421925340"
+    },
+    "sys_last_changed": "2026-06-06 21:01:40.383443"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 348189091,
+ "workable_servers": [
+  "dn600202.us.archive.org"
+ ]
+}

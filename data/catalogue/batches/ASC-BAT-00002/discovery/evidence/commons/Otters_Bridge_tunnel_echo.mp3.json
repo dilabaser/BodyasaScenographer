@@ -1,0 +1,117 @@
+{
+  "pageid": 91482102,
+  "ns": 6,
+  "title": "File:Otters Bridge tunnel echo.mp3",
+  "index": 1,
+  "imagerepository": "local",
+  "imageinfo": [
+    {
+      "size": 421093,
+      "width": 0,
+      "height": 0,
+      "duration": 10.527325,
+      "thumburl": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+      "thumbwidth": 330,
+      "thumbheight": 330,
+      "thumbattribs": [],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Otters_Bridge_tunnel_echo.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Otters_Bridge_tunnel_echo.mp3",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/91482102",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2020-06-23 10:45:32",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Otters Bridge tunnel echo",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "GFDL|License migration redundant|Self-published work|GNU Free Documentation License with different SDC copyright license|Rodhullandemu media|Files with coordinates missing SDC location of creation (53° N, 3° W)|Audio files of England|Otter Bridge tunnel, Dibbinsdale LNR|June 2020 in the Metropolitan Borough of Wirral",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "GPSLatitude": {
+          "value": "53.335040",
+          "source": "commons-desc-page"
+        },
+        "GPSLongitude": {
+          "value": "-2.992110",
+          "source": "commons-desc-page"
+        },
+        "GPSMapDatum": {
+          "value": "WGS-84",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Recording of the echo in Otter Bridge Tunnel, Dibbinsdale Local Nature Reserve.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "2020-06-20",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rodhullandemu\" title=\"User:Rodhullandemu\">Rodhullandemu</a>",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "CC BY-SA 4.0",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Creative Commons Attribution-Share Alike 4.0",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "true",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Attribution": {
+          "value": "By Phil Nash from Wikimedia Commons CC BY-SA 4.0 &amp; GFDL<br><a class=\"external text\" href=\"https://tools.wmflabs.org/pageviews/?project=commons.wikimedia.org&amp;platform=all-access&amp;agent=user&amp;range=latest-20&amp;pages=File:Otters_Bridge_tunnel_echo.mp3\">Views</a>",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "LicenseUrl": {
+          "value": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "commons-desc-page"
+        },
+        "Copyrighted": {
+          "value": "True",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "cc-by-sa-4.0",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "mime": "audio/mpeg",
+      "mediatype": "AUDIO"
+    }
+  ]
+}

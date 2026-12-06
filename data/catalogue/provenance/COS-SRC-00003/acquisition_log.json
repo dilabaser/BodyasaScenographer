@@ -1,0 +1,14 @@
+{
+  "item_id": "COS-SRC-00003",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/publicdomain/",
+  "media_url": "https://archive.org/download/ChineseL1925/ChineseL1925_512kb.mp4",
+  "bytes": 41525125,
+  "sha256": "cc1575240a3b7ae5b4116bac18e208fc772ec303a40fabc2881beb24408e4ab0",
+  "provider_derivative": true,
+  "relevance_class": "dance",
+  "query": "dance"
+}

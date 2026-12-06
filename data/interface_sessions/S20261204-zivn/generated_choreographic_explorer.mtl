@@ -1,0 +1,13 @@
+# materials: cutout textures from SAM fragments
+newmtl arch_ground
+Kd 0.831 0.816 0.780
+d 1.00
+
+newmtl arch_pocket
+Kd 0.922 0.902 0.863
+d 0.96
+
+newmtl arch_structure
+Kd 0.949 0.941 0.922
+d 1.00
+

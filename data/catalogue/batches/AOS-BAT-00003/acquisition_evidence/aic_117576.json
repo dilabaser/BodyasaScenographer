@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 117576,
+  "title": "Waves",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBQAFAPQAAGhWOnRhP2haQHdnSIV0XIZ0XIh1Wol4X4t4XoZ4YZKCZ5aCZJSDaJ+KaaKNa6ONa7qsnsW0n8a3psm5osy7qtTAp9rHrdnHseLNswAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAFAAUAAAUVYPA0zrBglaUY1xQxBCVBCYAchRACADs=",
+   "width": 739,
+   "height": 768,
+   "alt_text": "A work made of two-panel folding screen; ink on paper."
+  },
+  "date_display": "1867",
+  "artist_display": "Hine Taizan\nJapanese, 1813-1869",
+  "is_public_domain": true,
+  "image_id": "c6ab2664-b798-eaba-f6dc-1862f5905beb"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

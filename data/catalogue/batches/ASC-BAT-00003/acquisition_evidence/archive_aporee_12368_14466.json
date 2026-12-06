@@ -1,0 +1,155 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710607.ca.archive.org",
+    "dir": "/0/items/aporee_12368_14466"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710607.ca.archive.org",
+    "dir": "/0/items/aporee_12368_14466"
+   }
+  ]
+ },
+ "created": 1795468290,
+ "d1": "dn601300.us.archive.org",
+ "dir": "/0/items/aporee_12368_14466",
+ "files": [
+  {
+   "name": "LuxembourgGrundTunnelundAufzug20.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "139.99",
+   "mtime": "1361499567",
+   "size": "4479731",
+   "md5": "fd8116f11a4970a0a74af5db78756393",
+   "crc32": "7604e40d",
+   "sha1": "e2f76ec509cb4c811038152d8f770df89618bf23",
+   "title": "Luxembourg - tunnel and elevat",
+   "artist": "fs",
+   "album": "radio aporee ::: maps",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "LuxembourgGrundTunnelundAufzug20.mp3_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1361499567",
+   "size": "1780",
+   "md5": "2ca5c942d3c146f7fcc4e4157dbc55f8",
+   "crc32": "a20da5cd",
+   "sha1": "e08d4afb18875304d83effe7fd33a324e58b37ca"
+  },
+  {
+   "name": "LuxembourgGrundTunnelundAufzug20.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "LuxembourgGrundTunnelundAufzug20.mp3",
+   "mtime": "1361499624",
+   "size": "1686605",
+   "md5": "5900bee8bdc69998156e496e42471cd4",
+   "crc32": "d9f9d058",
+   "sha1": "2b220c9505ee9d0049d184ea5405fc2cc18befba",
+   "length": "139.86",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "LuxembourgGrundTunnelundAufzug20.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "LuxembourgGrundTunnelundAufzug20.mp3",
+   "mtime": "1415610284",
+   "size": "8076",
+   "md5": "bd2bb70e87b1eec61554897b31cd5379",
+   "crc32": "44fe2633",
+   "sha1": "8cd9f1f89b8fedecb759d0a669819a50f2f05514"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711754030",
+   "size": "2440",
+   "md5": "11595f7961a8153297b6d6c58b2d6b5e",
+   "crc32": "cecd00f6",
+   "sha1": "5195d666e5dd279bbbe5bf2c9faf276a0e520e3c",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_12368_14466_archive.torrent",
+   "source": "metadata",
+   "btih": "2ad2fa72175935f64e456bc1a8a4f13011a6ed82",
+   "mtime": "1471734095",
+   "size": "2144",
+   "md5": "38e0e3795111935a0519c46ae09a6360",
+   "crc32": "81cc80f8",
+   "sha1": "12763a34b09c787fe5638ab7661fcbe332a52a11",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_12368_14466_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "6a95e7873a93af0f5c06f59dd26736b9",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_12368_14466_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1788961793",
+   "size": "1904",
+   "md5": "5812e6eec6e3a42af95a16a950b1046a",
+   "crc32": "53309430",
+   "sha1": "d0f1895d67ec290d69b7b366cea9988cec9d1085"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1788961794,
+ "item_size": 6182680,
+ "metadata": {
+  "identifier": "aporee_12368_14466",
+  "altitude": "257",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=49.6082940426; longitude=6.13489061594; elevation=257; name=28 Montée du Gründ, Luxembourg; date=2011-11-17 13:44:00 Europe/Luxembourg;",
+  "creator": "Frank Schulte",
+  "date": "2011-11-17 13:44:00",
+  "description": "Walking inside a pedestrian tunnel then taking the elevator to the upper part of the town. The sound of steps and people talking in the reverbing tunnel- then the enclosed atmosphere inside the elevator and finally an automatic voice and the opening of the elevator door. <br /><br />international city scapes - topographic field recordings and social ambiences",
+  "latitude": "49.6082940426",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "longitude": "6.13489061594",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=12368\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Luxembourg",
+  "title": "luxembourg, grund, pedestrian tunnel and elevator",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-02-22 02:19:27",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-02-22 02:19:27",
+  "boxid": "OL100020209",
+  "backup_location": "ia905607_14"
+ },
+ "server": "dn601300.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601300": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5619900880"
+    },
+    "sys_last_changed": "2026-09-09 13:50:01.242267"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 2032028173,
+ "workable_servers": [
+  "dn601300.us.archive.org"
+ ]
+}

@@ -1,0 +1,238 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/9c7f1f712edc4b3196e8dcca39a9a537",
+  "uid": "9c7f1f712edc4b3196e8dcca39a9a537",
+  "name": "Side Chair",
+  "staffpickedAt": null,
+  "viewCount": 8034,
+  "likeCount": 354,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/none-9c7f1f712edc4b3196e8dcca39a9a537",
+  "embedUrl": "https://sketchfab.com/models/9c7f1f712edc4b3196e8dcca39a9a537/embed",
+  "commentCount": 1,
+  "isDownloadable": true,
+  "publishedAt": "2020-02-21T19:36:49.641718",
+  "tags": [
+    {
+      "name": "decorative",
+      "slug": "decorative",
+      "uri": "https://api.sketchfab.com/v3/tags/decorative"
+    },
+    {
+      "name": "furniture",
+      "slug": "furniture",
+      "uri": "https://api.sketchfab.com/v3/tags/furniture"
+    },
+    {
+      "name": "italian",
+      "slug": "italian",
+      "uri": "https://api.sketchfab.com/v3/tags/italian"
+    },
+    {
+      "name": "polycount",
+      "slug": "polycount",
+      "uri": "https://api.sketchfab.com/v3/tags/polycount"
+    },
+    {
+      "name": "smithsonian",
+      "slug": "smithsonian",
+      "uri": "https://api.sketchfab.com/v3/tags/smithsonian"
+    },
+    {
+      "name": "italian-design",
+      "slug": "italian-design",
+      "uri": "https://api.sketchfab.com/v3/tags/italian-design"
+    },
+    {
+      "name": "side-chair",
+      "slug": "side-chair",
+      "uri": "https://api.sketchfab.com/v3/tags/side-chair"
+    },
+    {
+      "name": "smithsonian-institution",
+      "slug": "smithsonian-institution",
+      "uri": "https://api.sketchfab.com/v3/tags/smithsonian-institution"
+    },
+    {
+      "name": "cartoon",
+      "slug": "cartoon",
+      "uri": "https://api.sketchfab.com/v3/tags/cartoon"
+    },
+    {
+      "name": "futuristic",
+      "slug": "futuristic",
+      "uri": "https://api.sketchfab.com/v3/tags/futuristic"
+    },
+    {
+      "name": "wood",
+      "slug": "wood",
+      "uri": "https://api.sketchfab.com/v3/tags/wood"
+    },
+    {
+      "name": "smithsonian-digitization-program_office",
+      "slug": "smithsonian-digitization-program_office",
+      "uri": "https://api.sketchfab.com/v3/tags/smithsonian-digitization-program_office"
+    },
+    {
+      "name": "cooper-hewitt",
+      "slug": "cooper-hewitt",
+      "uri": "https://api.sketchfab.com/v3/tags/cooper-hewitt"
+    },
+    {
+      "name": "smithsonian-design-museum",
+      "slug": "smithsonian-design-museum",
+      "uri": "https://api.sketchfab.com/v3/tags/smithsonian-design-museum"
+    },
+    {
+      "name": "pergolesi",
+      "slug": "pergolesi",
+      "uri": "https://api.sketchfab.com/v3/tags/pergolesi"
+    },
+    {
+      "name": "decorative-arts",
+      "slug": "decorative-arts",
+      "uri": "https://api.sketchfab.com/v3/tags/decorative-arts"
+    },
+    {
+      "name": "gilt-wood",
+      "slug": "gilt-wood",
+      "uri": "https://api.sketchfab.com/v3/tags/gilt-wood"
+    },
+    {
+      "name": "italian-style",
+      "slug": "italian-style",
+      "uri": "https://api.sketchfab.com/v3/tags/italian-style"
+    },
+    {
+      "name": "northern-italy",
+      "slug": "northern-italy",
+      "uri": "https://api.sketchfab.com/v3/tags/northern-italy"
+    }
+  ],
+  "categories": [
+    {
+      "name": "cultural-heritage-history"
+    },
+    {
+      "name": "furniture-home"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "302f5d053e5847e0b5ae5ed34a562dec",
+        "size": 516,
+        "width": 64,
+        "url": "https://media.sketchfab.com/models/9c7f1f712edc4b3196e8dcca39a9a537/thumbnails/756cb17b97b14d7ebc139ab730e6abc8/802d14d504be4c8cbf2f76fd0958b26a.jpeg",
+        "height": 36
+      },
+      {
+        "uid": "a32a5c85beda4bbb941c776e932d2b7b",
+        "size": 2300,
+        "width": 256,
+        "url": "https://media.sketchfab.com/models/9c7f1f712edc4b3196e8dcca39a9a537/thumbnails/756cb17b97b14d7ebc139ab730e6abc8/c68845534ff64e14ac2b50fdb303be57.jpeg",
+        "height": 144
+      },
+      {
+        "uid": "31141a366938454f8790a92a43bfe013",
+        "size": 12620,
+        "width": 720,
+        "url": "https://media.sketchfab.com/models/9c7f1f712edc4b3196e8dcca39a9a537/thumbnails/756cb17b97b14d7ebc139ab730e6abc8/2dddfd4cc59547a8bcc5ab75c47ada1d.jpeg",
+        "height": 405
+      },
+      {
+        "uid": "cc7698e1ca094ff6bb5a34deaaa5c2fc",
+        "size": 23732,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/9c7f1f712edc4b3196e8dcca39a9a537/thumbnails/756cb17b97b14d7ebc139ab730e6abc8/787880f8c11743fc9c06e12048c04015.jpeg",
+        "height": 576
+      },
+      {
+        "uid": "ffb3322871034da2b91b4e8afaab9c4e",
+        "size": 82967,
+        "width": 1920,
+        "url": "https://media.sketchfab.com/models/9c7f1f712edc4b3196e8dcca39a9a537/thumbnails/756cb17b97b14d7ebc139ab730e6abc8/c547324f86c94b7fbb2f72ac9a80c17f.jpeg",
+        "height": 1080
+      }
+    ]
+  },
+  "user": {
+    "uid": "27357ad36f1b4038aa95f6290e6e39be",
+    "username": "Smithsonian",
+    "displayName": "The Smithsonian Institution",
+    "profileUrl": "https://sketchfab.com/Smithsonian",
+    "account": "prem",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/109093e6abba4781a75084e1dc91c376",
+      "images": [
+        {
+          "size": 2136,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/109093e6abba4781a75084e1dc91c376/18cb53437afe4f98a725796fda1a1e7d.png",
+          "height": 32
+        },
+        {
+          "size": 3919,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/109093e6abba4781a75084e1dc91c376/2d43972de92144f6ac8d16d20fcd0b0c.png",
+          "height": 48
+        },
+        {
+          "size": 9057,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/109093e6abba4781a75084e1dc91c376/0dcfb687b639447087c3dbbe1f3aaf6a.png",
+          "height": 90
+        },
+        {
+          "size": 10340,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/109093e6abba4781a75084e1dc91c376/c82e2b497da1474da172b359c070e517.png",
+          "height": 100
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/27357ad36f1b4038aa95f6290e6e39be"
+  },
+  "description": "Smithsonian source data can be found [here](https://ids.si.edu/ids/media_view?id=3d_package:57d30b85-3549-40dc-99c3-255249867462)\n\nThis media file is in the public domain (free of copyright restrictions). You can copy, modify, and distribute this work without contacting the Smithsonian. For more information and to review the 3D disclaimer, visit the Smithsonian’s [Terms of Use](https://www.si.edu/Termsofuse) page.\n\nSide Chair\n\nStyle of: Michelangelo Pergolesi, Italian, active ca. 1760–1801  \n\nMedium: Carved, polychromed, gilt wood\n\nMade in: Northern Italy\n\nDate: ca. 1785\n\nCredit Line: Gift of the Countess Costantini\n\nAccession Number: 1924-6-1\n\nData Source: Cooper Hewitt, Smithsonian Design Museum\n\nEDAN-URL:  edanmdm:chndm_1924-6-1",
+  "faceCount": 100142,
+  "createdAt": "2020-02-21T19:35:51.371782",
+  "vertexCount": 49998,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 3,
+      "size": 26705512,
+      "type": "glb",
+      "textureMaxResolution": 4096,
+      "faceCount": 100142,
+      "vertexCount": 93809
+    },
+    "gltf": {
+      "textureCount": 3,
+      "size": 24176810,
+      "type": "gltf",
+      "textureMaxResolution": 4096,
+      "faceCount": 100142,
+      "vertexCount": 93809
+    },
+    "source": {
+      "textureCount": null,
+      "size": 52286340,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 10048059,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": {
+    "uid": "7c23a1ba438d4306920229c12afcb5f9",
+    "label": "CC0 Public Domain"
+  }
+}

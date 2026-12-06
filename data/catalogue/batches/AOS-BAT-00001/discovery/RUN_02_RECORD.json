@@ -1,0 +1,78 @@
+{
+  "run": "run_02",
+  "started_local": "2026-11-23 22:14",
+  "finished_utc": "2026-11-23T19:31:05+00:00",
+  "exit": "process exited; console ends with 29 candidates written (exit code 0)",
+  "code": {
+    "src/acquisition/discovery.py sha256_now": "a3d9ecec9dcd166c9fa6f4f55515f46ec4cc72fc4aac1da3f50a89ac2774f6f1",
+    "note": "Run 02 executed the version loaded at 22:14. The run-archiving block in Discovery.run() was added at about 22:17 while the run was in progress; it did not affect this run (the output folder was empty). All other code is identical."
+  },
+  "python": "3.12.10",
+  "queries_total": 34,
+  "queries_failed": 10,
+  "failed": [
+    {
+      "provider": "openverse",
+      "category": "C",
+      "query": "tensile membrane structure",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "C",
+      "query": "textile installation",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "C",
+      "query": "suspended fabric installation",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "C",
+      "query": "fabric pavilion",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "B",
+      "query": "immersive installation",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "B",
+      "query": "stage set design theatre",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "B",
+      "query": "light installation",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "B",
+      "query": "installation art room",
+      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    },
+    {
+      "provider": "openverse",
+      "category": "B",
+      "query": "projection mapping installation",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    },
+    {
+      "provider": "openverse",
+      "category": "B",
+      "query": "mirror installation",
+      "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+    }
+  ],
+  "retries": 44,
+  "candidates": 29,
+  "rejected_records": 1
+}

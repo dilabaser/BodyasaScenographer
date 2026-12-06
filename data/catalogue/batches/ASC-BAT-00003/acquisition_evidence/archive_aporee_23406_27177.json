@@ -1,0 +1,156 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710608.ca.archive.org",
+    "dir": "/0/items/aporee_23406_27177"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710608.ca.archive.org",
+    "dir": "/0/items/aporee_23406_27177"
+   }
+  ]
+ },
+ "created": 1795468480,
+ "d1": "dn801707.us.archive.org",
+ "dir": "/0/items/aporee_23406_27177",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1712008841",
+   "size": "2672",
+   "md5": "e1205744c50ebd3fa0325f4126cd44cc",
+   "crc32": "b0267998",
+   "sha1": "6f447822ba6beb928c22827376fe048cf28e2ef7",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_23406_27177_archive.torrent",
+   "source": "metadata",
+   "btih": "de5e7b9354bed264ff0d24d759b5d32f4fa4a178",
+   "mtime": "1473375209",
+   "size": "2240",
+   "md5": "584b000bb14989935c74a2d2ce93a0e9",
+   "crc32": "1d5ef533",
+   "sha1": "8936b2a19c872f1c9c649a91a90763ed4a4f7f02",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_23406_27177_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "a16d15d1c3e69fc3dcd82a75e2813d2b",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_23406_27177_meta.sqlite",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1401444471",
+   "size": "9216",
+   "md5": "0f5f0fd5d4609faa33dffb0d0def95fa",
+   "crc32": "51c56bc6",
+   "sha1": "2798e23c8b7a31344eed1c3d499e254c87d9effd"
+  },
+  {
+   "name": "aporee_23406_27177_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1775762887",
+   "size": "1680",
+   "md5": "89e2d094be4bfb443eccd51550b2ae71",
+   "crc32": "4db74bb2",
+   "sha1": "375a57af855bdc3df936fc164a1a68763526b645"
+  },
+  {
+   "name": "buzz.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "124.03",
+   "height": "0",
+   "width": "0",
+   "mtime": "1401444454",
+   "size": "4966464",
+   "md5": "c784400642c4c52e1e964586ec2d2815",
+   "crc32": "025fa910",
+   "sha1": "3029f821ec353a94e5b28531581cf569f3fa0c22",
+   "title": "power station / Morasko, campus of UAM univeristy",
+   "artist": "maciej janasik",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown"
+  },
+  {
+   "name": "buzz.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "buzz.mp3",
+   "mtime": "1401444486",
+   "size": "1233492",
+   "md5": "dd6b2374cf2770caf0c4a84e17cb3370",
+   "crc32": "3b0feabd",
+   "sha1": "6583d2bcf925ab975b8792da2ae02213adf71124",
+   "length": "124.01",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "buzz.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "buzz.mp3",
+   "mtime": "1414420502",
+   "size": "6545",
+   "md5": "0635b1f8728a4dfb0902dfacc9278d7c",
+   "crc32": "15bed16f",
+   "sha1": "2842df867602df3c7cd87a7586e2f2c31b0b0562"
+  }
+ ],
+ "files_count": 8,
+ "item_last_updated": 1775762887,
+ "item_size": 6222309,
+ "metadata": {
+  "identifier": "aporee_23406_27177",
+  "altitude": "96",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=52.468780834873; longitude=16.921429038048; elevation=96; name=Umultowska 89B, Kampus UAM Morasko, 61-614 Poznan, Poland; date=2014-05-21 21:38:00 Europe/Warsaw;",
+  "creator": "maciej janasik",
+  "date": "2014-05-21 21:38:00",
+  "description": "recorded at the door of a power station. coarse buzz of a transformer. bird chirps echoing of a wall of a nearby building.",
+  "latitude": "52.468780834873",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "16.921429038048",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=23406\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Warsaw",
+  "title": "Morasko, campus of UAM univeristy - power station",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2014-05-30 10:07:35",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2014-05-30 10:07:35",
+  "boxid": "OL100020603",
+  "backup_location": "ia905808_14"
+ },
+ "server": "dn801707.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801707": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5620034670"
+    },
+    "sys_last_changed": "2026-09-09 15:01:48.329541"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 2108983946,
+ "workable_servers": [
+  "dn801707.us.archive.org"
+ ]
+}

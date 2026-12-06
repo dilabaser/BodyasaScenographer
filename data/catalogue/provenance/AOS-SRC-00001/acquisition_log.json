@@ -1,0 +1,65 @@
+{
+  "item_id": "AOS-SRC-00001",
+  "script": "src/acquisition/register_met_object.py",
+  "script_version": "0.1.0",
+  "python": "3.12.10",
+  "api_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/344317",
+  "api_response": {
+    "final_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/344317",
+    "status": 200,
+    "content_type": "application/json",
+    "content_length": "2662",
+    "last_modified": "",
+    "etag": ""
+  },
+  "api_record_sha256": "e36d77b3cb496d8f95a4e3fbffa0c7d66063f1f90ea1f3e5f5e1bbe813b8e78e",
+  "pre_download_checks": [
+    {
+      "check": "API object ID matches 344317",
+      "passed": true,
+      "value": "344317"
+    },
+    {
+      "check": "isPublicDomain is true",
+      "passed": true,
+      "value": "True"
+    },
+    {
+      "check": "primaryImage URL present",
+      "passed": true,
+      "value": "https://images.metmuseum.org/CRDImages/dp/original/DP807882.jpg"
+    },
+    {
+      "check": "image URL uses https",
+      "passed": true,
+      "value": "https"
+    },
+    {
+      "check": "image URL on official Met image host",
+      "passed": true,
+      "value": "images.metmuseum.org"
+    }
+  ],
+  "image_url": "https://images.metmuseum.org/CRDImages/dp/original/DP807882.jpg",
+  "image_response": {
+    "final_url": "https://images.metmuseum.org/CRDImages/dp/original/DP807882.jpg",
+    "status": 200,
+    "content_type": "image/jpeg",
+    "content_length": "2917523",
+    "last_modified": "Tue, 01 Jun 2021 06:21:05 GMT",
+    "etag": "\"6070944dae56d71:0\""
+  },
+  "download_started": "2026-11-23T00:00:26+00:00",
+  "registered": "2026-11-23T00:00:28+00:00",
+  "licence": "CC0-1.0",
+  "licence_basis": "Met Open Access; API field isPublicDomain = true",
+  "met_accession_number": "1971.513.59",
+  "met_object_id": 344317,
+  "measured": {
+    "sha256": "f98f83cebe75674198390ca89df1725c956eab95e7b6580b92af9dd96e10485d",
+    "file_size_bytes": 2917523,
+    "width_px": 1915,
+    "height_px": 1833,
+    "format": "jpg"
+  }
+}

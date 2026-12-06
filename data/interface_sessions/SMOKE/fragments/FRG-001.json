@@ -1,0 +1,48 @@
+{
+  "fragment_id": "FRG-001",
+  "session": "SMOKE",
+  "source_item_id": "AOS-SRC-00007",
+  "source_file": "data/anatomy_of_space/raw/image/AOS-SRC-00007/aic_181741_default.jpg",
+  "source_sha256": "de031eefbbf905131342b5bdec3c23ac2db64256cd6762e0ca363b6880713cf9",
+  "method": "sam2.1_point_prompt",
+  "model": {
+    "model": "sam2.1_b.pt",
+    "library": "ultralytics 8.4.183",
+    "device": "cpu",
+    "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+    "seconds": 3.31
+  },
+  "prompt": {
+    "points": [
+      [
+        300,
+        300
+      ]
+    ],
+    "labels": [
+      1
+    ]
+  },
+  "measured_features": {
+    "bbox": [
+      68,
+      39,
+      711,
+      1656
+    ],
+    "aspect_w_h": 0.429,
+    "fill_ratio": 0.947,
+    "porosity": 0.0,
+    "solidity": 0.973,
+    "edge_density": 0.093,
+    "vertical_structure": 0.23,
+    "lower_centre_fill": 0.939,
+    "upper_band_fill": 0.97,
+    "mean_luminance": 0.251
+  },
+  "measurement_basis": "direct (mask geometry + pixel statistics)",
+  "suggested_affordance": "invites_circling",
+  "suggestion_rule": "tall, narrow, free-standing silhouette (column-like)",
+  "suggestion_status": "rule-based suggestion; designer decides",
+  "created": "2026-11-24T00:24:08"
+}

@@ -1,0 +1,269 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711206.ca.archive.org",
+    "dir": "/0/items/ZAMBEZI_WOMEN_onCjamFM"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711206.ca.archive.org",
+    "dir": "/0/items/ZAMBEZI_WOMEN_onCjamFM"
+   }
+  ]
+ },
+ "created": 1795468262,
+ "d1": "ia600406.us.archive.org",
+ "d2": "ia800406.us.archive.org",
+ "dir": "/15/items/ZAMBEZI_WOMEN_onCjamFM",
+ "files": [
+  {
+   "name": "01_Zambezi_Women_Remixes_on_CjamFM_9Feb15.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "01_Zambezi_Women_Remixes_on_CjamFM_9Feb15.mp3",
+   "mtime": "1424470498",
+   "size": "237240",
+   "md5": "f8d9eee63bf9dabc1684dc3bbf4df896",
+   "crc32": "9d35c3de",
+   "sha1": "379d711939b0587f0e63a61af6eb32a1038d0799"
+  },
+  {
+   "name": "01_Zambezi_Women_Remixes_on_CjamFM_9Feb15.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "24:08",
+   "height": "0",
+   "width": "0",
+   "title": "Zambezi_Women_Remixes_on_CjamFM_9Feb15",
+   "creator": "Garth Rennie",
+   "bitrate": "160",
+   "album": "Cjam Soundscape Rhythms",
+   "mtime": "1424468217",
+   "size": "28982034",
+   "md5": "8dd70da9f3ecb3a6344f189f3119b9e3",
+   "crc32": "435cddc9",
+   "sha1": "fb15f663293168f9d845a5993057900a5df6f999",
+   "artist": "Garth Rennie",
+   "genre": "Radio",
+   "external-identifier": "urn:acoustid:c3702b32-0fbf-42fd-9617-ec2f631932e2",
+   "external-identifier-match-date": "acoustid:2019-03-13T04:25:42Z"
+  },
+  {
+   "name": "01_Zambezi_Women_Remixes_on_CjamFM_9Feb15.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "01_Zambezi_Women_Remixes_on_CjamFM_9Feb15.mp3",
+   "mtime": "1424469390",
+   "size": "14039601",
+   "md5": "9d4acc24699d6d01412626e9988b7c8d",
+   "crc32": "0ad427e0",
+   "sha1": "fd77e3d4cf3b1662284351080c0ed22c5a200271",
+   "length": "1448.99",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "01_Zambezi_Women_Remixes_on_CjamFM_9Feb15.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "01_Zambezi_Women_Remixes_on_CjamFM_9Feb15.mp3",
+   "mtime": "1424469598",
+   "size": "9249",
+   "md5": "18fa07000affd796a3a8d8cc132850a8",
+   "crc32": "de32cd75",
+   "sha1": "e5f48172d9dda4048063a2be392579b213be3c01"
+  },
+  {
+   "name": "01_Zambezi_Women_Remixes_on_CjamFM_9Feb15_esshigh.json.gz",
+   "source": "derivative",
+   "format": "Essentia High GZ",
+   "original": "01_Zambezi_Women_Remixes_on_CjamFM_9Feb15_esslow.json.gz",
+   "mtime": "1424470653",
+   "size": "2113",
+   "md5": "8c9902a9738d09a0a3cfba1c3b8c9986",
+   "crc32": "1d6a23fa",
+   "sha1": "35d31156801ef7006178a85319428607364685b3"
+  },
+  {
+   "name": "01_Zambezi_Women_Remixes_on_CjamFM_9Feb15_esslow.json.gz",
+   "source": "derivative",
+   "format": "Essentia Low GZ",
+   "original": "01_Zambezi_Women_Remixes_on_CjamFM_9Feb15.mp3",
+   "mtime": "1424470447",
+   "size": "38913",
+   "md5": "1218b22b26bab2a71f15936b2a08ffce",
+   "crc32": "d5d58c93",
+   "sha1": "89100e0c6edf9e29e7004a8284ea640607617a89"
+  },
+  {
+   "name": "01_Zambezi_Women_Remixes_on_CjamFM_9Feb15_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "01_Zambezi_Women_Remixes_on_CjamFM_9Feb15.mp3",
+   "mtime": "1424469794",
+   "size": "296455",
+   "md5": "23f917dbe1cf9e9dc7ebc76e6a7518bd",
+   "crc32": "a1f1c6f4",
+   "sha1": "96e142a0131ffa082c158528bb94fe7c4791aff1"
+  },
+  {
+   "name": "02_Soundscape_Rhythms-20150209-part2.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "02_Soundscape_Rhythms-20150209-part2.mp3",
+   "mtime": "1424470631",
+   "size": "745416",
+   "md5": "e5a77e000e6e30a1011f3694a20af6ae",
+   "crc32": "0e432f2b",
+   "sha1": "ac23f287eced31992ea3906e159ed8dadbbe094c"
+  },
+  {
+   "name": "02_Soundscape_Rhythms-20150209-part2.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "66:14",
+   "height": "0",
+   "width": "0",
+   "title": "809-Soundscape_Rhythms-20150209-part2",
+   "creator": "Garth Rennie",
+   "bitrate": "128",
+   "album": "Cjam Soundscape Rhythms",
+   "mtime": "1424469240",
+   "size": "63593507",
+   "md5": "e34d1ae5fe65fe3b2f43093c591881cc",
+   "crc32": "da84e5af",
+   "sha1": "4eda859cc105138ad82a4d86b466bfa60747fa0f",
+   "artist": "Garth Rennie",
+   "genre": "Radio",
+   "external-identifier": "urn:acoustid:6b69925c-8e19-4eb2-b6f0-4d5a7f0eaff9",
+   "external-identifier-match-date": "acoustid:2019-03-13T04:25:42Z"
+  },
+  {
+   "name": "02_Soundscape_Rhythms-20150209-part2.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "02_Soundscape_Rhythms-20150209-part2.mp3",
+   "mtime": "1424469545",
+   "size": "38083682",
+   "md5": "4b678c4f6d1ae36c719f13ae7611c2e4",
+   "crc32": "149da3b9",
+   "sha1": "c57d971cb64bd48591bb66a2eb44fa40f9b5f2f1",
+   "length": "3974.45",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "02_Soundscape_Rhythms-20150209-part2.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "02_Soundscape_Rhythms-20150209-part2.mp3",
+   "mtime": "1424469783",
+   "size": "9116",
+   "md5": "73f9281b7fe95d024984eaf4995b8d39",
+   "crc32": "95eb3fe8",
+   "sha1": "fe4a04e497ae9894d4fb5d107c96f0370ab5af06"
+  },
+  {
+   "name": "02_Soundscape_Rhythms-20150209-part2_esshigh.json.gz",
+   "source": "derivative",
+   "format": "Essentia High GZ",
+   "original": "02_Soundscape_Rhythms-20150209-part2_esslow.json.gz",
+   "mtime": "1424470647",
+   "size": "2050",
+   "md5": "ca0c9288460324c990d620ec3035cd6f",
+   "crc32": "1c1621bd",
+   "sha1": "236a4abe873bfe4b307d820c6390435555620a36"
+  },
+  {
+   "name": "02_Soundscape_Rhythms-20150209-part2_esslow.json.gz",
+   "source": "derivative",
+   "format": "Essentia Low GZ",
+   "original": "02_Soundscape_Rhythms-20150209-part2.mp3",
+   "mtime": "1424470299",
+   "size": "63135",
+   "md5": "093ffe2fe73261f4ca153dd552c1da79",
+   "crc32": "a5f5a4bf",
+   "sha1": "5862d0cc28946efb84ae1961f59ed4f0ef6cc10f"
+  },
+  {
+   "name": "02_Soundscape_Rhythms-20150209-part2_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "02_Soundscape_Rhythms-20150209-part2.mp3",
+   "mtime": "1424469820",
+   "size": "255960",
+   "md5": "ca03d436693a93b0325185187da9af37",
+   "crc32": "fe1151c3",
+   "sha1": "d878576716cf0d891d72568bfdf20ba8290ced67"
+  },
+  {
+   "name": "ZAMBEZI_WOMEN_onCjamFM_archive.torrent",
+   "source": "metadata",
+   "btih": "921c2da822b99e23e31c7f92570816a0ff63a9d5",
+   "mtime": "1552451169",
+   "size": "9933",
+   "md5": "d315457f3aec35a98949852390709fdf",
+   "crc32": "40d98e6a",
+   "sha1": "b03a29786e6c307e6633567d7fb2967d8671c392",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "ZAMBEZI_WOMEN_onCjamFM_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "740b3c3118c03620453ee55125bcd95a",
+   "summation": "md5"
+  },
+  {
+   "name": "ZAMBEZI_WOMEN_onCjamFM_meta.xml",
+   "source": "original",
+   "mtime": "1776723305",
+   "size": "3797",
+   "format": "Metadata",
+   "md5": "20e4cdc7ee583918a045cb823da7daa2",
+   "crc32": "af1b2150",
+   "sha1": "54f091b221698c96b08bc3a011fa7721433b2409"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1534485316",
+   "size": "2874",
+   "md5": "181aef6e518e70aa0ca476b9753c9d33",
+   "crc32": "1bb3a516",
+   "sha1": "99e7af259d398ad264f630059751b7aca2a442a7",
+   "format": "Item Tile",
+   "rotation": "0"
+  }
+ ],
+ "files_count": 18,
+ "item_last_updated": 1776723305,
+ "item_size": 146375075,
+ "metadata": {
+  "mediatype": "audio",
+  "title": "ZAMBEZI WOMEN on Cjam FM",
+  "description": "On 9 February, the \"Radio correspondences of Women Artists\" (compilation of remix responses) went on-air to listeners across the Windsor/ Detroit border. Garth Rennie featured some of the tracks in his show \"Soundscape-Rhythms\" on Cjam 99.1 FM, a community and campus radio in Windsor CA. More to come, Garth says! Garth's listeners are accustomed hearing feeds from Africa in his live on-air mixes. The area Windsor/ Detroit has a large African community of its own and, Garth has often featured the recordings and releases of collective audio radio projects from the continent. Some of those are reappearing here in the radio-remix of the \"Zambezi Women Call-out\", like recordings from Notting Hill Gate Carnival in London (No-Go-Zones Project), from the \"Durban Sings Project\" (including also Sirpa Jokinen's remix) and \"Long Walk\" in South Africa.\n\nGael Segalen (France) and Pamela Kenmoe  (US) & Chiwoniso Maraire; Linda Gabriel; Ruvimbo Tenga (Zimbabwe); Zambia Popular Theatre Alliance (ZAPOTA)\nDonna Maya (Germany) & Soneni Gwizi (Zimbabwe)\nAntye Greie (Finland) & Ruvimbo Tenga (Zimbabwe)\nInge van den Kroonenberg and \"the Genetic Choir\" (Netherlands) - Virginia Phiri (Zimbabwe)\nAnna Stereopoulou (Greece) - Virginia Phiri (Zimbabwe)\n&  Sirpa Jokinen \"Esodora Debruin's story' (remix to Durban Sings Project)\n\nWarmest thanks to Garth for his dedicated listening to the voices of the people from the continent and, for amplifying now the Sonic cross-cultural exchange of Women Artists for the Windsor/ Detroit communities - and for all online listeners.\n\nAll listeners are warmly invited to continue the correspondence by using the Remixes in broadcasts, sound- and radio pieces, or perhaps in a sound track for a film, and so on...\n\neasy download mp3 version of the compilation \n(51.7 MB; 39 minutes; 15 mp3 tracks)\nRadio correspondence of Women Artists \nhttps://archive.org/details/World_Radio_Day_2015\n\ncompilation of remixes (more infos on each remix artist):\nhttps://soundcloud.com/radio-continental-drift/sets/sonic-cross-cultural-exchanges \n\nA special playlist inviting for contributions was released in October 2014 on the occasion of the Sound::Gender::Feminism::Activism symposium at London College of Communication, UAL hosted by CRISAP and \"Her Noise Archive\".\n\n\"Women Artists from Zambia and Zimbabwe raising their voices\":\nhttps://archive.org/details/BOTH_SIDES_OF_THE_ZAMBEZI_61 part 1\nhttps://archive.org/details/BOTH_SIDES_OF_THE_ZAMBEZI_166 part 2\n(audio: 35 minutes, 33 tracks, 78 MB)",
+  "subject": "Zambia; Zimbabwe; Art; Activism; Sound; Women; Culture; women leaders; women rights; freedom of expression; radio; storytelling; community; field recordings; audio archive; oral history; Gael Segalen; Pamela Kenmoe; Chiwoniso Maraire; Linda Gabriel; Ruvmbo Tenga; Zambia Popular Theatre Alliance; Donna Maya;  Soneni Gwizi; Antye Greie; Inga van den Kroonenberg; Virginia Phiri; Anna Stereopoulou; Sirpa Jokinen; Durban Sings; CjamFM; Garth Rennie; Soundscape Rhythyms; Windsor; Detroit; Canada; community radio; radio continental drift",
+  "licenseurl": "http://creativecommons.org/licenses/by-sa/4.0/",
+  "identifier": "ZAMBEZI_WOMEN_onCjamFM",
+  "uploader": "long_walk_abridged@yahoo.co.uk",
+  "addeddate": "2015-02-20 21:55:05.365485",
+  "publicdate": "2015-02-20 21:55:24",
+  "date": "09-02-2015",
+  "year": "2015",
+  "collection": [
+   "radiocontinentaldrift",
+   "podcasts"
+  ],
+  "backup_location": "ia905301_16",
+  "external_metadata_update": "2019-03-13T04:25:42Z"
+ },
+ "server": "ia600406.us.archive.org",
+ "uniq": 170393315,
+ "workable_servers": [
+  "ia600406.us.archive.org",
+  "ia800406.us.archive.org"
+ ]
+}

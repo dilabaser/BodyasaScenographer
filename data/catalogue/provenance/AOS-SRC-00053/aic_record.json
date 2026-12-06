@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 8232,
+  "title": "Landscape of the Four Seasons",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhCgAFAPUAAF5XPnRoTHZrTnhrTnlwUnlyV3p2WoB1VYF2WYd7W42AXY2CYY6GZZCDY5OEY5OFZJOJaJKJapWKaJiLaJ6WdKOTbamadaibdqqbdq6dd6+gerCgeKuegbKlhbGlhrKmhrWpg7qrg8Gwh8O4lse/l8u8kMm/nMXAl8bBn8/FnNDDltLIm8rFo87GodXPo9XLpN7PoODVpQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAKAAUAAAYuQNZrxOl8PKYWKgUrZUSbiirmIoUwjobmAVqdIhdLYDBJICSUwkEhABAWEIYhCAA7",
+   "width": 1024,
+   "height": 488,
+   "alt_text": "A work made of one of a pair six-panel folding screens; ink on paper."
+  },
+  "date_display": "date unknown, possibly 17th century",
+  "artist_display": "Signature of Sesshu Toyo\nJapanese, 1420-1506",
+  "is_public_domain": true,
+  "image_id": "73001150-af5f-9fc9-0216-1b7e729aee14"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

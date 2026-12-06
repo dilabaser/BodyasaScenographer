@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00033",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_27120_31260/factoryPaper2.ogg",
+  "bytes": 2070314,
+  "sha256": "94f931eec3b7dbd025a4c9e9905e40cdff76bb0955872b8f5da2fdadeef60760",
+  "provider_derivative": true,
+  "relevance_class": "fabric",
+  "query": "fabric"
+}

@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 196170,
+  "title": "Transom panels (ramma) from the Phoenix Pavilion (Hōōden)",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhEQAFAPYAADo6Lzk9Lj49NEE+Mz1DMT9AMzhAOkZENkpCM0tFNU9FNk1GN09GN0dCOEhDOkpEOUhEPUtGP09JPk5OPUxMPldFN1JLOVNLOldMOVNJPVBKP1dKPlNOP1VNPVdMPVdOPVxLPVhPPFZQP11TP0ZKQE9PQ1BLQ1BMQVdOQFBPRFtOQl9PQk5QQ05QRldRRVtSQltTQlxTQlxTQ1pWQ15UQVxSRlFSSFtWS11WSV5WSV1XSllVTFRZSldYS1tZTVdbUFhdUV5eU2NZRWFYRmRfR2hcRmBXSmNZSGBZSmdaTWNfUmRfUFxhUV5gVGdiUmdiWWdmX2xqW3xyXYV9Z4x+ZgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAARAAUAAAdXgDtKPjYmERlGODIwFC4ADygONEw8QUcjFSsqSS8EUQEsU0hFRE0SIBwnEAJOOhseUAYkN0JUM0AtPUs/KVITNQwiTzkfGh0YJQdDIRYJCAULAxcxCg2BADs=",
+   "width": 6660,
+   "height": 1925,
+   "alt_text": "Rectangular carving, exceedingly detailed, of two colorful phoenixes with trailing tailfeathers and spread wings amid blossoms and wooden branches."
+  },
+  "date_display": "1893",
+  "artist_display": "Takamura Kо̄un\nJapanese, 1852-1934",
+  "is_public_domain": true,
+  "image_id": "741296ba-aa01-acce-3783-9fd78e2ba09c"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

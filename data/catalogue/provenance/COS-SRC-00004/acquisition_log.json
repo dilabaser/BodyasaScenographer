@@ -1,0 +1,14 @@
+{
+  "item_id": "COS-SRC-00004",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/publicdomain/",
+  "media_url": "https://archive.org/download/WhenYouA1948/WhenYouA1948_512kb.mp4",
+  "bytes": 41943491,
+  "sha256": "e60cad28e99b2f1a1d90230ae39e152a3a552de2a3a52985c857fedb30fc5cf8",
+  "provider_derivative": true,
+  "relevance_class": "collective_movement",
+  "query": "collective_movement"
+}

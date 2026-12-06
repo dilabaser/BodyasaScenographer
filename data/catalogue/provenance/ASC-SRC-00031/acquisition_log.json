@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00031",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/licenses/by/3.0/",
+  "media_url": "https://archive.org/download/aporee_18260_21213/SoundMap201306043.ogg",
+  "bytes": 3801412,
+  "sha256": "5277a7a771a0e71ce23165a1d485786b22a48bdaa9f355a3cd67cc59461a4d14",
+  "provider_derivative": true,
+  "relevance_class": "resonance_echo",
+  "query": "doors_partitions"
+}

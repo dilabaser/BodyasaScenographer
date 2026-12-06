@@ -1,0 +1,104 @@
+{
+  "item_id": "COS-SRC-00001",
+  "batch_id": "COS-BAT-00001",
+  "runner_version": "0.1.0",
+  "python": "3.12.10",
+  "api_url": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&titles=File%3ADanse+serpentine+%28Lumi%C3%A8re%2C+1897%29.webm&prop=videoinfo%7Ccategories%7Cinfo&inprop=url&cllimit=max&viprop=url%7Csize%7Cmime%7Cmediatype%7Cderivatives%7Cextmetadata%7Csha1%7Ctimestamp",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Danse_serpentine_(Lumi%C3%A8re,_1897).webm",
+  "licence": "Public domain",
+  "original_upload": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Danse_serpentine_%28Lumi%C3%A8re%2C_1897%29.webm",
+    "bytes": 158536940,
+    "width": 1366,
+    "height": 1024,
+    "duration_s": 52.791000000000004,
+    "mime": "video/webm",
+    "commons_sha1": "afbad52bc3e5dd8d1c1bb3e49dda179edb063d39",
+    "uploaded": "2024-08-24T02:38:42Z"
+  },
+  "access_copy": {
+    "variant": "480p.vp9.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/11/Danse_serpentine_%28Lumi%C3%A8re%2C_1897%29.webm/Danse_serpentine_%28Lumi%C3%A8re%2C_1897%29.webm.480p.vp9.webm",
+    "bytes": 5300127,
+    "sha256": "d7c658e97b1da390440fcfbba762351bee321933b9adb4bed54fb017492586d1",
+    "measured": {
+      "width_px": 640,
+      "height_px": 480,
+      "doc_type": "webm",
+      "duration_s": 52.792
+    },
+    "measurement_basis": "direct"
+  },
+  "relationship": "access_copy is a Wikimedia transcode of original_upload; one source record",
+  "acquisition_mode": "manual_browser_download",
+  "manual_import": {
+    "browser_filename": "Danse_serpentine_(Lumière,_1897).webm.480p.vp9.webm",
+    "imported_from": "data/catalogue/batches/COS-BAT-00001/manual_inbox/Danse_serpentine_(Lumière,_1897).webm.480p.vp9.webm",
+    "imported_at": "2026-11-23T18:35:05+00:00",
+    "reference_values": {
+      "expected_filename": "Danse_serpentine_(Lumière,_1897).webm.480p.vp9.webm",
+      "expected_bytes": 5300127,
+      "provider_sha1_base36": "k3fm1wli8zdf8gpmszaszqp952nf2fs",
+      "reference_source": "HTTP HEAD upload.wikimedia.org 2026-11-23T18:22:20Z: content-length, x-object-meta-sha1base36, last-modified Sat, 29 Mar 2025 14:28:36 GMT"
+    },
+    "checks": [
+      {
+        "check": "manifest row waiting for media (reviewed_accept)",
+        "passed": true,
+        "value": "reviewed_accept"
+      },
+      {
+        "check": "source not already registered (dedup_key)",
+        "passed": true,
+        "value": "not registered"
+      },
+      {
+        "check": "saved licence evidence still passes all licence checks",
+        "passed": true,
+        "value": "Public domain"
+      },
+      {
+        "check": "evidence and manifest name the same 480p URL",
+        "passed": true,
+        "value": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/11/Danse_serpentine_%28Lumi%C3%A8re%2C_1897%29.webm/Danse_serpentine_%28Lumi%C3%A8re%2C_1897%29.webm.480p.vp9.webm"
+      },
+      {
+        "check": "exactly one file supplied",
+        "passed": true,
+        "value": "Danse_serpentine_(Lumière,_1897).webm.480p.vp9.webm"
+      },
+      {
+        "check": "file type is WebM (EBML header, DocType 'webm')",
+        "passed": true,
+        "value": "webm"
+      },
+      {
+        "check": "size equals Wikimedia-reported size",
+        "passed": true,
+        "value": "5,300,127 vs 5,300,127 bytes"
+      },
+      {
+        "check": "SHA-1 equals Wikimedia-reported checksum",
+        "passed": true,
+        "value": "k3fm1wli8zdf8gpmszaszqp952nf2fs vs k3fm1wli8zdf8gpmszaszqp952nf2fs"
+      },
+      {
+        "check": "frame size equals the 480p transcode",
+        "passed": true,
+        "value": "640x480"
+      },
+      {
+        "check": "duration matches the original film (+/- 1 s)",
+        "passed": true,
+        "value": "52.792 s vs 52.791000000000004 s"
+      },
+      {
+        "check": "SHA-256 not already registered",
+        "passed": true,
+        "value": "new content"
+      }
+    ],
+    "sha1_base36": "k3fm1wli8zdf8gpmszaszqp952nf2fs",
+    "rename_reason": ""
+  }
+}

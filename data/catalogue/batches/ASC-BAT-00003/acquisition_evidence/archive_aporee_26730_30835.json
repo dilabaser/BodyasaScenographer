@@ -1,0 +1,191 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711408.ca.archive.org",
+    "dir": "/0/items/aporee_26730_30835"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711408.ca.archive.org",
+    "dir": "/0/items/aporee_26730_30835"
+   }
+  ]
+ },
+ "created": 1795468477,
+ "d1": "dn601704.us.archive.org",
+ "dir": "/0/items/aporee_26730_30835",
+ "files": [
+  {
+   "name": "Ch463.mp3",
+   "source": "original",
+   "mtime": "1419764820",
+   "size": "2417938",
+   "md5": "9e41bfbde5e2ca049241eb9e3a72d096",
+   "crc32": "264cef1f",
+   "sha1": "0f0bccf8bb6fca14f31e83f8daabafcb168c0104",
+   "format": "VBR MP3",
+   "length": "60.45",
+   "height": "0",
+   "width": "0",
+   "title": "Walking on the graveled path / Tainan south gate 台南大南門",
+   "artist": "justending8@gmail.com",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:513c589a-3453-4bae-b0b0-115954fcf075",
+   "external-identifier-match-date": "acoustid:2019-03-23T11:31:47Z"
+  },
+  {
+   "name": "Ch463.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "Ch463.mp3",
+   "mtime": "1419764844",
+   "size": "671922",
+   "md5": "47c35d3a51a37d8e573c542516f7913e",
+   "crc32": "0e19df23",
+   "sha1": "8b6967c7783b1758555150639f7d724f3ce8aa45",
+   "length": "60.34",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "Ch463.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "Ch463.mp3",
+   "mtime": "1419764847",
+   "size": "10529",
+   "md5": "ea2e0342bd6857f85509b5192485f067",
+   "crc32": "c257981d",
+   "sha1": "6e8490e70a9c3652437b3d8f98ce3998aa6cf8d3"
+  },
+  {
+   "name": "Ch463_esshigh.json.gz",
+   "source": "derivative",
+   "format": "Essentia High GZ",
+   "original": "Ch463_esslow.json.gz",
+   "mtime": "1419764864",
+   "size": "2012",
+   "md5": "ea6e0a96a29e1822385a9577c96eb096",
+   "crc32": "fdf8a0bd",
+   "sha1": "907f518db126524013bf306588b313871092719a"
+  },
+  {
+   "name": "Ch463_esslow.json.gz",
+   "source": "derivative",
+   "format": "Essentia Low GZ",
+   "original": "Ch463.mp3",
+   "mtime": "1419764855",
+   "size": "21335",
+   "md5": "fe43c8dcd58d9ff7225f54a8a0614fa1",
+   "crc32": "2e6eced5",
+   "sha1": "f45802efbdb6b56d14ec2e8094a1356e0eb60544"
+  },
+  {
+   "name": "Ch463_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "Ch463.mp3",
+   "mtime": "1419764848",
+   "size": "308920",
+   "md5": "09fb33ebccb9c57e1df4c6d798e44410",
+   "crc32": "1ea0592e",
+   "sha1": "e12cf5547edceb0cc4646b6ef95c6ee0b0443501"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1553340713",
+   "size": "2653",
+   "md5": "48681257b45745c7135f829ea8834b2a",
+   "crc32": "1fa19374",
+   "sha1": "6770d11ed81d04941bbd4dd29dbb6971dc96e14c",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_26730_30835_archive.torrent",
+   "source": "metadata",
+   "btih": "1b2bfda3254dbf43a4ba80e8c25c22568ab3163d",
+   "mtime": "1553340720",
+   "size": "2804",
+   "md5": "f4fccc1dbdca81eb0a903d4dfca61506",
+   "crc32": "5f9867c4",
+   "sha1": "299f3c29bb21abe9c9959be0867809b6c1899a31",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_26730_30835_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "c8e3fe69c2ed0b2932b48a96fc041301",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_26730_30835_meta.sqlite",
+   "source": "original",
+   "mtime": "1419764833",
+   "size": "9216",
+   "md5": "2c8690357c11e70a83ae07f5038fed48",
+   "crc32": "0c162af5",
+   "sha1": "7482f6bb538f99c925f8eb761373439601610452",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_26730_30835_meta.xml",
+   "source": "original",
+   "mtime": "1788924188",
+   "size": "1744",
+   "format": "Metadata",
+   "md5": "6a174856a350771a6d339af907988b8c",
+   "crc32": "2fff51d9",
+   "sha1": "02a8635b8f96d570cfbd66738f64259c41246348"
+  }
+ ],
+ "files_count": 11,
+ "item_last_updated": 1788924188,
+ "item_size": 3449073,
+ "metadata": {
+  "identifier": "aporee_26730_30835",
+  "altitude": "17",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=22.986891192481; longitude=120.20357251184; elevation=17; name=No. 28, Lane 84, Section 1, Zhongyi Road, West Central District, Tainan City, Taiwan 700; date=2014-06-28 16:30:00 Asia/Taipei;",
+  "creator": "justending8@gma...",
+  "date": "2014-06-28 16:30:00",
+  "description": "Walking on the graveled path in the historical monument. 行經大南門古跡中的石子路",
+  "latitude": "22.986891192481",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "120.20357251184",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=26730\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Asia/Taipei",
+  "title": "Tainan south gate 台南大南門 - Walking on the graveled path",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2014-12-28 11:07:01",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2014-12-28 11:07:01",
+  "backup_location": "ia905908_31",
+  "external_metadata_update": "2019-03-23T11:31:47Z"
+ },
+ "server": "dn601704.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601704": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5618397981"
+    },
+    "sys_last_changed": "2026-09-09 03:23:11.779024"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 514986235,
+ "workable_servers": [
+  "dn601704.us.archive.org"
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711003.ca.archive.org",
+    "dir": "/0/items/aporee_73880_86404"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711003.ca.archive.org",
+    "dir": "/0/items/aporee_73880_86404"
+   }
+  ]
+ },
+ "created": 1795468162,
+ "d1": "ia903206.us.archive.org",
+ "d2": "ia803206.us.archive.org",
+ "dir": "/10/items/aporee_73880_86404",
+ "files": [
+  {
+   "name": "Staircaseexitfromthemetrostation.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "Staircaseexitfromthemetrostation.wav",
+   "mtime": "1792318756",
+   "size": "21784",
+   "md5": "0d1e1a355197bbfede4ae404af95ea47",
+   "crc32": "4a745924",
+   "sha1": "5ad02d30dafd69c081fce552ddc5a2c07be1a7f7"
+  },
+  {
+   "name": "Staircaseexitfromthemetrostation.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "Staircaseexitfromthemetrostation.wav",
+   "mtime": "1792317003",
+   "size": "26658561",
+   "md5": "ba9bf6026f15904e18608af4146ded99",
+   "crc32": "c6eb80f7",
+   "sha1": "95bda9701446e2f106a2b00838940a2c81ad9dca",
+   "length": "134.57"
+  },
+  {
+   "name": "Staircaseexitfromthemetrostation.mp3",
+   "source": "derivative",
+   "bitrate": "184",
+   "length": "02:15",
+   "format": "VBR MP3",
+   "original": "Staircaseexitfromthemetrostation.wav",
+   "mtime": "1792316506",
+   "size": "3101074",
+   "md5": "efcd896be393dee96f6bce105cbf506a",
+   "crc32": "8c19ab9f",
+   "sha1": "c118a93f0d8ce506dd98e25ad34817008419b656"
+  },
+  {
+   "name": "Staircaseexitfromthemetrostation.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "Staircaseexitfromthemetrostation.wav",
+   "mtime": "1792317363",
+   "size": "31008",
+   "md5": "157cde81454a873b8ea3304704673310",
+   "crc32": "fc6cbe65",
+   "sha1": "15b49110acc71e9a1386967907a89e24d2a174dd"
+  },
+  {
+   "name": "Staircaseexitfromthemetrostation.wav",
+   "source": "original",
+   "mtime": "1792059289",
+   "size": "51687614",
+   "md5": "df8768b8663bedef54d82e409d886c66",
+   "crc32": "71695429",
+   "sha1": "52b1c257fcbd96e2c22fd002f04a6f02901c21b9",
+   "format": "WAVE",
+   "length": "134.57",
+   "track": "01"
+  },
+  {
+   "name": "Staircaseexitfromthemetrostation_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "Staircaseexitfromthemetrostation.wav",
+   "mtime": "1792317846",
+   "size": "282741",
+   "md5": "b355c2c9781c103ce4ec702260bbb20d",
+   "crc32": "0b35b4e7",
+   "sha1": "fce244a0584de3e228b55a1d1cec38052247ce81"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1792319383",
+   "size": "3017",
+   "md5": "62ed7c0a56d7dac0d88441f9a9f9a82b",
+   "crc32": "9cb76b17",
+   "sha1": "d047cb227075f94de1844f9a04d1edeba4be444a",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_73880_86404_archive.torrent",
+   "source": "metadata",
+   "btih": "16a64fd4dd34f57384ea47b96bc1647672d32ae9",
+   "mtime": "1792319497",
+   "size": "5986",
+   "md5": "44db5d6f808c5e1cff612050d4198a82",
+   "crc32": "0d654c13",
+   "sha1": "b467f39c217c30b66fd80bd7027bc8cb1c0d078a",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_73880_86404_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "3c8b4d9e1349fbad9a2a49d2b0a07efe",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_73880_86404_meta.sqlite",
+   "source": "original",
+   "mtime": "1792059395",
+   "size": "20480",
+   "md5": "85b8772880f19c0ec40d97269dec7c33",
+   "crc32": "0571a451",
+   "sha1": "a6ef6026a74219b4744f3155f34d626e2d3ddd40",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_73880_86404_meta.xml",
+   "source": "original",
+   "mtime": "1792319496",
+   "size": "1875",
+   "md5": "ebacc1fdf99ac493de67a8db1e8b9e66",
+   "crc32": "702399fb",
+   "sha1": "427b5eecb6410f690c23a4eb7ead3a8ef7439add",
+   "format": "Metadata"
+  }
+ ],
+ "files_count": 11,
+ "item_last_updated": 1792319497,
+ "item_size": 81814140,
+ "metadata": {
+  "identifier": "aporee_73880_86404",
+  "altitude": "1",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=60.008168638409; longitude=30.258433682437; elevation=1; name=Комендантский проспект, Озеро Долгое, округ Озеро Долгое, Санкт-Петербург, Северо-Западный федеральный округ, 197227, Россия; date=2026-10-03 16:21:00 Europe/Moscow;",
+  "creator": "albert.mail",
+  "date": "2026-10-03 16:21:00",
+  "description": "At this location, the metro exit is through a small above-ground pavilion containing a staircase. The recording was made on the stairs, by the wall.",
+  "latitude": "60.008168638409",
+  "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "longitude": "30.258433682437",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"https://aporee.org/maps/?loc=73880&snd=86404\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"https://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/Moscow",
+  "title": "Staircase exit from the metro station Saint Petersburg, Russia - At the metro exit leading to the street via the stairs",
+  "collection": "radio-aporee-maps",
+  "uploader": "radio@aporee.org",
+  "publicdate": "2026-10-15 10:15:51",
+  "addeddate": "2026-10-15 10:15:51"
+ },
+ "server": "ia803206.us.archive.org",
+ "uniq": 896213571,
+ "workable_servers": [
+  "ia803206.us.archive.org",
+  "ia903206.us.archive.org"
+ ]
+}

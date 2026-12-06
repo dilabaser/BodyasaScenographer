@@ -1,0 +1,70 @@
+{
+ "item_id": "ASC-SRC-00067",
+ "title": "Morille-Salamanca, Art_Graveyard, metal piece spinnig",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00067/MorilleArtgraveyard.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Inside, small room",
+   "mean_score": 0.0617
+  },
+  {
+   "label": "Music",
+   "mean_score": 0.0527
+  },
+  {
+   "label": "Frying (food)",
+   "mean_score": 0.052
+  },
+  {
+   "label": "Sizzle",
+   "mean_score": 0.0474
+  },
+  {
+   "label": "Tools",
+   "mean_score": 0.0336
+  },
+  {
+   "label": "Hiss",
+   "mean_score": 0.0331
+  },
+  {
+   "label": "Steam",
+   "mean_score": 0.0328
+  },
+  {
+   "label": "Water tap, faucet",
+   "mean_score": 0.0315
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.02164,
+  "rms_p95": 0.05477,
+  "onsets_per_s": 1.083,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "material_impact",
+ "tag_check": {
+  "expected_labels": [
+   "Knock",
+   "Tap",
+   "Wood",
+   "Glass",
+   "Clang",
+   "Thump, thud",
+   "Clatter",
+   "Chink, clink"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

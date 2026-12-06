@@ -1,0 +1,67 @@
+{
+ "item_id": "ASC-SRC-00050",
+ "title": "1032 Spring Garden St, Philadelphia, PA 19123, USA - USA Luggage Bag Drag #5",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00050/PhiladelphiaSpringGardenStreet.mp3",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Vehicle",
+   "mean_score": 0.3505
+  },
+  {
+   "label": "Wind",
+   "mean_score": 0.1229
+  },
+  {
+   "label": "Wind noise (microphone)",
+   "mean_score": 0.1091
+  },
+  {
+   "label": "Boat, Water vehicle",
+   "mean_score": 0.0971
+  },
+  {
+   "label": "Motorboat, speedboat",
+   "mean_score": 0.0639
+  },
+  {
+   "label": "Motor vehicle (road)",
+   "mean_score": 0.0479
+  },
+  {
+   "label": "Bicycle",
+   "mean_score": 0.045
+  },
+  {
+   "label": "Outside, rural or natural",
+   "mean_score": 0.0416
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.08688,
+  "rms_p95": 0.15859,
+  "onsets_per_s": 1.9,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "surface_friction",
+ "tag_check": {
+  "expected_labels": [
+   "Squeak",
+   "Creak",
+   "Scrape",
+   "Rub",
+   "Sanding"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

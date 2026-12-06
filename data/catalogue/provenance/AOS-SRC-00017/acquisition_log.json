@@ -1,0 +1,14 @@
+{
+  "item_id": "AOS-SRC-00017",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "Cleveland share_license_status=CC0",
+  "media_url": "https://openaccess-cdn.clevelandart.org/1957.505/1957.505_web.jpg",
+  "bytes": 539306,
+  "sha256": "92a882b98473633fe4bbf8c13dd62edccba0597da97f8586e38696f64ded5166",
+  "provider_derivative": false,
+  "relevance_class": "spatial_fragment",
+  "query": "stage design"
+}

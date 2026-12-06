@@ -1,0 +1,104 @@
+{
+  "pageid": 3216678,
+  "ns": 6,
+  "title": "File:View of the Cittye of London.jpg",
+  "index": 1,
+  "imagerepository": "local",
+  "imageinfo": [
+    {
+      "size": 190237,
+      "width": 558,
+      "height": 489,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/View_of_the_Cittye_of_London.jpg/330px-View_of_the_Cittye_of_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 330,
+      "thumbheight": 289,
+      "responsiveUrls": {
+        "2": "https://upload.wikimedia.org/wikipedia/commons/e/e3/View_of_the_Cittye_of_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/View_of_the_Cittye_of_London.jpg/330px-View_of_the_Cittye_of_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 330,
+        "height": 289,
+        "srcset": "https://upload.wikimedia.org/wikipedia/commons/e/e3/View_of_the_Cittye_of_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/View_of_the_Cittye_of_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:View_of_the_Cittye_of_London.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/3216678",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2016-11-25 02:17:51",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "View of the Cittye of London",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Curtain Theatre|PD Old|CC-PD-Mark|Theatres in London in art|PD-old missing SDC copyright status|London Borough of Hackney in art",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "<p>View including an unidentified theatre, thought to be either the Curtain Theatre or The Theatre, two Elizabethan theatres which were close to each other in Shoreditch at the time\n</p>\nImage taken from a print made c. 1599",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "circa 1599<div style=\"display: none;\">date QS:P,+1599-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "The View of the Cittye of London from the North towards the South",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "Abram Booth",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      },
+      "mime": "image/jpeg",
+      "mediatype": "BITMAP"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710609.ca.archive.org",
+    "dir": "/0/items/aporee_17492_20369"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710609.ca.archive.org",
+    "dir": "/0/items/aporee_17492_20369"
+   }
+  ]
+ },
+ "created": 1795468716,
+ "d1": "dn601301.us.archive.org",
+ "dir": "/0/items/aporee_17492_20369",
+ "files": [
+  {
+   "name": "20130214London0104StPancrasInternationalAnkunftEuroStarDo1159Uhr.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "length": "200.59",
+   "mtime": "1366193832",
+   "size": "6415875",
+   "md5": "e3c5f5e463a00abaccf099c2c812ff8e",
+   "crc32": "8412085c",
+   "sha1": "a73c9229b7a2557f827c401852619856dff978cc",
+   "title": "St Pancras International - EuroStar arrival, main hall ambience / London Borough of Camden, Greater London, Vereinigtes Königreich",
+   "artist": "Fritz Schl",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier": "urn:acoustid:unknown",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "20130214London0104StPancrasInternationalAnkunftEuroStarDo1159Uhr.mp3_meta.txt",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1366193833",
+   "size": "1677",
+   "md5": "c5d224a0d8139ae793c1af3f7307337d",
+   "crc32": "b7ec5611",
+   "sha1": "11ba4dbbf79eefc8ef2299c5a290eed7e33a2297"
+  },
+  {
+   "name": "20130214London0104StPancrasInternationalAnkunftEuroStarDo1159Uhr.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "20130214London0104StPancrasInternationalAnkunftEuroStarDo1159Uhr.mp3",
+   "mtime": "1366194074",
+   "size": "2208362",
+   "md5": "b29b5a3aca949133fd41a1c73b6cd11c",
+   "crc32": "952fc4ff",
+   "sha1": "211b0594b38c490b59443cdb91b8cdf48d18f748",
+   "length": "200.57",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "20130214London0104StPancrasInternationalAnkunftEuroStarDo1159Uhr.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "20130214London0104StPancrasInternationalAnkunftEuroStarDo1159Uhr.mp3",
+   "mtime": "1415278514",
+   "size": "5577",
+   "md5": "6fcd269f1c9e31d170a1b3846ee6d236",
+   "crc32": "703e86bf",
+   "sha1": "bb977d4f0abf5144edccec668d3014528c5b99c0"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711161316",
+   "size": "1885",
+   "md5": "03a03d2972c966c50e7fc6efca9dc23a",
+   "crc32": "009e2479",
+   "sha1": "abfc2a5880c8876ad663caa4f342ac8ee87ea7a6",
+   "format": "Item Tile"
+  },
+  {
+   "name": "aporee_17492_20369_archive.torrent",
+   "source": "metadata",
+   "btih": "724a5c4b185607f56707cc58d13c356c4254fd01",
+   "mtime": "1711161317",
+   "size": "2690",
+   "md5": "21112d5e227273a3b802ba28d2aadd52",
+   "crc32": "4fc41d58",
+   "sha1": "101821ecfab204e58157a3330786768dbc870c50",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_17492_20369_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "363e65dd6e5abb2c2f1f2ba6e2f70faa",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_17492_20369_meta.sqlite",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1374584238",
+   "size": "3072",
+   "md5": "cc9ff86ebab597be7d529acb9880ea06",
+   "crc32": "55b97b04",
+   "sha1": "34b54b7e19493d6ac464ac41c5aca51a72852e6b"
+  },
+  {
+   "name": "aporee_17492_20369_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1789011309",
+   "size": "1889",
+   "md5": "744883b7d4364c0b689f4640a28dabe7",
+   "crc32": "4c6323ab",
+   "sha1": "4b7712d8e01462929a30fb899ec26d9c651c9731"
+  }
+ ],
+ "files_count": 9,
+ "item_last_updated": 1789011310,
+ "item_size": 8641027,
+ "metadata": {
+  "identifier": "aporee_17492_20369",
+  "altitude": "32",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=51.531067469436; longitude=-0.12597799301147; elevation=32; name=London Borough of Camden, London, Greater London, England, United Kingdom, European Union; date=2013-02-14 11:59:00 Europe/London;",
+  "creator": "Fritz Schlüter",
+  "date": "2013-02-14 11:59:00",
+  "description": "St Pancras International - EuroStar arrival, main hall ambience. A train arrives, brakes squeak, reverb, announcements. <br /><br />[Hi-MD-recorder Sony MZ-NH900 with external microphone Beyerdynamic MCE 82]",
+  "latitude": "51.531067469436",
+  "licenseurl": "http://creativecommons.org/licenses/by/3.0/",
+  "longitude": "-0.12597799301147",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=17492\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Europe/London",
+  "title": "London Borough of Camden, Greater London, Vereinigtes Königreich - St Pancras International - EuroStar arrival, main hall ambience",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2013-07-23 12:57:16",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2013-07-23 12:57:16",
+  "boxid": "OL100020210",
+  "backup_location": "ia905704_0"
+ },
+ "server": "dn601301.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn601301": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5621238282"
+    },
+    "sys_last_changed": "2026-09-10 03:35:13.503161"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 933170303,
+ "workable_servers": [
+  "dn601301.us.archive.org"
+ ]
+}

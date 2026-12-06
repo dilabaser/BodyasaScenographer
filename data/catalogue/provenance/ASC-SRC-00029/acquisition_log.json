@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00029",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_23406_27177/buzz.ogg",
+  "bytes": 1233492,
+  "sha256": "26ed34096f70b8a837cac9114de92efe8d40918acfb8adfd1cbbcb57091df16d",
+  "provider_derivative": true,
+  "relevance_class": "environment",
+  "query": "doors_partitions"
+}

@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 15692,
+  "title": "Schiller Building (later Garrick Theater): Sections of Star-Pod Design from Proscenium Vault",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhBAAFAPMAAJmZmZqamp2dnZ6enp+fn6ampqioqKmpqaysrK6urrOzs7S0tL6+vsHBwcLCwsXFxSH5BAAAAAAAIf8LSW1hZ2VNYWdpY2sOZ2FtbWE9MC40NTQ1NDUALAAAAAAEAAUAAAQPUJW0TBgAmUMQEMTTOEwEADs=",
+   "width": 2011,
+   "height": 2250,
+   "alt_text": "A work made of painted plaster."
+  },
+  "date_display": "c. 1891/92",
+  "artist_display": "Louis H. Sullivan\nAmerican, 1856-1924",
+  "is_public_domain": true,
+  "image_id": "e03b2df9-381d-ddc6-1492-5ef8b508874e"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

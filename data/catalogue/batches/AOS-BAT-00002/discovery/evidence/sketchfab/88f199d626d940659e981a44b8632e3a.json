@@ -1,0 +1,149 @@
+{
+  "uri": "https://api.sketchfab.com/v3/models/88f199d626d940659e981a44b8632e3a",
+  "uid": "88f199d626d940659e981a44b8632e3a",
+  "name": "Clontuskert Doorway - 1",
+  "staffpickedAt": null,
+  "viewCount": 1869,
+  "likeCount": 93,
+  "animationCount": 0,
+  "viewerUrl": "https://sketchfab.com/3d-models/none-88f199d626d940659e981a44b8632e3a",
+  "embedUrl": "https://sketchfab.com/models/88f199d626d940659e981a44b8632e3a/embed",
+  "commentCount": 0,
+  "isDownloadable": true,
+  "publishedAt": "2016-05-17T17:29:28.798197",
+  "tags": [],
+  "categories": [],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "866b005e3a0d45e0b0c8f8b0dc9b4751",
+        "size": 1363,
+        "width": 50,
+        "url": "https://media.sketchfab.com/models/88f199d626d940659e981a44b8632e3a/thumbnails/a0db2d46f3fc473e9e2aeae1a2e12176/50x50.jpeg",
+        "height": 50
+      },
+      {
+        "uid": "9dbd32f303a5408093e7f6cc0b5885bb",
+        "size": 3921,
+        "width": 100,
+        "url": "https://media.sketchfab.com/models/88f199d626d940659e981a44b8632e3a/thumbnails/a0db2d46f3fc473e9e2aeae1a2e12176/100x100.jpeg",
+        "height": 100
+      },
+      {
+        "uid": "be49a9aefe63475e9612899afe194e1d",
+        "size": 12869,
+        "width": 200,
+        "url": "https://media.sketchfab.com/models/88f199d626d940659e981a44b8632e3a/thumbnails/a0db2d46f3fc473e9e2aeae1a2e12176/200x200.jpeg",
+        "height": 200
+      },
+      {
+        "uid": "e675f3f248c641179303d6ba8bec4e4d",
+        "size": 20664,
+        "width": 448,
+        "url": "https://media.sketchfab.com/models/88f199d626d940659e981a44b8632e3a/thumbnails/a0db2d46f3fc473e9e2aeae1a2e12176/448x252.jpeg",
+        "height": 252
+      },
+      {
+        "uid": "15b30266cedb4d8aa09164f66b4d3757",
+        "size": 37790,
+        "width": 640,
+        "url": "https://media.sketchfab.com/models/88f199d626d940659e981a44b8632e3a/thumbnails/a0db2d46f3fc473e9e2aeae1a2e12176/640x360.jpeg",
+        "height": 360
+      },
+      {
+        "uid": "f9112ffc31594072bb2545f1860d39ef",
+        "size": 61750,
+        "width": 864,
+        "url": "https://media.sketchfab.com/models/88f199d626d940659e981a44b8632e3a/thumbnails/a0db2d46f3fc473e9e2aeae1a2e12176/864x486.jpeg",
+        "height": 486
+      },
+      {
+        "uid": "4d39b65409ed4a9c9674481029f0ca00",
+        "size": 80261,
+        "width": 1024,
+        "url": "https://media.sketchfab.com/models/88f199d626d940659e981a44b8632e3a/thumbnails/a0db2d46f3fc473e9e2aeae1a2e12176/1024x576.jpeg",
+        "height": 576
+      }
+    ]
+  },
+  "user": {
+    "uid": "da450ee3b2e4438f9078a8d3e35f2385",
+    "username": "galway3d",
+    "displayName": "Galway3D_DH_AGe",
+    "profileUrl": "https://sketchfab.com/galway3d",
+    "account": "pro",
+    "avatar": {
+      "uri": "https://api.sketchfab.com/v3/avatars/bb7e107c521f4c2d83864afe9ebcc47f",
+      "images": [
+        {
+          "size": 1106,
+          "width": 32,
+          "url": "https://media.sketchfab.com/avatars/bb7e107c521f4c2d83864afe9ebcc47f/63cc1a5fab1d405e8df7f4ee78fed0f3.jpeg",
+          "height": 32
+        },
+        {
+          "size": 1682,
+          "width": 48,
+          "url": "https://media.sketchfab.com/avatars/bb7e107c521f4c2d83864afe9ebcc47f/8924a636e6194443a708ed756d50395f.jpeg",
+          "height": 48
+        },
+        {
+          "size": 3602,
+          "width": 90,
+          "url": "https://media.sketchfab.com/avatars/bb7e107c521f4c2d83864afe9ebcc47f/7616c2754a214a97ac3704380799d4f5.jpeg",
+          "height": 90
+        },
+        {
+          "size": 4316,
+          "width": 100,
+          "url": "https://media.sketchfab.com/avatars/bb7e107c521f4c2d83864afe9ebcc47f/bee3c25d988641ada7d2b5d8aeb52af4.jpeg",
+          "height": 100
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/da450ee3b2e4438f9078a8d3e35f2385"
+  },
+  "description": "This outstanding surviving feature of the Priory is the west doorway which has an inscription that reads:\nMathev Dei gra eps Clonfertens et Patre oneacdavayn canonie esti domine fi fecert Ano do mcccclxxi\nMathew by the Grace of God, Bishop of Clonfert, and Patrick O’Naughton, canon of this house, caused me to be made in 1471.\n\nThe doorway is decorated with vine leaves, and angels and the figures of St. Michael the Archangel, St. John the Baptist, St. Catherine and a Bishop are represented. On the sides are carvings of a pelican, mermaid, deer and a dog.",
+  "faceCount": 1313557,
+  "createdAt": "2016-05-17T17:19:54.376776",
+  "vertexCount": 660646,
+  "isAgeRestricted": false,
+  "archives": {
+    "glb": {
+      "textureCount": 0,
+      "size": 57225760,
+      "type": "glb",
+      "textureMaxResolution": 0,
+      "faceCount": 1313557,
+      "vertexCount": 862401
+    },
+    "gltf": {
+      "textureCount": 0,
+      "size": 31426621,
+      "type": "gltf",
+      "textureMaxResolution": 0,
+      "faceCount": 1313557,
+      "vertexCount": 862401
+    },
+    "source": {
+      "textureCount": null,
+      "size": 56867280,
+      "type": "source",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    },
+    "usdz": {
+      "textureCount": null,
+      "size": 24541537,
+      "type": "usdz",
+      "textureMaxResolution": null,
+      "faceCount": null,
+      "vertexCount": null
+    }
+  },
+  "license": {
+    "uid": "7c23a1ba438d4306920229c12afcb5f9",
+    "label": "CC0 Public Domain"
+  }
+}

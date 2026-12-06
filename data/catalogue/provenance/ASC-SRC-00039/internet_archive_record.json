@@ -1,0 +1,202 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710300.ca.archive.org",
+    "dir": "/0/items/aporee_31616_36322"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710300.ca.archive.org",
+    "dir": "/0/items/aporee_31616_36322"
+   }
+  ]
+ },
+ "created": 1795468526,
+ "d1": "dn801703.us.archive.org",
+ "dir": "/0/items/aporee_31616_36322",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1554959506",
+   "size": "2466",
+   "md5": "d9c0830dcd738921bddb8a7b27a6f09b",
+   "crc32": "39d43387",
+   "sha1": "7c3280b449ddc9ccc58c03bfbf605bf69cc214cc",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "aporee_31616_36322_archive.torrent",
+   "source": "metadata",
+   "btih": "b077ea564f8ad7dfc2829f0f101bb91cb99b44c2",
+   "mtime": "1554959509",
+   "size": "3276",
+   "md5": "d8060dcfcaec112832693b398d8a8820",
+   "crc32": "ea70aeb2",
+   "sha1": "3ad9f37c35aa701c8cc57994c0322e839ff186c7",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "aporee_31616_36322_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "61f67eb56a1a8a8728e5e8a4cf580ff1",
+   "summation": "md5"
+  },
+  {
+   "name": "aporee_31616_36322_meta.sqlite",
+   "source": "original",
+   "mtime": "1459505242",
+   "size": "11264",
+   "md5": "008bf95002e1cd1c6ac23c325f68b81c",
+   "crc32": "ef553ce2",
+   "sha1": "b7b71e5ffd55d01f9e1903c4be2e986378deb170",
+   "format": "Metadata"
+  },
+  {
+   "name": "aporee_31616_36322_meta.xml",
+   "source": "original",
+   "mtime": "1779988970",
+   "size": "1765",
+   "format": "Metadata",
+   "md5": "840fce51d38e1343921331d412e3f8ec",
+   "crc32": "13775aba",
+   "sha1": "32db9fefa95fc0485ea5fcc2471c4decf61053e7"
+  },
+  {
+   "name": "soundmap201603247.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "soundmap201603247.mp3",
+   "mtime": "1459505294",
+   "size": "31704",
+   "md5": "9d187b463f49650a10d7ab54cfed7631",
+   "crc32": "532d7275",
+   "sha1": "73fc9159fd1c17d7caa5659fe0085b5c19119740"
+  },
+  {
+   "name": "soundmap201603247.mp3",
+   "source": "original",
+   "mtime": "1459505230",
+   "size": "6561984",
+   "md5": "a12ddf0c1203ed81fa6f1ab55e1b2b0c",
+   "crc32": "edde650c",
+   "sha1": "cc298111516be927f61e1550415bc6ce6769572d",
+   "format": "VBR MP3",
+   "length": "163.95",
+   "height": "0",
+   "width": "0",
+   "title": "Flow sound / Paper Dome, 埔里鎮桃米里",
+   "artist": "Wu,Tsan-Cheng",
+   "album": "radio aporee",
+   "track": "1/1",
+   "genre": "Other",
+   "external-identifier-match-date": "acoustid:2019-04-11T05:11:38Z",
+   "external-identifier": "urn:acoustid:d3ef6ade-4492-453c-ac5a-bc969ca22fae"
+  },
+  {
+   "name": "soundmap201603247.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "soundmap201603247.mp3",
+   "mtime": "1459505256",
+   "size": "2426007",
+   "md5": "fd9870f12f8e0c62a45ad82c24fb923d",
+   "crc32": "ad6f2edf",
+   "sha1": "48dc1cf7cc2e1d487d787ea2e6bc44b6692283eb",
+   "length": "163.94",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "soundmap201603247.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "soundmap201603247.mp3",
+   "mtime": "1459505260",
+   "size": "9308",
+   "md5": "303a35cea89dab5b80979b8cf0202318",
+   "crc32": "eb03afcf",
+   "sha1": "9008a8296d06070604cdf977be75b8d904394212"
+  },
+  {
+   "name": "soundmap201603247_esshigh.json.gz",
+   "source": "derivative",
+   "format": "Essentia High GZ",
+   "original": "soundmap201603247_esslow.json.gz",
+   "mtime": "1459505305",
+   "size": "2038",
+   "md5": "c570ea30b7288446c22c0477dd8e770c",
+   "crc32": "025de62d",
+   "sha1": "9c2605df351cb3cc5a628d0ce7350a12fdc108a3"
+  },
+  {
+   "name": "soundmap201603247_esslow.json.gz",
+   "source": "derivative",
+   "format": "Essentia Low GZ",
+   "original": "soundmap201603247.mp3",
+   "mtime": "1459505288",
+   "size": "23144",
+   "md5": "cd309d747744f7a091d9cfa7ca8ba248",
+   "crc32": "a2d9030c",
+   "sha1": "61130340f83b94bcd934755f5a5e529062b3c57e"
+  },
+  {
+   "name": "soundmap201603247_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "soundmap201603247.mp3",
+   "mtime": "1459505262",
+   "size": "269539",
+   "md5": "650dddd047d4eaac8e438727831bea6e",
+   "crc32": "266c6547",
+   "sha1": "d296e529eee7545166545b279388a783d45ee1d8"
+  }
+ ],
+ "files_count": 12,
+ "item_last_updated": 1779988970,
+ "item_size": 9342495,
+ "metadata": {
+  "identifier": "aporee_31616_36322",
+  "altitude": "479",
+  "contributor": "radio aporee",
+  "coverage": "datum=WGS84; latitude=23.941232454561; longitude=120.92732101679; elevation=479; name=545, Taiwan, Nantou County, Puli Township, 桃米巷52-12號; date=2016-03-24 07:25:00 Asia/Taipei;",
+  "creator": "Wu,Tsan-Cheng",
+  "date": "2016-03-24 07:25:00",
+  "description": "sound of the Flow , ,<br />Best with Headphone, Proposal to turn up the volume ,<br />Zoom H2n MS+XY ( SoundMap20160824-7) , recorded by Wu,Tsan-Cheng 吳燦政",
+  "latitude": "23.941232454561",
+  "licenseurl": "http://creativecommons.org/licenses/by/3.0/",
+  "longitude": "120.92732101679",
+  "mediatype": "audio",
+  "notes": "<b>radio aporee ::: sounds of the world:</b><br /> \t\t\t open this recording on <a href=\"http://aporee.org/maps/?loc=31616\" rel=\"ugc nofollow\">radio aporee ::: maps</a>, \t\t\t a global sound-mapping project dedicated to field recording, phonography and the art of listening. \t\t\t <a href=\"http://aporee.org/maps/info/\" rel=\"ugc nofollow\">read more...</a>",
+  "subject": "field recording;phonography;soundscape;sound art;soundmap;radio;ephemeral;listening;radio aporee",
+  "timezone": "Asia/Taipei",
+  "title": "Paper Dome, 埔里鎮桃米里 - Flow sound",
+  "collection": "radio-aporee-maps",
+  "publicdate": "2016-04-01 10:07:10",
+  "uploader": "radio@aporee.org",
+  "addeddate": "2016-04-01 10:07:10",
+  "backup_location": "ia906103_27",
+  "external_metadata_update": "2019-04-11T05:11:38Z"
+ },
+ "server": "dn801703.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801703": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5620324499"
+    },
+    "sys_last_changed": "2026-09-09 17:15:33.993581"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 223918180,
+ "workable_servers": [
+  "dn801703.us.archive.org"
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn711206.ca.archive.org",
+    "dir": "/0/items/leugardens"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn711206.ca.archive.org",
+    "dir": "/0/items/leugardens"
+   }
+  ]
+ },
+ "created": 1795468232,
+ "d1": "dn801703.us.archive.org",
+ "dir": "/0/items/leugardens",
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1613461118",
+   "size": "35913",
+   "md5": "35f2f92056b6573ec76fe6e6a6d355d9",
+   "crc32": "837e163b",
+   "sha1": "7af6880ffb0d34c27db256b68231be9e3a619f23",
+   "format": "Item Tile",
+   "rotation": "0"
+  },
+  {
+   "name": "leugardens.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "leugardens.wav",
+   "mtime": "1457882743",
+   "size": "24712",
+   "md5": "de6a9978bd7a5cc1f5cf16569f6e478c",
+   "crc32": "b3ee8867",
+   "sha1": "3e813357cd87befd67c5622a02e0cf9127c7a7b7"
+  },
+  {
+   "name": "leugardens.flac",
+   "source": "derivative",
+   "format": "Flac",
+   "original": "leugardens.wav",
+   "mtime": "1457882720",
+   "size": "14127946",
+   "md5": "b2c9eafba2f9936ada61175929d5f387",
+   "crc32": "5f3be3b2",
+   "sha1": "3ae5c2b97a035344e027a9eae8ed6a58eca8bbbc",
+   "length": "145.63",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "leugardens.jpg",
+   "source": "original",
+   "format": "JPEG",
+   "rotation": "0",
+   "mtime": "1457882646",
+   "size": "141434",
+   "md5": "3ab90ad4eb71139e2c304305ce2569c1",
+   "crc32": "2e7595ff",
+   "sha1": "549b07fd06c8aedf0860c9f386be1422c3278a39"
+  },
+  {
+   "name": "leugardens.mp3",
+   "source": "derivative",
+   "creator": "Adriene Lilly",
+   "title": "Leu Gardens - Orlando, FL - 3/12/2016",
+   "bitrate": "189",
+   "length": "02:25",
+   "format": "VBR MP3",
+   "original": "leugardens.wav",
+   "mtime": "1457882710",
+   "size": "3575808",
+   "md5": "20612928ffd47a03697914f2aee5303d",
+   "crc32": "43a9444c",
+   "sha1": "669142b63b4e0a9872420893847111a24309e5c1",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "leugardens.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "leugardens.wav",
+   "mtime": "1457882716",
+   "size": "1719389",
+   "md5": "65e8d9c94880e7926f1a12a910e25e02",
+   "crc32": "057d82dc",
+   "sha1": "fc5e0611e6fb964b8517f7ebd04b0bb49471df91",
+   "length": "145.63",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "leugardens.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "leugardens.wav",
+   "mtime": "1457882723",
+   "size": "7249",
+   "md5": "e95fba7c8709090597f8504eea5c4749",
+   "crc32": "17a10bf6",
+   "sha1": "52b60ff1e377c114079eb20223072da7a2c3c6e4"
+  },
+  {
+   "name": "leugardens.wav",
+   "source": "original",
+   "mtime": "1457882100",
+   "size": "25689814",
+   "md5": "ac4f195e1d7f732e7f304dbd683c8d63",
+   "crc32": "f5336524",
+   "sha1": "3d73e70be7fb733f66a63376789753efb52574f3",
+   "format": "WAVE",
+   "length": "145.63",
+   "height": "0",
+   "width": "0",
+   "title": "Leu Gardens - Orlando, FL - 3/12/2016",
+   "artist": "Adriene Lilly"
+  },
+  {
+   "name": "leugardens_archive.torrent",
+   "source": "metadata",
+   "btih": "fde2660d6455b7e47a1356e301a83ad9ac1bf89b",
+   "mtime": "1613461120",
+   "size": "5240",
+   "md5": "3d5c621940ebd6e5bdcf3a8d5b141eff",
+   "crc32": "e976a138",
+   "sha1": "a5e7e0b6ff30c62a6291b7e9111a61cda1cef884",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "leugardens_esshigh.json.gz",
+   "source": "derivative",
+   "format": "Essentia High GZ",
+   "original": "leugardens_esslow.json.gz",
+   "mtime": "1457882761",
+   "size": "1848",
+   "md5": "6e5ab406c0fe7ef9e13ec0720f4e50df",
+   "crc32": "26539943",
+   "sha1": "e995d7d2f67cce5d922ed799ad890d2097527790"
+  },
+  {
+   "name": "leugardens_esslow.json.gz",
+   "source": "derivative",
+   "format": "Essentia Low GZ",
+   "original": "leugardens.wav",
+   "mtime": "1457882738",
+   "size": "23156",
+   "md5": "a8e6bfcf0621a62adb3ed161a22420e6",
+   "crc32": "e54e6052",
+   "sha1": "3b85d38f61a1bf00dff593301cb4024fd31c9bdf"
+  },
+  {
+   "name": "leugardens_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "2450b84f3b3188f0252138b7e7cb9c08",
+   "summation": "md5"
+  },
+  {
+   "name": "leugardens_meta.sqlite",
+   "source": "original",
+   "mtime": "1457882130",
+   "size": "9216",
+   "md5": "4f36c6f0df696967ef4a154871f944f6",
+   "crc32": "d68faabe",
+   "sha1": "f92e8d0a549aff18af14abb68ffd3831e0b91945",
+   "format": "Metadata"
+  },
+  {
+   "name": "leugardens_meta.xml",
+   "source": "original",
+   "mtime": "1613461118",
+   "size": "986",
+   "format": "Metadata",
+   "md5": "7fb1c0b5ca9a15bfffe188ac8a034d61",
+   "crc32": "801b61d6",
+   "sha1": "daef807db5274e015370f535e7fca8227813f30d"
+  },
+  {
+   "name": "leugardens_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "leugardens.wav",
+   "mtime": "1457882725",
+   "size": "294774",
+   "md5": "6f703640240e3ff37c1049a299f32692",
+   "crc32": "ffdb3691",
+   "sha1": "db5f8dd0f8fef8fe7ae2e8e7aef32c0f703f5d7f"
+  },
+  {
+   "name": "leugardens_thumb.jpg",
+   "source": "derivative",
+   "format": "JPEG Thumb",
+   "original": "leugardens.jpg",
+   "mtime": "1457882718",
+   "size": "6017",
+   "md5": "5a60dd788c6054b2ed7374aa52de4e88",
+   "crc32": "cb604434",
+   "sha1": "e08260b035451fbcb5f591dd201a6adcb07d5778"
+  }
+ ],
+ "files_count": 16,
+ "item_last_updated": 1707055593,
+ "item_size": 45663502,
+ "metadata": {
+  "identifier": "leugardens",
+  "mediatype": "audio",
+  "collection": [
+   "opensource_audio",
+   "community"
+  ],
+  "date": "2016-03-12",
+  "description": "Walking in Leu Gardens during the 2016 Annual Plant Sale.<br />",
+  "language": "eng",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "scanner": "Internet Archive HTML5 Uploader 1.6.3",
+  "subject": [
+   "Field Recording",
+   "Crowd",
+   "Birds",
+   "Outdoors"
+  ],
+  "title": "Leu Gardens",
+  "publicdate": "2016-03-13 15:15:01",
+  "uploader": "adrienelilly@gmail.com",
+  "addeddate": "2016-03-13 15:15:01",
+  "curation": "[curator]validator@archive.org[/curator][date]20160313151544[/date][comment]checked for malware[/comment]",
+  "year": "2016",
+  "backup_location": "ia906101_34"
+ },
+ "server": "dn801703.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801703": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5677873499"
+    },
+    "sys_last_changed": "2026-10-02 17:15:38.96927"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1538899503,
+ "workable_servers": [
+  "dn801703.us.archive.org"
+ ]
+}

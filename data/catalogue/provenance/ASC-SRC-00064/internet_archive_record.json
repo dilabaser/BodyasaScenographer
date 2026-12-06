@@ -1,0 +1,347 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710807.ca.archive.org",
+    "dir": "/0/items/All_The_Stones_Of_Our_Lives"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710807.ca.archive.org",
+    "dir": "/0/items/All_The_Stones_Of_Our_Lives"
+   }
+  ]
+ },
+ "created": 1795468845,
+ "d1": "dn801300.us.archive.org",
+ "dir": "/0/items/All_The_Stones_Of_Our_Lives",
+ "files": [
+  {
+   "name": "A_Thumbnail.JPG",
+   "source": "original",
+   "title": "A_Thumbnail",
+   "format": "JPEG",
+   "md5": "0b80c94a5f71edca407f02d18d507f15",
+   "mtime": "1241642522",
+   "size": "8346",
+   "crc32": "aba1e8d",
+   "sha1": "242557d356fb8fe19c45d1624c3ffc9a6b98bfc0",
+   "rotation": "0"
+  },
+  {
+   "name": "A_Thumbnail_thumb.jpg",
+   "source": "derivative",
+   "format": "JPEG Thumb",
+   "original": "A_Thumbnail.JPG",
+   "mtime": "1416015616",
+   "size": "7254",
+   "md5": "08e5d1e87b9fabeb39b81ff1f0e919d0",
+   "crc32": "351ad9fd",
+   "sha1": "f3540475077bc5db3ff4b9410fc07fc560d4211f"
+  },
+  {
+   "name": "AllTheStonesOfOurLives-PartI.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "AllTheStonesOfOurLives-PartI.mp3",
+   "mtime": "1418741766",
+   "size": "761456",
+   "md5": "ef67279255f8843f00f95cd745be00af",
+   "crc32": "27b769b7",
+   "sha1": "b277b2b183cae7193a26cef01c85682d9631fff0"
+  },
+  {
+   "name": "AllTheStonesOfOurLives-PartI.mp3",
+   "source": "original",
+   "title": "All the stones of our lives - part I",
+   "format": "VBR MP3",
+   "md5": "28722727a384d6f1c0f5b3e4b8c4c2c4",
+   "mtime": "1241641332",
+   "size": "80084992",
+   "crc32": "22b35c81",
+   "sha1": "a955e149d1800cbe1d4c6244cbed3856e99580ca",
+   "length": "2002.12",
+   "height": "0",
+   "width": "0",
+   "artist": "AON",
+   "genre": "Drone",
+   "track": "1/2",
+   "album": "All the stones of our lives",
+   "external-identifier": "urn:acoustid:d40ed12f-ceaf-454b-a3c1-331bf723bc61"
+  },
+  {
+   "name": "AllTheStonesOfOurLives-PartI.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "AllTheStonesOfOurLives-PartI.mp3",
+   "md5": "d97faf3ecc4e391dcf93588c941b0a05",
+   "mtime": "1241643400",
+   "size": "23074660",
+   "crc32": "2d3af4a3",
+   "sha1": "15034ebcbe74bfd1f79b59e1dfd6d9d1e5718821",
+   "length": "1994.63",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "AllTheStonesOfOurLives-PartI.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "AllTheStonesOfOurLives-PartI.mp3",
+   "mtime": "1416015733",
+   "size": "8774",
+   "md5": "669aa8d309d7b1fe92ec97e2d6ed2cdf",
+   "crc32": "8edd8418",
+   "sha1": "d77f84b6a7978bada439b3c414bf6d72992678f1"
+  },
+  {
+   "name": "AllTheStonesOfOurLives-PartI_esshigh.json.gz",
+   "source": "derivative",
+   "format": "Essentia High GZ",
+   "original": "AllTheStonesOfOurLives-PartI_esslow.json.gz",
+   "mtime": "1418741844",
+   "size": "2067",
+   "md5": "501eaa165e5339f8d320d0d2cf650fd6",
+   "crc32": "d8a2e2d1",
+   "sha1": "f9d124a0ed7b379107c505f04a5604d6c06e8882"
+  },
+  {
+   "name": "AllTheStonesOfOurLives-PartI_esslow.json.gz",
+   "source": "derivative",
+   "format": "Essentia Low GZ",
+   "original": "AllTheStonesOfOurLives-PartI.mp3",
+   "mtime": "1418741525",
+   "size": "46945",
+   "md5": "55adfc3fda3b8ad6a1b2cbc46856239d",
+   "crc32": "93514bfd",
+   "sha1": "31dc9d32ec6f55ad3f1396ee1a2c151c4603b6a7"
+  },
+  {
+   "name": "AllTheStonesOfOurLives-PartI_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "AllTheStonesOfOurLives-PartI.mp3",
+   "mtime": "1416015826",
+   "size": "288149",
+   "md5": "6a3c5a5cdee40d1b17e9251a14e187b4",
+   "crc32": "444eb122",
+   "sha1": "9c4d9dfa18929837853b02ed6324f066b24177fe"
+  },
+  {
+   "name": "AllTheStonesOfOurLives-PartIi.afpk",
+   "source": "derivative",
+   "format": "Columbia Peaks",
+   "original": "AllTheStonesOfOurLives-PartIi.mp3",
+   "mtime": "1418741824",
+   "size": "349944",
+   "md5": "c2fd656beaaf152d88e52730ea5f310d",
+   "crc32": "d15800f9",
+   "sha1": "18ba48261efe799f4500d21c8bed776f3bbb208b"
+  },
+  {
+   "name": "AllTheStonesOfOurLives-PartIi.mp3",
+   "source": "original",
+   "title": "All the stones of our lives - part II",
+   "format": "VBR MP3",
+   "md5": "630495ece388610ac02327bcdb1184f8",
+   "mtime": "1241642522",
+   "size": "47765632",
+   "crc32": "fcb607f7",
+   "sha1": "ad52b832f3d10ec2c4f3087173441d241a691ab4",
+   "length": "1194.14",
+   "height": "0",
+   "width": "0",
+   "artist": "AON",
+   "genre": "Drone",
+   "track": "1/2",
+   "album": "All the stones of our lives",
+   "external-identifier": "urn:acoustid:de82cb47-2cf9-427a-8ff1-c7c5cfb7c07c"
+  },
+  {
+   "name": "AllTheStonesOfOurLives-PartIi.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "original": "AllTheStonesOfOurLives-PartIi.mp3",
+   "md5": "a5fb2c7d7b90c408e44c55f4275664ea",
+   "mtime": "1241642961",
+   "size": "11828666",
+   "crc32": "e092f9e6",
+   "sha1": "35d03b10f9283cca0191afd6ead740caf396df1d",
+   "length": "1189.33",
+   "height": "0",
+   "width": "0"
+  },
+  {
+   "name": "AllTheStonesOfOurLives-PartIi.png",
+   "source": "derivative",
+   "format": "PNG",
+   "original": "AllTheStonesOfOurLives-PartIi.mp3",
+   "mtime": "1416015804",
+   "size": "8448",
+   "md5": "d7eb6e69609b38936a46f05fb700904e",
+   "crc32": "974cf683",
+   "sha1": "e51c1380d71b871d3f13163ed918dca0a945ab66"
+  },
+  {
+   "name": "AllTheStonesOfOurLives-PartIi_esshigh.json.gz",
+   "source": "derivative",
+   "format": "Essentia High GZ",
+   "original": "AllTheStonesOfOurLives-PartIi_esslow.json.gz",
+   "mtime": "1418741839",
+   "size": "2087",
+   "md5": "dde968ef1d852376a9e8ad66609fb3c4",
+   "crc32": "7a892474",
+   "sha1": "3a9d924b63b32a356395e8754df91a860914c46a"
+  },
+  {
+   "name": "AllTheStonesOfOurLives-PartIi_esslow.json.gz",
+   "source": "derivative",
+   "format": "Essentia Low GZ",
+   "original": "AllTheStonesOfOurLives-PartIi.mp3",
+   "mtime": "1418741669",
+   "size": "36296",
+   "md5": "6374610c704e5695af8d69ec04e8a4c7",
+   "crc32": "4d06417c",
+   "sha1": "01f48cfabab4798d163bd5908346f6aafe5cb177"
+  },
+  {
+   "name": "AllTheStonesOfOurLives-PartIi_spectrogram.png",
+   "source": "derivative",
+   "format": "Spectrogram",
+   "original": "AllTheStonesOfOurLives-PartIi.mp3",
+   "mtime": "1416016095",
+   "size": "143839",
+   "md5": "af22c4927dadd2d351c00c1193059682",
+   "crc32": "36cd5720",
+   "sha1": "041419c4d02f7021f90de81c4f151d88cd441f03"
+  },
+  {
+   "name": "All_The_Stones_Of_Our_Lives_archive.torrent",
+   "source": "metadata",
+   "btih": "a0ebdf836f097d60ce8ffe167814a9e656bf555b",
+   "mtime": "1541623108",
+   "size": "11235",
+   "md5": "dec1f82932cd679bd357e1311aae06b5",
+   "crc32": "e41ec36f",
+   "sha1": "169147ae4c6d61bda6ffb5b26f643eb9f216938c",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "All_The_Stones_Of_Our_Lives_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "1ece4c9435f7869f0c1bd85ab40269ce",
+   "summation": "md5"
+  },
+  {
+   "name": "All_The_Stones_Of_Our_Lives_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1465420762",
+   "size": "1672",
+   "md5": "cd2ec703bb80920784a905c91cb0691d",
+   "crc32": "4e4cfa4d",
+   "sha1": "a2455564b0e84f3633899aaa0ae1e5eda72653c7"
+  },
+  {
+   "name": "All_The_Stones_Of_Our_Lives_vbr.m3u",
+   "source": "derivative",
+   "format": "VBR M3U",
+   "original": [
+    "AllTheStonesOfOurLives-PartIi.mp3",
+    "AllTheStonesOfOurLives-PartI.mp3"
+   ],
+   "md5": "043a38549c4e26a5c5ecdf7c7c673ff5",
+   "mtime": "1241643405",
+   "size": "187",
+   "crc32": "54941348",
+   "sha1": "a60713385b27d9afe7dc3ce7668f01611bf800d4"
+  },
+  {
+   "name": "All_The_Stones_Of_Our_Lives_vbr_mp3.zip",
+   "source": "derivative",
+   "format": "VBR ZIP",
+   "original": [
+    "AllTheStonesOfOurLives-PartIi.mp3",
+    "AllTheStonesOfOurLives-PartI.mp3"
+   ],
+   "md5": "ce8d18d6a0e6f8820ef9d6d323a79451",
+   "mtime": "1241643407",
+   "size": "127850996",
+   "crc32": "8ed33f53",
+   "sha1": "febff83f4aff40a50096c1f76323acafb65d4b6b",
+   "length": "3196.27",
+   "height": "0",
+   "width": "0",
+   "filecount": "2"
+  },
+  {
+   "name": "Front_Cover.jpg",
+   "source": "original",
+   "title": "Front_Cover",
+   "format": "Book Cover",
+   "md5": "cb8153f31b73203d1bb64df76c6f8b88",
+   "mtime": "1241642537",
+   "size": "595542",
+   "crc32": "308cf245",
+   "sha1": "708e59a87f949f46e396d98b59e6b5c6d29aecff",
+   "rotation": "0"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1541623107",
+   "size": "14302",
+   "md5": "1251bfa958ce65701bac9fe494f4bfdf",
+   "crc32": "a22e73f5",
+   "sha1": "8748245b849f8b8bc697a4baa113c138fc0dcebb",
+   "format": "Item Tile",
+   "rotation": "0"
+  }
+ ],
+ "files_count": 23,
+ "item_last_updated": 1709205674,
+ "item_size": 292891489,
+ "metadata": {
+  "identifier": "All_The_Stones_Of_Our_Lives",
+  "title": "AON- All The Stones Of Our Lives [treetrunk084]",
+  "creator": "AON",
+  "mediatype": "audio",
+  "collection": [
+   "treetrunk",
+   "netlabels"
+  ],
+  "description": "\"The stones of our lives are what remains of us during the passage of time. Over the course of the river, everything leaves debris on the banks of. So, while our attention is elsewhere, the debris becomes stone, rock and sand again. All this happens while the men come and go by 'I know not where', like a passenger on a train without a destination. Sometimes, however, in moments of great chance, as a low-water, it happens that our stones appear on the surface showing their treasures. This work is dedicated to exploring the treasures that the time does not touch. Furthermore, this work is dedicated to a person who is no longer there.\" - AON, 2009\n\nMore excellent ambient drone music from AON. We are loving it here at Treetrunk.",
+  "date": "2009-05-06",
+  "year": "2009",
+  "subject": "ambient;drone;soundscape",
+  "licenseurl": "http://creativecommons.org/licenses/by/3.0/us/",
+  "publicdate": "2009-05-06 20:43:28",
+  "addeddate": "2009-05-06 20:42:21",
+  "uploader": "mystifiedthomas@gmail.com",
+  "runtime": "53:16",
+  "notes": "More on AON:\n\nmy website: www.pietrobonanno.it\nmyspace: http://www.myspace.com/akoustikos",
+  "updatedate": "2009-05-06 20:44:32",
+  "updater": "mystified",
+  "boxid": "OL100020004",
+  "backup_location": "ia903603_3"
+ },
+ "server": "dn801300.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn801300": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5509194765"
+    },
+    "sys_last_changed": "2026-07-21 11:39:04.825193"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 433449528,
+ "workable_servers": [
+  "dn801300.us.archive.org"
+ ]
+}

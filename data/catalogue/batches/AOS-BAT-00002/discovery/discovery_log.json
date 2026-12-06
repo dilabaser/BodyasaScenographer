@@ -1,0 +1,404 @@
+{
+  "batch_id": "AOS-BAT-00002",
+  "run": "2026-11-23T19:50:28+00:00",
+  "plan": {
+    "max_lookups_per_query": 30,
+    "max_3d_bytes": 60000000,
+    "categories": {
+      "F": {
+        "label": "20th/21st-c. and experimental scenography (designs, models, production views)",
+        "target": 12,
+        "family": "unclassified",
+        "must_mention": [
+          "set",
+          "stage",
+          "scen",
+          "theatre",
+          "theater",
+          "model",
+          "decor"
+        ],
+        "must_not_mention": [
+          "costume",
+          "poster",
+          "programme",
+          "ticket",
+          "playbill"
+        ]
+      },
+      "G": {
+        "label": "Curtains, hangings, tents, canopies and membranes",
+        "target": 10,
+        "family": "boundary_permeability",
+        "must_mention": [
+          "curtain",
+          "tent",
+          "canopy",
+          "hanging",
+          "drap",
+          "veil",
+          "awning",
+          "pavilion",
+          "membrane",
+          "tensile",
+          "portiere",
+          "screen"
+        ],
+        "rights_mode": "artwork"
+      },
+      "H": {
+        "label": "Architectural fragments and thresholds",
+        "target": 8,
+        "family": "threshold_invitation",
+        "must_mention": [
+          "fragment",
+          "doorway",
+          "door",
+          "portal",
+          "arch",
+          "column",
+          "capital",
+          "balustrade",
+          "window",
+          "gate",
+          "frieze",
+          "lintel"
+        ]
+      },
+      "I": {
+        "label": "Stage objects, screens and 3D spatial objects",
+        "target": 10,
+        "family": "obstacle_negotiation",
+        "must_mention": null,
+        "must_not_mention": [
+          "sculpture",
+          "statue",
+          "figure",
+          "bust",
+          "dog",
+          "car",
+          "remote",
+          "phone",
+          "weapon",
+          "gun",
+          "character",
+          "anime",
+          "skull"
+        ]
+      }
+    },
+    "steps": [
+      [
+        "F",
+        "vam",
+        "set model",
+        3
+      ],
+      [
+        "F",
+        "vam",
+        "set design",
+        3
+      ],
+      [
+        "F",
+        "vam",
+        "theatre model",
+        2
+      ],
+      [
+        "F",
+        "vam",
+        "stage design",
+        2
+      ],
+      [
+        "F",
+        "vam",
+        "scenography",
+        2
+      ],
+      [
+        "F",
+        "cleveland",
+        "stage",
+        2
+      ],
+      [
+        "G",
+        "cleveland",
+        "tent",
+        2
+      ],
+      [
+        "G",
+        "cleveland",
+        "curtain",
+        2
+      ],
+      [
+        "G",
+        "cleveland",
+        "canopy",
+        1
+      ],
+      [
+        "G",
+        "cleveland",
+        "screen",
+        1
+      ],
+      [
+        "G",
+        "commons",
+        "theatre curtain",
+        2
+      ],
+      [
+        "G",
+        "commons",
+        "tent interior",
+        1
+      ],
+      [
+        "G",
+        "commons",
+        "tensile membrane structure",
+        1
+      ],
+      [
+        "G",
+        "met",
+        "portiere",
+        1
+      ],
+      [
+        "H",
+        "aic",
+        "architectural fragment",
+        3
+      ],
+      [
+        "H",
+        "cleveland",
+        "doorway",
+        2
+      ],
+      [
+        "H",
+        "met",
+        "architectural fragment",
+        2
+      ],
+      [
+        "H",
+        "cleveland",
+        "architectural fragment",
+        2
+      ],
+      [
+        "I",
+        "sketchfab",
+        "theatre",
+        2
+      ],
+      [
+        "I",
+        "sketchfab",
+        "stage",
+        2
+      ],
+      [
+        "I",
+        "sketchfab",
+        "column capital",
+        2
+      ],
+      [
+        "I",
+        "sketchfab",
+        "doorway",
+        1
+      ],
+      [
+        "I",
+        "sketchfab",
+        "screen",
+        1
+      ],
+      [
+        "I",
+        "sketchfab",
+        "throne",
+        1
+      ],
+      [
+        "I",
+        "sketchfab",
+        "puppet theatre",
+        1
+      ]
+    ]
+  },
+  "queries": [
+    {
+      "provider": "vam",
+      "category": "F",
+      "query": "set model",
+      "hits": 30
+    },
+    {
+      "provider": "vam",
+      "category": "F",
+      "query": "set design",
+      "hits": 30
+    },
+    {
+      "provider": "vam",
+      "category": "F",
+      "query": "theatre model",
+      "hits": 30
+    },
+    {
+      "provider": "vam",
+      "category": "F",
+      "query": "stage design",
+      "hits": 30
+    },
+    {
+      "provider": "vam",
+      "category": "F",
+      "query": "scenography",
+      "hits": 3
+    },
+    {
+      "provider": "cleveland",
+      "category": "G",
+      "query": "tent",
+      "hits": 30
+    },
+    {
+      "provider": "cleveland",
+      "category": "G",
+      "query": "curtain",
+      "hits": 30
+    },
+    {
+      "provider": "cleveland",
+      "category": "G",
+      "query": "canopy",
+      "hits": 30
+    },
+    {
+      "provider": "cleveland",
+      "category": "G",
+      "query": "screen",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "G",
+      "query": "theatre curtain",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "G",
+      "query": "tent interior",
+      "hits": 30
+    },
+    {
+      "provider": "commons",
+      "category": "G",
+      "query": "tensile membrane structure",
+      "hits": 30
+    },
+    {
+      "provider": "met",
+      "category": "G",
+      "query": "portiere",
+      "ids": 30
+    },
+    {
+      "provider": "aic",
+      "category": "H",
+      "query": "architectural fragment",
+      "hits": 30
+    },
+    {
+      "provider": "cleveland",
+      "category": "H",
+      "query": "doorway",
+      "hits": 30
+    },
+    {
+      "provider": "met",
+      "category": "H",
+      "query": "architectural fragment",
+      "ids": 30
+    },
+    {
+      "provider": "cleveland",
+      "category": "H",
+      "query": "architectural fragment",
+      "hits": 17
+    },
+    {
+      "provider": "sketchfab",
+      "category": "I",
+      "query": "theatre [cc0]",
+      "hits": 7
+    },
+    {
+      "provider": "sketchfab",
+      "category": "I",
+      "query": "stage [cc0]",
+      "hits": 6
+    },
+    {
+      "provider": "sketchfab",
+      "category": "I",
+      "query": "column capital [cc0]",
+      "hits": 7
+    },
+    {
+      "provider": "sketchfab",
+      "category": "I",
+      "query": "doorway [cc0]",
+      "hits": 12
+    },
+    {
+      "provider": "sketchfab",
+      "category": "I",
+      "query": "screen [cc0]",
+      "hits": 2
+    },
+    {
+      "provider": "sketchfab",
+      "category": "I",
+      "query": "screen [by]",
+      "hits": 12
+    },
+    {
+      "provider": "sketchfab",
+      "category": "I",
+      "query": "throne [cc0]",
+      "hits": 9
+    },
+    {
+      "provider": "sketchfab",
+      "category": "I",
+      "query": "puppet theatre [cc0]",
+      "hits": 2
+    },
+    {
+      "provider": "sketchfab",
+      "category": "I",
+      "query": "puppet theatre [by]",
+      "hits": 10
+    }
+  ],
+  "rejected": [],
+  "candidates": 38,
+  "retries": 1
+}

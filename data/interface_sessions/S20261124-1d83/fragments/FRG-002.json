@@ -1,0 +1,131 @@
+{
+ "fragment_id": "FRG-002",
+ "session": "S20261124-1d83",
+ "source_item_id": "AOS-SRC-00029",
+ "source_file": "data/anatomy_of_space/raw/image/AOS-SRC-00029/1946.412_web.jpg",
+ "source_sha256": "3e065346ef3d2cf0f512083d2876ce0253637aa8d00d9c38fbc4335830dcbb7e",
+ "method": "sam2.1_points_prompt",
+ "model": {
+  "model": "sam2.1_b.pt",
+  "library": "ultralytics 8.4.183",
+  "device": "cpu",
+  "weights_sha256_prefix": "f1a9cf2dd69d84bb",
+  "seconds": 2.98
+ },
+ "prompt": {
+  "points": [
+   [
+    526.0901001112347,
+    254.50152947719687
+   ]
+  ],
+  "labels": [
+   1
+  ]
+ },
+ "geometry": {
+  "bbox_px": [
+   46,
+   25,
+   814,
+   856
+  ],
+  "aspect_h_over_w": 1.0516,
+  "outers": [
+   [
+    [
+     0.3845,
+     0.0047
+    ],
+    [
+     0.2039,
+     0.0829
+    ],
+    [
+     0.0491,
+     0.2687
+    ],
+    [
+     0.0025,
+     0.3832
+    ],
+    [
+     0.0037,
+     0.6951
+    ],
+    [
+     0.0835,
+     0.8224
+    ],
+    [
+     0.2002,
+     0.9206
+    ],
+    [
+     0.3943,
+     0.9871
+    ],
+    [
+     0.6155,
+     0.986
+    ],
+    [
+     0.812,
+     0.9054
+    ],
+    [
+     0.8907,
+     0.8376
+    ],
+    [
+     0.9779,
+     0.6986
+    ],
+    [
+     0.9939,
+     0.3925
+    ],
+    [
+     0.8821,
+     0.1706
+    ],
+    [
+     0.7285,
+     0.0386
+    ],
+    [
+     0.613,
+     0.0047
+    ]
+   ]
+  ],
+  "holes": [],
+  "vertices": 16,
+  "coords": "u,v in [0,1] of the bbox; v downwards",
+  "simplification": "cv2.approxPolyDP epsilon = 0.35 % of contour perimeter"
+ },
+ "cutout": "fragments/FRG-002.png",
+ "mask": "fragments/FRG-002_mask.png",
+ "measured_features": {
+  "bbox": [
+   46,
+   25,
+   814,
+   856
+  ],
+  "aspect_w_h": 0.951,
+  "fill_ratio": 0.803,
+  "porosity": 0.0,
+  "solidity": 0.992,
+  "edge_density": 0.147,
+  "vertical_structure": 0.529,
+  "lower_centre_fill": 0.966,
+  "upper_band_fill": 0.677,
+  "mean_luminance": 0.228
+ },
+ "measurement_basis": "direct (mask geometry + pixel statistics)",
+ "suggested_affordance": "obstructs",
+ "suggestion_rule": "compact solid block",
+ "suggestion_status": "rule-based suggestion; designer decides",
+ "created": "2026-11-24T14:21:42"
+}

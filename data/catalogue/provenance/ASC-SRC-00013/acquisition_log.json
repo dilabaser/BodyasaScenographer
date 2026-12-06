@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00013",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl http://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_19306_22426/BEESMaDWorkshopFieldRecordingatSumpterandRockawaynearbodega08Aug13.ogg",
+  "bytes": 4193297,
+  "sha256": "e7084bfab3a9b0629a516c45e87de055689ba37d12d8fbe17552eedea30cc4b5",
+  "provider_derivative": true,
+  "relevance_class": "environment",
+  "query": "doors_partitions"
+}

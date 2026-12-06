@@ -1,0 +1,65 @@
+{
+ "item_id": "ASC-SRC-00005",
+ "title": "beijing, main station, booking hall",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00005/BeijingBookingHallOfMainStation.ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 62,
+  "seconds": 0.3
+ },
+ "labels_top": [
+  {
+   "label": "Speech",
+   "mean_score": 0.4219
+  },
+  {
+   "label": "Vehicle",
+   "mean_score": 0.0647
+  },
+  {
+   "label": "Thunderstorm",
+   "mean_score": 0.0499
+  },
+  {
+   "label": "Thunder",
+   "mean_score": 0.0403
+  },
+  {
+   "label": "Inside, public space",
+   "mean_score": 0.0249
+  },
+  {
+   "label": "Subway, metro, underground",
+   "mean_score": 0.0245
+  },
+  {
+   "label": "Rail transport",
+   "mean_score": 0.0238
+  },
+  {
+   "label": "Train",
+   "mean_score": 0.0188
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.07739,
+  "rms_p95": 0.13936,
+  "onsets_per_s": 1.1,
+  "analysed_s": 60.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "resonance_echo",
+ "tag_check": {
+  "expected_labels": [
+   "Echo",
+   "Reverberation",
+   "Inside, large room or hall"
+  ],
+  "agreeing_top5": [],
+  "verdict": "not confirmed"
+ }
+}

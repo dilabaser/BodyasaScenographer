@@ -1,0 +1,73 @@
+{
+ "item_id": "ASC-SRC-00063",
+ "title": "Glass Rods Jiggling In Box D.D.Teoli Jr.",
+ "source_file": "data/acoustic_spatial_cues/raw/audio/ASC-SRC-00063/Glass rods jiggling in box D.D.Teoli Jr..ogg",
+ "model": {
+  "name": "yamnet.tflite",
+  "mediapipe": "1.2.3",
+  "sample_rate": 16000,
+  "max_seconds": 60.0,
+  "windows": 35,
+  "seconds": 0.2
+ },
+ "labels_top": [
+  {
+   "label": "Coin (dropping)",
+   "mean_score": 0.1578
+  },
+  {
+   "label": "Glass",
+   "mean_score": 0.1163
+  },
+  {
+   "label": "Inside, small room",
+   "mean_score": 0.1109
+  },
+  {
+   "label": "Cutlery, silverware",
+   "mean_score": 0.109
+  },
+  {
+   "label": "Chink, clink",
+   "mean_score": 0.0882
+  },
+  {
+   "label": "Cap gun",
+   "mean_score": 0.0873
+  },
+  {
+   "label": "Dishes, pots, and pans",
+   "mean_score": 0.0787
+  },
+  {
+   "label": "Gunshot, gunfire",
+   "mean_score": 0.0679
+  }
+ ],
+ "label_basis": "model_inferred (YAMNet, AudioSet ontology); mean score over 0.975 s windows",
+ "energy": {
+  "rms_mean": 0.04927,
+  "rms_p95": 0.19197,
+  "onsets_per_s": 3.681,
+  "analysed_s": 34.0,
+  "basis": "measured (20 ms RMS envelope; onset = upward crossing of 1.8 x mean)"
+ },
+ "keyword_tag": "material_impact",
+ "tag_check": {
+  "expected_labels": [
+   "Knock",
+   "Tap",
+   "Wood",
+   "Glass",
+   "Clang",
+   "Thump, thud",
+   "Clatter",
+   "Chink, clink"
+  ],
+  "agreeing_top5": [
+   "Glass",
+   "Chink, clink"
+  ],
+  "verdict": "confirmed"
+ }
+}

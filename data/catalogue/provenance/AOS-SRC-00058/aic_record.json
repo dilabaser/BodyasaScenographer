@@ -1,0 +1,28 @@
+{
+ "data": {
+  "id": 16376,
+  "title": "Ruined Archway",
+  "thumbnail": {
+   "lqip": "data:image/gif;base64,R0lGODlhCAAFAPUAADMdFzQgGT0nHz8oHz4vKUUuIUUvJUczKUY0KFI2JVA3KFE6LFNDPGNHMmVOPGJSSWlbTWdYUWhfV3ZhTmtlXndqWnVtY2d0dnh3dXF7fHl9fHSAfoaBe3+Hh3+OkH6Nk4CGhYaJiIGMjoeRkYSQlJKYmJCZmpqfnwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACH5BAAAAAAALAAAAAAIAAUAAAYlQA7pI7pkOhvGKUTRlEwjQQQieWBAnoDCYSEYJhXAYlBAHBqJIAA7",
+   "width": 3000,
+   "height": 1796,
+   "alt_text": "A work made of oil on canvas."
+  },
+  "date_display": "1775–93",
+  "artist_display": "Francesco Guardi (Italian, 1712–1793)",
+  "is_public_domain": true,
+  "image_id": "5070bb97-208f-6aa5-777b-e58d8e0c8802"
+ },
+ "info": {
+  "license_text": "The `description` field in this response is licensed under a Creative Commons Attribution 4.0 Generic License (CC-By) and the Terms and Conditions of artic.edu. All other data in this response is licensed under a Creative Commons Zero (CC0) 1.0 designation and the Terms and Conditions of artic.edu.",
+  "license_links": [
+   "https://creativecommons.org/publicdomain/zero/1.0/",
+   "https://www.artic.edu/terms"
+  ],
+  "version": "1.16"
+ },
+ "config": {
+  "iiif_url": "https://www.artic.edu/iiif/2",
+  "website_url": "https://www.artic.edu"
+ }
+}

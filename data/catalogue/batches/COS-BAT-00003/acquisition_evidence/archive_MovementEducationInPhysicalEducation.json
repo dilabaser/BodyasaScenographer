@@ -1,0 +1,347 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710800.ca.archive.org",
+    "dir": "/0/items/MovementEducationInPhysicalEducation"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710800.ca.archive.org",
+    "dir": "/0/items/MovementEducationInPhysicalEducation"
+   }
+  ]
+ },
+ "created": 1795459405,
+ "d1": "dn600303.us.archive.org",
+ "dir": "/0/items/MovementEducationInPhysicalEducation",
+ "files": [
+  {
+   "name": "MovementEducationInPhysicalEducation.gif",
+   "source": "derivative",
+   "format": "Animated GIF",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369843",
+   "size": "173276",
+   "md5": "a8d3e9a2259a804a6d4d8c76b1b2c1fa",
+   "crc32": "08ff1176",
+   "sha1": "1a42195560207961db2fcbdc659f968f51ca0d31"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.m4v",
+   "source": "original",
+   "format": "MPEG4",
+   "length": "977.54",
+   "height": "480",
+   "width": "640",
+   "mtime": "1360328444",
+   "size": "387930241",
+   "md5": "7c0f8b436b5cb4167f6b6de84ae9bd5c",
+   "crc32": "b15351b2",
+   "sha1": "50168bf0224fda3dc889db62c01b005a70a5a263"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.mp4",
+   "source": "derivative",
+   "format": "h.264",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363370593",
+   "size": "100691237",
+   "md5": "138a2c1fd3f8b07ba9366560c8bc4a09",
+   "crc32": "74834266",
+   "sha1": "6f6daf5b53bf31c6f8b0f721b0e8193abccbb59f",
+   "length": "977.55",
+   "height": "480",
+   "width": "640"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.ogv",
+   "source": "derivative",
+   "format": "Ogg Video",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363371494",
+   "size": "74528924",
+   "md5": "cc488bdd0c3206f1faa6a122a2b9633a",
+   "crc32": "d59b0683",
+   "sha1": "549bdf7697162777118c5be5a9f440655b80cfcf",
+   "length": "977.54",
+   "height": "300",
+   "width": "400"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000001.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369847",
+   "size": "1264",
+   "md5": "2fd8ad94b60532e6996605f618006a59",
+   "crc32": "ab320e3f",
+   "sha1": "466ecce59926019cdc8f667f34e2125f638c15bd"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000090.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369853",
+   "size": "4936",
+   "md5": "2653278081d32987e743f0a2a8af96ef",
+   "crc32": "cba2610f",
+   "sha1": "d5039412d88509cf30a65e2b77977bb68d365ae2"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000150.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369860",
+   "size": "4597",
+   "md5": "c5dd087e93862710c23bd3dc768acb96",
+   "crc32": "681e7f30",
+   "sha1": "10734c93ace9add8955ef93fa76cc2a1af71dead"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000210.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369866",
+   "size": "4657",
+   "md5": "d8090b7ffd8fd5217bd577abd97d43a8",
+   "crc32": "7e87851c",
+   "sha1": "b86a486537d812666d49135a33283362653f817c"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000270.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369872",
+   "size": "5004",
+   "md5": "78ddde0e3d25ba37a67fe69346408fea",
+   "crc32": "71d547ce",
+   "sha1": "d736847c36d4294f6ec9f5b93ba3a321f33488c6"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000330.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369878",
+   "size": "4860",
+   "md5": "f1d1700df6b05545d87cd5c16e609c47",
+   "crc32": "9e54df64",
+   "sha1": "dde3c3a81a77c703a0d274eaba8d300a0d0fd8ad"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000390.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369884",
+   "size": "4627",
+   "md5": "4fd8d458fa3c5b316ca43e2a2684b36d",
+   "crc32": "acfc40d8",
+   "sha1": "8b5eddff9414d5478f26cc420786164c78836cb9"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000450.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369890",
+   "size": "5135",
+   "md5": "f3ecee3f62c8723aff85fec1b4568856",
+   "crc32": "2faddb1d",
+   "sha1": "4c782e77a604f61d0e98a8cc15552bd77f1a69c4"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000510.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369896",
+   "size": "5953",
+   "md5": "4c71a765e5e375973233286d42d12420",
+   "crc32": "d82507fb",
+   "sha1": "b0d8e1fa482eab1a0c605b0504d66d474b1600ed"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000570.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369902",
+   "size": "4449",
+   "md5": "b7e9d8a83d802ae26e4540f8783c0ea8",
+   "crc32": "9cdea477",
+   "sha1": "45ba4694a5aa10383ef8c96299525815102574df"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000630.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369908",
+   "size": "4347",
+   "md5": "29278ec7bf4a53efc22069cc4b806301",
+   "crc32": "02512725",
+   "sha1": "9a62909715c851067530a7a753ceafb18c4285c0"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000690.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369914",
+   "size": "5778",
+   "md5": "28927ff02d76f71b6bafa4867b19b4e2",
+   "crc32": "ee419b52",
+   "sha1": "8ce5a855c0ea5cf59046622e8693f45bb6e13d44"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000750.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369919",
+   "size": "6380",
+   "md5": "18ee3e6cd482ecdf529210641e0010c3",
+   "crc32": "a164ab46",
+   "sha1": "a6f9525155478f65ed60dd2ddb7cca0fdd91637a"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000810.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369925",
+   "size": "5696",
+   "md5": "16e91537257b330258e82e6367e8b655",
+   "crc32": "01aaa7a2",
+   "sha1": "24e0ffbdf0e07d2102549bc6d79886a7a886ba05"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000870.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369931",
+   "size": "5903",
+   "md5": "461dd2dfc1e3a1f635100ea9e098e1a6",
+   "crc32": "74d50c07",
+   "sha1": "aa34b0b7bd9ab7cbb54fb538db13dc27116fa697"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation.thumbs/MovementEducationInPhysicalEducation_000930.jpg",
+   "source": "derivative",
+   "format": "Thumbnail",
+   "original": "MovementEducationInPhysicalEducation.m4v",
+   "mtime": "1363369937",
+   "size": "5006",
+   "md5": "b9b1f322117dd5bd05debba2dfa57868",
+   "crc32": "43d95b8b",
+   "sha1": "e476f5323831082fd81e33f1339c1306c05069dd"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation_archive.torrent",
+   "source": "metadata",
+   "btih": "fc4deff772cf30b2a8294c3208bacab103c35918",
+   "mtime": "1711870741",
+   "size": "23932",
+   "md5": "2cf660b7a092624f223aa9dd7b2d33ad",
+   "crc32": "2be2ea4a",
+   "sha1": "69b7ecad877dd58fbec2a09796788b3c72d7f16a",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "b252ac783f0f8e09dc0e3244aa8960c5",
+   "summation": "md5"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation_meta.xml",
+   "source": "original",
+   "format": "Metadata",
+   "mtime": "1471748309",
+   "size": "1074",
+   "md5": "16d6f172b2c389d7e8438e575d5fc154",
+   "crc32": "97f0d8d0",
+   "sha1": "7ee46a5c70e0004faeb1f8ff100a836b70a1cabe"
+  },
+  {
+   "name": "MovementEducationInPhysicalEducation_reviews.xml",
+   "source": "original",
+   "mtime": "1474926309",
+   "size": "797",
+   "md5": "54f52ea86fa6fbe8d0d9aee6c9cf0f5e",
+   "crc32": "a0bb7c91",
+   "sha1": "9b790c7615e878c409cf0bc4e6f5e5c2effdb02c",
+   "format": "Metadata"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1711870738",
+   "size": "7559",
+   "md5": "2ffcfac3e3232230f4fe1e8bf64ce98c",
+   "crc32": "a48ac9fc",
+   "sha1": "4b405687d91fcca0992781dd69db4ed4112537f2",
+   "format": "Item Tile"
+  }
+ ],
+ "files_count": 25,
+ "item_last_updated": 1711870742,
+ "item_size": 563435632,
+ "metadata": {
+  "identifier": "MovementEducationInPhysicalEducation",
+  "uploader": "skip@avgeeks.com",
+  "addeddate": "2013-03-15 16:52:31",
+  "title": "Movement Education In Physical Education",
+  "creator": "Audio Visual Center / Iowa Films",
+  "mediatype": "movies",
+  "collection": [
+   "avgeeks",
+   "ephemera"
+  ],
+  "description": "Explains that movement is the language of action and shows how skills for everyday activities can be more effective, efficient and expressive if correct movement patterns have been developed.\n\nThis film can be purchased on DVD and higher quality versions of the film can be purchased for stock footage purposes. Contact footage@avgeeks.com for more information",
+  "date": "1961",
+  "year": "1961",
+  "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "sound": "sound",
+  "color": "color",
+  "publicdate": "2013-03-15 18:18:21",
+  "backup_location": "ia905608_8"
+ },
+ "reviews": [
+  {
+   "reviewbody": "Somewhat long winded and obvious film that tells teachers that kids must be as physical as possible in physical education class. The film tells kids to express themselves physically by doing random exercises.  And by random, apparently this could include random twitching on the floor. Just some rather strange hypotheses demonstrated in this film. ",
+   "reviewtitle": "Seizures 101 ",
+   "reviewer": "Spuzz",
+   "reviewdate": "2016-09-26 21:45:07",
+   "createdate": "2016-09-26 21:45:07",
+   "stars": "2"
+  }
+ ],
+ "server": "dn600303.us.archive.org",
+ "simplelists": {
+  "solo_manifest": {
+   "solo_manifest_dn600303": {
+    "sys_changed_by": {
+     "source": "task",
+     "task_id": "5429449713"
+    },
+    "sys_last_changed": "2026-06-10 22:24:48.683386"
+   }
+  }
+ },
+ "solo": true,
+ "uniq": 1301674801,
+ "workable_servers": [
+  "dn600303.us.archive.org"
+ ]
+}

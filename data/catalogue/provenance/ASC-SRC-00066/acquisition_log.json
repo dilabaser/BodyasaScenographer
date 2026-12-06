@@ -1,0 +1,14 @@
+{
+  "item_id": "ASC-SRC-00066",
+  "tool": "auto_acquire.py",
+  "version": "0.1.0",
+  "python": "3.12.10",
+  "acquisition_authority": "automated acquisition authorised by designer instruction 2026-11-23 (not an individual selection)",
+  "licence_recheck": "IA licenseurl https://creativecommons.org/publicdomain/mark/1.0/",
+  "media_url": "https://archive.org/download/aporee_65004_75087/2401030413frammAporee.mp3",
+  "bytes": 4842624,
+  "sha256": "9198c456eaa1854480acc8f33b7824cb98c43c320aba5417c78d82c722cd0981",
+  "provider_derivative": false,
+  "relevance_class": "material_impact",
+  "query": "material_impact"
+}
